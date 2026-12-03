@@ -48,3 +48,6 @@ formal-conjectures checkout (Lean 4.33.1) and audited with
 | oeis-a005843.R2.H1 | step | true | OMA.R_oeis_a005843_R2_H1.H1 |
 | oeis-a059965.R1.H1 | step | true | OMA.R_oeis_a059965_R1_H1.H1 |
 | oeis-a154940.R1.H1 | step | true | OMA.R_oeis_a154940_R1_H1.H1 |
+| oeis-a069160.R1.H1 | step | true | OMA.R_oeis_a069160_R1_H1.H1 |
+| oeis-a073316.R1.H1 | step | true | OMA.R_oeis_a073316_R1_H1.H1 |
+| oeis-a087811.R1.H1 | step | true | OMA.R_oeis_a087811_R1_H1.H1 |
