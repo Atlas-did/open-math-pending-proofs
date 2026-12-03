@@ -64,6 +64,11 @@ staged here while the platform submission interface is unusable.
 | `oeis-a369831.R1.H1` | 16 | 24 first rows give 23 permanents |
 | `oeis-a389835.R1.H1` | 29 | wt(Fib 4366)=1611, 1611e>4366 |
 
+## Docs
+
+- docs/STATUS.md — repository map, verification matrix, audit responses
+- docs/PROOF-INDEX.md — per-proof sha256 and lint status
+
 ## Layout
 
 ```
