@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 35 proofs, 856 catalogue points.
+- 38 proofs, 939 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -13,7 +13,9 @@ staged here while the platform submission interface is unusable.
 | `arxiv-2511.05603.R1.H1` | 30 | two primes between n^2 and (n+1)^2, n<=100 |
 | `arxiv-2512.22413.R1.H1` | 30 | Sierpinski H1, n<=60 |
 | `arxiv-2602.08286.R1.H1` | 30 | Sun x^2+ny^2, n<=100 |
+| `oeis-a005843.R2.H1` | 29 | Goldbach for 2n, 3<=n<=51 |
 | `oeis-a007491.R1.H1` | 35 | prime between n^2 and (n+1)^2, n<=100 |
+| `oeis-a059965.R1.H1` | 24 | three primes sum to n, n<=250 |
 | `oeis-a062251.R1.H1` | 32 | primes p,q with p+1 = n(q+1) |
 | `oeis-a065382.R1.H1` | 32 | prime between consecutive triangular numbers |
 | `oeis-a077510.R1.H1` | 32 | next prime within pi(k) after k |
@@ -25,6 +27,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a154257.R1.H1` | 30 | n<=300: p + fib s + fib t |
 | `oeis-a154258.R1.H1` | 30 | n<=300: p + fib s + fib t^2 |
 | `oeis-a154285.R1.H1` | 30 | n<=300: p + lucas s + lucas t |
+| `oeis-a154940.R1.H1` | 30 | p + Lucas + Catalan, n<=300 |
 | `oeis-a155860.R1.H1` | 36 | odd m<=300: p+2^x+3*2^y |
 | `oeis-a182049.R1.H1` | 29 | 41! omits digit 9 |
 | `oeis-a188861.R1.H1` | 24 | n=1: all 16 arrays avoid the pattern |
