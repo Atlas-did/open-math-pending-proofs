@@ -6,7 +6,7 @@ submission page is currently unusable. They will be submitted as PRs to
 `lefttosolve2/open-math-agents` once that interface works again.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 22 proofs, 459 catalogue points.
+- 23 proofs, 471 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1` and imports exactly one module
   (`OMAReductions.R_<id>`), matching the platform's submission format.
 - All files pass `tools/lint.py` (see VERIFICATION.md) and were compiled and axiom-audited
@@ -31,6 +31,7 @@ submission page is currently unusable. They will be submitted as PRs to
 | `oeis-a216539.R1.H1` | 19 | 37 has no 3-term prime AP ending at it |
 | `oeis-a228144.R1.H1` | 14 | primes j*10^k + m*10^n - 1 |
 | `oeis-a258173.R1.H1` | 15 | empty walk weight 1 |
+| `oeis-a261176.R1.H1` | 12 | layouts attaining the listed Delacorte costs for n<=6 |
 | `oeis-a279040.R1.H1` | 22 | 503222=2*251611, least Goldbach prime 523 |
 | `oeis-a307542.R1.H1` | 14 | 63274 = 293 + 62981, least p=293 |
 | `oeis-a362018.R1.H1` | 29 | digits of 327^2 not a subsequence of 2^327 |

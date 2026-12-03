@@ -32,3 +32,4 @@ Every file was additionally compiled with `lake env lean` in a staged
 formal-conjectures checkout (Lean 4.33.1) and audited with
 `#print axioms OMA.solution`; all reports were within
 [propext, Classical.choice, Quot.sound].
+| oeis-a261176.R1.H1 | step | true | OMA.R_oeis_a261176_R1.H1 |
