@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 41 proofs, 1014 catalogue points.
+- 43 proofs, 1093 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -13,6 +13,7 @@ staged here while the platform submission interface is unusable.
 | `arxiv-2511.05603.R1.H1` | 30 | two primes between n^2 and (n+1)^2, n<=100 |
 | `arxiv-2512.22413.R1.H1` | 30 | Sierpinski H1, n<=60 |
 | `arxiv-2602.08286.R1.H1` | 30 | Sun x^2+ny^2, n<=100 |
+| `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | 57 | prime gaps 74..106, explicit witnesses |
 | `oeis-a005843.R2.H1` | 29 | Goldbach for 2n, 3<=n<=51 |
 | `oeis-a007491.R1.H1` | 35 | prime between n^2 and (n+1)^2, n<=100 |
 | `oeis-a059965.R1.H1` | 24 | three primes sum to n, n<=250 |
@@ -21,6 +22,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a069160.R1.H1` | 24 | prime between n^2 and (n+1)^2, n<=300 |
 | `oeis-a073316.R1.H1` | 25 | d with 2j+d and 2n+d prime, n<=25 |
 | `oeis-a077510.R1.H1` | 32 | next prime within pi(k) after k |
+| `oeis-a083382.R1.H2.R1.H1` | 22 | prime in (row*n, (row+1)*n], n<=60 |
 | `oeis-a087811.R1.H1` | 26 | primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200 |
 | `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
 | `oeis-a092950.R1.H1` | 32 | alternating-sum prime reached, n<=300 |
