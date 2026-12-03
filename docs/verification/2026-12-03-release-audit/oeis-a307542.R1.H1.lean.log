@@ -1,0 +1,9 @@
+LocalReleaseAudit_5608dc4aa0e942b8a31059759f9ca6fe.lean:10:2: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+LOCAL_RELEASE_AUDIT_705b7cd1b9da497f85d19147b93f5fce
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

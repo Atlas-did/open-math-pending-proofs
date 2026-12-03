@@ -1,65 +1,97 @@
-# Static lint evidence
+# Verification
 
-Command: `python -I tools/lint.py proofs/<file> data/catalog.json`
-against the catalogue pinned at formal-conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+Release date: 2026-12-03; 54/54 current proofs passed.
 
-| step | type | ok | target |
-| --- | --- | --- | --- |
-| arxiv-2511.05603.R1.H1 | step | true | OMA.R_arxiv_2511_05603_R1.H1 |
-| arxiv-2512.22413.R1.H1 | step | true | OMA.R_arxiv_2512_22413_R1.H1 |
-| arxiv-2602.08286.R1.H1 | step | true | OMA.R_arxiv_2602_08286_R1.H1 |
-| oeis-a101183.R1.H1 | step | true | OMA.R_oeis_a101183_R1.H1 |
-| oeis-a182049.R1.H1 | step | true | OMA.R_oeis_a182049_R1.H1 |
-| oeis-a188861.R1.H1 | step | true | OMA.R_oeis_a188861_R1.H1 |
-| oeis-a204844.R1.H1 | step | true | OMA.R_oeis_a204844_R1.H1 |
-| oeis-a205321.R1.H1 | step | true | OMA.R_oeis_a205321_R1.H1 |
-| oeis-a212487.R1.H1 | step | true | OMA.R_oeis_a212487_R1.H1 |
-| oeis-a212488.R1.H1 | step | true | OMA.R_oeis_a212488_R1.H1 |
-| oeis-a213883.R1.H1 | step | true | OMA.R_oeis_a213883_R1.H1 |
-| oeis-a214495.R1.H1 | step | true | OMA.R_oeis_a214495_R1.H1 |
-| oeis-a214496.R1.H1 | step | true | OMA.R_oeis_a214496_R1.H1 |
-| oeis-a214498.R1.H1 | step | true | OMA.R_oeis_a214498_R1.H1 |
-| oeis-a216539.R1.H1 | step | true | OMA.R_oeis_a216539_R1.H1 |
-| oeis-a228144.R1.H1 | step | true | OMA.R_oeis_a228144_R1.H1 |
-| oeis-a258173.R1.H1 | step | true | OMA.R_oeis_a258173_R1.H1 |
-| oeis-a279040.R1.H1 | step | true | OMA.R_oeis_a279040_R1.H1 |
-| oeis-a307542.R1.H1 | step | true | OMA.R_oeis_a307542_R1.H1 |
-| oeis-a362018.R1.H1 | step | true | OMA.R_oeis_a362018_R1.H1 |
-| oeis-a369831.R1.H1 | step | true | OMA.R_oeis_a369831_R1.H1 |
-| oeis-a389835.R1.H1 | step | true | OMA.R_oeis_a389835_R1.H1 |
+The checker runs the platform's `tools/lint.py`, compares all imported OMA source modules
+against the platform snapshot, builds those modules, and compiles each proof with the
+platform's root-qualified target guard and `#print axioms OMA.solution`.
 
-Every file was additionally compiled with `lake env lean` in a staged
-formal-conjectures checkout (Lean 4.33.1) and audited with
-`#print axioms OMA.solution`; all reports were within
-[propext, Classical.choice, Quot.sound].
-| oeis-a261176.R1.H1 | step | true | OMA.R_oeis_a261176_R1.H1 |
-| oeis-a007491.R1.H1 | step | true | OMA.R_oeis_a007491_R1_H1.H1 |
-| oeis-a155860.R1.H1 | step | true | OMA.R_oeis_a155860_R1_H1.H1 |
-| oeis-a103274.R1.H1 | step | true | OMA.R_oeis_a103274_R1_H1.H1 |
-| oeis-a087952.R1.H1 | step | true | OMA.R_oeis_a087952_R1_H1.H1 |
-| oeis-a062251.R1.H1 | step | true | OMA.R_oeis_a062251_R1_H1.H1 |
-| oeis-a065382.R1.H1 | step | true | OMA.R_oeis_a065382_R1_H1.H1 |
-| oeis-a077510.R1.H1 | step | true | OMA.R_oeis_a077510_R1_H1.H1 |
-| oeis-a092950.R1.H1 | step | true | OMA.R_oeis_a092950_R1_H1.H1 |
-| oeis-a099501.R1.H1 | step | true | OMA.R_oeis_a099501_R1_H1.H1 |
-| oeis-a154257.R1.H1 | step | true | OMA.R_oeis_a154257_R1_H1.H1 |
-| oeis-a154258.R1.H1 | step | true | OMA.R_oeis_a154258_R1_H1.H1 |
-| oeis-a154285.R1.H1 | step | true | OMA.R_oeis_a154285_R1_H1.H1 |
-| oeis-a005843.R2.H1 | step | true | OMA.R_oeis_a005843_R2_H1.H1 |
-| oeis-a059965.R1.H1 | step | true | OMA.R_oeis_a059965_R1_H1.H1 |
-| oeis-a154940.R1.H1 | step | true | OMA.R_oeis_a154940_R1_H1.H1 |
-| oeis-a069160.R1.H1 | step | true | OMA.R_oeis_a069160_R1_H1.H1 |
-| oeis-a073316.R1.H1 | step | true | OMA.R_oeis_a073316_R1_H1.H1 |
-| oeis-a087811.R1.H1 | step | true | OMA.R_oeis_a087811_R1_H1.H1 |
-| Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | step | true | OMA.R_Erdos853_erdos_853_parts_i_R1_H2_R1_H1.H1 |
-| oeis-a083382.R1.H2.R1.H1 | step | true | OMA.R_oeis_a083382_R1_H2_R1_H1.H1 |
-| oeis-a083414.R1.H1 | step | true | OMA.R_oeis_a083414_R1_H1.H1 |
-| oeis-a095017.R1.H1 | step | true | OMA.R_oeis_a095017_R1_H1.H1 |
-| oeis-a063793.R1.H1 | step | true | OMA.R_oeis_a063793_R1_H1.H1 |
-| oeis-a232186.R1.H1 | step | true | OMA.R_oeis_a232186_R1_H1.H1 |
-| oeis-a237710.R1.H1 | step | true | OMA.R_oeis_a237710_R1_H1.H1 |
-| oeis-a361930.R1.H1 | step | true | OMA.R_oeis_a361930_R1_H1.H1 |
-| oeis-a234429.R1.H1.R1.H1 | step | true | OMA.R_oeis_a234429_R1_H1_R1_H1.H1 |
-| oeis-a234429.R1.H2.R1.H1 | step | true | OMA.R_oeis_a234429_R1_H2_R1_H1.H1 |
-| oeis-a234429.R1.H3.R1.H1 | step | true | OMA.R_oeis_a234429_R1_H3_R1_H1.H1 |
-| oeis-a108068.R1.H1 | step | true | OMA.R_oeis_a108068_R1_H1.H1 |
+Upstream FormalConjectures commit: `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; Lean 4.33.1.
+
+This is a local reproduction of those checks, not a platform acceptance verdict.
+
+## Evidence
+
+- [Per-proof index](docs/PROOF-INDEX.md)
+- [Full source hashes, targets, axioms and timings](docs/verification/latest.json)
+- [Audit report 1](docs/verification/2026-12-03-release-audit/report.json)
+- [Audit report 2](docs/verification/2026-12-03-erdos382-certificate/report.json)
+
+## Reproduce
+
+Supply an existing platform snapshot and a prepared Lean checkout with
+the matching OMAStatements and OMAReductions sources. The checker rejects mismatched imports.
+
+```powershell
+python tools/verify_proofs.py --platform <platform-snapshot> --lean-project <pinned-lean-project> --output docs/verification/<new-run> --jobs 2
+python tools/refresh_docs.py --reports docs/verification/<new-run>/report.json
+```
+
+The output directory must be new. `--only <filename.lean>` audits one proof; pass disjoint successful
+reports to `refresh_docs.py` to cover the entire current proof set. A changed or missing source hash
+prevents regeneration of a verified index. No GitHub writes are performed.
+
+## Exact targets
+
+| proof | lint target | result |
+| --- | --- | --- |
+| `Erdos382.erdos_382.parts.ii.R1.H2.R1.H1` | `OMA.R_Erdos382_erdos_382_parts_ii_R1_H2_R1.H1` | passed |
+| `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | `OMA.R_Erdos853_erdos_853_parts_i_R1_H2_R1.H1` | passed |
+| `arxiv-2511.05603.R1.H1` | `OMA.R_arxiv_2511_05603_R1.H1` | passed |
+| `arxiv-2512.22413.R1.H1` | `OMA.R_arxiv_2512_22413_R1.H1` | passed |
+| `arxiv-2602.08286.R1.H1` | `OMA.R_arxiv_2602_08286_R1.H1` | passed |
+| `oeis-a005843.R2.H1` | `OMA.R_oeis_a005843_R2.H1` | passed |
+| `oeis-a007491.R1.H1` | `OMA.R_oeis_a007491_R1.H1` | passed |
+| `oeis-a059965.R1.H1` | `OMA.R_oeis_a059965_R1.H1` | passed |
+| `oeis-a062251.R1.H1` | `OMA.R_oeis_a062251_R1.H1` | passed |
+| `oeis-a063793.R1.H1` | `OMA.R_oeis_a063793_R1.H1` | passed |
+| `oeis-a065382.R1.H1` | `OMA.R_oeis_a065382_R1.H1` | passed |
+| `oeis-a069160.R1.H1` | `OMA.R_oeis_a069160_R1.H1` | passed |
+| `oeis-a073316.R1.H1` | `OMA.R_oeis_a073316_R1.H1` | passed |
+| `oeis-a077510.R1.H1` | `OMA.R_oeis_a077510_R1.H1` | passed |
+| `oeis-a083382.R1.H2.R1.H1` | `OMA.R_oeis_a083382_R1_H2_R1.H1` | passed |
+| `oeis-a083414.R1.H1` | `OMA.R_oeis_a083414_R1.H1` | passed |
+| `oeis-a087811.R1.H1` | `OMA.R_oeis_a087811_R1.H1` | passed |
+| `oeis-a087952.R1.H1` | `OMA.R_oeis_a087952_R1.H1` | passed |
+| `oeis-a092950.R1.H1` | `OMA.R_oeis_a092950_R1.H1` | passed |
+| `oeis-a095017.R1.H1` | `OMA.R_oeis_a095017_R1.H1` | passed |
+| `oeis-a099501.R1.H1` | `OMA.R_oeis_a099501_R1.H1` | passed |
+| `oeis-a101183.R1.H1` | `OMA.R_oeis_a101183_R1.H1` | passed |
+| `oeis-a103274.R1.H1` | `OMA.R_oeis_a103274_R1.H1` | passed |
+| `oeis-a108068.R1.H1` | `OMA.R_oeis_a108068_R1.H1` | passed |
+| `oeis-a154257.R1.H1` | `OMA.R_oeis_a154257_R1.H1` | passed |
+| `oeis-a154258.R1.H1` | `OMA.R_oeis_a154258_R1.H1` | passed |
+| `oeis-a154285.R1.H1` | `OMA.R_oeis_a154285_R1.H1` | passed |
+| `oeis-a154940.R1.H1` | `OMA.R_oeis_a154940_R1.H1` | passed |
+| `oeis-a155860.R1.H1` | `OMA.R_oeis_a155860_R1.H1` | passed |
+| `oeis-a182049.R1.H1` | `OMA.R_oeis_a182049_R1.H1` | passed |
+| `oeis-a188861.R1.H1` | `OMA.R_oeis_a188861_R1.H1` | passed |
+| `oeis-a204844.R1.H1` | `OMA.R_oeis_a204844_R1.H1` | passed |
+| `oeis-a205321.R1.H1` | `OMA.R_oeis_a205321_R1.H1` | passed |
+| `oeis-a212487.R1.H1` | `OMA.R_oeis_a212487_R1.H1` | passed |
+| `oeis-a212488.R1.H1` | `OMA.R_oeis_a212488_R1.H1` | passed |
+| `oeis-a213883.R1.H1` | `OMA.R_oeis_a213883_R1.H1` | passed |
+| `oeis-a214495.R1.H1` | `OMA.R_oeis_a214495_R1.H1` | passed |
+| `oeis-a214496.R1.H1` | `OMA.R_oeis_a214496_R1.H1` | passed |
+| `oeis-a214498.R1.H1` | `OMA.R_oeis_a214498_R1.H1` | passed |
+| `oeis-a216539.R1.H1` | `OMA.R_oeis_a216539_R1.H1` | passed |
+| `oeis-a228144.R1.H1` | `OMA.R_oeis_a228144_R1.H1` | passed |
+| `oeis-a232186.R1.H1` | `OMA.R_oeis_a232186_R1.H1` | passed |
+| `oeis-a234429.R1.H1.R1.H1` | `OMA.R_oeis_a234429_R1_H1_R1.H1` | passed |
+| `oeis-a234429.R1.H2.R1.H1` | `OMA.R_oeis_a234429_R1_H2_R1.H1` | passed |
+| `oeis-a234429.R1.H3.R1.H1` | `OMA.R_oeis_a234429_R1_H3_R1.H1` | passed |
+| `oeis-a237710.R1.H1` | `OMA.R_oeis_a237710_R1.H1` | passed |
+| `oeis-a258173.R1.H1` | `OMA.R_oeis_a258173_R1.H1` | passed |
+| `oeis-a261176.R1.H1` | `OMA.R_oeis_a261176_R1.H1` | passed |
+| `oeis-a279040.R1.H1` | `OMA.R_oeis_a279040_R1.H1` | passed |
+| `oeis-a307542.R1.H1` | `OMA.R_oeis_a307542_R1.H1` | passed |
+| `oeis-a361930.R1.H1` | `OMA.R_oeis_a361930_R1.H1` | passed |
+| `oeis-a362018.R1.H1` | `OMA.R_oeis_a362018_R1.H1` | passed |
+| `oeis-a369831.R1.H1` | `OMA.R_oeis_a369831_R1.H1` | passed |
+| `oeis-a389835.R1.H1` | `OMA.R_oeis_a389835_R1.H1` | passed |
+
+## Limits
+
+- Catalogue points do not establish novelty, awarded points or platform acceptance.
+- Online duplicate and PR checks are separate from kernel verification.
+- The separate mo-181683 proof is not included in this batch.

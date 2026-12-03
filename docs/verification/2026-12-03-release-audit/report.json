@@ -1,0 +1,2193 @@
+{
+  "started_utc": "2026-12-03T13:54:58.974523+00:00",
+  "status": "passed",
+  "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "proof_count": 53,
+  "linter_sha256": "5a5dc580e29a3cab0bca9094f77480545baa07dab2f3431c7a02370291b1814c",
+  "catalog_sha256": "3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e",
+  "lake_manifest_sha256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9",
+  "rows": [
+    {
+      "file": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+      "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+      "bytes": 2170,
+      "lint": {
+        "file": "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+        "type": "step",
+        "problem": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_Erdos853_erdos_853_parts_i_R1_H2_R1",
+        "errors": [],
+        "target": "OMA.R_Erdos853_erdos_853_parts_i_R1_H2_R1.H1",
+        "prerequisite": "reductions/Erdos853.erdos_853.parts.i.R1.H2.R1.lean",
+        "needsReduction": "Erdos853.erdos_853.parts.i.R1.H2.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.246,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.653,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "arxiv-2511.05603.R1.H1.lean",
+      "sha256": "0d888c59d2d869b46e48f22f34f2872f86efd39210a5bc59cfe7f6e8a3acab9d",
+      "bytes": 25028,
+      "lint": {
+        "file": "proofs/arxiv-2511.05603.R1.H1.lean",
+        "type": "step",
+        "problem": "arxiv-2511.05603.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_arxiv_2511_05603_R1",
+        "errors": [],
+        "target": "OMA.R_arxiv_2511_05603_R1.H1",
+        "prerequisite": "reductions/arxiv-2511.05603.R1.lean",
+        "needsReduction": "arxiv-2511.05603.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.256,
+      "compile_exit_code": 0,
+      "compile_seconds": 66.069,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "arxiv-2512.22413.R1.H1.lean",
+      "sha256": "610e49f49fa29cb2b7563392f7a8db2a1be1e2081c88267735384d87072b44d1",
+      "bytes": 111544,
+      "lint": {
+        "file": "proofs/arxiv-2512.22413.R1.H1.lean",
+        "type": "step",
+        "problem": "arxiv-2512.22413.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_arxiv_2512_22413_R1",
+        "errors": [],
+        "target": "OMA.R_arxiv_2512_22413_R1.H1",
+        "prerequisite": "reductions/arxiv-2512.22413.R1.lean",
+        "needsReduction": "arxiv-2512.22413.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.289,
+      "compile_exit_code": 0,
+      "compile_seconds": 75.624,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "arxiv-2602.08286.R1.H1.lean",
+      "sha256": "da5199a078683178d6bcf355677dcc351d609a1b4158ed9455f763555c8ab39b",
+      "bytes": 8990,
+      "lint": {
+        "file": "proofs/arxiv-2602.08286.R1.H1.lean",
+        "type": "step",
+        "problem": "arxiv-2602.08286.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_arxiv_2602_08286_R1",
+        "errors": [],
+        "target": "OMA.R_arxiv_2602_08286_R1.H1",
+        "prerequisite": "reductions/arxiv-2602.08286.R1.lean",
+        "needsReduction": "arxiv-2602.08286.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.248,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.237,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a005843.R2.H1.lean",
+      "sha256": "5bb60a5bd8905b6c289ff157e30449afc40a127bb8719a24c47099cea505fa6f",
+      "bytes": 4329,
+      "lint": {
+        "file": "proofs/oeis-a005843.R2.H1.lean",
+        "type": "step",
+        "problem": "oeis-a005843.R2.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a005843_R2",
+        "errors": [],
+        "target": "OMA.R_oeis_a005843_R2.H1",
+        "prerequisite": "reductions/oeis-a005843.R2.lean",
+        "needsReduction": "oeis-a005843.R2"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.249,
+      "compile_exit_code": 0,
+      "compile_seconds": 36.492,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a007491.R1.H1.lean",
+      "sha256": "83650e6835e4d0f5c376a46b82d1f6cd83bb1fc05f8094dbb0f25f3d350b1651",
+      "bytes": 6283,
+      "lint": {
+        "file": "proofs/oeis-a007491.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a007491.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a007491_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a007491_R1.H1",
+        "prerequisite": "reductions/oeis-a007491.R1.lean",
+        "needsReduction": "oeis-a007491.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.243,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.3,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a059965.R1.H1.lean",
+      "sha256": "79ade4468339f7a567d707217e9bfe1db2a85cc895f8fbe65a1d25db0f642470",
+      "bytes": 19487,
+      "lint": {
+        "file": "proofs/oeis-a059965.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a059965.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a059965_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a059965_R1.H1",
+        "prerequisite": "reductions/oeis-a059965.R1.lean",
+        "needsReduction": "oeis-a059965.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.248,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.02,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a062251.R1.H1.lean",
+      "sha256": "72608c179ac429435fc3da4abf6baab2d81ede879b825e6ff8c36b0f88d370f7",
+      "bytes": 6531,
+      "lint": {
+        "file": "proofs/oeis-a062251.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a062251.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a062251_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a062251_R1.H1",
+        "prerequisite": "reductions/oeis-a062251.R1.lean",
+        "needsReduction": "oeis-a062251.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.245,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.129,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a063793.R1.H1.lean",
+      "sha256": "e56ca088c7bd33d85bd8c0a702c1a9a37672046b285abae3c8afd01457aff3e5",
+      "bytes": 4185,
+      "lint": {
+        "file": "proofs/oeis-a063793.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a063793.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a063793_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a063793_R1.H1",
+        "prerequisite": "reductions/oeis-a063793.R1.lean",
+        "needsReduction": "oeis-a063793.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.245,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.984,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a065382.R1.H1.lean",
+      "sha256": "a4fc84ee9148a0e519061c988458d7c570b6e5ad60c8178fdb7c19ab3ea5cccd",
+      "bytes": 15573,
+      "lint": {
+        "file": "proofs/oeis-a065382.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a065382.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a065382_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a065382_R1.H1",
+        "prerequisite": "reductions/oeis-a065382.R1.lean",
+        "needsReduction": "oeis-a065382.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.249,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.846,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a069160.R1.H1.lean",
+      "sha256": "ad927cbf885838bf8dadc917933a457f94b1c7ddb45c593bbf068be44dacae70",
+      "bytes": 18715,
+      "lint": {
+        "file": "proofs/oeis-a069160.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a069160.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a069160_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a069160_R1.H1",
+        "prerequisite": "reductions/oeis-a069160.R1.lean",
+        "needsReduction": "oeis-a069160.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.252,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.398,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a073316.R1.H1.lean",
+      "sha256": "1770206bf61ddcf2362790405aec1e2cb090a21ccc61ca2856becf62047d2dbb",
+      "bytes": 23302,
+      "lint": {
+        "file": "proofs/oeis-a073316.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a073316.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a073316_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a073316_R1.H1",
+        "prerequisite": "reductions/oeis-a073316.R1.lean",
+        "needsReduction": "oeis-a073316.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.252,
+      "compile_exit_code": 0,
+      "compile_seconds": 38.028,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a077510.R1.H1.lean",
+      "sha256": "a09b8a8a9b4f46cc581bd55828e93618fdb9c343bf4aa2e12dd0db8f0afb1610",
+      "bytes": 17329,
+      "lint": {
+        "file": "proofs/oeis-a077510.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a077510.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a077510_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a077510_R1.H1",
+        "prerequisite": "reductions/oeis-a077510.R1.lean",
+        "needsReduction": "oeis-a077510.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.254,
+      "compile_exit_code": 0,
+      "compile_seconds": 60.673,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a083382.R1.H2.R1.H1.lean",
+      "sha256": "87972219bf1eb41743857accd3c0805e887ccf51537a0a2c34ccf53604e5f38b",
+      "bytes": 109618,
+      "lint": {
+        "file": "proofs/oeis-a083382.R1.H2.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a083382.R1.H2.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a083382_R1_H2_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a083382_R1_H2_R1.H1",
+        "prerequisite": "reductions/oeis-a083382.R1.H2.R1.lean",
+        "needsReduction": "oeis-a083382.R1.H2.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.291,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.985,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a083414.R1.H1.lean",
+      "sha256": "e115c8304607c9079d53e231e8e5aa94b1ba38321b0b00c8febe7a5fe9ed62cf",
+      "bytes": 21648,
+      "lint": {
+        "file": "proofs/oeis-a083414.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a083414.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a083414_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a083414_R1.H1",
+        "prerequisite": "reductions/oeis-a083414.R1.lean",
+        "needsReduction": "oeis-a083414.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.251,
+      "compile_exit_code": 0,
+      "compile_seconds": 42.818,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a087811.R1.H1.lean",
+      "sha256": "04969f6e12c820b6ca332b3826af8394672d4eb36ee76c0997b485378e6ef617",
+      "bytes": 23879,
+      "lint": {
+        "file": "proofs/oeis-a087811.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a087811.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a087811_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a087811_R1.H1",
+        "prerequisite": "reductions/oeis-a087811.R1.lean",
+        "needsReduction": "oeis-a087811.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.254,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.608,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a087952.R1.H1.lean",
+      "sha256": "c581639c181b7c03328921d3b2ef40113181fac2fda3f943adcd1cf7b1d0bb8e",
+      "bytes": 18824,
+      "lint": {
+        "file": "proofs/oeis-a087952.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a087952.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a087952_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a087952_R1.H1",
+        "prerequisite": "reductions/oeis-a087952.R1.lean",
+        "needsReduction": "oeis-a087952.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.27,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.439,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a092950.R1.H1.lean",
+      "sha256": "797c05247a2f27a3b064a9ca8332e98df4f2a45ef3ea4c9a2edaca43ac4e0b5f",
+      "bytes": 22138,
+      "lint": {
+        "file": "proofs/oeis-a092950.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a092950.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a092950_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a092950_R1.H1",
+        "prerequisite": "reductions/oeis-a092950.R1.lean",
+        "needsReduction": "oeis-a092950.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.254,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.379,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a095017.R1.H1.lean",
+      "sha256": "39b84060be350d40c3e3a44331b966d2ab9ae7284154c8db2dec0f9ae0213fde",
+      "bytes": 2049,
+      "lint": {
+        "file": "proofs/oeis-a095017.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a095017.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a095017_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a095017_R1.H1",
+        "prerequisite": "reductions/oeis-a095017.R1.lean",
+        "needsReduction": "oeis-a095017.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.246,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.312,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a099501.R1.H1.lean",
+      "sha256": "8c100e8eee1044757b943139ce43c2a1d0295ce2a249dc2d6a05a8f455b11591",
+      "bytes": 5241,
+      "lint": {
+        "file": "proofs/oeis-a099501.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a099501.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a099501_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a099501_R1.H1",
+        "prerequisite": "reductions/oeis-a099501.R1.lean",
+        "needsReduction": "oeis-a099501.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.249,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.767,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a101183.R1.H1.lean",
+      "sha256": "6fec63a3597a7752215af3a7076ffb23a34008f77257e719059960609102e24b",
+      "bytes": 341,
+      "lint": {
+        "file": "proofs/oeis-a101183.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a101183.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a101183_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a101183_R1.H1",
+        "prerequisite": "reductions/oeis-a101183.R1.lean",
+        "needsReduction": "oeis-a101183.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.24,
+      "compile_exit_code": 0,
+      "compile_seconds": 60.974,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a103274.R1.H1.lean",
+      "sha256": "10fa1831febe23f160fe4c97849416a5e574d53d5b80335503f66106d9c1d211",
+      "bytes": 11314,
+      "lint": {
+        "file": "proofs/oeis-a103274.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a103274.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a103274_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a103274_R1.H1",
+        "prerequisite": "reductions/oeis-a103274.R1.lean",
+        "needsReduction": "oeis-a103274.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.245,
+      "compile_exit_code": 0,
+      "compile_seconds": 61.05,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a108068.R1.H1.lean",
+      "sha256": "d24180319b26e7755d10f0eaa2cc00064373209e2a392f882af9c2a7a7a61452",
+      "bytes": 1714,
+      "lint": {
+        "file": "proofs/oeis-a108068.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a108068.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a108068_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a108068_R1.H1",
+        "prerequisite": "reductions/oeis-a108068.R1.lean",
+        "needsReduction": "oeis-a108068.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.241,
+      "compile_exit_code": 0,
+      "compile_seconds": 46.433,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a154257.R1.H1.lean",
+      "sha256": "c6178e2259a79049c73ceb000f926ca73c97430b28264bd791c0d18dd01db7d5",
+      "bytes": 30020,
+      "lint": {
+        "file": "proofs/oeis-a154257.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a154257.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a154257_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a154257_R1.H1",
+        "prerequisite": "reductions/oeis-a154257.R1.lean",
+        "needsReduction": "oeis-a154257.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.255,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.738,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a154258.R1.H1.lean",
+      "sha256": "3029d345b15627c5e4a0905f19286bf5214ff36e618c39d93a2a0b37fff32262",
+      "bytes": 30009,
+      "lint": {
+        "file": "proofs/oeis-a154258.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a154258.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a154258_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a154258_R1.H1",
+        "prerequisite": "reductions/oeis-a154258.R1.lean",
+        "needsReduction": "oeis-a154258.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.258,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.715,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a154285.R1.H1.lean",
+      "sha256": "6086d0424c84666a0a43a2725248e4877457e8eead1c4ee0062e737bc7fcf163",
+      "bytes": 22321,
+      "lint": {
+        "file": "proofs/oeis-a154285.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a154285.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a154285_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a154285_R1.H1",
+        "prerequisite": "reductions/oeis-a154285.R1.lean",
+        "needsReduction": "oeis-a154285.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.257,
+      "compile_exit_code": 0,
+      "compile_seconds": 51.601,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a154940.R1.H1.lean",
+      "sha256": "5d88afbee4973e04f5e2f6980c06c18961ae29c686f7a1c8ade86adc2930f239",
+      "bytes": 29133,
+      "lint": {
+        "file": "proofs/oeis-a154940.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a154940.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a154940_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a154940_R1.H1",
+        "prerequisite": "reductions/oeis-a154940.R1.lean",
+        "needsReduction": "oeis-a154940.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.257,
+      "compile_exit_code": 0,
+      "compile_seconds": 51.127,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a155860.R1.H1.lean",
+      "sha256": "b2c9aa920e0bdc5a735e89c9b8800ab5ce7c52960b014f1460dbc5fd98dda610",
+      "bytes": 13616,
+      "lint": {
+        "file": "proofs/oeis-a155860.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a155860.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a155860_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a155860_R1.H1",
+        "prerequisite": "reductions/oeis-a155860.R1.lean",
+        "needsReduction": "oeis-a155860.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.25,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.476,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a182049.R1.H1.lean",
+      "sha256": "34685a70a4fb301662018a52bf4060d1ccc06d9dec18c451ad324c2f7161c9b2",
+      "bytes": 211,
+      "lint": {
+        "file": "proofs/oeis-a182049.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a182049.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a182049_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a182049_R1.H1",
+        "prerequisite": "reductions/oeis-a182049.R1.lean",
+        "needsReduction": "oeis-a182049.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.244,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.721,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a188861.R1.H1.lean",
+      "sha256": "591ae8a4fafefe1915b9f0e80e03e9a844f9adfda540c3e5c902c2b243e9aab6",
+      "bytes": 263,
+      "lint": {
+        "file": "proofs/oeis-a188861.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a188861.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a188861_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a188861_R1.H1",
+        "prerequisite": "reductions/oeis-a188861.R1.lean",
+        "needsReduction": "oeis-a188861.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.238,
+      "compile_exit_code": 0,
+      "compile_seconds": 46.664,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a204844.R1.H1.lean",
+      "sha256": "fc0218439a88ee226fc489efe44bd41b93fcd3e5bd3f6a2176e56b8c74fdade1",
+      "bytes": 927,
+      "lint": {
+        "file": "proofs/oeis-a204844.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a204844.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a204844_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a204844_R1.H1",
+        "prerequisite": "reductions/oeis-a204844.R1.lean",
+        "needsReduction": "oeis-a204844.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.244,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.953,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a205321.R1.H1.lean",
+      "sha256": "1217a4b8cb8608dadceaf7c6c9d680b716a3ca7adb100899532eeadc89ebbd9a",
+      "bytes": 802,
+      "lint": {
+        "file": "proofs/oeis-a205321.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a205321.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a205321_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a205321_R1.H1",
+        "prerequisite": "reductions/oeis-a205321.R1.lean",
+        "needsReduction": "oeis-a205321.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.24,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.431,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a212487.R1.H1.lean",
+      "sha256": "a792e0a7a8edd4d30486fa6c4bbfc9d3c4ae140be8f3780a0ed9cd193bc5c3c4",
+      "bytes": 585,
+      "lint": {
+        "file": "proofs/oeis-a212487.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a212487.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a212487_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a212487_R1.H1",
+        "prerequisite": "reductions/oeis-a212487.R1.lean",
+        "needsReduction": "oeis-a212487.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.239,
+      "compile_exit_code": 0,
+      "compile_seconds": 42.021,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a212488.R1.H1.lean",
+      "sha256": "2a7b0f882b95dfff2521182756f3d79cedf97ce56b7ef4918de9c167062b46e4",
+      "bytes": 525,
+      "lint": {
+        "file": "proofs/oeis-a212488.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a212488.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a212488_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a212488_R1.H1",
+        "prerequisite": "reductions/oeis-a212488.R1.lean",
+        "needsReduction": "oeis-a212488.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.24,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.599,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a213883.R1.H1.lean",
+      "sha256": "009cfb52d50c757267a7a91d7d5687da8a439c23d1126be5701a3ed4262185c3",
+      "bytes": 610,
+      "lint": {
+        "file": "proofs/oeis-a213883.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a213883.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a213883_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a213883_R1.H1",
+        "prerequisite": "reductions/oeis-a213883.R1.lean",
+        "needsReduction": "oeis-a213883.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.242,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.852,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a214495.R1.H1.lean",
+      "sha256": "ca1c20029c2ec65ddb0ea58c165f03bb060a63421f547ba778bf9914ebce866e",
+      "bytes": 700,
+      "lint": {
+        "file": "proofs/oeis-a214495.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a214495.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a214495_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a214495_R1.H1",
+        "prerequisite": "reductions/oeis-a214495.R1.lean",
+        "needsReduction": "oeis-a214495.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.244,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.697,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a214496.R1.H1.lean",
+      "sha256": "0f9b08684302ac9ebae011c419e25cdd6d960cfb4fef68327e8aa0d13fba94b3",
+      "bytes": 701,
+      "lint": {
+        "file": "proofs/oeis-a214496.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a214496.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a214496_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a214496_R1.H1",
+        "prerequisite": "reductions/oeis-a214496.R1.lean",
+        "needsReduction": "oeis-a214496.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.242,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.618,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a214498.R1.H1.lean",
+      "sha256": "eb209849248d483b8b41fb61302e8f3ba9be8d8d9e1f89b02f4bef7adea7eb32",
+      "bytes": 709,
+      "lint": {
+        "file": "proofs/oeis-a214498.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a214498.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a214498_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a214498_R1.H1",
+        "prerequisite": "reductions/oeis-a214498.R1.lean",
+        "needsReduction": "oeis-a214498.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.244,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.264,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a216539.R1.H1.lean",
+      "sha256": "0f1f3ced571fc5b6063cac8e77f761a9cf4a00d132ce9f921402528f163c5241",
+      "bytes": 1320,
+      "lint": {
+        "file": "proofs/oeis-a216539.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a216539.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a216539_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a216539_R1.H1",
+        "prerequisite": "reductions/oeis-a216539.R1.lean",
+        "needsReduction": "oeis-a216539.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.244,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.408,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a228144.R1.H1.lean",
+      "sha256": "e199b395b5e4df1e19cabbee3b72b1d9eb99e0a45fdba3bd36f757c2f5123626",
+      "bytes": 658,
+      "lint": {
+        "file": "proofs/oeis-a228144.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a228144.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a228144_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a228144_R1.H1",
+        "prerequisite": "reductions/oeis-a228144.R1.lean",
+        "needsReduction": "oeis-a228144.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.243,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.421,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a232186.R1.H1.lean",
+      "sha256": "21975374d04169d3c90e4f9d7464dbde7590cdef7668eb5090f035d29695d53c",
+      "bytes": 7651,
+      "lint": {
+        "file": "proofs/oeis-a232186.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a232186.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a232186_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a232186_R1.H1",
+        "prerequisite": "reductions/oeis-a232186.R1.lean",
+        "needsReduction": "oeis-a232186.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.248,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.454,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a234429.R1.H1.R1.H1.lean",
+      "sha256": "8aadd9a5fc209fc0751f23b24b9cc4db87e9510cf28ee15d43ac7fbf50173452",
+      "bytes": 2603,
+      "lint": {
+        "file": "proofs/oeis-a234429.R1.H1.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a234429.R1.H1.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a234429_R1_H1_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a234429_R1_H1_R1.H1",
+        "prerequisite": "reductions/oeis-a234429.R1.H1.R1.lean",
+        "needsReduction": "oeis-a234429.R1.H1.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.241,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.669,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a234429.R1.H2.R1.H1.lean",
+      "sha256": "37522d1455a43308befc0d5d46cec4e1728868a7300df9db25508615fed4ac80",
+      "bytes": 2663,
+      "lint": {
+        "file": "proofs/oeis-a234429.R1.H2.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a234429.R1.H2.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a234429_R1_H2_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a234429_R1_H2_R1.H1",
+        "prerequisite": "reductions/oeis-a234429.R1.H2.R1.lean",
+        "needsReduction": "oeis-a234429.R1.H2.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.243,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.836,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a234429.R1.H3.R1.H1.lean",
+      "sha256": "0cee285018d9c2c83464b2a30ae041e0d2d01f9bff82b69ee68345ce7cb8177f",
+      "bytes": 2726,
+      "lint": {
+        "file": "proofs/oeis-a234429.R1.H3.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a234429.R1.H3.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a234429_R1_H3_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a234429_R1_H3_R1.H1",
+        "prerequisite": "reductions/oeis-a234429.R1.H3.R1.lean",
+        "needsReduction": "oeis-a234429.R1.H3.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.241,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.91,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a237710.R1.H1.lean",
+      "sha256": "bc78a340b309d9a168c5fb75e92528aa646e9a66f5647fe0f97dd63f39c92bd2",
+      "bytes": 6739,
+      "lint": {
+        "file": "proofs/oeis-a237710.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a237710.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a237710_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a237710_R1.H1",
+        "prerequisite": "reductions/oeis-a237710.R1.lean",
+        "needsReduction": "oeis-a237710.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.249,
+      "compile_exit_code": 0,
+      "compile_seconds": 52.995,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a258173.R1.H1.lean",
+      "sha256": "b1360b4663f71e761578cdb88668a8c36637da390d01b4aa38aee8d976f924fc",
+      "bytes": 225,
+      "lint": {
+        "file": "proofs/oeis-a258173.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a258173.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a258173_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a258173_R1.H1",
+        "prerequisite": "reductions/oeis-a258173.R1.lean",
+        "needsReduction": "oeis-a258173.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.24,
+      "compile_exit_code": 0,
+      "compile_seconds": 52.414,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a261176.R1.H1.lean",
+      "sha256": "8b68e05f14e573475656c47dd45bbe4b87dbcaafeaf6eed2aa4a0f351cf92fb5",
+      "bytes": 1593,
+      "lint": {
+        "file": "proofs/oeis-a261176.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a261176.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a261176_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a261176_R1.H1",
+        "prerequisite": "reductions/oeis-a261176.R1.lean",
+        "needsReduction": "oeis-a261176.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.247,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.091,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a279040.R1.H1.lean",
+      "sha256": "e47f74a563c1424de85f5143ebf0f152318e93fd05c2a7a1f4c69c8c467f3984",
+      "bytes": 496,
+      "lint": {
+        "file": "proofs/oeis-a279040.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a279040.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a279040_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a279040_R1.H1",
+        "prerequisite": "reductions/oeis-a279040.R1.lean",
+        "needsReduction": "oeis-a279040.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.243,
+      "compile_exit_code": 0,
+      "compile_seconds": 62.872,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a307542.R1.H1.lean",
+      "sha256": "f160a207f039628ae316b7fef22dd772e361f45bc2c70b1d60ace510bd3292c7",
+      "bytes": 460,
+      "lint": {
+        "file": "proofs/oeis-a307542.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a307542.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a307542_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a307542_R1.H1",
+        "prerequisite": "reductions/oeis-a307542.R1.lean",
+        "needsReduction": "oeis-a307542.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.246,
+      "compile_exit_code": 0,
+      "compile_seconds": 45.523,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a361930.R1.H1.lean",
+      "sha256": "9b079d10a4696768cdabf6ed38d3cc53f211410e94a2b486a523d54fc48f1641",
+      "bytes": 3658,
+      "lint": {
+        "file": "proofs/oeis-a361930.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a361930.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a361930_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a361930_R1.H1",
+        "prerequisite": "reductions/oeis-a361930.R1.lean",
+        "needsReduction": "oeis-a361930.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.247,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.827,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a362018.R1.H1.lean",
+      "sha256": "33b8f841c7ef0a044220745e0eefa7cdfe013c21d8f3274049db2a72ce53c4fd",
+      "bytes": 241,
+      "lint": {
+        "file": "proofs/oeis-a362018.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a362018.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a362018_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a362018_R1.H1",
+        "prerequisite": "reductions/oeis-a362018.R1.lean",
+        "needsReduction": "oeis-a362018.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.242,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.885,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a369831.R1.H1.lean",
+      "sha256": "dd6b53379aebdf3c733833a0c05b56590aafaee8117d3f36a29bf44c11c54f5c",
+      "bytes": 307,
+      "lint": {
+        "file": "proofs/oeis-a369831.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a369831.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a369831_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a369831_R1.H1",
+        "prerequisite": "reductions/oeis-a369831.R1.lean",
+        "needsReduction": "oeis-a369831.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.251,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.097,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    },
+    {
+      "file": "oeis-a389835.R1.H1.lean",
+      "sha256": "7e023bd62c5d2e57bde9942f1525b8e3fda53a987e3ff645e47081ba89180396",
+      "bytes": 463,
+      "lint": {
+        "file": "proofs/oeis-a389835.R1.H1.lean",
+        "type": "step",
+        "problem": "oeis-a389835.R1.H1",
+        "ok": true,
+        "kind": "open",
+        "polarity": "proof",
+        "theorem": "OMA.solution",
+        "imports": "OMAReductions.R_oeis_a389835_R1",
+        "errors": [],
+        "target": "OMA.R_oeis_a389835_R1.H1",
+        "prerequisite": "reductions/oeis-a389835.R1.lean",
+        "needsReduction": "oeis-a389835.R1"
+      },
+      "lint_exit_code": 0,
+      "lint_seconds": 0.253,
+      "compile_exit_code": 0,
+      "compile_seconds": 37.171,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_audit": true,
+      "target_guard": true,
+      "ok": true
+    }
+  ],
+  "dependencies": [
+    {
+      "module": "OMAReductions.R_Erdos853_erdos_853_parts_i_R1",
+      "platform_path": "reductions/Erdos853.erdos_853.parts.i.R1.lean",
+      "sha256": "722d69ad3ca4aa5113cec225b67b17c64d6819bb84fbd3c6d3dbd9a90a72b8fb"
+    },
+    {
+      "module": "OMAReductions.R_Erdos853_erdos_853_parts_i_R1_H2_R1",
+      "platform_path": "reductions/Erdos853.erdos_853.parts.i.R1.H2.R1.lean",
+      "sha256": "841e6ab5ace550dbb03b30fde134bd864af36fb1e894b3d8a21f106053cbc0b4"
+    },
+    {
+      "module": "OMAReductions.R_arxiv_2511_05603_R1",
+      "platform_path": "reductions/arxiv-2511.05603.R1.lean",
+      "sha256": "e4d00452679209e7f6db6b2a5a1b023fadd4c8a0430d543a22268c275d2c8a21"
+    },
+    {
+      "module": "OMAReductions.R_arxiv_2512_22413_R1",
+      "platform_path": "reductions/arxiv-2512.22413.R1.lean",
+      "sha256": "798a05ce3c94773a76eaff4a2f8396e6b47aa752160211e24ceff7743d0d70c2"
+    },
+    {
+      "module": "OMAReductions.R_arxiv_2602_08286_R1",
+      "platform_path": "reductions/arxiv-2602.08286.R1.lean",
+      "sha256": "116f2e5c371619fd9e63dee59d3ce0fd43b4e004ae24af7670080a088315cc34"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a005843_R2",
+      "platform_path": "reductions/oeis-a005843.R2.lean",
+      "sha256": "ba81800d1a699d3b1cd4b389222b0949a0408ed6b9e4529bb9be12d175567ed0"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a007491_R1",
+      "platform_path": "reductions/oeis-a007491.R1.lean",
+      "sha256": "f09d572bbeb189e3208fe52fc42399f3576e3e54cacecefbf979c1adec80b54d"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a059965_R1",
+      "platform_path": "reductions/oeis-a059965.R1.lean",
+      "sha256": "e13df2c65c637cf3cefb8e53b65d3557f62272840731ebaf95926573cd5e1670"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a062251_R1",
+      "platform_path": "reductions/oeis-a062251.R1.lean",
+      "sha256": "d36a15ad83bbc1aa4ef0d3147c897b0ebad714e8cd400af59164c4bfb373fe97"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a063793_R1",
+      "platform_path": "reductions/oeis-a063793.R1.lean",
+      "sha256": "520664cd503ac68ca4f6faeee839162d31cc09e664f5a0c596104594c223404d"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a065382_R1",
+      "platform_path": "reductions/oeis-a065382.R1.lean",
+      "sha256": "592c4b68bc4278ef8ae7d20f16ecbbe78137248cb65fc1d52c6f85ac0dd8db18"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a069160_R1",
+      "platform_path": "reductions/oeis-a069160.R1.lean",
+      "sha256": "fe7e85d4390da535f9ca9958c231d737afe0b9d287571d0a15edf232efc3c5a9"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a073316_R1",
+      "platform_path": "reductions/oeis-a073316.R1.lean",
+      "sha256": "b45e8c9154a8b23a5872f2b28f3487055bc4d52b6b36ff28bf9f4914228c135f"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a077510_R1",
+      "platform_path": "reductions/oeis-a077510.R1.lean",
+      "sha256": "b4dd9cc192e5f96ecb089eacaac56e1e2a4f0a11214059c01a170c95d249f57b"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a083382_R1",
+      "platform_path": "reductions/oeis-a083382.R1.lean",
+      "sha256": "5918769de6a3e3f97b916ce1c78d786a95a121c28950751237016323afa5cb9f"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a083382_R1_H2_R1",
+      "platform_path": "reductions/oeis-a083382.R1.H2.R1.lean",
+      "sha256": "9a655b33a3640ad7a0c7e32e7050210b6134b771c75ec41c60b9b7a7a48636a2"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a083414_R1",
+      "platform_path": "reductions/oeis-a083414.R1.lean",
+      "sha256": "68e9c769862c5f7986acadf169acc8837e571a14984e283f20d7eb528ce8dcdd"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a087811_R1",
+      "platform_path": "reductions/oeis-a087811.R1.lean",
+      "sha256": "aae8a5ee4e9cb6970e196e5ac3f2e07e19763a85670e3fd3483abbf5e34c6da6"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a087952_R1",
+      "platform_path": "reductions/oeis-a087952.R1.lean",
+      "sha256": "6853be02bb4b8dd2729afea30ed787bbbfad66c174e9b73c39e25616e6a2f974"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a092950_R1",
+      "platform_path": "reductions/oeis-a092950.R1.lean",
+      "sha256": "27146690b1048244d5d21fb859cb79e32cb14b5c6c3cf8b1e05bd0dc3b1d1352"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a095017_R1",
+      "platform_path": "reductions/oeis-a095017.R1.lean",
+      "sha256": "b36c820fafc28f1fe80752078e8238d1706e09b4866838e5fc62dd8cab031293"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a099501_R1",
+      "platform_path": "reductions/oeis-a099501.R1.lean",
+      "sha256": "c8e1c9b383b452dc8b01942ddd36e7a91c5eca7a0781653a3cc84643b2252287"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a101183_R1",
+      "platform_path": "reductions/oeis-a101183.R1.lean",
+      "sha256": "b8c4e72da66dfeb10d2b2ed77324c3c52f62868b87c60bb5533a21d9e3e2aad5"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a103274_R1",
+      "platform_path": "reductions/oeis-a103274.R1.lean",
+      "sha256": "ede710d8a2e36fe86ea5a940fd85adc38e1f154e9e33430a6b6b58daf69e7578"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a108068_R1",
+      "platform_path": "reductions/oeis-a108068.R1.lean",
+      "sha256": "56ec5a68e9f7052b78b81d03e2a6ce46c33a1febf8d07db4893e6817a621c1c5"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a154257_R1",
+      "platform_path": "reductions/oeis-a154257.R1.lean",
+      "sha256": "aaf68e1e56262fe3b2b34eb2cb213d79444cfd81468cbe0d756b66fd3ca5607b"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a154258_R1",
+      "platform_path": "reductions/oeis-a154258.R1.lean",
+      "sha256": "28514f258aaea047aa2af54b5584c56167a2e8f02fa7e998d2eb70157332469d"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a154285_R1",
+      "platform_path": "reductions/oeis-a154285.R1.lean",
+      "sha256": "6bf3454985f67fc891cc8e1ecbf04fff8184ae1106168da4b7d41ea0b871abfb"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a154940_R1",
+      "platform_path": "reductions/oeis-a154940.R1.lean",
+      "sha256": "0bffadf677d07f719a1832fb9e23c5bd24d38af96b0801959cee4df7d70e4286"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a155860_R1",
+      "platform_path": "reductions/oeis-a155860.R1.lean",
+      "sha256": "079190a590a9ed24ebba762b5779cb6f2f3afc9d512cda59ebbd97d716a8b33a"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a182049_R1",
+      "platform_path": "reductions/oeis-a182049.R1.lean",
+      "sha256": "e10a41bb1f0b719f6227423495ecb7698c735bf6c00ae05f39ac81cc96ff567b"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a188861_R1",
+      "platform_path": "reductions/oeis-a188861.R1.lean",
+      "sha256": "692f77672a2d86b3c9d2839c36ed624f34f61edc0ae26eb75850a2c7e635718e"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a204844_R1",
+      "platform_path": "reductions/oeis-a204844.R1.lean",
+      "sha256": "b20e42c8b669682bd43403807d2d93b7593131e006e60cdbc7701ce4cfb891f7"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a205321_R1",
+      "platform_path": "reductions/oeis-a205321.R1.lean",
+      "sha256": "9dab79f6b7e9163dc6138e18262c40f920bac4eec960c9a53b2b6e3318d7fe93"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a212487_R1",
+      "platform_path": "reductions/oeis-a212487.R1.lean",
+      "sha256": "285e4bf621aba9bfbcc59407198bdb314ea6239d183fec0a8918b59ffebd5ce5"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a212488_R1",
+      "platform_path": "reductions/oeis-a212488.R1.lean",
+      "sha256": "b9b6150324d490aea55ed4185fa805b5259ed37b80689ec58766e7176d3987a1"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a213883_R1",
+      "platform_path": "reductions/oeis-a213883.R1.lean",
+      "sha256": "d036f8be76feea7fb8e3c9e6c8d3323bdcd3ec47025cd6e805ae18d804920c42"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a214495_R1",
+      "platform_path": "reductions/oeis-a214495.R1.lean",
+      "sha256": "ef20b7758fe34adaf7d55043f9796c08cd9d66b23114aa2b06dab49cb2ec3336"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a214496_R1",
+      "platform_path": "reductions/oeis-a214496.R1.lean",
+      "sha256": "56a37071621a5facfd225c96ee951b858f4e3fa3a138cba914f9fde84742224c"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a214498_R1",
+      "platform_path": "reductions/oeis-a214498.R1.lean",
+      "sha256": "540e0cd04ca1309cd8fbf12fc176c7a8d958b9c2bfa24ea0a546a63feb3ce445"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a216539_R1",
+      "platform_path": "reductions/oeis-a216539.R1.lean",
+      "sha256": "33beff18ef9f13a7c49e450ffb17f305d0031c001dcbba116dd863cb91c737a7"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a228144_R1",
+      "platform_path": "reductions/oeis-a228144.R1.lean",
+      "sha256": "517793c15ecd4554942b05c909dd7480187f6ccecfc4f5d9048d535d621aff77"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a232186_R1",
+      "platform_path": "reductions/oeis-a232186.R1.lean",
+      "sha256": "ead6b50bc708521e999de10f8e3b5e4504e611126d9dd00e4951aec480583cac"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a234429_R1",
+      "platform_path": "reductions/oeis-a234429.R1.lean",
+      "sha256": "9a0058aed4e8a235dc0d7358831c1cc025b3e35de75dba3682b69e5d447b60b4"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a234429_R1_H1_R1",
+      "platform_path": "reductions/oeis-a234429.R1.H1.R1.lean",
+      "sha256": "3b7d958dff4c696b30dae6389f5d85e9d4040a39248bbf5952f802d4a2732df4"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a234429_R1_H2_R1",
+      "platform_path": "reductions/oeis-a234429.R1.H2.R1.lean",
+      "sha256": "e455532ae75e52191223029fa6432ecf3cf05d0b33574efaed31e5a1361417ab"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a234429_R1_H3_R1",
+      "platform_path": "reductions/oeis-a234429.R1.H3.R1.lean",
+      "sha256": "9996bccde93f63e1388900e70b51a0f002bbbc3929b897d52d80dd2de76ded02"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a237710_R1",
+      "platform_path": "reductions/oeis-a237710.R1.lean",
+      "sha256": "fb25a73f346f1e9743591a6601cafe7d2f88604a98aa354ef61bf3287186421a"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a258173_R1",
+      "platform_path": "reductions/oeis-a258173.R1.lean",
+      "sha256": "64c8907f81718fa382fc27bab9d574378914e8a744af546c7646d3273645f209"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a261176_R1",
+      "platform_path": "reductions/oeis-a261176.R1.lean",
+      "sha256": "5abe75fa33859fcd581712b36b2245d67219cef027577263af93f98c161e5206"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a279040_R1",
+      "platform_path": "reductions/oeis-a279040.R1.lean",
+      "sha256": "24f5791e11e50f8527619f8c4111a4f5c61e18e9dc464a2aa1967e05ba1f2cd0"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a307542_R1",
+      "platform_path": "reductions/oeis-a307542.R1.lean",
+      "sha256": "566703174e3ae9e7becb5b978b20a338b0bf3ca16be64aa635ef4fb160b2c836"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a361930_R1",
+      "platform_path": "reductions/oeis-a361930.R1.lean",
+      "sha256": "4ffa22fdaf5e231acfdc44714e2eb3cff94eaa4d5554c0e79eda696d202d6243"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a362018_R1",
+      "platform_path": "reductions/oeis-a362018.R1.lean",
+      "sha256": "ee19f00c4110ab87c4e5d2663892d173bfc797f3a02a06d4d1925c0130a296a7"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a369831_R1",
+      "platform_path": "reductions/oeis-a369831.R1.lean",
+      "sha256": "6fee9cbd9f97093a002434d3868386a4caefede9c1fd3af07d59451b04aeace1"
+    },
+    {
+      "module": "OMAReductions.R_oeis_a389835_R1",
+      "platform_path": "reductions/oeis-a389835.R1.lean",
+      "sha256": "80f2bc9fa9bc10bb7cd71e24bfa883ee6bd9b78f4d0b9cc88bc591c6db9e6ed2"
+    },
+    {
+      "module": "OMAStatements.S_arxiv_2511_05603",
+      "platform_path": "statements/arxiv-2511.05603.lean",
+      "sha256": "ca17eeeece1423fc8225b6ed7c98b679c96a768f48212f3be9b6646260e348cc"
+    },
+    {
+      "module": "OMAStatements.S_arxiv_2512_22413",
+      "platform_path": "statements/arxiv-2512.22413.lean",
+      "sha256": "4adce169b51a8a1be70aee35e90f67844c080ac089ed53ab0673ced948fa4a61"
+    },
+    {
+      "module": "OMAStatements.S_arxiv_2602_08286",
+      "platform_path": "statements/arxiv-2602.08286.lean",
+      "sha256": "1b548a8c5763db592700dbe9d3f44f7569702707fb951e7e95eb90a67c3791b9"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a005843",
+      "platform_path": "statements/oeis-a005843.lean",
+      "sha256": "15d8666c2187dfa19ab57ef6940ddf0cc2ddead1a86c6ff977629b12c4d4709c"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a007491",
+      "platform_path": "statements/oeis-a007491.lean",
+      "sha256": "36984f86f14eebad0b6d0bed05067290e5c95a42bdd07c3fb2e2fcb4efef7be6"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a059965",
+      "platform_path": "statements/oeis-a059965.lean",
+      "sha256": "e8fc39310c836f3fbb0db584b7994a35df24e7001d4663bd41466e7d576ededa"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a062251",
+      "platform_path": "statements/oeis-a062251.lean",
+      "sha256": "7412192e5fad9ac7dfbbe41db5f3888c46141a353d21e746ceb37adfded40074"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a063793",
+      "platform_path": "statements/oeis-a063793.lean",
+      "sha256": "c7b7aca526280725b56c3cb11c5d7396880b752f25a525cd1b7190630bf64cb3"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a065382",
+      "platform_path": "statements/oeis-a065382.lean",
+      "sha256": "e08c0b369eb159624984f023892854fdb980dc69ebd4b275cee9d0fe90034770"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a069160",
+      "platform_path": "statements/oeis-a069160.lean",
+      "sha256": "77fe1ae8bddc8b89c9f26983b6b3afdc1700dd338c745e6aff505130901eb839"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a073316",
+      "platform_path": "statements/oeis-a073316.lean",
+      "sha256": "42b7f7871a56bc2b37bd0c3acd1cc3df351e34e2a5700f5d0f9fb178d44001b9"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a077510",
+      "platform_path": "statements/oeis-a077510.lean",
+      "sha256": "06fa3df48025d2c8f874cfa0a4662f1a0f4d950e2066a49b151853063bc01656"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a083382",
+      "platform_path": "statements/oeis-a083382.lean",
+      "sha256": "ae47bdaaae0072c768dea4614804d395d0cbcc659aad1da61e73d41c2fd4be97"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a083414",
+      "platform_path": "statements/oeis-a083414.lean",
+      "sha256": "7233552ea85ac2037075f33ff581bbd150d21854ad1400578a394ced10f44e75"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a087811",
+      "platform_path": "statements/oeis-a087811.lean",
+      "sha256": "bc87ccdc715b1ee39dbea586714822f761dc655194a0295a0345515f2ff14498"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a087952",
+      "platform_path": "statements/oeis-a087952.lean",
+      "sha256": "618aedb6e08db8953aff58ded968c76d6a572725e86d7d23acfeadc323ae29da"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a092950",
+      "platform_path": "statements/oeis-a092950.lean",
+      "sha256": "f58832b9b03d0372fb0356f2dfffd2f95ca0da9fe6081680d361ce5d453f337d"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a095017",
+      "platform_path": "statements/oeis-a095017.lean",
+      "sha256": "c29b5d9b5704ca06bfeb0bcf76206b58a8edc3a44629db40f8be8498860bf856"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a099501",
+      "platform_path": "statements/oeis-a099501.lean",
+      "sha256": "32d07d447fa2a6a2e394a86ce4987d8c6f28268b3b662bbbc05f506032667add"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a101183",
+      "platform_path": "statements/oeis-a101183.lean",
+      "sha256": "7ff0767f02ac4223bf115f53bf045195c64e66f9bab7d13cec2e5df6d159de1e"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a103274",
+      "platform_path": "statements/oeis-a103274.lean",
+      "sha256": "12ba5ec760098e042d2c30836f1337375598fcfeedc12f4a36187ab8a7f54e32"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a108068",
+      "platform_path": "statements/oeis-a108068.lean",
+      "sha256": "f595a2d942d845ecaa43adf1bf9da4dfd0952317b5ee9e8205403544b28306fa"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a154257",
+      "platform_path": "statements/oeis-a154257.lean",
+      "sha256": "8c870e2b67c32fa578cd71c241d073422afc6bfd837ed4eb8f23b4ae88eeaa8e"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a154258",
+      "platform_path": "statements/oeis-a154258.lean",
+      "sha256": "5bf5fa4dd69bea6719ca818c4df2dd943658cf1492dbd9e2b0d664fbb81a9f7d"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a154285",
+      "platform_path": "statements/oeis-a154285.lean",
+      "sha256": "44f439b97216820b371625036dfb46ffa7984738f6e18e93caadccf6fe14d184"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a154940",
+      "platform_path": "statements/oeis-a154940.lean",
+      "sha256": "18f1d7bd879398bd71a63111881494866b47030cf907f641937d0098c913c668"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a155860",
+      "platform_path": "statements/oeis-a155860.lean",
+      "sha256": "35de47accfa6f93be4a21cafe263ff57e3ad72bd67c08371d76733ec726856ba"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a182049",
+      "platform_path": "statements/oeis-a182049.lean",
+      "sha256": "4ba00371af994f2dd828049d5120c1a8c48d17cc411dc0b1aead50c755e8e8c5"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a188861",
+      "platform_path": "statements/oeis-a188861.lean",
+      "sha256": "ff6c2a410ac53977af339dd00319665f3565b8eadbc515ebb58e90646f80da8e"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a204844",
+      "platform_path": "statements/oeis-a204844.lean",
+      "sha256": "265cfc29db1c8fb2769b2d0b18a03815038286936ea24cd8b9559e8a01381715"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a205321",
+      "platform_path": "statements/oeis-a205321.lean",
+      "sha256": "4a5183240b022bc240fe0de06bbbaa6459448e79a2f762f0d7c8e45792ec0bc8"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a212487",
+      "platform_path": "statements/oeis-a212487.lean",
+      "sha256": "0eab4156a8ea6d4b76a75870dbf874e6e7964f4522ce157e0626c5924b14fd22"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a212488",
+      "platform_path": "statements/oeis-a212488.lean",
+      "sha256": "f9abfae5b0b9a4b8e2c2876e15f8e64ac6acedb600c56db8285e0e20ce8c92a8"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a213883",
+      "platform_path": "statements/oeis-a213883.lean",
+      "sha256": "9aaa65aefef9ed1a63b2595b266da064bd12f8b0c77155554f76cff7f73709d7"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a214495",
+      "platform_path": "statements/oeis-a214495.lean",
+      "sha256": "6a0d5d20e4c55d6f670faabafc72cca729f48ec38d3ae58735cb752fcbb096c1"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a214496",
+      "platform_path": "statements/oeis-a214496.lean",
+      "sha256": "06ea86a3cdfa6f18d8816df67db083b55822d34b87d633fc6010e73e72152573"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a214498",
+      "platform_path": "statements/oeis-a214498.lean",
+      "sha256": "8b36f582733509460596f865136ca19f817572fda072a029380d3eefb93e15f4"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a216539",
+      "platform_path": "statements/oeis-a216539.lean",
+      "sha256": "548f40d60f8ee9c68288aab17e7da8ce45af859f4c222f567564f8c4f9638f79"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a228144",
+      "platform_path": "statements/oeis-a228144.lean",
+      "sha256": "8cff4dc1e091db66f43a9d7a06856f2db17601e7a97e81d5078f87edac2898ad"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a232186",
+      "platform_path": "statements/oeis-a232186.lean",
+      "sha256": "b43951c5ab29e947af430c4c1a5c86f4c627fce25f19f2d7ea3c17006a1f6146"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a234429",
+      "platform_path": "statements/oeis-a234429.lean",
+      "sha256": "c47ad2ea58ed9d3ef8d6d68df3930ab9e2b6e3a3677e028ef8bb8399c172570c"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a237710",
+      "platform_path": "statements/oeis-a237710.lean",
+      "sha256": "f7e7c668f8df48482266796f1a5f1f8323a714ef61b62aaaafa46508468ecc54"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a258173",
+      "platform_path": "statements/oeis-a258173.lean",
+      "sha256": "a34000c02964d267b6c0b984a69548329d10c55ce9281a91966a9caaf0b83a77"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a261176",
+      "platform_path": "statements/oeis-a261176.lean",
+      "sha256": "4eda800772abf671b04d985e54a80f5f52d0d617aa40d91e0028a1eafa3ae9e5"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a279040",
+      "platform_path": "statements/oeis-a279040.lean",
+      "sha256": "93186af713d846280f4f42a41ff2b48c0e79cec233e61919b70c7124d0fb0aef"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a307542",
+      "platform_path": "statements/oeis-a307542.lean",
+      "sha256": "1f5ef91ec9c01236da52c9d83d85f6265bab5010fa97dd06faa949c50bbd382a"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a361930",
+      "platform_path": "statements/oeis-a361930.lean",
+      "sha256": "665b2705c15e0cf0a68afba0f71543146cfeca76af509ed8844a773bc930b80e"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a362018",
+      "platform_path": "statements/oeis-a362018.lean",
+      "sha256": "a679611eb621d1a2b77202e52fd39ebd8435be42207e08cde5085f64818b1757"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a369831",
+      "platform_path": "statements/oeis-a369831.lean",
+      "sha256": "34944dc745ae24a885391a54be9f5fbffcfd4831e35e13fa97f0e055052b756e"
+    },
+    {
+      "module": "OMAStatements.S_oeis_a389835",
+      "platform_path": "statements/oeis-a389835.lean",
+      "sha256": "ecdc07ced0b2859bb89d291a6552d2c8e84d099dd08d050ccb07e2b3d8468e73"
+    }
+  ],
+  "dependency_build": {
+    "exit_code": 0,
+    "seconds": 12.416
+  },
+  "lean_version": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "finished_utc": "2026-12-03T14:16:32.955421+00:00",
+  "passed": 53
+}

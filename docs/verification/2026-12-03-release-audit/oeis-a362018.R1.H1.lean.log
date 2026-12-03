@@ -1,0 +1,3 @@
+LocalReleaseAudit_f29be42e95d74b20b5fbf1de5b776e62.lean:6:2: warning: exponent 327 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+LOCAL_RELEASE_AUDIT_64a7151c8d014c9c8295e50ddac0da8d
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

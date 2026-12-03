@@ -1,0 +1,434 @@
+[
+  {
+    "file": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_Erdos382_erdos_382_parts_ii_R1_H2_R1",
+    "bytes": 8739,
+    "sha256": "c4d20d569e131f2eed56411c205b5e9058994b33312dfd00388a70548f340362",
+    "err": ""
+  },
+  {
+    "file": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_Erdos853_erdos_853_parts_i_R1_H2_R1",
+    "bytes": 2170,
+    "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+    "err": ""
+  },
+  {
+    "file": "arxiv-2511.05603.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_arxiv_2511_05603_R1",
+    "bytes": 25028,
+    "sha256": "0d888c59d2d869b46e48f22f34f2872f86efd39210a5bc59cfe7f6e8a3acab9d",
+    "err": ""
+  },
+  {
+    "file": "arxiv-2512.22413.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_arxiv_2512_22413_R1",
+    "bytes": 111544,
+    "sha256": "610e49f49fa29cb2b7563392f7a8db2a1be1e2081c88267735384d87072b44d1",
+    "err": ""
+  },
+  {
+    "file": "arxiv-2602.08286.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_arxiv_2602_08286_R1",
+    "bytes": 8990,
+    "sha256": "da5199a078683178d6bcf355677dcc351d609a1b4158ed9455f763555c8ab39b",
+    "err": ""
+  },
+  {
+    "file": "oeis-a005843.R2.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a005843_R2",
+    "bytes": 4329,
+    "sha256": "5bb60a5bd8905b6c289ff157e30449afc40a127bb8719a24c47099cea505fa6f",
+    "err": ""
+  },
+  {
+    "file": "oeis-a007491.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a007491_R1",
+    "bytes": 6283,
+    "sha256": "83650e6835e4d0f5c376a46b82d1f6cd83bb1fc05f8094dbb0f25f3d350b1651",
+    "err": ""
+  },
+  {
+    "file": "oeis-a059965.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a059965_R1",
+    "bytes": 19487,
+    "sha256": "79ade4468339f7a567d707217e9bfe1db2a85cc895f8fbe65a1d25db0f642470",
+    "err": ""
+  },
+  {
+    "file": "oeis-a062251.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a062251_R1",
+    "bytes": 6531,
+    "sha256": "72608c179ac429435fc3da4abf6baab2d81ede879b825e6ff8c36b0f88d370f7",
+    "err": ""
+  },
+  {
+    "file": "oeis-a063793.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a063793_R1",
+    "bytes": 4185,
+    "sha256": "e56ca088c7bd33d85bd8c0a702c1a9a37672046b285abae3c8afd01457aff3e5",
+    "err": ""
+  },
+  {
+    "file": "oeis-a065382.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a065382_R1",
+    "bytes": 15573,
+    "sha256": "a4fc84ee9148a0e519061c988458d7c570b6e5ad60c8178fdb7c19ab3ea5cccd",
+    "err": ""
+  },
+  {
+    "file": "oeis-a069160.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a069160_R1",
+    "bytes": 18715,
+    "sha256": "ad927cbf885838bf8dadc917933a457f94b1c7ddb45c593bbf068be44dacae70",
+    "err": ""
+  },
+  {
+    "file": "oeis-a073316.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a073316_R1",
+    "bytes": 23302,
+    "sha256": "1770206bf61ddcf2362790405aec1e2cb090a21ccc61ca2856becf62047d2dbb",
+    "err": ""
+  },
+  {
+    "file": "oeis-a077510.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a077510_R1",
+    "bytes": 17329,
+    "sha256": "a09b8a8a9b4f46cc581bd55828e93618fdb9c343bf4aa2e12dd0db8f0afb1610",
+    "err": ""
+  },
+  {
+    "file": "oeis-a083382.R1.H2.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a083382_R1_H2_R1",
+    "bytes": 109618,
+    "sha256": "87972219bf1eb41743857accd3c0805e887ccf51537a0a2c34ccf53604e5f38b",
+    "err": ""
+  },
+  {
+    "file": "oeis-a083414.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a083414_R1",
+    "bytes": 21648,
+    "sha256": "e115c8304607c9079d53e231e8e5aa94b1ba38321b0b00c8febe7a5fe9ed62cf",
+    "err": ""
+  },
+  {
+    "file": "oeis-a087811.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a087811_R1",
+    "bytes": 23879,
+    "sha256": "04969f6e12c820b6ca332b3826af8394672d4eb36ee76c0997b485378e6ef617",
+    "err": ""
+  },
+  {
+    "file": "oeis-a087952.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a087952_R1",
+    "bytes": 18824,
+    "sha256": "c581639c181b7c03328921d3b2ef40113181fac2fda3f943adcd1cf7b1d0bb8e",
+    "err": ""
+  },
+  {
+    "file": "oeis-a092950.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a092950_R1",
+    "bytes": 22138,
+    "sha256": "797c05247a2f27a3b064a9ca8332e98df4f2a45ef3ea4c9a2edaca43ac4e0b5f",
+    "err": ""
+  },
+  {
+    "file": "oeis-a095017.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a095017_R1",
+    "bytes": 2049,
+    "sha256": "39b84060be350d40c3e3a44331b966d2ab9ae7284154c8db2dec0f9ae0213fde",
+    "err": ""
+  },
+  {
+    "file": "oeis-a099501.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a099501_R1",
+    "bytes": 5241,
+    "sha256": "8c100e8eee1044757b943139ce43c2a1d0295ce2a249dc2d6a05a8f455b11591",
+    "err": ""
+  },
+  {
+    "file": "oeis-a101183.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a101183_R1",
+    "bytes": 341,
+    "sha256": "6fec63a3597a7752215af3a7076ffb23a34008f77257e719059960609102e24b",
+    "err": ""
+  },
+  {
+    "file": "oeis-a103274.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a103274_R1",
+    "bytes": 11314,
+    "sha256": "10fa1831febe23f160fe4c97849416a5e574d53d5b80335503f66106d9c1d211",
+    "err": ""
+  },
+  {
+    "file": "oeis-a108068.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a108068_R1",
+    "bytes": 1714,
+    "sha256": "d24180319b26e7755d10f0eaa2cc00064373209e2a392f882af9c2a7a7a61452",
+    "err": ""
+  },
+  {
+    "file": "oeis-a154257.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a154257_R1",
+    "bytes": 30020,
+    "sha256": "c6178e2259a79049c73ceb000f926ca73c97430b28264bd791c0d18dd01db7d5",
+    "err": ""
+  },
+  {
+    "file": "oeis-a154258.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a154258_R1",
+    "bytes": 30009,
+    "sha256": "3029d345b15627c5e4a0905f19286bf5214ff36e618c39d93a2a0b37fff32262",
+    "err": ""
+  },
+  {
+    "file": "oeis-a154285.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a154285_R1",
+    "bytes": 22321,
+    "sha256": "6086d0424c84666a0a43a2725248e4877457e8eead1c4ee0062e737bc7fcf163",
+    "err": ""
+  },
+  {
+    "file": "oeis-a154940.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a154940_R1",
+    "bytes": 29133,
+    "sha256": "5d88afbee4973e04f5e2f6980c06c18961ae29c686f7a1c8ade86adc2930f239",
+    "err": ""
+  },
+  {
+    "file": "oeis-a155860.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a155860_R1",
+    "bytes": 13616,
+    "sha256": "b2c9aa920e0bdc5a735e89c9b8800ab5ce7c52960b014f1460dbc5fd98dda610",
+    "err": ""
+  },
+  {
+    "file": "oeis-a182049.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a182049_R1",
+    "bytes": 211,
+    "sha256": "34685a70a4fb301662018a52bf4060d1ccc06d9dec18c451ad324c2f7161c9b2",
+    "err": ""
+  },
+  {
+    "file": "oeis-a188861.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a188861_R1",
+    "bytes": 263,
+    "sha256": "591ae8a4fafefe1915b9f0e80e03e9a844f9adfda540c3e5c902c2b243e9aab6",
+    "err": ""
+  },
+  {
+    "file": "oeis-a204844.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a204844_R1",
+    "bytes": 927,
+    "sha256": "fc0218439a88ee226fc489efe44bd41b93fcd3e5bd3f6a2176e56b8c74fdade1",
+    "err": ""
+  },
+  {
+    "file": "oeis-a205321.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a205321_R1",
+    "bytes": 802,
+    "sha256": "1217a4b8cb8608dadceaf7c6c9d680b716a3ca7adb100899532eeadc89ebbd9a",
+    "err": ""
+  },
+  {
+    "file": "oeis-a212487.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a212487_R1",
+    "bytes": 585,
+    "sha256": "a792e0a7a8edd4d30486fa6c4bbfc9d3c4ae140be8f3780a0ed9cd193bc5c3c4",
+    "err": ""
+  },
+  {
+    "file": "oeis-a212488.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a212488_R1",
+    "bytes": 525,
+    "sha256": "2a7b0f882b95dfff2521182756f3d79cedf97ce56b7ef4918de9c167062b46e4",
+    "err": ""
+  },
+  {
+    "file": "oeis-a213883.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a213883_R1",
+    "bytes": 610,
+    "sha256": "009cfb52d50c757267a7a91d7d5687da8a439c23d1126be5701a3ed4262185c3",
+    "err": ""
+  },
+  {
+    "file": "oeis-a214495.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a214495_R1",
+    "bytes": 700,
+    "sha256": "ca1c20029c2ec65ddb0ea58c165f03bb060a63421f547ba778bf9914ebce866e",
+    "err": ""
+  },
+  {
+    "file": "oeis-a214496.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a214496_R1",
+    "bytes": 701,
+    "sha256": "0f9b08684302ac9ebae011c419e25cdd6d960cfb4fef68327e8aa0d13fba94b3",
+    "err": ""
+  },
+  {
+    "file": "oeis-a214498.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a214498_R1",
+    "bytes": 709,
+    "sha256": "eb209849248d483b8b41fb61302e8f3ba9be8d8d9e1f89b02f4bef7adea7eb32",
+    "err": ""
+  },
+  {
+    "file": "oeis-a216539.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a216539_R1",
+    "bytes": 1320,
+    "sha256": "0f1f3ced571fc5b6063cac8e77f761a9cf4a00d132ce9f921402528f163c5241",
+    "err": ""
+  },
+  {
+    "file": "oeis-a228144.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a228144_R1",
+    "bytes": 658,
+    "sha256": "e199b395b5e4df1e19cabbee3b72b1d9eb99e0a45fdba3bd36f757c2f5123626",
+    "err": ""
+  },
+  {
+    "file": "oeis-a232186.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a232186_R1",
+    "bytes": 7651,
+    "sha256": "21975374d04169d3c90e4f9d7464dbde7590cdef7668eb5090f035d29695d53c",
+    "err": ""
+  },
+  {
+    "file": "oeis-a234429.R1.H1.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a234429_R1_H1_R1",
+    "bytes": 2603,
+    "sha256": "8aadd9a5fc209fc0751f23b24b9cc4db87e9510cf28ee15d43ac7fbf50173452",
+    "err": ""
+  },
+  {
+    "file": "oeis-a234429.R1.H2.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a234429_R1_H2_R1",
+    "bytes": 2663,
+    "sha256": "37522d1455a43308befc0d5d46cec4e1728868a7300df9db25508615fed4ac80",
+    "err": ""
+  },
+  {
+    "file": "oeis-a234429.R1.H3.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a234429_R1_H3_R1",
+    "bytes": 2726,
+    "sha256": "0cee285018d9c2c83464b2a30ae041e0d2d01f9bff82b69ee68345ce7cb8177f",
+    "err": ""
+  },
+  {
+    "file": "oeis-a237710.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a237710_R1",
+    "bytes": 6739,
+    "sha256": "bc78a340b309d9a168c5fb75e92528aa646e9a66f5647fe0f97dd63f39c92bd2",
+    "err": ""
+  },
+  {
+    "file": "oeis-a258173.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a258173_R1",
+    "bytes": 225,
+    "sha256": "b1360b4663f71e761578cdb88668a8c36637da390d01b4aa38aee8d976f924fc",
+    "err": ""
+  },
+  {
+    "file": "oeis-a261176.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a261176_R1",
+    "bytes": 1593,
+    "sha256": "8b68e05f14e573475656c47dd45bbe4b87dbcaafeaf6eed2aa4a0f351cf92fb5",
+    "err": ""
+  },
+  {
+    "file": "oeis-a279040.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a279040_R1",
+    "bytes": 496,
+    "sha256": "e47f74a563c1424de85f5143ebf0f152318e93fd05c2a7a1f4c69c8c467f3984",
+    "err": ""
+  },
+  {
+    "file": "oeis-a307542.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a307542_R1",
+    "bytes": 460,
+    "sha256": "f160a207f039628ae316b7fef22dd772e361f45bc2c70b1d60ace510bd3292c7",
+    "err": ""
+  },
+  {
+    "file": "oeis-a361930.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a361930_R1",
+    "bytes": 3658,
+    "sha256": "9b079d10a4696768cdabf6ed38d3cc53f211410e94a2b486a523d54fc48f1641",
+    "err": ""
+  },
+  {
+    "file": "oeis-a362018.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a362018_R1",
+    "bytes": 241,
+    "sha256": "33b8f841c7ef0a044220745e0eefa7cdfe013c21d8f3274049db2a72ce53c4fd",
+    "err": ""
+  },
+  {
+    "file": "oeis-a369831.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a369831_R1",
+    "bytes": 307,
+    "sha256": "dd6b53379aebdf3c733833a0c05b56590aafaee8117d3f36a29bf44c11c54f5c",
+    "err": ""
+  },
+  {
+    "file": "oeis-a389835.R1.H1.lean",
+    "lint": true,
+    "import": "OMAReductions.R_oeis_a389835_R1",
+    "bytes": 463,
+    "sha256": "7e023bd62c5d2e57bde9942f1525b8e3fda53a987e3ff645e47081ba89180396",
+    "err": ""
+  }
+]

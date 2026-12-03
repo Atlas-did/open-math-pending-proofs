@@ -1,19 +1,40 @@
 # Pending Open-Math Proofs
 
-Verified Lean proofs of open step problems from [lefttosolve.com](https://lefttosolve.com),
-staged here while the platform submission interface is unusable.
+54 local Lean step proofs from lefttosolve.com; catalogue weight 1280.
+Weights are not awarded points, originality claims, or platform acceptance.
 
-- Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 53 proofs, 1252 catalogue points.
-- Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
-- All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
+All current proof hashes passed a fresh local release audit: the platform linter,
+Lean 4.33.1 compilation, the root-qualified target guard, and an axiom audit within
+propext, Classical.choice, Quot.sound. FormalConjectures is pinned at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53.
 
-| step | points | idea |
+The added Erdős 382 certificate proves gaps 9–12 using explicit factorizations;
+the gap ≥13 statement remains open. An upstream matching proof path was reported,
+so do not treat this local completion as a newly available platform node.
+
+## Review and reproduce
+
+- [Verification and commands](VERIFICATION.md)
+- [Per-proof index with SHA256](docs/PROOF-INDEX.md)
+- [Machine-readable audit](docs/verification/latest.json)
+- [Workspace documentation hub](docs/INDEX.md)
+- [Submission review notes](docs/RELEASE-CHECK.md)
+- [Metadata manifest](proofs.json)
+
+tools/verify_proofs.py checks the actual proof files against an existing local
+platform snapshot and prepared pinned Lean checkout. tools/refresh_docs.py only
+generates a verified index if all current proof hashes have successful evidence.
+No network writes or Git operations are performed by these tools.
+
+## Proofs
+
+| step | catalogue weight | idea |
 | --- | --- | --- |
+| `Erdos382.erdos_382.parts.ii.R1.H2.R1.H1` | 28 | gaps 9..12: prime-factor certificates on [436502026483,436502026495] |
+| `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | 57 | prime gaps 74..106, explicit witnesses |
 | `arxiv-2511.05603.R1.H1` | 30 | two primes between n^2 and (n+1)^2, n<=100 |
 | `arxiv-2512.22413.R1.H1` | 30 | Sierpinski H1, n<=60 |
 | `arxiv-2602.08286.R1.H1` | 30 | Sun x^2+ny^2, n<=100 |
-| `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | 57 | prime gaps 74..106, explicit witnesses |
 | `oeis-a005843.R2.H1` | 29 | Goldbach for 2n, 3<=n<=51 |
 | `oeis-a007491.R1.H1` | 35 | prime between n^2 and (n+1)^2, n<=100 |
 | `oeis-a059965.R1.H1` | 24 | three primes sum to n, n<=250 |
@@ -64,21 +85,9 @@ staged here while the platform submission interface is unusable.
 | `oeis-a369831.R1.H1` | 16 | 24 first rows give 23 permanents |
 | `oeis-a389835.R1.H1` | 29 | wt(Fib 4366)=1611, 1611e>4366 |
 
-## Docs
+## Platform submission
 
-- docs/STATUS.md — repository map, verification matrix, audit responses
-- docs/PROOF-INDEX.md — per-proof sha256 and lint status
-
-## Layout
-
-```
-proofs/<step id>.lean     submit as a PR adding this exact path
-VERIFICATION.md           lint output for every file
-```
-
-## Submit later
-
-```
-cp proofs/<id>.lean <open-math-agents clone>/proofs/
-cd <clone> && tools/oma.sh submit
-```
+This repository is a local proof archive. Before filing a platform PR, check the
+current upstream proof path, same-target pending PRs and platform state. Full online
+duplicate checks were not completed because of API errors, timeouts and rate limits.
+The separate mo-181683 proof is not part of this batch.

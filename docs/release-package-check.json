@@ -1,0 +1,50 @@
+{
+  "checked_utc": "2026-12-03T14:26:17.023935+00:00",
+  "ok": true,
+  "proofs": 54,
+  "catalogue_points": 1280,
+  "matching_staged_proofs": 54,
+  "matching_research_sources": 66,
+  "audited_research_declarations": 11,
+  "matching_markdown_guides": 9,
+  "broken_local_links": [],
+  "git": {
+    "oma-pending-proofs": {
+      "head": "ccc49737037fe63d9e3693326a2deaca9f7d3cd8",
+      "diff_check_exit_code": 0,
+      "status": [
+        " M README.md",
+        " M VERIFICATION.md",
+        " M docs/ENVIRONMENT.md",
+        " M docs/HISTORY.md",
+        " M docs/INDEX.md",
+        " M docs/LEAN-PROJECTS.md",
+        " M docs/NOTES-GUIDE.md",
+        " M docs/PROOF-INDEX.md",
+        " M docs/REPOS.md",
+        " M docs/STATUS.md",
+        "?? .gitignore",
+        "?? docs/RELEASE-CHECK.md",
+        "?? docs/lint-status.json",
+        "?? docs/release-package-check.json",
+        "?? docs/verification/",
+        "?? proofs.json",
+        "?? proofs/Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
+        "?? tools/"
+      ]
+    },
+    "lehmer-lean": {
+      "head": "ceb38086f95e7bc1c2a1203c543dbfef6431d288",
+      "diff_check_exit_code": 0,
+      "status": [
+        " M README.md",
+        " M lean/lakefile.toml",
+        "?? lean/A037225OmegaEight.lean",
+        "?? results/release-lehmer-axioms.log",
+        "?? results/release-lehmer-build.log",
+        "?? results/release-lehmer-report.json"
+      ]
+    }
+  },
+  "online_platform_eligibility": "not established; see STATUS.md"
+}

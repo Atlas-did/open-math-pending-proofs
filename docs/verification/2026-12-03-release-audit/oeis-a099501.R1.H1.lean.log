@@ -1,0 +1,65 @@
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:11:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:16:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:26:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:31:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:41:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:46:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:51:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:61:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:66:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:76:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:81:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:86:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:96:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:101:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:111:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:116:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:126:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:131:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:136:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:146:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LocalReleaseAudit_bdb83919ca5140328175f5da67cf55dc.lean:151:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LOCAL_RELEASE_AUDIT_00bb8552db074335a14668b4a0f7f974
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

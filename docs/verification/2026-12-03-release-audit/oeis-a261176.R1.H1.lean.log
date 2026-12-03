@@ -1,0 +1,5 @@
+LocalReleaseAudit_6ea4830a232f4bce819d0d14fe5a7b3a.lean:11:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+LOCAL_RELEASE_AUDIT_8f82bef2f31a45f7b21d9fa5750a6d89
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

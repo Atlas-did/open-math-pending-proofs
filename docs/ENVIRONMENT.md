@@ -19,8 +19,8 @@
 
 ## Windows 注意
 
-- 本机 shell 没有 `grep`/部分 GNU 工具；批量搜索用 node 脚本或 DSH 的 grep/glob 工具。
-- `git config --get a b` 这类多参数写法会被 shell 拆坏，分开调用。
+- 本机有 `rg`；批量搜索优先用 `rg` / `rg --files`。不要依赖 GNU `grep` 存在。
+- `git config --get` 每次读取一个 key；第二个参数是值的正则过滤条件，并非第二个 key。
 - 长命令用 `&&`/`;` 连接在部分 shell 下不可靠，尽量单条执行。
 
 ## Lean 实战注意
@@ -31,6 +31,7 @@
   `set_option maxHeartbeats`。
 - `Nat.maxPrimeFac` 的 `decide +kernel` 对 12 位数约 30 秒/个；13 个连用会超过 400 秒，
   改用 `maxPrimeFac_mul` / `maxPrimeFac_pow` / `Prime.maxPrimeFac_eq_self` 分解法。
+  Erdős 382 的完整分解证书已编译通过，原始大数直接计算不再是该节点的本地阻塞。
 - `catalan` 是 `@[irreducible]`，用 `catalan_eq_centralBinom_div` 重写后再 `decide`。
 - lint 只允许 `maxHeartbeats`/`maxRecDepth`/`synthInstance.*` 且必须用 `... in` 形式；
   顶层 `set_option` 和 `exponentiation.threshold` 会被拒。

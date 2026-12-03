@@ -1,0 +1,276 @@
+{
+  "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "points_meaning": "Catalogue weights of locally proved steps; not awarded points, novelty, or platform acceptance.",
+  "proofs": [
+    {
+      "file": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
+      "points": 28,
+      "idea": "gaps 9..12: prime-factor certificates on [436502026483,436502026495]"
+    },
+    {
+      "file": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+      "points": 57,
+      "idea": "prime gaps 74..106, explicit witnesses"
+    },
+    {
+      "file": "arxiv-2511.05603.R1.H1.lean",
+      "points": 30,
+      "idea": "two primes between n^2 and (n+1)^2, n<=100"
+    },
+    {
+      "file": "arxiv-2512.22413.R1.H1.lean",
+      "points": 30,
+      "idea": "Sierpinski H1, n<=60"
+    },
+    {
+      "file": "arxiv-2602.08286.R1.H1.lean",
+      "points": 30,
+      "idea": "Sun x^2+ny^2, n<=100"
+    },
+    {
+      "file": "oeis-a005843.R2.H1.lean",
+      "points": 29,
+      "idea": "Goldbach for 2n, 3<=n<=51"
+    },
+    {
+      "file": "oeis-a007491.R1.H1.lean",
+      "points": 35,
+      "idea": "prime between n^2 and (n+1)^2, n<=100"
+    },
+    {
+      "file": "oeis-a059965.R1.H1.lean",
+      "points": 24,
+      "idea": "three primes sum to n, n<=250"
+    },
+    {
+      "file": "oeis-a062251.R1.H1.lean",
+      "points": 32,
+      "idea": "primes p,q with p+1 = n(q+1)"
+    },
+    {
+      "file": "oeis-a063793.R1.H1.lean",
+      "points": 16,
+      "idea": "prime gaps p+1 for odd primes p<=100"
+    },
+    {
+      "file": "oeis-a065382.R1.H1.lean",
+      "points": 32,
+      "idea": "prime between consecutive triangular numbers"
+    },
+    {
+      "file": "oeis-a069160.R1.H1.lean",
+      "points": 24,
+      "idea": "prime between n^2 and (n+1)^2, n<=300"
+    },
+    {
+      "file": "oeis-a073316.R1.H1.lean",
+      "points": 25,
+      "idea": "d with 2j+d and 2n+d prime, n<=25"
+    },
+    {
+      "file": "oeis-a077510.R1.H1.lean",
+      "points": 32,
+      "idea": "next prime within pi(k) after k"
+    },
+    {
+      "file": "oeis-a083382.R1.H2.R1.H1.lean",
+      "points": 22,
+      "idea": "prime in (row*n, (row+1)*n], n<=60"
+    },
+    {
+      "file": "oeis-a083414.R1.H1.lean",
+      "points": 16,
+      "idea": "i*n+k prime for coprime k, n<=30"
+    },
+    {
+      "file": "oeis-a087811.R1.H1.lean",
+      "points": 26,
+      "idea": "primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200"
+    },
+    {
+      "file": "oeis-a087952.R1.H1.lean",
+      "points": 32,
+      "idea": "prime = 1 mod n in (n^2, 2n^2)"
+    },
+    {
+      "file": "oeis-a092950.R1.H1.lean",
+      "points": 32,
+      "idea": "alternating-sum prime reached, n<=300"
+    },
+    {
+      "file": "oeis-a095017.R1.H1.lean",
+      "points": 16,
+      "idea": "twin primes in (2^n, 2^(n+1)], n<=24"
+    },
+    {
+      "file": "oeis-a099501.R1.H1.lean",
+      "points": 32,
+      "idea": "subset with product twice a square, n<=30"
+    },
+    {
+      "file": "oeis-a101183.R1.H1.lean",
+      "points": 16,
+      "idea": "single digits: f(n)=2n"
+    },
+    {
+      "file": "oeis-a103274.R1.H1.lean",
+      "points": 32,
+      "idea": "prime p<=400 is 2q+r"
+    },
+    {
+      "file": "oeis-a108068.R1.H1.lean",
+      "points": 24,
+      "idea": "a(720)=6 via factorial bound, so 6 is in the range"
+    },
+    {
+      "file": "oeis-a154257.R1.H1.lean",
+      "points": 30,
+      "idea": "n<=300: p + fib s + fib t"
+    },
+    {
+      "file": "oeis-a154258.R1.H1.lean",
+      "points": 30,
+      "idea": "n<=300: p + fib s + fib t^2"
+    },
+    {
+      "file": "oeis-a154285.R1.H1.lean",
+      "points": 30,
+      "idea": "n<=300: p + lucas s + lucas t"
+    },
+    {
+      "file": "oeis-a154940.R1.H1.lean",
+      "points": 30,
+      "idea": "p + Lucas + Catalan, n<=300"
+    },
+    {
+      "file": "oeis-a155860.R1.H1.lean",
+      "points": 36,
+      "idea": "odd m<=300: p+2^x+3*2^y"
+    },
+    {
+      "file": "oeis-a182049.R1.H1.lean",
+      "points": 29,
+      "idea": "41! omits digit 9"
+    },
+    {
+      "file": "oeis-a188861.R1.H1.lean",
+      "points": 24,
+      "idea": "n=1: all 16 arrays avoid the pattern"
+    },
+    {
+      "file": "oeis-a204844.R1.H1.lean",
+      "points": 29,
+      "idea": "999331 circular but not absolute"
+    },
+    {
+      "file": "oeis-a205321.R1.H1.lean",
+      "points": 14,
+      "idea": "twin primes (2^n+k)2^n +-1"
+    },
+    {
+      "file": "oeis-a212487.R1.H1.lean",
+      "points": 29,
+      "idea": "twin primes (5^n+k)5^n +-1"
+    },
+    {
+      "file": "oeis-a212488.R1.H1.lean",
+      "points": 14,
+      "idea": "twin primes (5^n-k)5^n +-1"
+    },
+    {
+      "file": "oeis-a213883.R1.H1.lean",
+      "points": 14,
+      "idea": "primes (10^k-j)10^n - 1"
+    },
+    {
+      "file": "oeis-a214495.R1.H1.lean",
+      "points": 14,
+      "idea": "twin primes (3^n-k)3^n +-1"
+    },
+    {
+      "file": "oeis-a214496.R1.H1.lean",
+      "points": 14,
+      "idea": "twin primes (3^n+k)3^n +-1"
+    },
+    {
+      "file": "oeis-a214498.R1.H1.lean",
+      "points": 14,
+      "idea": "twin primes (3^n+k)2^n +-1"
+    },
+    {
+      "file": "oeis-a216539.R1.H1.lean",
+      "points": 19,
+      "idea": "37 has no 3-term prime AP"
+    },
+    {
+      "file": "oeis-a228144.R1.H1.lean",
+      "points": 14,
+      "idea": "primes j*10^k + m*10^n - 1"
+    },
+    {
+      "file": "oeis-a232186.R1.H1.lean",
+      "points": 14,
+      "idea": "n=p+q and p^3+nq^2 prime, n<=100"
+    },
+    {
+      "file": "oeis-a234429.R1.H1.R1.H1.lean",
+      "points": 15,
+      "idea": "digitSum(p^2)=m, m≡1 mod 9, m<=109"
+    },
+    {
+      "file": "oeis-a234429.R1.H2.R1.H1.lean",
+      "points": 15,
+      "idea": "m≡4 mod 9, m<=112"
+    },
+    {
+      "file": "oeis-a234429.R1.H3.R1.H1.lean",
+      "points": 15,
+      "idea": "m≡7 mod 9, m<=115"
+    },
+    {
+      "file": "oeis-a237710.R1.H1.lean",
+      "points": 14,
+      "idea": "pi(n-p) a square, n<=100"
+    },
+    {
+      "file": "oeis-a258173.R1.H1.lean",
+      "points": 15,
+      "idea": "empty walk weight 1"
+    },
+    {
+      "file": "oeis-a261176.R1.H1.lean",
+      "points": 12,
+      "idea": "Delacorte layouts for n<=6"
+    },
+    {
+      "file": "oeis-a279040.R1.H1.lean",
+      "points": 22,
+      "idea": "503222=2*251611, least Goldbach prime 523"
+    },
+    {
+      "file": "oeis-a307542.R1.H1.lean",
+      "points": 14,
+      "idea": "63274 = 293 + 62981"
+    },
+    {
+      "file": "oeis-a361930.R1.H1.lean",
+      "points": 14,
+      "idea": "P^4 = p + q^2 + r^3, primes P <= 100"
+    },
+    {
+      "file": "oeis-a362018.R1.H1.lean",
+      "points": 29,
+      "idea": "327^2 digits not a subsequence of 2^327"
+    },
+    {
+      "file": "oeis-a369831.R1.H1.lean",
+      "points": 16,
+      "idea": "24 first rows give 23 permanents"
+    },
+    {
+      "file": "oeis-a389835.R1.H1.lean",
+      "points": 29,
+      "idea": "wt(Fib 4366)=1611, 1611e>4366"
+    }
+  ]
+}

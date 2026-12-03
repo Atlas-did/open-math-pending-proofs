@@ -1,6 +1,6 @@
 # notes、results、publish 使用说明
 
-## notes\（106 项）
+## notes\（按内容导航，文件数随研究更新）
 
 按前缀分五类，找东西先看这张表。
 

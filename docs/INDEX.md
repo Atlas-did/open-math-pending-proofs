@@ -1,63 +1,46 @@
 # MathResearch 文档中心
 
-最后更新：2026-12-03。本目录（D:\MathResearch）是整个数学研究工作区，不是 git 仓库；
-文档统一放在 `docs\` 下，本文件是入口。
+主研究目录是 **D:\MathResearch\**，本身不是 Git 仓库。本文件是整个工作区的文档入口。
+会话临时目录 C:\Users\finef\.dsh\im 不属于成果目录。最后核对：2026-12-03。
 
-## 工作区在哪里
+## 当前状态
 
-| 路径 | 角色 |
-| --- | --- |
-| D:\MathResearch | 主研究目录（本目录），所有成果与文档的总入口 |
-| lean\lehmer | Lean 4.36 + Mathlib 主项目（Lehmer/KPhi/A037225/Omega7/Omega8/A158110） |
-| lean\platform-check\formal-conjectures-9097e2f... | Lean 4.33.1 检查环境，锁定 formal-conjectures 9097e2f |
-| lean\formal-conjectures\formal-conjectures-main | 平台定义库（statement 来源），Lean 4.33.1 |
-| repos\oma-pending-proofs | 公开仓库：53 条平台 step 证明 + docs |
-| repos\platform-pending-2026-12-03 | 同 53 条的暂存副本（无 git） |
-| repos\mo-181683-proof | 25 分大步骤 mo-181683.R2.H1 的证明与验证材料 |
-| repos\lehmer-lean | Lehmer 成果公开副本（68 个 Lean 源文件） |
-| repos\lean-lehmer-notes | 论文/笔记仓库，PR #3、#4 仍 open |
-| repos\platform-repo\open-math-agents-main | 平台快照：18,668 reductions / 31,150 statements（扫描与 lint 工作目录） |
-| C:\Users\finef\.dsh\im | 会话临时目录（scratch），不作为成果存放地 |
-
-## 现在有什么
-
-| 类别 | 内容 | 位置 | 状态 |
-| --- | --- | --- | --- |
-| 平台 step 证明 | 53 条 / 1252 分 | repos\oma-pending-proofs、repos\platform-pending-2026-12-03 | 全部 lint ok + Lean 4.33.1 编译 + axioms 审计；等平台提交界面恢复后统一提交 |
-| 单个大步骤 | mo-181683.R2.H1（25 分） | repos\mo-181683-proof | 官方 tools/check.sh accepted |
-| Lehmer 线 | ω≤5 汇总、ω≥7、ω≥8、A037225 约束、A158110 a13（661 位） | lean\lehmer、repos\lehmer-lean | 已编译审计；PR #3/#4 待合并 |
-| 发布包 | lehmer-small-omega | publish\lehmer-small-omega | 已整理 |
-| 平台定义快照 | 18,668 reductions / 31,150 statements | repos\platform-repo\open-math-agents-main | 只读参考 |
+- 54 条本地 step 证明，目录权重 1280；本轮重新编译并核对当前源码哈希、公理依赖。
+- 新补完 Erdős 382 间隔 9–12 的证书；间隔 ≥13 仍开放。
+- Lehmer 主工程与成果副本各有 66 个根目录 Lean 源文件；results/ 的 20 个导出另计。
+- A037225 新推论：合数反例 ω≥8，商二正整数解满足 512∣n−1。完整猜想未解决。
+- mo-181683 的 25 分有限节点单独存放，不计入此批；保留先前官方检查记录。
 
 ## 阅读顺序
 
-1. `docs\STATUS.md` — 现状、验证矩阵、审计答复、提交计划
-2. `docs\PROOF-INDEX.md` — 53 条证明的 sha256 与 lint 状态
-3. `docs\LEAN-PROJECTS.md` — 三个 Lean 工程怎么编译、关键文件
-4. `docs\REPOS.md` — 每个 git 仓库的角色、远端、分支、PR 状态
-5. `docs\NOTES-GUIDE.md` — notes\、results\、publish\ 里都是什么
-6. `docs\ENVIRONMENT.md` — 工具链、代理、踩坑记录
-7. `docs\HISTORY.md` — 时间线
+1. [STATUS.md](STATUS.md)：当前成果、验证范围和仍需核对的线上状态。
+2. [PROOF-INDEX.md](PROOF-INDEX.md)：每条证明的目录分值、验证结果与 SHA256 摘要。
+3. [RELEASE-CHECK.md](RELEASE-CHECK.md)：本轮改动与待提交文件范围。
+4. [LEAN-PROJECTS.md](LEAN-PROJECTS.md)：三个 Lean 工程、工具链与命令。
+5. [REPOS.md](REPOS.md)：本地目录、远端和现有 PR。
+6. [NOTES-GUIDE.md](NOTES-GUIDE.md)：notes、results、publish 的分类导航。
+7. [ENVIRONMENT.md](ENVIRONMENT.md)：依赖、代理和 Windows/Lean 经验。
+8. [HISTORY.md](HISTORY.md)：阶段时间线。
+
+## 工程与成果位置
+
+| 路径（相对 D:\MathResearch） | 角色 |
+| --- | --- |
+| lean/lehmer | Lean 4.36 主工程 |
+| lean/platform-check/formal-conjectures-9097e2f... | Lean 4.33.1 锁定平台检查副本 |
+| lean/formal-conjectures/formal-conjectures-main | 上游 statement 定义来源 |
+| repos/oma-pending-proofs | 平台证明的本地真源；公开远端 open-math-pending-proofs |
+| repos/platform-pending-2026-12-03 | 证明暂存副本 |
+| repos/lehmer-lean | Lehmer 研究成果副本 |
+| repos/mo-181683-proof | 独立大步骤材料 |
+| repos/lean-lehmer-notes | 已有研究 PR 所在仓库 |
+| repos/platform-repo/open-math-agents-main | 平台快照与官方 lint 工具 |
 
 ## 验证标准
 
-任何一条平台证明必须同时满足：
-
-1. `python -I tools/lint.py proofs/<id>.lean data/catalog.json` 返回 `"ok": true`；
-2. `lake env lean <file>.lean` 零 error（Lean 4.33.1，锁定 commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53）；
-3. `#print axioms OMA.solution` 只出现 `propext`、`Classical.choice`、`Quot.sound`。
-
-## 目录速查
-
-```
-D:\MathResearch\
-  README.md        总览（与本文件互补）
-  docs\            文档中心（本目录）
-  lean\            Lean 工程
-  repos\           平台与成果仓库
-  notes\           研究笔记、平台快照、脚本、数据
-  results\         定理文件副本、验证日志、判据 JSON
-  publish\         对外发布包
-  .downloads\      Lean 工具链压缩包（约 3.9GB，可删）
-  .git-home\       带代理的 git 配置
-```
+平台 step 使用 Lean 4.33.1，FormalConjectures 锁定
+`9097e2f90e66d2f6244209cb1c07f7120d17ec53`。
+每条证明须通过官方 lint、编译、指向准确上游目标的校验，且公理依赖只含
+propext、Classical.choice、Quot.sound。
+[机器可读矩阵](verification/latest.json) 绑定完整源码哈希；索引生成器会拒绝缺失、过期或未通过的记录。
+本地验证、个人 GitHub 归档、平台验收分别记录，不相互代替。

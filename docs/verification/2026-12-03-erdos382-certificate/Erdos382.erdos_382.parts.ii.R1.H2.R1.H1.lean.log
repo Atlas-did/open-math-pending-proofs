@@ -1,0 +1,11 @@
+LocalReleaseAudit_e3023ca121fa45e1babccf2d13217edc.lean:74:41: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LocalReleaseAudit_e3023ca121fa45e1babccf2d13217edc.lean:74:55: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+LocalReleaseAudit_e3023ca121fa45e1babccf2d13217edc.lean:74:6: warning: Unused tactic linter: `repeat rw [Nat.maxPrimeFac_mul (by norm_num) (by norm_num)]` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LOCAL_RELEASE_AUDIT_ebb537feed75472b91da949f734cae6f
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
