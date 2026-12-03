@@ -58,9 +58,12 @@ module-import and unused-tactic warnings remain in older modules.
 - Complete online duplicate checks were not established. Large-tree API reads returned
   HTTP 500/502; raw-file fallback reads returned HTTP 429 or timed out. Recheck current
   main and same-target pending PRs before submitting a platform proof.
-- PR #3 and #4 in Atlas-did/lean-lehmer-notes were observed open. No commits, pushes,
-  PR creation, merges, repository deletion or cache removal were performed in this pass.
+- PR #3 and #4 in Atlas-did/lean-lehmer-notes were observed open. No commits or pushes occurred during the audit preparation pass. The user subsequently
+  authorized publication; both public release commits are verified in [GITHUB-PUBLICATION.md](GITHUB-PUBLICATION.md).
+  No platform PR creation, merges, repository deletion or cache removal were performed.
 - The separate mo-181683 proof retains earlier official evidence; it was not recompiled here.
 - Private archive repositories and build/download caches remain in place.
 
 See [RELEASE-CHECK.md](RELEASE-CHECK.md) for the local files to review before GitHub submission.
+
+Publication status: [both public repositories pushed and verified](GITHUB-PUBLICATION.md).

@@ -1,0 +1,21 @@
+{
+  "finished_utc": "2026-12-03T14:27:40.808046+00:00",
+  "status": "verified",
+  "releases": [
+    {
+      "repository": "Atlas-did/open-math-pending-proofs",
+      "commit": "c4e614ac172ad8f79054e79896e6897783e082a6",
+      "remote_commit": "c4e614ac172ad8f79054e79896e6897783e082a6",
+      "working_tree": "clean",
+      "url": "https://github.com/Atlas-did/open-math-pending-proofs/commit/c4e614ac172ad8f79054e79896e6897783e082a6"
+    },
+    {
+      "repository": "Atlas-did/lehmer-phi-lean",
+      "commit": "55f1f83a1b5b164ba32c67f9a374e52c6722468c",
+      "remote_commit": "55f1f83a1b5b164ba32c67f9a374e52c6722468c",
+      "working_tree": "clean",
+      "url": "https://github.com/Atlas-did/lehmer-phi-lean/commit/55f1f83a1b5b164ba32c67f9a374e52c6722468c"
+    }
+  ],
+  "note": "These are the verified release commits. A later documentation commit records this receipt."
+}

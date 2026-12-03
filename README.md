@@ -19,6 +19,7 @@ so do not treat this local completion as a newly available platform node.
 - [Machine-readable audit](docs/verification/latest.json)
 - [Workspace documentation hub](docs/INDEX.md)
 - [Submission review notes](docs/RELEASE-CHECK.md)
+- [Verified GitHub publication](docs/GITHUB-PUBLICATION.md)
 - [Metadata manifest](proofs.json)
 
 tools/verify_proofs.py checks the actual proof files against an existing local

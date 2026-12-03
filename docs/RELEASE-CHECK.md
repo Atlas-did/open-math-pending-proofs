@@ -29,7 +29,8 @@
 3. 根目录不是 Git 仓库；入口文档已同步到上述证明仓库的 docs 中。
 4. `repos/lean-lehmer-notes` 的现有 PR 分支未修改；PR #3、#4 在 2026-12-03 查询时仍 open。
 
-本轮未生成 Git 提交、未推送、未创建或合并 PR。提交前可在对应仓库检查：
+审计准备阶段未生成 Git 提交或推送。随后已按用户授权发布到两个公开仓库，
+见 [GitHub 发布记录](GITHUB-PUBLICATION.md)；未创建或合并平台 PR。检查命令：
 
 ```powershell
 git status --short
