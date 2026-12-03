@@ -1,0 +1,34 @@
+# Static lint evidence
+
+Command: `python -I tools/lint.py proofs/<file> data/catalog.json`
+against the catalogue pinned at formal-conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53.
+
+| step | type | ok | target |
+| --- | --- | --- | --- |
+| arxiv-2511.05603.R1.H1 | step | true | OMA.R_arxiv_2511_05603_R1.H1 |
+| arxiv-2512.22413.R1.H1 | step | true | OMA.R_arxiv_2512_22413_R1.H1 |
+| arxiv-2602.08286.R1.H1 | step | true | OMA.R_arxiv_2602_08286_R1.H1 |
+| oeis-a101183.R1.H1 | step | true | OMA.R_oeis_a101183_R1.H1 |
+| oeis-a182049.R1.H1 | step | true | OMA.R_oeis_a182049_R1.H1 |
+| oeis-a188861.R1.H1 | step | true | OMA.R_oeis_a188861_R1.H1 |
+| oeis-a204844.R1.H1 | step | true | OMA.R_oeis_a204844_R1.H1 |
+| oeis-a205321.R1.H1 | step | true | OMA.R_oeis_a205321_R1.H1 |
+| oeis-a212487.R1.H1 | step | true | OMA.R_oeis_a212487_R1.H1 |
+| oeis-a212488.R1.H1 | step | true | OMA.R_oeis_a212488_R1.H1 |
+| oeis-a213883.R1.H1 | step | true | OMA.R_oeis_a213883_R1.H1 |
+| oeis-a214495.R1.H1 | step | true | OMA.R_oeis_a214495_R1.H1 |
+| oeis-a214496.R1.H1 | step | true | OMA.R_oeis_a214496_R1.H1 |
+| oeis-a214498.R1.H1 | step | true | OMA.R_oeis_a214498_R1.H1 |
+| oeis-a216539.R1.H1 | step | true | OMA.R_oeis_a216539_R1.H1 |
+| oeis-a228144.R1.H1 | step | true | OMA.R_oeis_a228144_R1.H1 |
+| oeis-a258173.R1.H1 | step | true | OMA.R_oeis_a258173_R1.H1 |
+| oeis-a279040.R1.H1 | step | true | OMA.R_oeis_a279040_R1.H1 |
+| oeis-a307542.R1.H1 | step | true | OMA.R_oeis_a307542_R1.H1 |
+| oeis-a362018.R1.H1 | step | true | OMA.R_oeis_a362018_R1.H1 |
+| oeis-a369831.R1.H1 | step | true | OMA.R_oeis_a369831_R1.H1 |
+| oeis-a389835.R1.H1 | step | true | OMA.R_oeis_a389835_R1.H1 |
+
+Every file was additionally compiled with `lake env lean` in a staged
+formal-conjectures checkout (Lean 4.33.1) and audited with
+`#print axioms OMA.solution`; all reports were within
+[propext, Classical.choice, Quot.sound].
