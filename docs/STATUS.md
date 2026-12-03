@@ -52,10 +52,11 @@ module-import and unused-tactic warnings remain in older modules.
 
 ## Platform progress and remaining external failure
 
-- mo-181683.R2.H1 passed the latest upstream local checker. Its platform PR was **not created**:
-  Git transport, Git data/Contents APIs, MCP branch creation and the browser comparison encountered
-  server failures or timeouts. No authorization denial was observed. Remote branch state must be
-  re-read before retrying because an HTTP 502 response alone does not prove that no ref was created.
+- mo-181683.R2.H1 passed the latest upstream local checker. The exact one-file branch was
+  subsequently pushed and its remote SHA verified at 1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f.
+  The GitHub MCP create_pull_request tool rendered a user review form; **no PR has been created**.
+  Waiting for the user to click Submit, then for the actual tool result. A fresh exact-author
+  search returned zero matching open PRs. Earlier Git/API/server failures are retained as history.
 - Of the 54 archived proofs, 24 targets already have upstream proof files, 29 are reported by the
   platform's earliest-pending index, and one has same-target PR candidates awaiting a complete
   changed-file check. No duplicate batch was filed.

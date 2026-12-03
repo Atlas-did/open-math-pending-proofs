@@ -2,6 +2,13 @@
 
 ## 真实状态
 
+最新状态：证明分支 `codex/mo-181683-r2-h1-certified` 已推送并核实，
+远端 head 为 `1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f`，相对已核对的上游只增加目标证明文件。
+随后 GitHub MCP 显示了创建 PR 的交互式表单，等待用户检查并点击 **Submit**。
+工具明确表示此时 PR 尚未创建；最新完整作者检索也未查到对应开放 PR。
+不要绕过待处理表单创建另一个重复 PR。表单提交后再核对实际返回的 PR 编号、head 和文件清单。
+以下服务端错误描述的是此前尝试，不再是当前唯一阻塞。
+
 **mo-181683.R2.H1 的平台 PR 尚未创建。**
 它已经通过最新上游 tools/lint.py、tools/check.sh 的本地检查，最终只依赖
 propext、Classical.choice、Quot.sound。检查所用的前置 statement/reduction 与当前上游一致。
