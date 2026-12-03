@@ -33,3 +33,9 @@ formal-conjectures checkout (Lean 4.33.1) and audited with
 `#print axioms OMA.solution`; all reports were within
 [propext, Classical.choice, Quot.sound].
 | oeis-a261176.R1.H1 | step | true | OMA.R_oeis_a261176_R1.H1 |
+| oeis-a007491.R1.H1 | step | true | OMA.R_oeis_a007491_R1_H1.H1 |
+| oeis-a155860.R1.H1 | step | true | OMA.R_oeis_a155860_R1_H1.H1 |
+| oeis-a103274.R1.H1 | step | true | OMA.R_oeis_a103274_R1_H1.H1 |
+| oeis-a087952.R1.H1 | step | true | OMA.R_oeis_a087952_R1_H1.H1 |
+| oeis-a062251.R1.H1 | step | true | OMA.R_oeis_a062251_R1_H1.H1 |
+| oeis-a065382.R1.H1 | step | true | OMA.R_oeis_a065382_R1_H1.H1 |
