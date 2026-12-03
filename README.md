@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 43 proofs, 1093 catalogue points.
+- 45 proofs, 1125 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -23,9 +23,11 @@ staged here while the platform submission interface is unusable.
 | `oeis-a073316.R1.H1` | 25 | d with 2j+d and 2n+d prime, n<=25 |
 | `oeis-a077510.R1.H1` | 32 | next prime within pi(k) after k |
 | `oeis-a083382.R1.H2.R1.H1` | 22 | prime in (row*n, (row+1)*n], n<=60 |
+| `oeis-a083414.R1.H1` | 16 | i*n+k prime for coprime k, n<=30 |
 | `oeis-a087811.R1.H1` | 26 | primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200 |
 | `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
 | `oeis-a092950.R1.H1` | 32 | alternating-sum prime reached, n<=300 |
+| `oeis-a095017.R1.H1` | 16 | twin primes in (2^n, 2^(n+1)], n<=24 |
 | `oeis-a099501.R1.H1` | 32 | subset with product twice a square, n<=30 |
 | `oeis-a101183.R1.H1` | 16 | single digits: f(n)=2n |
 | `oeis-a103274.R1.H1` | 32 | prime p<=400 is 2q+r |
