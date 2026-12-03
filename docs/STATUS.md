@@ -46,5 +46,7 @@ platform-repo/open-math-agents-main for any full-tree work.
 
 - Three private leftover repos (oma-pending-proofs, mo-181683-proof, lehmer-lean) cannot be
   deleted with the current token (needs Administration scope or the web UI).
-- Erdos382 gap 9-12 (28 points) remains unattempted: the certificate formalization (maxPrimeFac
-  over a 152-digit product) is in design, not done.
+- Erdos382 gap 9-12 (28 points): attempted 2026-12-03. The interval factorization is known
+  (13 factors, all prime factors <= 660683) and the Icc-product rewrite works, but kernel
+  evaluation of maxPrimeFac over the 13 factors exceeds 400 s; the factor-based rewrite path
+  (maxPrimeFac_mul / maxPrimeFac_pow / Prime.maxPrimeFac_eq_self) is prototyped, not finished.
