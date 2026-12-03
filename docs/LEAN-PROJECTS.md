@@ -6,13 +6,13 @@
 
 - 工具链：`leanprover/lean4:v4.36.0`（见 `lean-toolchain`），Mathlib v4.36.0（`lakefile.toml` + `lake-manifest.json`）。
 - 内容：`k * phi(n) = n - 1` 的小素因子数排除与潜在反例约束；完整猜想仍开放。
-- 根目录共 66 个 .lean（含审计与探针，不含 results/ 导出副本）。关键文件：
+- 根目录共 68 个 .lean（含审计与探针，不含 results/ 导出副本）。关键文件：
   - `Lehmer2..5.lean`：2/3/4/5 个不同素因子的排除
   - `LehmerSmallOmega.lean`：ω≤5 汇总（正整数解至少 6 个不同素因子）
   - `OmegaSeven.lean` / `OmegaEight.lean`：ω≥7、ω≥8 的进一步排除
   - `A037225Constraints.lean`：A037225 反例约束（含 2-adic）
   - `A037225OmegaEight.lean`：将 H2/H4 约束加强到 ω≥8，并得到 `512 ∣ n−1`
-  - `OEIS158110.lean`：系数 a₀…a₁₃（a₁₃ 为 661 位整数），`OEIS158110Audit.lean` 打印 a₁₂、a₁₃ 的公理依赖
+  - `OEIS158110.lean`：系数 a₀…a₁₄（a₁₄ 为 825 位整数），`OEIS158110Audit.lean` 打印 a₁₂、a₁₃ 的公理依赖
   - `Mcriterion.lean`：Mersenne 除数 / Wieferich 判据
   - `KPhi*.lean`、`LehmerExtension*.lean`、`LehmerLiteratureAudit.lean` 等支撑材料
 - 编译：
@@ -48,5 +48,9 @@ lake env lean OMASubmission_a108068.lean
 ## 验证口径
 
 - 平台：`lake env lean` 编译 + `tools/lint.py` + `#print axioms` 三项齐全才算 verified。
-- 本轮 Lehmer：[verification/lehmer-report.json](verification/lehmer-report.json)，记录 11 条关键声明与 66 个源码副本的哈希。
+- 本轮 Lehmer：[verification/lehmer-report.json](verification/lehmer-report.json)，记录 14 条关键声明与 68 个源码副本的哈希。
 - 本轮平台：[verification/latest.json](verification/latest.json)，每条记录绑定当前证明 SHA256。
+
+`OEIS158110Recurrence.lean`：通用系数递推；`OEIS158110Fourteen.lean`：a₁₄ 的 825 位精确值。
+
+2026-12-04 更新：[平台提交状态](PLATFORM-SUBMISSIONS.md)，[A158110 递推与 a₁₄](A158110-RECURRENCE.md)。

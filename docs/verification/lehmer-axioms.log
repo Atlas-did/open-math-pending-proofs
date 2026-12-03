@@ -9,3 +9,6 @@
 'LehmerA037225.omega_ge_eight_of_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LehmerA037225.h4_mod_512' depends on axioms: [propext, Classical.choice, Quot.sound]
 'LehmerA037225.h4_counterexample_constraints_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA158110.coeff_derivative_logSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA158110.coefficient_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OeisA158110.a_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]

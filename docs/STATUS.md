@@ -1,4 +1,4 @@
-# Status Report (2026-12-03)
+# Status Report (2026-12-04)
 
 ## Deliverables
 
@@ -6,9 +6,9 @@
 | --- | --- | --- |
 | repos/oma-pending-proofs | canonical local source; public remote open-math-pending-proofs | 54 step proofs; catalogue weight 1280 |
 | repos/platform-pending-2026-12-03 | staging copy, no Git | matching proofs and release documents |
-| repos/mo-181683-proof | separate 25-point finite step | earlier tools/check.sh accepted; outside this batch |
-| lean/lehmer | Lean 4.36 research project | 66 root Lean files, including audits and probes |
-| repos/lehmer-lean/lean | source archive | matching copies of those 66 sources |
+| repos/mo-181683-proof | separate 25-point finite step | current upstream local checker accepted; platform PR not created; outside this batch |
+| lean/lehmer | Lean 4.36 research project | 68 root Lean files, including audits and probes |
+| repos/lehmer-lean/lean | source archive | matching copies of those 68 sources |
 | repos/lean-lehmer-notes | earlier research branches | PR #3 and #4 open, checked via GitHub API on 2026-12-03 |
 | repos/platform-repo/open-math-agents-main | full platform snapshot | lint, statements and reductions |
 | repos/oma-fork | retained Git configuration | checkout intentionally trimmed, not a usable full clone |
@@ -32,8 +32,8 @@ This reproduces the local checks; it is not an online acceptance verdict.
 
 Lehmer evidence: [verification/lehmer-report.json](verification/lehmer-report.json)
 and [verification/lehmer-axioms.log](verification/lehmer-axioms.log).
-Eleven key declarations passed axiom audits, and all 66 source copies match.
-lake build LehmerResearch KPhiUniform passed with A037225OmegaEight included;
+Fourteen key declarations passed axiom audits, and all 68 source copies match.
+lake build LehmerResearch KPhiUniform passed with A037225OmegaEight, the A158110 recurrence and a14 included;
 see [verification/lehmer-build.log](verification/lehmer-build.log). Existing deprecation,
 module-import and unused-tactic warnings remain in older modules.
 
@@ -50,20 +50,20 @@ module-import and unused-tactic warnings remain in older modules.
 - Restored the missing workspace PROOF-INDEX and made file-count scope explicit:
   66 project-root Lean sources, excluding 20 exported Lean files in results/.
 
-## Online state and limits
+## Platform progress and remaining external failure
 
-- The GitHub connector returned a matching upstream path for the Erdős 382 proof at
-  commit 758745870260c8ad771ed6e84ecd581d6f545290. Treat the new certificate as an independent
-  local completion; do not assume that platform node is available.
-- Complete online duplicate checks were not established. Large-tree API reads returned
-  HTTP 500/502; raw-file fallback reads returned HTTP 429 or timed out. Recheck current
-  main and same-target pending PRs before submitting a platform proof.
-- PR #3 and #4 in Atlas-did/lean-lehmer-notes were observed open. No commits or pushes occurred during the audit preparation pass. The user subsequently
-  authorized publication; both public release commits are verified in [GITHUB-PUBLICATION.md](GITHUB-PUBLICATION.md).
-  No platform PR creation, merges, repository deletion or cache removal were performed.
-- The separate mo-181683 proof retains earlier official evidence; it was not recompiled here.
-- Private archive repositories and build/download caches remain in place.
+- mo-181683.R2.H1 passed the latest upstream local checker. Its platform PR was **not created**:
+  Git transport, Git data/Contents APIs, MCP branch creation and the browser comparison encountered
+  server failures or timeouts. No authorization denial was observed. Remote branch state must be
+  re-read before retrying because an HTTP 502 response alone does not prove that no ref was created.
+- Of the 54 archived proofs, 24 targets already have upstream proof files, 29 are reported by the
+  platform's earliest-pending index, and one has same-target PR candidates awaiting a complete
+  changed-file check. No duplicate batch was filed.
+- [PLATFORM-SUBMISSIONS.md](PLATFORM-SUBMISSIONS.md) records the exact snapshot and submission limits.
+- [A158110-RECURRENCE.md](A158110-RECURRENCE.md) records the general recurrence and a14 (825 digits),
+  published and verified in the research archive. No infinite sequence conjecture is closed.
+- Existing research PR #3/#4 were last observed open on 2026-12-03, not rechecked here.
+- Private repositories and build/download caches remain. Existing warnings in older modules remain.
 
-See [RELEASE-CHECK.md](RELEASE-CHECK.md) for the local files to review before GitHub submission.
-
-Publication status: [both public repositories pushed and verified](GITHUB-PUBLICATION.md).
+Publication history: [initial public archives](GITHUB-PUBLICATION.md),
+[current research publication and unfinished platform submission](PLATFORM-SUBMISSIONS.md).

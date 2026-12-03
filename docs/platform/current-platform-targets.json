@@ -1,0 +1,560 @@
+{
+  "checked_utc": "2026-12-03T15:52:15.228481+00:00",
+  "upstream_commit": "14ce91258ec02eb5bdbcda25173143268dd691e8",
+  "method": "Complete exact proof-path inventory from fetched upstream Git tree",
+  "rows": [
+    {
+      "id": "arxiv-2511.05603.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\arxiv-2511.05603.R1.H1.lean",
+      "bytes": 25028,
+      "sha256": "0d888c59d2d869b46e48f22f34f2872f86efd39210a5bc59cfe7f6e8a3acab9d",
+      "local_blob": "e4974c12c2e5f481309f813f6a472cadd4830977",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "39216351890ecab9ffbd4071e20e0d2a8c428e77"
+    },
+    {
+      "id": "arxiv-2512.22413.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\arxiv-2512.22413.R1.H1.lean",
+      "bytes": 111544,
+      "sha256": "610e49f49fa29cb2b7563392f7a8db2a1be1e2081c88267735384d87072b44d1",
+      "local_blob": "9fe2fc5ae35197169028b644fd6ab2cd412b6e43",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "arxiv-2602.08286.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\arxiv-2602.08286.R1.H1.lean",
+      "bytes": 8990,
+      "sha256": "da5199a078683178d6bcf355677dcc351d609a1b4158ed9455f763555c8ab39b",
+      "local_blob": "396c718a6111c7aafbc1d521e23301ea2ef30bbc",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
+      "bytes": 8739,
+      "sha256": "c4d20d569e131f2eed56411c205b5e9058994b33312dfd00388a70548f340362",
+      "local_blob": "1405b5889869fc109cfa0949fd7be2664fd0f7d9",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "05317d5efecd5082e33bd6b243062eb7e1e97028"
+    },
+    {
+      "id": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+      "bytes": 2170,
+      "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+      "local_blob": "60fc8e35c2dd597d9cf92ff450fc0f7bf8bccbf9",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "cc9805aa5a3d155663e628cac16bc6c900f240bb"
+    },
+    {
+      "id": "oeis-a005843.R2.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a005843.R2.H1.lean",
+      "bytes": 4329,
+      "sha256": "5bb60a5bd8905b6c289ff157e30449afc40a127bb8719a24c47099cea505fa6f",
+      "local_blob": "ee7376ed81fc5f8c4b5e940c4636adc517229171",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a007491.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a007491.R1.H1.lean",
+      "bytes": 6283,
+      "sha256": "83650e6835e4d0f5c376a46b82d1f6cd83bb1fc05f8094dbb0f25f3d350b1651",
+      "local_blob": "dfed738c402b93aa1de38af84d269fcfd9fa25bb",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "35c4d43e4e60a312cad9da3bd257431b95726dae"
+    },
+    {
+      "id": "oeis-a059965.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a059965.R1.H1.lean",
+      "bytes": 19487,
+      "sha256": "79ade4468339f7a567d707217e9bfe1db2a85cc895f8fbe65a1d25db0f642470",
+      "local_blob": "e5fff14b76d98d4ebe52574eba5fef611c7e45d0",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a062251.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a062251.R1.H1.lean",
+      "bytes": 6531,
+      "sha256": "72608c179ac429435fc3da4abf6baab2d81ede879b825e6ff8c36b0f88d370f7",
+      "local_blob": "d316fe1a64c856508532d639ae0003f0de5a1d21",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "8450d65f06dfba395cef4732096d400191729631"
+    },
+    {
+      "id": "oeis-a063793.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a063793.R1.H1.lean",
+      "bytes": 4185,
+      "sha256": "e56ca088c7bd33d85bd8c0a702c1a9a37672046b285abae3c8afd01457aff3e5",
+      "local_blob": "2c59216f48291d6f5de17dac1e477fadda28a245",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a065382.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a065382.R1.H1.lean",
+      "bytes": 15573,
+      "sha256": "a4fc84ee9148a0e519061c988458d7c570b6e5ad60c8178fdb7c19ab3ea5cccd",
+      "local_blob": "48ae03f640d698bfde61e8b777f4c6866432c8b0",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a069160.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a069160.R1.H1.lean",
+      "bytes": 18715,
+      "sha256": "ad927cbf885838bf8dadc917933a457f94b1c7ddb45c593bbf068be44dacae70",
+      "local_blob": "859ea5a5bb5be00a67d8ad33b63b85b281698217",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a073316.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a073316.R1.H1.lean",
+      "bytes": 23302,
+      "sha256": "1770206bf61ddcf2362790405aec1e2cb090a21ccc61ca2856becf62047d2dbb",
+      "local_blob": "7b42918b490a30052e49211ae62825b33049e068",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a077510.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a077510.R1.H1.lean",
+      "bytes": 17329,
+      "sha256": "a09b8a8a9b4f46cc581bd55828e93618fdb9c343bf4aa2e12dd0db8f0afb1610",
+      "local_blob": "35b2c8fcd1d299fa304388480d0b53ce3ed12ed6",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a083382.R1.H2.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a083382.R1.H2.R1.H1.lean",
+      "bytes": 109618,
+      "sha256": "87972219bf1eb41743857accd3c0805e887ccf51537a0a2c34ccf53604e5f38b",
+      "local_blob": "21bc52f68a49fb4b7b008838373d406b58ff783b",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "af2b8ab5db44562b5ce31d9fe20016ae32ff5da2"
+    },
+    {
+      "id": "oeis-a083414.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a083414.R1.H1.lean",
+      "bytes": 21648,
+      "sha256": "e115c8304607c9079d53e231e8e5aa94b1ba38321b0b00c8febe7a5fe9ed62cf",
+      "local_blob": "ff1b50aada427b845cd79ff0c982e39509193989",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a087811.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a087811.R1.H1.lean",
+      "bytes": 23879,
+      "sha256": "04969f6e12c820b6ca332b3826af8394672d4eb36ee76c0997b485378e6ef617",
+      "local_blob": "324ee243f97aed95be5e143efda9de7269aeaa6c",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "f0428fc9451cae4cc9d4112b3d70579dc74407fa"
+    },
+    {
+      "id": "oeis-a087952.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a087952.R1.H1.lean",
+      "bytes": 18824,
+      "sha256": "c581639c181b7c03328921d3b2ef40113181fac2fda3f943adcd1cf7b1d0bb8e",
+      "local_blob": "f0dff0c2f725df7db3eb58ca907d928bcb1f4a31",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "71528f5896e1e05de4256c4e43bcc1b02160a7d3"
+    },
+    {
+      "id": "oeis-a092950.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a092950.R1.H1.lean",
+      "bytes": 22138,
+      "sha256": "797c05247a2f27a3b064a9ca8332e98df4f2a45ef3ea4c9a2edaca43ac4e0b5f",
+      "local_blob": "0fa5289d63829a5264f648349fb28850076c9828",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a095017.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a095017.R1.H1.lean",
+      "bytes": 2049,
+      "sha256": "39b84060be350d40c3e3a44331b966d2ab9ae7284154c8db2dec0f9ae0213fde",
+      "local_blob": "7fbb1b1a33b85d7bbc1223f0aafe5e867076708d",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a099501.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a099501.R1.H1.lean",
+      "bytes": 5241,
+      "sha256": "8c100e8eee1044757b943139ce43c2a1d0295ce2a249dc2d6a05a8f455b11591",
+      "local_blob": "c278dc1220ec8057b69c31f7011fd2d198e4d031",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a101183.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a101183.R1.H1.lean",
+      "bytes": 341,
+      "sha256": "6fec63a3597a7752215af3a7076ffb23a34008f77257e719059960609102e24b",
+      "local_blob": "40b0758ec78310dbc728aa57109fa08b88da1cea",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a103274.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a103274.R1.H1.lean",
+      "bytes": 11314,
+      "sha256": "10fa1831febe23f160fe4c97849416a5e574d53d5b80335503f66106d9c1d211",
+      "local_blob": "9e437ad70d89cab94856afc651112c0d76fc86c5",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a108068.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a108068.R1.H1.lean",
+      "bytes": 1714,
+      "sha256": "d24180319b26e7755d10f0eaa2cc00064373209e2a392f882af9c2a7a7a61452",
+      "local_blob": "3881df8f70f619df9879763df83f3a2f33457475",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "06dd07f24fe5039e2c57be2cd618056631d23257"
+    },
+    {
+      "id": "oeis-a154257.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a154257.R1.H1.lean",
+      "bytes": 30020,
+      "sha256": "c6178e2259a79049c73ceb000f926ca73c97430b28264bd791c0d18dd01db7d5",
+      "local_blob": "12e0a63e16167f559911c1d3e1ef9c2369e719ad",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "30cbf53a88be95145b477e9d11a5e1df937e9e8e"
+    },
+    {
+      "id": "oeis-a154258.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a154258.R1.H1.lean",
+      "bytes": 30009,
+      "sha256": "3029d345b15627c5e4a0905f19286bf5214ff36e618c39d93a2a0b37fff32262",
+      "local_blob": "2d0619b6814414e2fe48a24c16ca8cb1731cdcdb",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "c59354ad86b245f86c99fcc6f7ea08b6e34ea443"
+    },
+    {
+      "id": "oeis-a154285.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a154285.R1.H1.lean",
+      "bytes": 22321,
+      "sha256": "6086d0424c84666a0a43a2725248e4877457e8eead1c4ee0062e737bc7fcf163",
+      "local_blob": "bd1c306fedae90ae5ca722c8b972de524ef80480",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "b625b4aa645b1c5aec58b2bf618bd7a0b4a19abb"
+    },
+    {
+      "id": "oeis-a154940.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a154940.R1.H1.lean",
+      "bytes": 29133,
+      "sha256": "5d88afbee4973e04f5e2f6980c06c18961ae29c686f7a1c8ade86adc2930f239",
+      "local_blob": "6a60983d5d1b731fd8c53ce6d90ed9451365ea68",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "82a113c5a9c815e4609140cdc2e2dbd3d1a092fc"
+    },
+    {
+      "id": "oeis-a155860.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a155860.R1.H1.lean",
+      "bytes": 13616,
+      "sha256": "b2c9aa920e0bdc5a735e89c9b8800ab5ce7c52960b014f1460dbc5fd98dda610",
+      "local_blob": "3f0224ac863a4757e221a246e6236320d380670e",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "55cf704c03892c9e1fe19ceb1deb73c4d070cbfa"
+    },
+    {
+      "id": "oeis-a182049.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a182049.R1.H1.lean",
+      "bytes": 211,
+      "sha256": "34685a70a4fb301662018a52bf4060d1ccc06d9dec18c451ad324c2f7161c9b2",
+      "local_blob": "9b36a6cc268efd538e0eafe1f2e0be880e9a5e4e",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "d3b4d5e968ffbc4244a2d4afc3094b7612348b65"
+    },
+    {
+      "id": "oeis-a188861.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a188861.R1.H1.lean",
+      "bytes": 263,
+      "sha256": "591ae8a4fafefe1915b9f0e80e03e9a844f9adfda540c3e5c902c2b243e9aab6",
+      "local_blob": "8fe63aea52d8d8f5d6d88cb942e34e43b474de83",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a204844.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a204844.R1.H1.lean",
+      "bytes": 927,
+      "sha256": "fc0218439a88ee226fc489efe44bd41b93fcd3e5bd3f6a2176e56b8c74fdade1",
+      "local_blob": "67c3f739a697c60bb1556be19a19d3cef2426170",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "492655f1870d227ed38ada0cc0733f45e412a73e"
+    },
+    {
+      "id": "oeis-a205321.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a205321.R1.H1.lean",
+      "bytes": 802,
+      "sha256": "1217a4b8cb8608dadceaf7c6c9d680b716a3ca7adb100899532eeadc89ebbd9a",
+      "local_blob": "dde06d4947dee2af08d8176ac8ca5180547c360c",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a212487.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a212487.R1.H1.lean",
+      "bytes": 585,
+      "sha256": "a792e0a7a8edd4d30486fa6c4bbfc9d3c4ae140be8f3780a0ed9cd193bc5c3c4",
+      "local_blob": "b321ad55e446e5f4d9397c884795eb31b50f5521",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a212488.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a212488.R1.H1.lean",
+      "bytes": 525,
+      "sha256": "2a7b0f882b95dfff2521182756f3d79cedf97ce56b7ef4918de9c167062b46e4",
+      "local_blob": "bca192b0fd5f19889b093e9843ffb7b4ed59e289",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a213883.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a213883.R1.H1.lean",
+      "bytes": 610,
+      "sha256": "009cfb52d50c757267a7a91d7d5687da8a439c23d1126be5701a3ed4262185c3",
+      "local_blob": "e7e29f63e229db648e23c2cda96c76d311c920ba",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a214495.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a214495.R1.H1.lean",
+      "bytes": 700,
+      "sha256": "ca1c20029c2ec65ddb0ea58c165f03bb060a63421f547ba778bf9914ebce866e",
+      "local_blob": "e0684b956fbbe4ed5352d1ae65b4a0c036c57f4e",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "c20a76ce893070065cd75e69c2f29e63db9bc3b4"
+    },
+    {
+      "id": "oeis-a214496.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a214496.R1.H1.lean",
+      "bytes": 701,
+      "sha256": "0f9b08684302ac9ebae011c419e25cdd6d960cfb4fef68327e8aa0d13fba94b3",
+      "local_blob": "587fec825afee6193eed87cd79bc4dfc5b5ac3d2",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a214498.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a214498.R1.H1.lean",
+      "bytes": 709,
+      "sha256": "eb209849248d483b8b41fb61302e8f3ba9be8d8d9e1f89b02f4bef7adea7eb32",
+      "local_blob": "acf711e4ab04be140f4710a4e9bc531edf71bd3d",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a216539.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a216539.R1.H1.lean",
+      "bytes": 1320,
+      "sha256": "0f1f3ced571fc5b6063cac8e77f761a9cf4a00d132ce9f921402528f163c5241",
+      "local_blob": "857dd6b87782886993f631b2b020e0779e09d1a1",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a228144.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a228144.R1.H1.lean",
+      "bytes": 658,
+      "sha256": "e199b395b5e4df1e19cabbee3b72b1d9eb99e0a45fdba3bd36f757c2f5123626",
+      "local_blob": "39ac49a4646c369a149fd7762addadbae66b9760",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a232186.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a232186.R1.H1.lean",
+      "bytes": 7651,
+      "sha256": "21975374d04169d3c90e4f9d7464dbde7590cdef7668eb5090f035d29695d53c",
+      "local_blob": "4e6b03d35b0ffe0d34c2ea33c6d6da1fb2b70043",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "7147bbf0e243eec5b84b67753dd7b052f9d92705"
+    },
+    {
+      "id": "oeis-a234429.R1.H1.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a234429.R1.H1.R1.H1.lean",
+      "bytes": 2603,
+      "sha256": "8aadd9a5fc209fc0751f23b24b9cc4db87e9510cf28ee15d43ac7fbf50173452",
+      "local_blob": "b487d52404b037ec023ef23ba20b84c887eedcd7",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "60325856744a3251536c940368c57b5ae5cf2f7f"
+    },
+    {
+      "id": "oeis-a234429.R1.H2.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a234429.R1.H2.R1.H1.lean",
+      "bytes": 2663,
+      "sha256": "37522d1455a43308befc0d5d46cec4e1728868a7300df9db25508615fed4ac80",
+      "local_blob": "57c0ebba9155685842e6bc7f718269f269fc3283",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "cc3f2e0a8bc062949bc74f033502085754fa4371"
+    },
+    {
+      "id": "oeis-a234429.R1.H3.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a234429.R1.H3.R1.H1.lean",
+      "bytes": 2726,
+      "sha256": "0cee285018d9c2c83464b2a30ae041e0d2d01f9bff82b69ee68345ce7cb8177f",
+      "local_blob": "58fc78ffc57b05508fc2da41c5bc73f6afe57296",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "e04aa2f04a46d5cd708e3c38194e0609dc3dfd11"
+    },
+    {
+      "id": "oeis-a237710.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a237710.R1.H1.lean",
+      "bytes": 6739,
+      "sha256": "bc78a340b309d9a168c5fb75e92528aa646e9a66f5647fe0f97dd63f39c92bd2",
+      "local_blob": "a0eebeae6d46185f7c4e944ce2868b52a7fe5ebc",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "eebfca4a0757386008727c2479cd1428e6e10af0"
+    },
+    {
+      "id": "oeis-a258173.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a258173.R1.H1.lean",
+      "bytes": 225,
+      "sha256": "b1360b4663f71e761578cdb88668a8c36637da390d01b4aa38aee8d976f924fc",
+      "local_blob": "d55c5e09214faf654a5e52d7c22d666e8d402780",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a261176.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a261176.R1.H1.lean",
+      "bytes": 1593,
+      "sha256": "8b68e05f14e573475656c47dd45bbe4b87dbcaafeaf6eed2aa4a0f351cf92fb5",
+      "local_blob": "71236f4d5390668c9e95f74fdbf2edce52127f15",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a279040.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a279040.R1.H1.lean",
+      "bytes": 496,
+      "sha256": "e47f74a563c1424de85f5143ebf0f152318e93fd05c2a7a1f4c69c8c467f3984",
+      "local_blob": "1fdc56d34eaae2df7f4fcd88e4af91b6de51cad5",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "79eb2b3671504b77725a6435f41c2992852ccf6e"
+    },
+    {
+      "id": "oeis-a307542.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a307542.R1.H1.lean",
+      "bytes": 460,
+      "sha256": "f160a207f039628ae316b7fef22dd772e361f45bc2c70b1d60ace510bd3292c7",
+      "local_blob": "cf7c975efaf4fe78ad6b04729be6f0a876dedb9b",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a361930.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a361930.R1.H1.lean",
+      "bytes": 3658,
+      "sha256": "9b079d10a4696768cdabf6ed38d3cc53f211410e94a2b486a523d54fc48f1641",
+      "local_blob": "7b30b32fd43f858f12a8656977a142cfc8f35a91",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a362018.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a362018.R1.H1.lean",
+      "bytes": 241,
+      "sha256": "33b8f841c7ef0a044220745e0eefa7cdfe013c21d8f3274049db2a72ce53c4fd",
+      "local_blob": "2e5c97485d2a8c77e81854f44a10b8ee1e3454f9",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a369831.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a369831.R1.H1.lean",
+      "bytes": 307,
+      "sha256": "dd6b53379aebdf3c733833a0c05b56590aafaee8117d3f36a29bf44c11c54f5c",
+      "local_blob": "9dde66abf981d1da38637d506eea272aedbea725",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    },
+    {
+      "id": "oeis-a389835.R1.H1",
+      "local_path": "D:\\MathResearch\\repos\\oma-pending-proofs\\proofs\\oeis-a389835.R1.H1.lean",
+      "bytes": 463,
+      "sha256": "7e023bd62c5d2e57bde9942f1525b8e3fda53a987e3ff645e47081ba89180396",
+      "local_blob": "9be6836156366db2ca9960d82b30ce357dbd4168",
+      "exists_on_main": true,
+      "identical_blob": false,
+      "upstream_blob": "8cd4b9bd5322964296439084c734126553d07fbd"
+    },
+    {
+      "id": "mo-181683.R2.H1",
+      "local_path": "D:\\MathResearch\\repos\\mo-181683-proof\\proofs\\mo-181683.R2.H1.lean",
+      "bytes": 492221,
+      "sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
+      "local_blob": "46db95cbd9e27a5d3b51f7e58c4cfbf5f35a8dff",
+      "exists_on_main": false,
+      "identical_blob": false,
+      "upstream_blob": null
+    }
+  ],
+  "absent": 31,
+  "identical": 0,
+  "total": 55
+}

@@ -51,3 +51,7 @@
 ## 2026-12-03：按用户授权发布 GitHub
 
 两个公开成果仓库已推送并核对远端提交；见 [发布记录](GITHUB-PUBLICATION.md)。
+
+## 2026-12-04 后续进展
+
+A158110 一般递推与 a₁₄（825 位）已验证并发布。mo-181683 的最新版官方本地检查 accepted，但平台 PR 因 GitHub 服务错误尚未创建；远端分支状态须在重试前重新核对。详见 [PLATFORM-SUBMISSIONS.md](PLATFORM-SUBMISSIONS.md)。

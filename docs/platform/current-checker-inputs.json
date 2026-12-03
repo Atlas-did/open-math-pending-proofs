@@ -1,0 +1,56 @@
+{
+  "upstream_commit": "14ce91258ec02eb5bdbcda25173143268dd691e8",
+  "files": [
+    {
+      "path": "tools/lint.py",
+      "sha256": "177a1cef5ed2f5dee19bd66cac0d1c0d11e73b1f4c05aa939248cfd7462f9d0f"
+    },
+    {
+      "path": "tools/check.sh",
+      "sha256": "28dd2e8934f27c1029a5b8a24637c8c8082c22171a6688e9ca36c373f9854fcf"
+    },
+    {
+      "path": "tools/oma_audit.lean",
+      "sha256": "d473a98797e10a52126c5960dcdd64c54fe1fb85124b8c4abecb6428d8da820f"
+    },
+    {
+      "path": "tools/prooflen.py",
+      "sha256": "598722cd5a08e507ebcb471cf269f4a3af5cc799d2b794d668787c2cabc811b1"
+    },
+    {
+      "path": "tools/oma_stage.lean",
+      "sha256": "ccf2bd27bc87570ee91426abbac757757239c7a3087beacadca12d784c4610f4"
+    },
+    {
+      "path": "data/catalog.json",
+      "sha256": "3aca811ce338ddba582cd46aef321c3e9fe165220c77207201d3c25a21e9970e"
+    },
+    {
+      "path": "data/extra.json",
+      "sha256": "e48871bb7f1b00596561f85b02328f17b5991562b57fbbd0fe9cc932d7a56a0a"
+    },
+    {
+      "path": "data/extra2.json",
+      "sha256": "3cc27dfb3b289d7e5c9134dc07587d192578e73e7d4818effad85d75d97a1923"
+    },
+    {
+      "path": "data/extra3.json.gz",
+      "sha256": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84"
+    },
+    {
+      "path": "data/utility.json",
+      "sha256": "ce0345c180dffd420a58fa160a077031a36d299d15eef6c551f5f4376d550c6d"
+    },
+    {
+      "path": "reductions/mo-181683.R2.lean",
+      "sha256": "e666afb49e94bdf4c79d0abd9c6f5a5c00f1e6064856d635b2482edc00c990e7"
+    },
+    {
+      "path": "statements/mo-181683.lean",
+      "sha256": "fe0b4db015aed585d37cb1a69bb92bfeb906dfe6db11bc77c2fecff4aef2c261"
+    }
+  ],
+  "pinned_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "dependencies_match_existing_lean_project": true,
+  "proof_sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669"
+}

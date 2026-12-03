@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-03T14:06:30.653233+00:00",
+  "checked_utc": "2026-12-03T16:04:59.468218+00:00",
   "compile_exit_code": 0,
   "declarations": [
     {
@@ -94,6 +94,33 @@
     },
     {
       "declaration": "LehmerA037225.h4_counterexample_constraints_eight",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "OeisA158110.coeff_derivative_logSeries",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "OeisA158110.coefficient_recurrence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "OeisA158110.a_fourteen",
       "axioms": [
         "propext",
         "Classical.choice",
@@ -231,6 +258,16 @@
     {
       "file": "OEIS158110Audit.lean",
       "sha256": "0823b4f128b188cb1498c68f2d00dc01426624ce7e0d15e89c5b974b47f7e9a1",
+      "copy_matches": true
+    },
+    {
+      "file": "OEIS158110Fourteen.lean",
+      "sha256": "e07acbd06168cde69411448b8a568acf0d7e0c8fbeacbb25b7732e03ca840ff3",
+      "copy_matches": true
+    },
+    {
+      "file": "OEIS158110Recurrence.lean",
+      "sha256": "a314da07a30e015ab80a48c476995448179ca095322de8942cdb3317c56bebe0",
       "copy_matches": true
     },
     {
@@ -439,6 +476,6 @@
     "command": "lake build LehmerResearch KPhiUniform",
     "exit_code": 0,
     "log": "lehmer-build.log",
-    "log_sha256": "d313c771a7efdfceebe701dccdb9100b9f1f47f01afa4de7cf75e8376c887699"
+    "log_sha256": "f6915717c2808566e41158af9649a3451bc22f226b39e291be95a41d98f682da"
   }
 }

@@ -1,31 +1,38 @@
 {
-  "checked_utc": "2026-12-03T14:28:53.779030+00:00",
+  "checked_utc": "2026-12-03T16:32:20.635650+00:00",
   "ok": true,
   "proofs": 54,
   "catalogue_points": 1280,
   "matching_staged_proofs": 54,
-  "matching_research_sources": 66,
-  "audited_research_declarations": 11,
-  "matching_markdown_guides": 10,
+  "matching_research_sources": 68,
+  "audited_research_declarations": 14,
+  "matching_markdown_guides": 12,
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "c4e614ac172ad8f79054e79896e6897783e082a6",
+      "head": "21e883532bcf6f94c229968ab6f9f155edbcb565",
       "diff_check_exit_code": 0,
       "status": [
         " M README.md",
         " M docs/HISTORY.md",
+        " M docs/INDEX.md",
+        " M docs/LEAN-PROJECTS.md",
         " M docs/RELEASE-CHECK.md",
+        " M docs/REPOS.md",
         " M docs/STATUS.md",
-        "?? docs/GITHUB-PUBLICATION.md",
-        "?? docs/github-publication.json"
+        " M docs/verification/lehmer-axioms.log",
+        " M docs/verification/lehmer-build.log",
+        " M docs/verification/lehmer-report.json",
+        "?? docs/A158110-RECURRENCE.md",
+        "?? docs/PLATFORM-SUBMISSIONS.md",
+        "?? docs/platform/"
       ]
     },
     "lehmer-lean": {
-      "head": "55f1f83a1b5b164ba32c67f9a374e52c6722468c",
+      "head": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5",
       "diff_check_exit_code": 0,
       "status": []
     }
   },
-  "online_platform_eligibility": "not established; see STATUS.md"
+  "online_platform_eligibility": "mo-181683 local accepted; platform PR not created; retry requires actual remote-state check"
 }

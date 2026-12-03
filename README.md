@@ -92,3 +92,5 @@ This repository is a local proof archive. Before filing a platform PR, check the
 current upstream proof path, same-target pending PRs and platform state. Full online
 duplicate checks were not completed because of API errors, timeouts and rate limits.
 The separate mo-181683 proof is not part of this batch.
+
+Current follow-up: [platform screening and incomplete submission](docs/PLATFORM-SUBMISSIONS.md), [A158110 recurrence and a14](docs/A158110-RECURRENCE.md). The archive is not a list of 54 newly available platform solves.
