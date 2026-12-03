@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-03T17:06:58.696733+00:00",
+  "status": "verified",
+  "commit": "bbbb131c3a7ed0634cd194c772334d035502e203",
+  "source_files_accounted_for": 298,
+  "new_archive_files": 135,
+  "source_bytes_verified": true,
+  "url": "https://github.com/Atlas-did/lehmer-phi-lean/commit/bbbb131c3a7ed0634cd194c772334d035502e203",
+  "official_platform_submission": "deferred at user request; no PR created",
+  "working_tree": "clean",
+  "remote_head": "bbbb131c3a7ed0634cd194c772334d035502e203"
+}

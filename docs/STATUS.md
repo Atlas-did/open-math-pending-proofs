@@ -1,5 +1,12 @@
 # Status Report (2026-12-04)
 
+Current owner decision (2026-12-04): publish the personal mathematical work now,
+defer official platform submission. The four principal mathematical repositories
+are public; 135 remaining research files have been added to the research archive,
+and 298 source files are accounted for by SHA256. See
+[the publication record](GITHUB-PUBLICATION.md). No Open Math Agents PR has been created.
+
+
 ## Deliverables
 
 | path | role | state |

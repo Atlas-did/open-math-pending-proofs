@@ -94,3 +94,5 @@ duplicate checks were not completed because of API errors, timeouts and rate lim
 The separate mo-181683 proof is not part of this batch.
 
 Current follow-up: [platform screening and incomplete submission](docs/PLATFORM-SUBMISSIONS.md), [A158110 recurrence and a14](docs/A158110-RECURRENCE.md). The archive is not a list of 54 newly available platform solves.
+
+The owner is publishing personal work now and deferring official platform submission. [The complete mathematical research archive](https://github.com/Atlas-did/lehmer-phi-lean/tree/main/archive) includes the remaining notes, historical package and process experiments.

@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-03T16:57:25.931373+00:00",
+  "checked_utc": "2026-12-03T17:08:33.648942+00:00",
   "ok": true,
   "proofs": 54,
   "catalogue_points": 1280,
@@ -10,20 +10,23 @@
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "98190fd67a5d6c7acdeeedf158cdf5006dae84ba",
+      "head": "25623731e597c7d622eaff002183413e59b8c097",
       "diff_check_exit_code": 0,
       "status": [
+        " M README.md",
+        " M docs/GITHUB-PUBLICATION.md",
+        " M docs/INDEX.md",
         " M docs/PLATFORM-SUBMISSIONS.md",
         " M docs/STATUS.md",
         " M docs/platform/mo181683-platform-submission.json",
-        "?? docs/platform/mo181683-cli-create-attempt.json"
+        "?? docs/platform/public-math-archive-publication.json"
       ]
     },
     "lehmer-lean": {
-      "head": "c701a1adc9e41216a0409c41e6c3d87dd991b2c5",
+      "head": "bbbb131c3a7ed0634cd194c772334d035502e203",
       "diff_check_exit_code": 0,
       "status": []
     }
   },
-  "online_platform_eligibility": "mo-181683 local accepted; platform PR not created; retry requires actual remote-state check"
+  "online_platform_eligibility": "personal mathematical work public; official platform submission deferred by owner"
 }

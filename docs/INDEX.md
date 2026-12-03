@@ -46,3 +46,5 @@ propext、Classical.choice、Quot.sound。
 本地验证、个人 GitHub 归档、平台验收分别记录，不相互代替。
 
 2026-12-04 更新：[平台提交状态](PLATFORM-SUBMISSIONS.md)，[A158110 递推与 a₁₄](A158110-RECURRENCE.md)。
+
+个人成果公开归档已完成，新增 135 份材料；[发布入口](GITHUB-PUBLICATION.md)。平台提交暂缓。

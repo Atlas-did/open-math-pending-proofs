@@ -19,3 +19,26 @@
 本次使用现有本地 Git 凭据即可推送这两个公开仓库；GitHub MCP 的账号与仓库读取也已验证。
 本次没有测试 MCP 的写入权限。若后续使用 MCP 直接修改文件或创建、更新 PR，
 授权这两个目标仓库的 Contents 和 Pull requests 读写权限即可。
+
+
+## 2026-12-04：个人数学成果完整公开归档
+
+已按用户决定先公开个人成果，官方平台提交以后再补。
+
+| 公开仓库 | 内容 |
+| --- | --- |
+| [lehmer-phi-lean](https://github.com/Atlas-did/lehmer-phi-lean) | 68 个当前 Lean 源码、验证记录，以及补充的历史研究材料 |
+| [open-math-pending-proofs](https://github.com/Atlas-did/open-math-pending-proofs) | 54 条 step 证明、完整验证矩阵及工作区指南 |
+| [mo-181683-finite-defect-proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof) | 完整有限节点的单文件证明、证书说明和 accepted 记录 |
+| [lean-lehmer-notes](https://github.com/Atlas-did/lean-lehmer-notes) | 早期论文、证明分支及研究记录 |
+
+本轮补充公开 **135 份文件**；[归档索引](https://github.com/Atlas-did/lehmer-phi-lean/tree/bbbb131c3a7ed0634cd194c772334d035502e203/archive)
+按 SHA256 映射了 **298 个来源文件**。其余来源已经有相同字节的公开版本，未重复复制。
+其中包含最新版研究日志、早期独立发布包、数学见证数据、生成器和 Lean 过程实验。
+过程实验未在本轮重新编译，已与当前验证通过的结果分开说明；引用样例保留原有署名。
+
+归档提交：[bbbb131](https://github.com/Atlas-did/lehmer-phi-lean/commit/bbbb131c3a7ed0634cd194c772334d035502e203)，远端 SHA 已核对，工作区干净。
+三个旧私有备份的本地 origin/main 历史均为对应公开 main 的祖先；公开版本保留这些已有历史。
+未改动其他无关私人仓库的可见性。依赖缓存、凭据、Git 元数据和第三方源库不属于成果归档。
+
+Open Math Agents 的 PR 尚未创建，现已按用户决定暂不继续提交；证明及公开分支保留。
