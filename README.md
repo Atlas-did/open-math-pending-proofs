@@ -1,28 +1,27 @@
 # Pending Open-Math Proofs
 
-Verified Lean proofs of open step problems from
-[lefttosolve.com](https://lefttosolve.com), staged here because the platform's
-submission page is currently unusable. They will be submitted as PRs to
-`lefttosolve2/open-math-agents` once that interface works again.
+Verified Lean proofs of open step problems from [lefttosolve.com](https://lefttosolve.com),
+staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 29 proofs, 670 catalogue points.
-- Each file proves `theorem OMA.solution : OMA.<reduction>.H1` and imports exactly one module
-  (`OMAReductions.R_<id>`), matching the platform's submission format.
-- All files pass `tools/lint.py` (see VERIFICATION.md) and were compiled and axiom-audited
-  (`#print axioms OMA.solution` within `[propext, Classical.choice, Quot.sound]`).
+- 32 proofs, 766 catalogue points.
+- Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
+- All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
 | step | points | idea |
 | --- | --- | --- |
 | `arxiv-2511.05603.R1.H1` | 30 | two primes between n^2 and (n+1)^2, n<=100 |
-| `arxiv-2512.22413.R1.H1` | 30 | Sierpinski H1, n<=60: explicit j |
-| `arxiv-2602.08286.R1.H1` | 30 | Sun x^2+ny^2, n<=100: explicit witnesses |
+| `arxiv-2512.22413.R1.H1` | 30 | Sierpinski H1, n<=60 |
+| `arxiv-2602.08286.R1.H1` | 30 | Sun x^2+ny^2, n<=100 |
 | `oeis-a007491.R1.H1` | 35 | prime between n^2 and (n+1)^2, n<=100 |
 | `oeis-a062251.R1.H1` | 32 | primes p,q with p+1 = n(q+1), n<=100 |
-| `oeis-a065382.R1.H1` | 32 | prime between consecutive triangular numbers, n<=250 |
-| `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2), n<=250 |
+| `oeis-a065382.R1.H1` | 32 | prime between consecutive triangular numbers |
+| `oeis-a077510.R1.H1` | 32 | next prime within pi(k) after k, k<=300 |
+| `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
+| `oeis-a092950.R1.H1` | 32 | alternating-sum prime reached, n<=300 |
+| `oeis-a099501.R1.H1` | 32 | subset with product twice a square, n<=30 |
 | `oeis-a101183.R1.H1` | 16 | single digits: f(n)=2n |
-| `oeis-a103274.R1.H1` | 32 | prime p<=400 is 2q+r with q,r prime |
+| `oeis-a103274.R1.H1` | 32 | prime p<=400 is 2q+r |
 | `oeis-a155860.R1.H1` | 36 | odd m<=300: p+2^x+3*2^y |
 | `oeis-a182049.R1.H1` | 29 | 41! omits digit 9 |
 | `oeis-a188861.R1.H1` | 24 | n=1: all 16 arrays avoid the pattern |
@@ -47,14 +46,13 @@ submission page is currently unusable. They will be submitted as PRs to
 ## Layout
 
 ```
-proofs/<step id>.lean     one proof per open step; submit as a PR adding this exact path
+proofs/<step id>.lean     submit as a PR adding this exact path
 VERIFICATION.md           lint output for every file
 ```
 
-## How to submit later
+## Submit later
 
 ```
-# one PR per file, or a batch branch
 cp proofs/<id>.lean <open-math-agents clone>/proofs/
 cd <clone> && tools/oma.sh submit
 ```
