@@ -54,9 +54,11 @@ module-import and unused-tactic warnings remain in older modules.
 
 - mo-181683.R2.H1 passed the latest upstream local checker. The exact one-file branch was
   subsequently pushed and its remote SHA verified at 1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f.
-  The GitHub MCP create_pull_request tool rendered a user review form; **no PR has been created**.
-  Waiting for the user to click Submit, then for the actual tool result. A fresh exact-author
-  search returned zero matching open PRs. Earlier Git/API/server failures are retained as history.
+  The user subsequently chose CLI/API creation instead of the MCP form. The actual POST
+  to the PR creation endpoint returned HTTP 502. A subsequent exact-head query (state=all)
+  returned an empty list, and the complete author/target search returned zero PRs.
+  **No PR was created.** No additional user form click or expanded permission is currently required;
+  the external creation endpoint must recover before retrying. Recheck remote PR state before any retry.
 - Of the 54 archived proofs, 24 targets already have upstream proof files, 29 are reported by the
   platform's earliest-pending index, and one has same-target PR candidates awaiting a complete
   changed-file check. No duplicate batch was filed.

@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-03T16:55:31.205488+00:00",
+  "operation": "POST /repos/lefttosolve2/open-math-agents/pulls",
+  "method": "gh api --method POST --input payload file",
+  "branch": "codex/mo-181683-r2-h1-certified",
+  "requests_sent": 1,
+  "exit_code": 1,
+  "stderr": "gh: Server Error (HTTP 502)\n",
+  "status": "creation_not_confirmed",
+  "response": {
+    "message": "Server Error"
+  },
+  "finished_utc": "2026-12-03T16:55:42.701473+00:00"
+}

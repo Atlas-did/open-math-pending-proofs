@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-03T16:39:40.083110+00:00",
+  "checked_utc": "2026-12-03T16:57:25.931373+00:00",
   "ok": true,
   "proofs": 54,
   "catalogue_points": 1280,
@@ -10,12 +10,13 @@
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "359a91b32549b594ee72644a2678d2d91091b8cd",
+      "head": "98190fd67a5d6c7acdeeedf158cdf5006dae84ba",
       "diff_check_exit_code": 0,
       "status": [
         " M docs/PLATFORM-SUBMISSIONS.md",
         " M docs/STATUS.md",
-        " M docs/platform/mo181683-platform-submission.json"
+        " M docs/platform/mo181683-platform-submission.json",
+        "?? docs/platform/mo181683-cli-create-attempt.json"
       ]
     },
     "lehmer-lean": {
