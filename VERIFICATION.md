@@ -132,3 +132,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 | OeisA237720.conjecture_2.R1.H1 | step | true | OMA.R_OeisA237720_conjecture_2_R1.H1 |
 | OeisA120424.conjecture2.R2.H1 | step | true | OMA.R_OeisA120424_conjecture2_R2.H1 |
 | OeisA255916.conjecture_1.R2.H1 | step | true | OMA.R_OeisA255916_conjecture_1_R2.H1 |
+| OeisA230507.conjecture_1.R2.H1 | step | true | OMA.R_OeisA230507_conjecture_1_R2.H1 |
