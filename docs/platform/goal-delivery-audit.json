@@ -1,0 +1,67 @@
+{
+  "checked_utc": "2026-12-04T06:48:02.272418+00:00",
+  "objective": "Advance mathematical results and upload to Open Math Agents or similar platforms",
+  "research": {
+    "public": true,
+    "commit": "8c851ee69dfecaf610c29847d29040262f22b5e6",
+    "files": [
+      {
+        "path": "lean/LehmerLocalCongruences.lean",
+        "sha256": "04e71c26ece8561b2d602d7094188c79a230d7f5a09b2e6a6754ba3dd845cee6"
+      },
+      {
+        "path": "lean/LehmerResidueCounts.lean",
+        "sha256": "e2a12ba928f177b01a15ebdaa95d57ce1b164bd6d40a43cc200797332696e4e0"
+      }
+    ],
+    "audited_new_declarations": 7,
+    "scope": "Necessary conditions with no factor-count bound; no full Lehmer or A037225 solution claimed",
+    "research_plan_published": true,
+    "ok": true
+  },
+  "platform_submissions": [
+    {
+      "number": 190196,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190196",
+      "state": "open",
+      "merged": false,
+      "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+      "file": "proofs/mo-181683.R2.H1.lean",
+      "sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
+      "diff_status": "ADDED",
+      "local_checker": "accepted",
+      "check_runs": [],
+      "commit_status_count": 0,
+      "comment_count": 0,
+      "official_acceptance": "not established by upload or local validation",
+      "upload_verified": true
+    },
+    {
+      "number": 190983,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190983",
+      "state": "open",
+      "merged": false,
+      "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+      "file": "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+      "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+      "diff_status": "MODIFIED",
+      "local_checker": "accepted",
+      "check_runs": [],
+      "commit_status_count": 0,
+      "comment_count": 0,
+      "official_acceptance": "not established by upload or local validation",
+      "upload_verified": true
+    }
+  ],
+  "release": {
+    "proofs": 55,
+    "current_source_hashes_verified": true,
+    "catalogue_weight": 1288
+  },
+  "delivery_verified": true,
+  "limitations": [
+    "No proof of the full Lehmer/A037225 conjecture.",
+    "Erdos853 is a shorter replacement for an already proved finite step.",
+    "Platform merge and official acceptance remain separate external outcomes."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-04T06:44:44.255712+00:00",
+  "checked_utc": "2026-12-04T06:48:45.004710+00:00",
   "ok": true,
   "proofs": 55,
   "catalogue_points": 1288,
@@ -10,34 +10,19 @@
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "a6bf9a43f61b74c90ba8c223aa8e960159066738",
+      "head": "1db0dde701f517954198092476c40f552ba5f7a6",
       "diff_check_exit_code": 0,
       "status": [
-        " M README.md",
-        " M VERIFICATION.md",
-        " M docs/GITHUB-PUBLICATION.md",
-        " M docs/HISTORY.md",
-        " M docs/INDEX.md",
         " M docs/PLATFORM-SUBMISSIONS.md",
-        " M docs/PROOF-INDEX.md",
-        " M docs/RELEASE-CHECK.md",
-        " M docs/REPOS.md",
         " M docs/STATUS.md",
-        " M docs/lint-status.json",
-        " M docs/platform/submission-followup-check.json",
         " M docs/release-package-check.json",
-        " M docs/verification/latest.json",
-        " M proofs.json",
-        "?? docs/verification/2026-12-04-buchi-h3-audit/current-lint.json",
-        "?? docs/verification/2026-12-04-buchi-h3-audit/upstream-screen.json"
+        "?? docs/platform/goal-delivery-audit.json"
       ]
     },
     "lehmer-lean": {
-      "head": "1829b58b36597225c2fb2db4843138e02d634f57",
+      "head": "8c851ee69dfecaf610c29847d29040262f22b5e6",
       "diff_check_exit_code": 0,
-      "status": [
-        " M README.md"
-      ]
+      "status": []
     }
   },
   "online_platform_eligibility": "mo-181683 PR #190196 and shorter Erdos853 PR #190983 open; official acceptance pending",
