@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 88 proofs, 1839 catalogue points.
+- 90 proofs, 1875 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -102,7 +102,9 @@ staged here while the platform submission interface is unusable.
 | `oeis-a362018.R1.H1` | 29 | 327^2 digits not a subsequence of 2^327 |
 | `oeis-a369831.R1.H1` | 16 | 24 first rows give 23 permanents |
 | `oeis-a389835.R1.H1` | 29 | wt(Fib 4366)=1611, 1611e>4366 |
+| `OeisA120424.conjecture2.R2.H1` | 18 | unit gap at n = 14 witnesses M < 14 |
 | `OeisA237720.conjecture_2.R1.H1` | 28 | prime-count-one indices 6,23,24,111..120 verified by computation |
+| `OeisA255916.conjecture_1.R2.H1` | 18 | positivity for n <= 40 |
 | `OeisA93818.conjecture.R1.H1` | 28 | harmonic-gcd sequence hits 3,5,7,11,13 (witnesses 7,20,42,77,156) |
 
 ## Layout
