@@ -18,3 +18,6 @@
 'LehmerLocalCongruences.no_solution_of_five_and_all_two_mod_five' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'LehmerResidueCounts.count_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerResidueCounts.count_congruence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerResidueCounts.count_sum_odd' depends on axioms: [propext, Classical.choice, Quot.sound]

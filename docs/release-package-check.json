@@ -1,38 +1,37 @@
 {
-  "checked_utc": "2026-12-04T05:59:56.767840+00:00",
+  "checked_utc": "2026-12-04T06:20:01.414992+00:00",
   "ok": true,
   "proofs": 54,
   "catalogue_points": 1280,
   "matching_staged_proofs": 54,
-  "matching_research_sources": 69,
-  "audited_research_declarations": 18,
+  "matching_research_sources": 70,
+  "audited_research_declarations": 21,
   "matching_markdown_guides": 12,
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "142fc76b0326ebca39569e858dd0a0c8cf737fe7",
+      "head": "a23cb20b42cf1fc235f7372ab43bcdb02b8c3370",
       "diff_check_exit_code": 0,
       "status": [
-        " M docs/A158110-RECURRENCE.md",
-        " M docs/ENVIRONMENT.md",
         " M docs/GITHUB-PUBLICATION.md",
-        " M docs/HISTORY.md",
         " M docs/INDEX.md",
         " M docs/LEAN-PROJECTS.md",
         " M docs/PLATFORM-SUBMISSIONS.md",
-        " M docs/RELEASE-CHECK.md",
         " M docs/REPOS.md",
         " M docs/STATUS.md",
-        " M docs/platform/mo181683-platform-submission.json",
         " M docs/release-package-check.json",
         " M docs/verification/lehmer-axioms.log",
         " M docs/verification/lehmer-build.log",
         " M docs/verification/lehmer-report.json",
-        "?? %SystemDrive%/"
+        "?? %SystemDrive%/",
+        "?? docs/platform/erdos853-shorter-check-inputs.json",
+        "?? docs/platform/erdos853-shorter-submission.json",
+        "?? docs/platform/erdos853-shorter-verdict.json",
+        "?? docs/platform/shorter-proof-audit.json"
       ]
     },
     "lehmer-lean": {
-      "head": "4be520b5be02b53fb86c7aa5066da678b9bd6fe2",
+      "head": "1829b58b36597225c2fb2db4843138e02d634f57",
       "diff_check_exit_code": 0,
       "status": []
     }

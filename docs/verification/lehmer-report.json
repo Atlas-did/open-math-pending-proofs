@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-04T05:57:09.263063+00:00",
+  "checked_utc": "2026-12-04T06:12:57.952799+00:00",
   "compile_exit_code": 0,
   "declarations": [
     {
@@ -163,6 +163,33 @@
         "Quot.sound"
       ],
       "ok": true
+    },
+    {
+      "declaration": "LehmerResidueCounts.count_product",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "LehmerResidueCounts.count_congruence",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "LehmerResidueCounts.count_sum_odd",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
     }
   ],
   "source_copies": [
@@ -264,6 +291,11 @@
     {
       "file": "LehmerObstructions.lean",
       "sha256": "43120d4e3dd30cbf921afc054b1a986265a00ac439d4849b6b51cc33ecaee826",
+      "copy_matches": true
+    },
+    {
+      "file": "LehmerResidueCounts.lean",
+      "sha256": "e2a12ba928f177b01a15ebdaa95d57ce1b164bd6d40a43cc200797332696e4e0",
       "copy_matches": true
     },
     {
@@ -517,6 +549,6 @@
     "command": "lake build LehmerResearch KPhiUniform",
     "exit_code": 0,
     "log": "lehmer-build.log",
-    "log_sha256": "5ee65cd3ba3ae4dbc46357259db184be8a13d4382a1d5bc815012b86ac1baa26"
+    "log_sha256": "520c726d5710c456e9ea31c2cf4b06b349e8c54196dc52c4f84ec4510895e6c6"
   }
 }

@@ -1,0 +1,189 @@
+{
+  "checked_utc": "2026-12-04T06:03:22.695413+00:00",
+  "commit": "cdaa0f49331ffc5c3d264d5526e79387a888fb13",
+  "scope": "Existing local proofs versus main; no new proofs generated or PRs created",
+  "rows": [
+    {
+      "id": "arxiv-2511.05603.R1.H1",
+      "upstream_blob": "39216351890ecab9ffbd4071e20e0d2a8c428e77",
+      "old_length": 9873,
+      "new_length": 20304,
+      "qualifies": false
+    },
+    {
+      "id": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1",
+      "upstream_blob": "05317d5efecd5082e33bd6b243062eb7e1e97028",
+      "old_length": 2471,
+      "new_length": 6403,
+      "qualifies": false
+    },
+    {
+      "id": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+      "upstream_blob": "cc9805aa5a3d155663e628cac16bc6c900f240bb",
+      "old_length": 2181,
+      "new_length": 1530,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a005843.R2.H1",
+      "upstream_blob": "ec84493a1777a7af88b9cb7e550bf9b48acabf0b",
+      "old_length": 3012,
+      "new_length": 3224,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a007491.R1.H1",
+      "upstream_blob": "35c4d43e4e60a312cad9da3bd257431b95726dae",
+      "old_length": 4603,
+      "new_length": 4601,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a062251.R1.H1",
+      "upstream_blob": "8450d65f06dfba395cef4732096d400191729631",
+      "old_length": 4732,
+      "new_length": 4730,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a083382.R1.H2.R1.H1",
+      "upstream_blob": "af2b8ab5db44562b5ce31d9fe20016ae32ff5da2",
+      "old_length": 2152,
+      "new_length": 77890,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a087811.R1.H1",
+      "upstream_blob": "f0428fc9451cae4cc9d4112b3d70579dc74407fa",
+      "old_length": 17543,
+      "new_length": 17607,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a087952.R1.H1",
+      "upstream_blob": "71528f5896e1e05de4256c4e43bcc1b02160a7d3",
+      "old_length": 1632,
+      "new_length": 14234,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a108068.R1.H1",
+      "upstream_blob": "06dd07f24fe5039e2c57be2cd618056631d23257",
+      "old_length": 1151,
+      "new_length": 1172,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a154257.R1.H1",
+      "upstream_blob": "30cbf53a88be95145b477e9d11a5e1df937e9e8e",
+      "old_length": 26470,
+      "new_length": 22827,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a154258.R1.H1",
+      "upstream_blob": "c59354ad86b245f86c99fcc6f7ea08b6e34ea443",
+      "old_length": 24179,
+      "new_length": 22816,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a154285.R1.H1",
+      "upstream_blob": "b625b4aa645b1c5aec58b2bf618bd7a0b4a19abb",
+      "old_length": 25987,
+      "new_length": 16312,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a154940.R1.H1",
+      "upstream_blob": "82a113c5a9c815e4609140cdc2e2dbd3d1a092fc",
+      "old_length": 18769,
+      "new_length": 23105,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a155860.R1.H1",
+      "upstream_blob": "55cf704c03892c9e1fe19ceb1deb73c4d070cbfa",
+      "old_length": 18319,
+      "new_length": 10295,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a182049.R1.H1",
+      "upstream_blob": "d3b4d5e968ffbc4244a2d4afc3094b7612348b65",
+      "old_length": 394,
+      "new_length": 121,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a204844.R1.H1",
+      "upstream_blob": "492655f1870d227ed38ada0cc0733f45e412a73e",
+      "old_length": 386,
+      "new_length": 592,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a214495.R1.H1",
+      "upstream_blob": "c20a76ce893070065cd75e69c2f29e63db9bc3b4",
+      "old_length": 452,
+      "new_length": 480,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a232186.R1.H1",
+      "upstream_blob": "7147bbf0e243eec5b84b67753dd7b052f9d92705",
+      "old_length": 2203,
+      "new_length": 5680,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a234429.R1.H1.R1.H1",
+      "upstream_blob": "60325856744a3251536c940368c57b5ae5cf2f7f",
+      "old_length": 649,
+      "new_length": 1729,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a234429.R1.H2.R1.H1",
+      "upstream_blob": "cc3f2e0a8bc062949bc74f033502085754fa4371",
+      "old_length": 644,
+      "new_length": 1768,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a234429.R1.H3.R1.H1",
+      "upstream_blob": "e04aa2f04a46d5cd708e3c38194e0609dc3dfd11",
+      "old_length": 659,
+      "new_length": 1810,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a237710.R1.H1",
+      "upstream_blob": "eebfca4a0757386008727c2479cd1428e6e10af0",
+      "old_length": 4600,
+      "new_length": 4574,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a279040.R1.H1",
+      "upstream_blob": "79eb2b3671504b77725a6435f41c2992852ccf6e",
+      "old_length": 337,
+      "new_length": 307,
+      "qualifies": true
+    },
+    {
+      "id": "oeis-a307542.R1.H1",
+      "upstream_blob": "24310dea5b12c1f9cb077d3694fd121b74c0dd39",
+      "old_length": 255,
+      "new_length": 301,
+      "qualifies": false
+    },
+    {
+      "id": "oeis-a389835.R1.H1",
+      "upstream_blob": "8cd4b9bd5322964296439084c734126553d07fbd",
+      "old_length": 462,
+      "new_length": 318,
+      "qualifies": true
+    }
+  ]
+}

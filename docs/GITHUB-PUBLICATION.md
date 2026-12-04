@@ -27,7 +27,7 @@
 
 | 公开仓库 | 内容 |
 | --- | --- |
-| [lehmer-phi-lean](https://github.com/Atlas-did/lehmer-phi-lean) | 69 个当前 Lean 源码、验证记录，以及补充的历史研究材料 |
+| [lehmer-phi-lean](https://github.com/Atlas-did/lehmer-phi-lean) | 70 个当前 Lean 源码、验证记录，以及补充的历史研究材料 |
 | [open-math-pending-proofs](https://github.com/Atlas-did/open-math-pending-proofs) | 54 条 step 证明、完整验证矩阵及工作区指南 |
 | [mo-181683-finite-defect-proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof) | 完整有限节点的单文件证明、证书说明和 accepted 记录 |
 | [lean-lehmer-notes](https://github.com/Atlas-did/lean-lehmer-notes) | 早期论文、证明分支及研究记录 |

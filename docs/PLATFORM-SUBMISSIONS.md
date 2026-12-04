@@ -119,3 +119,25 @@ Git 精确文件清单以提交 `14ce91258ec02eb5bdbcda25173143268dd691e8` 为�
 
 Lehmer 支线新增四条不限制素因子数量的局部同余声明，已编译和公理审计。
 它们作为个人研究成果公开；仍未关闭完整 A037225 节点。
+
+## 已验证的更短证明替换（2026-12-04）
+
+对当前上游已有的 26 条本地证明，按官方 `tools/prooflen.py` 比较，8 条满足
+“至少短 5% 且少 20 个有效字符”的替换门槛。这不表示新增解决了 8 道题。
+
+本轮选择完整节点 `Erdos853.erdos_853.parts.i.R1.H2.R1.H1`：偶素数间隙 74..106。
+有效字符从 2181 减至 1530（少 651，约 29.8%）；当前上游检查器与准确目标审计返回 accepted。
+这里只是更短证明替换，不声称解决无界素数间隙猜想。
+
+[替换分支源码](https://github.com/Atlas-did/open-math-agents/blob/codex/erdos853-finite-gaps-shorter/proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean)
+已推送。远端 head 为 `8d0f0c438a000abac15355c121006874be4ea35b`，源码 SHA256 与本地 accepted 版本一致。
+本地差异核对只有该文件的 M（替换）操作。
+
+创建 PR 的 REST 请求得到空 JSON 错误，GraphQL mutation 也返回 GitHub 服务错误。
+随后精确 head 查询及完整作者/标题查询均未发现 PR。MCP 已渲染创建表单，待用户 Submit；
+不能把该表单视为已创建。下次操作前必须再次核对远端，避免重复创建。
+
+- [提交与错误记录](platform/erdos853-shorter-submission.json)
+- [官方本地 checker verdict](platform/erdos853-shorter-verdict.json)
+- [固定检查器输入哈希](platform/erdos853-shorter-check-inputs.json)
+- [更短证明门槛审计](platform/shorter-proof-audit.json)

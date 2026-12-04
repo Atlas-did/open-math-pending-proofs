@@ -13,8 +13,8 @@ and 298 source files are accounted for by SHA256. See
 | repos/oma-pending-proofs | canonical local source; public remote open-math-pending-proofs | 54 step proofs; catalogue weight 1280 |
 | repos/platform-pending-2026-12-03 | staging copy, no Git | matching proofs and release documents |
 | repos/mo-181683-proof | separate 25-point finite step | current upstream local checker accepted; PR #190196 open, official acceptance pending; outside this batch |
-| lean/lehmer | Lean 4.36 research project | 69 root Lean files, including audits and probes |
-| repos/lehmer-lean/lean | source archive | matching copies of those 69 sources |
+| lean/lehmer | Lean 4.36 research project | 70 root Lean files, including audits and probes |
+| repos/lehmer-lean/lean | source archive | matching copies of those 70 sources |
 | repos/lean-lehmer-notes | earlier research branches | PR #3 and #4 open, checked via GitHub API on 2026-12-03 |
 | repos/platform-repo/open-math-agents-main | full platform snapshot | lint, statements and reductions |
 | repos/oma-fork | retained Git configuration | checkout intentionally trimmed, not a usable full clone |
@@ -38,12 +38,16 @@ This reproduces the local checks; it is not an online acceptance verdict.
 
 Lehmer evidence: [verification/lehmer-report.json](verification/lehmer-report.json)
 and [verification/lehmer-axioms.log](verification/lehmer-axioms.log).
-Eighteen key declarations passed axiom audits, and all 69 source copies match.
+Twenty-one key declarations passed axiom audits, and all 70 source copies match.
 lake build LehmerResearch KPhiUniform passed with A037225OmegaEight, the A158110 recurrence and a14 included;
 see [verification/lehmer-build.log](verification/lehmer-build.log). Existing deprecation,
 module-import and unused-tactic warnings remain in older modules.
 
 ## Progress
+
+- Added LehmerResidueCounts: when 5 divides a quotient-two solution, the counts a,b
+  of other prime factors congruent to 3,4 modulo 5 satisfy a+3b = 3 mod 4 and a+b is odd.
+  All three statements passed Lean compilation and axiom audits.
 
 - Added LehmerLocalCongruences: the inverse relation at every prime divisor and a uniform
   mod-5 exclusion family. Four new declarations passed Lean compilation and axiom audits.
@@ -62,13 +66,18 @@ module-import and unused-tactic warnings remain in older modules.
 
 ## Platform progress and remaining external failure
 
+- Erdos853 finite gaps 74..106: current upstream local checker accepted the shorter proof
+  (1530 effective characters versus 2181). The one-file replacement branch is published and
+  its source hash matches. REST and GraphQL creation failed; no exact-head PR was observed
+  on recheck. An MCP creation form is awaiting user Submit; it is not a created PR.
+
 - mo-181683.R2.H1 passed the latest upstream local checker. The exact one-file branch was
   subsequently pushed and its remote SHA verified at 1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f.
   [PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) exists and is open, not merged.
   On 2026-12-04 the API returned zero check-runs, zero commit statuses and zero ordinary comments.
   The earlier failed creation request is historical evidence only; do not create a duplicate PR.
   Batch-check workflow existence does not prove this PR/head pair has entered its census.
-- Of the 54 archived proofs, 24 targets already have upstream proof files, 29 are reported by the
+- In the earlier 2026-12-03 snapshot, of the 54 archived proofs, 24 targets had upstream proof files, 29 were reported by the
   platform's earliest-pending index, and one has same-target PR candidates awaiting a complete
   changed-file check. No duplicate batch was filed.
 - [PLATFORM-SUBMISSIONS.md](PLATFORM-SUBMISSIONS.md) records the exact snapshot and submission limits.
