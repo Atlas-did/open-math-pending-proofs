@@ -1,2 +1,6 @@
 __pycache__/
 *.py[cod]
+
+%SystemDrive%/
+.prev-rows.json
+.readme-prev.md
