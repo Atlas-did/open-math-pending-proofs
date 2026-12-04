@@ -97,3 +97,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 - Catalogue points do not establish novelty, awarded points or platform acceptance.
 - Online duplicate and PR checks are separate from kernel verification.
 - The separate mo-181683 proof is not included in this batch.
+| oeis-a077391.R1.H1 | step | true | OMA.R_oeis_a077391_R1.H1 |
