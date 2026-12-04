@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 61 proofs, 1407 catalogue points.
+- 62 proofs, 1424 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -28,6 +28,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a005563.R1.H1` | 15 | n^2 = k! + 1 for k <= 7 only at (5,4),(11,5),(71,7) |
 | `oeis-a005843.R2.H1` | 29 | Goldbach for 2n, 3<=n<=51 |
 | `oeis-a007491.R1.H1` | 35 | prime between n^2 and (n+1)^2, n<=100 |
+| `oeis-a007491.R2.H2` | 17 | Legendre gap n^2..(n+1)^2 for n <= 100 (explicit prime) |
 | `oeis-a059965.R1.H1` | 24 | three primes sum to n, n<=250 |
 | `oeis-a062251.R1.H1` | 32 | primes p,q with p+1 = n(q+1) |
 | `oeis-a063793.R1.H1` | 16 | prime gaps p+1 for odd primes p<=100 |
