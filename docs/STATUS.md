@@ -24,7 +24,7 @@ Catalogue weights are not awarded points, novelty claims, or platform acceptance
 
 ## Fresh verification
 
-All **54/54 current proof hashes passed**: 53 in the complete batch audit and one in
+All **54/54 proof hashes in the dated release audit passed**: 53 in the complete batch audit and one in
 the independent Erdős 382 audit. See [verification/latest.json](verification/latest.json)
 and [PROOF-INDEX.md](PROOF-INDEX.md) for full hashes, exact targets, exit codes, timings and axioms.
 The index generator refuses incomplete, unsuccessful, or stale source coverage.
@@ -35,6 +35,12 @@ each proof with the platform's root-qualified target guard and #print axioms OMA
 Only propext, Classical.choice, Quot.sound are allowed. FormalConjectures is pinned
 at 9097e2f90e66d2f6244209cb1c07f7120d17ec53, Lean 4.33.1.
 This reproduces the local checks; it is not an online acceptance verdict.
+
+The working directory now also contains `Buchi.buchi_problem_M5.R1.H2.R1.H3.lean`,
+which is outside that 54-file audit and metadata manifest. The full-package check
+correctly stops on this extra file. It has not been included in the passed count.
+The [focused submission check](platform/submission-followup-check.json) separately verifies
+both submitted sources and all 54 previously audited hashes; it does not validate the extra candidate.
 
 Lehmer evidence: [verification/lehmer-report.json](verification/lehmer-report.json)
 and [verification/lehmer-axioms.log](verification/lehmer-axioms.log).

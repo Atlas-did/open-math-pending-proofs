@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "scope": "Two submitted PR source hashes and all 54 previously audited source hashes only",
+  "submitted_prs": [
+    190196,
+    190983
+  ],
+  "official_acceptance": "pending for both",
+  "full_package_check": {
+    "ok": false,
+    "reason": "An additional proof file is outside the dated 54-file release audit",
+    "extra_file": "Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
+    "sha256": "ca68264fbe3744ab73ec6449345b7d828ad5410adcfa874e21958de363ccec1a"
+  },
+  "not_a_claim": "The additional Buchi proof has not been validated by this check."
+}
