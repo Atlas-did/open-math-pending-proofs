@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 65 proofs, 1473 catalogue points.
+- 66 proofs, 1493 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -35,6 +35,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a059965.R1.H1` | 24 | three primes sum to n, n<=250 |
 | `oeis-a062251.R1.H1` | 32 | primes p,q with p+1 = n(q+1) |
 | `oeis-a063793.R1.H1` | 16 | prime gaps p+1 for odd primes p<=100 |
+| `oeis-a063897.R1.H1` | 20 | k = 65704 has prime k - F_j for Fermat numbers j <= 4 |
 | `oeis-a065382.R1.H1` | 32 | prime between consecutive triangular numbers |
 | `oeis-a069160.R1.H1` | 24 | prime between n^2 and (n+1)^2, n<=300 |
 | `oeis-a073316.R1.H1` | 25 | d with 2j+d and 2n+d prime, n<=25 |
