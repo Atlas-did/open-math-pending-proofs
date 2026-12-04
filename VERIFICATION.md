@@ -100,3 +100,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 | oeis-a077391.R1.H1 | step | true | OMA.R_oeis_a077391_R1.H1 |
 | oeis-a133411.R1.H1 | step | true | OMA.R_oeis_a133411_R1.H1 |
 | mo-258197.R1.H1 | step | true | OMA.R_mo_258197_R1.H1 |
+| mse-1348354.R1.H1 | step | true | OMA.R_mse_1348354_R1.H1 |
