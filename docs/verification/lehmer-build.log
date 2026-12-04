@@ -1,15 +1,15 @@
-⚠ [18250/18283] Replayed Lehmer2
+⚠ [18250/18285] Replayed Lehmer2
 warning: Lehmer2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18251/18283] Ran Lehmer2:irArts
+⚠ [18251/18285] Ran Lehmer2:irArts
 warning: Lehmer2.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18252/18283] Replayed Lehmer3
+⚠ [18252/18285] Replayed Lehmer3
 warning: Lehmer3.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: Lehmer3.lean:192:67: Unused tactic linter: there are no goals left for `done`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [18253/18283] Ran Lehmer3:irArts
+⚠ [18253/18285] Ran Lehmer3:irArts
 warning: Lehmer3.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18254/18283] Replayed Lehmer4
+⚠ [18254/18285] Replayed Lehmer4
 warning: Lehmer4.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: Lehmer4.lean:86:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
@@ -28,17 +28,17 @@ macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
 warning: Lehmer4.lean:141:69: Unused tactic linter: there are no goals left for `done`.
 
 Note: This linter can be disabled with `set_option linter.unusedTactic false`
-⚠ [18255/18283] Ran Lehmer4:irArts
+⚠ [18255/18285] Ran Lehmer4:irArts
 warning: Lehmer4.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18256/18283] Replayed Lehmer5
+⚠ [18256/18285] Replayed Lehmer5
 warning: Lehmer5.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18257/18283] Ran Lehmer5:irArts
+⚠ [18257/18285] Ran Lehmer5:irArts
 warning: Lehmer5.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18260/18283] Replayed Structure
+⚠ [18260/18285] Replayed Structure
 warning: Structure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18261/18283] Ran Structure:irArts
+⚠ [18261/18285] Ran Structure:irArts
 warning: Structure.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18262/18283] Replayed KPhi
+⚠ [18262/18285] Replayed KPhi
 warning: KPhi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: KPhi.lean:57:39: Variable name `hk` is not explicitly referenced.
 
@@ -87,15 +87,15 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [18263/18283] Ran KPhi:irArts
+⚠ [18263/18285] Ran KPhi:irArts
 warning: KPhi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-ℹ [18266/18283] Replayed LehmerObstructions
+ℹ [18266/18285] Replayed LehmerObstructions
 info: LehmerObstructions.lean:106:0: 'LehmerObstructions.quotient_mod_three' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LehmerObstructions.lean:107:0: 'LehmerObstructions.two_totient_ne_of_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LehmerObstructions.lean:108:0: 'LehmerObstructions.a037225_ne_of_three_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LehmerObstructions.lean:109:0: 'LehmerObstructions.prime_not_dvd_prime_pred' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LehmerObstructions.lean:110:0: 'LehmerObstructions.quotient_two_counterexample_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
-⚠ [18268/18283] Replayed OmegaSeven
+⚠ [18268/18285] Replayed OmegaSeven
 warning: OmegaSeven.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
 warning: OmegaSeven.lean:15:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
@@ -174,9 +174,9 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [18269/18283] Ran OmegaSeven:irArts
+⚠ [18269/18285] Ran OmegaSeven:irArts
 warning: OmegaSeven.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18270/18283] Replayed OmegaEight
+⚠ [18270/18285] Replayed OmegaEight
 warning: OmegaEight.lean:19:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -211,7 +211,7 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [18272/18283] Replayed A037225Constraints
+⚠ [18272/18285] Replayed A037225Constraints
 warning: A037225Constraints.lean:70:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
 If you'd rather continue using `push_neg` in your project, you can implement it as follows:
 ```
@@ -219,8 +219,15 @@ open Lean.Parser.Tactic in
 macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
   `(tactic| push $cfg:optConfig Not $[$loc]?)
 ```
-⚠ [18275/18283] Replayed OEIS158110
+⚠ [18276/18285] Replayed OEIS158110
 warning: OEIS158110.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-⚠ [18276/18283] Ran OEIS158110:irArts
+⚠ [18277/18285] Ran OEIS158110:irArts
 warning: OEIS158110.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
-Build completed successfully (18283 jobs).
+ℹ [18283/18285] Built LehmerLocalCongruences (89s)
+info: LehmerLocalCongruences.lean:82:0: 'LehmerLocalCongruences.inverse_at_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LehmerLocalCongruences.lean:83:0: 'LehmerLocalCongruences.rest_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LehmerLocalCongruences.lean:84:0: 'LehmerLocalCongruences.exists_prime_three_or_four_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LehmerLocalCongruences.lean:85:0: 'LehmerLocalCongruences.no_solution_of_five_and_all_two_mod_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (18285 jobs).

@@ -12,3 +12,9 @@
 'OeisA158110.coeff_derivative_logSeries' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OeisA158110.coefficient_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OeisA158110.a_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerLocalCongruences.inverse_at_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerLocalCongruences.rest_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerLocalCongruences.exists_prime_three_or_four_mod_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerLocalCongruences.no_solution_of_five_and_all_two_mod_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

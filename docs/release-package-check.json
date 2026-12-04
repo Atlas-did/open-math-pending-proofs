@@ -1,32 +1,41 @@
 {
-  "checked_utc": "2026-12-03T17:08:33.648942+00:00",
+  "checked_utc": "2026-12-04T05:59:56.767840+00:00",
   "ok": true,
   "proofs": 54,
   "catalogue_points": 1280,
   "matching_staged_proofs": 54,
-  "matching_research_sources": 68,
-  "audited_research_declarations": 14,
+  "matching_research_sources": 69,
+  "audited_research_declarations": 18,
   "matching_markdown_guides": 12,
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "25623731e597c7d622eaff002183413e59b8c097",
+      "head": "142fc76b0326ebca39569e858dd0a0c8cf737fe7",
       "diff_check_exit_code": 0,
       "status": [
-        " M README.md",
+        " M docs/A158110-RECURRENCE.md",
+        " M docs/ENVIRONMENT.md",
         " M docs/GITHUB-PUBLICATION.md",
+        " M docs/HISTORY.md",
         " M docs/INDEX.md",
+        " M docs/LEAN-PROJECTS.md",
         " M docs/PLATFORM-SUBMISSIONS.md",
+        " M docs/RELEASE-CHECK.md",
+        " M docs/REPOS.md",
         " M docs/STATUS.md",
         " M docs/platform/mo181683-platform-submission.json",
-        "?? docs/platform/public-math-archive-publication.json"
+        " M docs/release-package-check.json",
+        " M docs/verification/lehmer-axioms.log",
+        " M docs/verification/lehmer-build.log",
+        " M docs/verification/lehmer-report.json",
+        "?? %SystemDrive%/"
       ]
     },
     "lehmer-lean": {
-      "head": "bbbb131c3a7ed0634cd194c772334d035502e203",
+      "head": "4be520b5be02b53fb86c7aa5066da678b9bd6fe2",
       "diff_check_exit_code": 0,
       "status": []
     }
   },
-  "online_platform_eligibility": "personal mathematical work public; official platform submission deferred by owner"
+  "online_platform_eligibility": "mo-181683 PR #190196 open; official acceptance pending"
 }

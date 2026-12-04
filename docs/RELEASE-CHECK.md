@@ -53,4 +53,4 @@ GitHub 连接器在上游提交 `758745870260c8ad771ed6e84ecd581d6f545290` 返�
 
 ## 2026-12-04 后续进展
 
-A158110 一般递推与 a₁₄（825 位）已验证并发布。mo-181683 的最新版官方本地检查 accepted，但平台 PR 因 GitHub 服务错误尚未创建；远端分支状态须在重试前重新核对。详见 [PLATFORM-SUBMISSIONS.md](PLATFORM-SUBMISSIONS.md)。
+A158110 一般递推与 a₁₄（825 位）已验证并发布。mo-181683 的上游本地检查 accepted；[PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) 已存在、open、未合并；当前没有官方检查结果，平台验收仍待确认。详见 [PLATFORM-SUBMISSIONS.md](PLATFORM-SUBMISSIONS.md)。

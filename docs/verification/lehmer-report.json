@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-03T16:04:59.468218+00:00",
+  "checked_utc": "2026-12-04T05:57:09.263063+00:00",
   "compile_exit_code": 0,
   "declarations": [
     {
@@ -127,6 +127,42 @@
         "Quot.sound"
       ],
       "ok": true
+    },
+    {
+      "declaration": "LehmerLocalCongruences.inverse_at_prime",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "LehmerLocalCongruences.rest_mod_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "LehmerLocalCongruences.exists_prime_three_or_four_mod_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
+    },
+    {
+      "declaration": "LehmerLocalCongruences.no_solution_of_five_and_all_two_mod_five",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ok": true
     }
   ],
   "source_copies": [
@@ -218,6 +254,11 @@
     {
       "file": "LehmerLiteratureProbe.lean",
       "sha256": "e47facfe574968569f89629516443977f15e48b6eaab072e00c8c8d2c46f4eac",
+      "copy_matches": true
+    },
+    {
+      "file": "LehmerLocalCongruences.lean",
+      "sha256": "04e71c26ece8561b2d602d7094188c79a230d7f5a09b2e6a6754ba3dd845cee6",
       "copy_matches": true
     },
     {
@@ -476,6 +517,6 @@
     "command": "lake build LehmerResearch KPhiUniform",
     "exit_code": 0,
     "log": "lehmer-build.log",
-    "log_sha256": "f6915717c2808566e41158af9649a3451bc22f226b39e291be95a41d98f682da"
+    "log_sha256": "5ee65cd3ba3ae4dbc46357259db184be8a13d4382a1d5bc815012b86ac1baa26"
   }
 }
