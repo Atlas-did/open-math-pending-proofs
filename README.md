@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 68 proofs, 1527 catalogue points.
+- 69 proofs, 1541 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -59,6 +59,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a154940.R1.H1` | 30 | p + Lucas + Catalan, n<=300 |
 | `oeis-a155860.R1.H1` | 36 | odd m<=300: p+2^x+3*2^y |
 | `oeis-a155904.R1.H1` | 18 | odd m <= 500 as p + 2^x + 5*2^y (explicit witnesses) |
+| `oeis-a159802.R1.H1` | 14 | prime in [4m^2+1, (2m+1)^2-2m) for 1 <= m <= 500 |
 | `oeis-a182049.R1.H1` | 29 | 41! omits digit 9 |
 | `oeis-a188861.R1.H1` | 24 | n=1: all 16 arrays avoid the pattern |
 | `oeis-a204844.R1.H1` | 29 | 999331 circular but not absolute |
