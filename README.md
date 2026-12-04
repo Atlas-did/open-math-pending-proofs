@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 66 proofs, 1493 catalogue points.
+- 68 proofs, 1527 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -45,6 +45,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a083414.R1.H1` | 16 | i*n+k prime for coprime k, n<=30 |
 | `oeis-a087811.R1.H1` | 26 | primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200 |
 | `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
+| `oeis-a090530.R1.H1` | 16 | prime p <= 300: explicit multiple k with k-1, k+1 prime |
 | `oeis-a092950.R1.H1` | 32 | alternating-sum prime reached, n<=300 |
 | `oeis-a095017.R1.H1` | 16 | twin primes in (2^n, 2^(n+1)], n<=24 |
 | `oeis-a099501.R1.H1` | 32 | subset with product twice a square, n<=30 |
@@ -57,6 +58,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a154285.R1.H1` | 30 | n<=300: p + lucas s + lucas t |
 | `oeis-a154940.R1.H1` | 30 | p + Lucas + Catalan, n<=300 |
 | `oeis-a155860.R1.H1` | 36 | odd m<=300: p+2^x+3*2^y |
+| `oeis-a155904.R1.H1` | 18 | odd m <= 500 as p + 2^x + 5*2^y (explicit witnesses) |
 | `oeis-a182049.R1.H1` | 29 | 41! omits digit 9 |
 | `oeis-a188861.R1.H1` | 24 | n=1: all 16 arrays avoid the pattern |
 | `oeis-a204844.R1.H1` | 29 | 999331 circular but not absolute |
