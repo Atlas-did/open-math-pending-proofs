@@ -95,3 +95,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 - Catalogue points do not establish novelty, awarded points or platform acceptance.
 - Online duplicate and PR checks are separate from kernel verification.
 - The separate mo-181683 proof is not included in this batch.
+| Buchi.buchi_problem_M5.R1.H2.R1.H3 | step | true | OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3 |
