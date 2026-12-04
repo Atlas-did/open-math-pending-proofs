@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 60 proofs, 1385 catalogue points.
+- 61 proofs, 1407 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -23,6 +23,7 @@ staged here while the platform submission interface is unusable.
 | `Erdos382.erdos_382.parts.ii.R1.H2.R1.H1` | 28 | gaps 9..12: prime-factor certificates on [436502026483,436502026495] |
 | `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | 57 | prime gaps 74..106, explicit witnesses |
 | `mo-258197.R1.H1` | 22 | rows 2..100 of the odd-number triangle contain two primes (explicit witnesses) |
+| `mo-450771.R1.H1` | 22 | n! + 1 triangular only for n = 2 (n <= 100) |
 | `mse-1348354.R1.H1` | 18 | n! + 1 square only for n = 4, 5, 7 (n <= 150) |
 | `oeis-a005563.R1.H1` | 15 | n^2 = k! + 1 for k <= 7 only at (5,4),(11,5),(71,7) |
 | `oeis-a005843.R2.H1` | 29 | Goldbach for 2n, 3<=n<=51 |
