@@ -98,3 +98,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 - Online duplicate and PR checks are separate from kernel verification.
 - The separate mo-181683 proof is not included in this batch.
 | oeis-a077391.R1.H1 | step | true | OMA.R_oeis_a077391_R1.H1 |
+| oeis-a133411.R1.H1 | step | true | OMA.R_oeis_a133411_R1.H1 |

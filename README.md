@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 56 proofs, 1298 catalogue points.
+- 57 proofs, 1330 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -41,6 +41,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a101183.R1.H1` | 16 | single digits: f(n)=2n |
 | `oeis-a103274.R1.H1` | 32 | prime p<=400 is 2q+r |
 | `oeis-a108068.R1.H1` | 24 | a(720)=6 via factorial bound, so 6 is in the range |
+| `oeis-a133411.R1.H1` | 32 | b(1) = a(1): both first terms are definitionally 1 |
 | `oeis-a154257.R1.H1` | 30 | n<=300: p + fib s + fib t |
 | `oeis-a154258.R1.H1` | 30 | n<=300: p + fib s + fib t^2 |
 | `oeis-a154285.R1.H1` | 30 | n<=300: p + lucas s + lucas t |
