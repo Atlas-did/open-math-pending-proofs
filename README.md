@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 72 proofs, 1585 catalogue points.
+- 74 proofs, 1623 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -80,6 +80,8 @@ staged here while the platform submission interface is unusable.
 | `oeis-a234429.R1.H2.R1.H1` | 15 | m≡4 mod 9, m<=112 |
 | `oeis-a234429.R1.H3.R1.H1` | 15 | m≡7 mod 9, m<=115 |
 | `oeis-a237710.R1.H1` | 14 | pi(n-p) a square, n<=100 |
+| `oeis-a240130.R1.H1` | 15 | prime p <= 500: explicit k with p^2 + k^2 prime |
+| `oeis-a240232.R1.H1` | 23 | prime p <= 300: explicit a with p+a and p+a^2 prime |
 | `oeis-a258173.R1.H1` | 15 | empty walk weight 1 |
 | `oeis-a261176.R1.H1` | 12 | Delacorte layouts for n<=6 |
 | `oeis-a279040.R1.H1` | 22 | 503222=2*251611, least Goldbach prime 523 |
