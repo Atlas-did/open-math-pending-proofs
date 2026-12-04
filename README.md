@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 70 proofs, 1553 catalogue points.
+- 71 proofs, 1569 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -42,6 +42,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a077391.R1.H1` | 10 | a(1), a(2) nonzero: finite search by decide |
 | `oeis-a077510.R1.H1` | 32 | next prime within pi(k) after k |
 | `oeis-a083382.R1.H2.R1.H1` | 22 | prime in (row*n, (row+1)*n], n<=60 |
+| `oeis-a083396.R1.H1` | 16 | for k <= 150 an n with n and n+2k brilliant (explicit factorisations) |
 | `oeis-a083414.R1.H1` | 16 | i*n+k prime for coprime k, n<=30 |
 | `oeis-a087811.R1.H1` | 26 | primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200 |
 | `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
