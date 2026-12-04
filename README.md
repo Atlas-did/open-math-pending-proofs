@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 83 proofs, 1746 catalogue points.
+- 84 proofs, 1757 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -89,6 +89,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a240130.R1.H1` | 15 | prime p <= 500: explicit k with p^2 + k^2 prime |
 | `oeis-a240232.R1.H1` | 23 | prime p <= 300: explicit a with p+a and p+a^2 prime |
 | `oeis-a240708.R1.H1` | 11 | 2n for 3 <= n <= 300 as sum of two A240699 terms |
+| `oeis-a240712.R1.H1` | 11 | 2n for 4 < n <= 300 as sum of two A240710 terms |
 | `oeis-a241535.R1.H1` | 14 | even semiprimes 22 < n <= 600 are sums of two semiprimes |
 | `oeis-a243374.R1.H1` | 14 | n <= 200 ending in 1,3,7,9: k with both concatenations prime |
 | `oeis-a258173.R1.H1` | 15 | empty walk weight 1 |
