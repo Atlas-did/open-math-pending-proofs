@@ -1,5 +1,13 @@
 [
   {
+    "file": "Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
+    "lint": true,
+    "import": "OMAReductions.R_Buchi_buchi_problem_M5_R1_H2_R1",
+    "bytes": 413,
+    "sha256": "ca68264fbe3744ab73ec6449345b7d828ad5410adcfa874e21958de363ccec1a",
+    "err": ""
+  },
+  {
     "file": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
     "lint": true,
     "import": "OMAReductions.R_Erdos382_erdos_382_parts_ii_R1_H2_R1",

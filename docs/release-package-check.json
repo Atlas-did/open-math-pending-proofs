@@ -1,40 +1,48 @@
 {
-  "checked_utc": "2026-12-04T06:20:01.414992+00:00",
+  "checked_utc": "2026-12-04T06:44:44.255712+00:00",
   "ok": true,
-  "proofs": 54,
-  "catalogue_points": 1280,
-  "matching_staged_proofs": 54,
+  "proofs": 55,
+  "catalogue_points": 1288,
+  "matching_staged_proofs": 55,
   "matching_research_sources": 70,
   "audited_research_declarations": 21,
   "matching_markdown_guides": 12,
   "broken_local_links": [],
   "git": {
     "oma-pending-proofs": {
-      "head": "a23cb20b42cf1fc235f7372ab43bcdb02b8c3370",
+      "head": "a6bf9a43f61b74c90ba8c223aa8e960159066738",
       "diff_check_exit_code": 0,
       "status": [
+        " M README.md",
+        " M VERIFICATION.md",
         " M docs/GITHUB-PUBLICATION.md",
+        " M docs/HISTORY.md",
         " M docs/INDEX.md",
-        " M docs/LEAN-PROJECTS.md",
         " M docs/PLATFORM-SUBMISSIONS.md",
+        " M docs/PROOF-INDEX.md",
+        " M docs/RELEASE-CHECK.md",
         " M docs/REPOS.md",
         " M docs/STATUS.md",
+        " M docs/lint-status.json",
+        " M docs/platform/submission-followup-check.json",
         " M docs/release-package-check.json",
-        " M docs/verification/lehmer-axioms.log",
-        " M docs/verification/lehmer-build.log",
-        " M docs/verification/lehmer-report.json",
-        "?? %SystemDrive%/",
-        "?? docs/platform/erdos853-shorter-check-inputs.json",
-        "?? docs/platform/erdos853-shorter-submission.json",
-        "?? docs/platform/erdos853-shorter-verdict.json",
-        "?? docs/platform/shorter-proof-audit.json"
+        " M docs/verification/latest.json",
+        " M proofs.json",
+        "?? docs/verification/2026-12-04-buchi-h3-audit/current-lint.json",
+        "?? docs/verification/2026-12-04-buchi-h3-audit/upstream-screen.json"
       ]
     },
     "lehmer-lean": {
       "head": "1829b58b36597225c2fb2db4843138e02d634f57",
       "diff_check_exit_code": 0,
-      "status": []
+      "status": [
+        " M README.md"
+      ]
     }
   },
-  "online_platform_eligibility": "mo-181683 PR #190196 open; official acceptance pending"
+  "online_platform_eligibility": "mo-181683 PR #190196 and shorter Erdos853 PR #190983 open; official acceptance pending",
+  "submitted_prs": [
+    190196,
+    190983
+  ]
 }

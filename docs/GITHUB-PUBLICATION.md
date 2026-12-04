@@ -12,7 +12,7 @@
 核对凭据：[github-publication.json](github-publication.json)。此前 STATUS、HISTORY 和 RELEASE-CHECK
 中的“未提交/未推送”描述的是审计准备阶段；此后已按用户授权发布。
 本次发布的是个人成果归档，没有向 open-math-agents 新建或合并 PR。
-平台的重复提交检查仍需单独进行，54 条本地证明不等于 54 个新平台解答。
+平台的重复提交检查仍需单独进行，55 条本地证明不等于 55 个新平台解答。
 
 ## 权限
 
@@ -28,7 +28,7 @@
 | 公开仓库 | 内容 |
 | --- | --- |
 | [lehmer-phi-lean](https://github.com/Atlas-did/lehmer-phi-lean) | 70 个当前 Lean 源码、验证记录，以及补充的历史研究材料 |
-| [open-math-pending-proofs](https://github.com/Atlas-did/open-math-pending-proofs) | 54 条 step 证明、完整验证矩阵及工作区指南 |
+| [open-math-pending-proofs](https://github.com/Atlas-did/open-math-pending-proofs) | 55 条 step 证明、完整验证矩阵及工作区指南 |
 | [mo-181683-finite-defect-proof](https://github.com/Atlas-did/mo-181683-finite-defect-proof) | 完整有限节点的单文件证明、证书说明和 accepted 记录 |
 | [lean-lehmer-notes](https://github.com/Atlas-did/lean-lehmer-notes) | 早期论文、证明分支及研究记录 |
 

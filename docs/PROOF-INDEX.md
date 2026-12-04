@@ -1,6 +1,6 @@
-# Proof Index (2026-12-03)
+# Proof Index (2026-12-04)
 
-54 proofs; catalogue weight 1280.
+55 proofs; catalogue weight 1288.
 Points are catalogue weights, not awarded points or evidence of platform acceptance.
 
 All current source hashes passed lint, Lean 4.33.1 compilation, the root-qualified target guard,
@@ -10,6 +10,7 @@ Evidence: [verification/latest.json](verification/latest.json).
 
 | step | points | verification | sha256[:12] | idea |
 | --- | --- | --- | --- | --- |
+| `Buchi.buchi_problem_M5.R1.H2.R1.H3` | 8 | lint + kernel + axioms ok | ca68264fbe37 | c<=6: exhaustive normalized half-drop exclusion; same-target PRs already pending |
 | `Erdos382.erdos_382.parts.ii.R1.H2.R1.H1` | 28 | lint + kernel + axioms ok | c4d20d569e13 | gaps 9..12: prime-factor certificates on [436502026483,436502026495] |
 | `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | 57 | lint + kernel + axioms ok | 60cff800a408 | prime gaps 74..106, explicit witnesses |
 | `arxiv-2511.05603.R1.H1` | 30 | lint + kernel + axioms ok | 0d888c59d2d8 | two primes between n^2 and (n+1)^2, n<=100 |

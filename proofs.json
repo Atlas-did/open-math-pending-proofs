@@ -3,6 +3,11 @@
   "points_meaning": "Catalogue weights of locally proved steps; not awarded points, novelty, or platform acceptance.",
   "proofs": [
     {
+      "file": "Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
+      "points": 8,
+      "idea": "c<=6: exhaustive normalized half-drop exclusion; same-target PRs already pending"
+    },
+    {
       "file": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
       "points": 28,
       "idea": "gaps 9..12: prime-factor certificates on [436502026483,436502026495]"

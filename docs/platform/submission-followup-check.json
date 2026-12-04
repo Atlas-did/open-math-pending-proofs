@@ -1,16 +1,26 @@
 {
+  "checked_utc": "2026-12-04T06:44:24.142525+00:00",
   "ok": true,
-  "scope": "Two submitted PR source hashes and all 54 previously audited source hashes only",
+  "scope": "Both submitted PR source hashes, 55 audited proofs and the synchronized release package",
   "submitted_prs": [
     190196,
     190983
   ],
   "official_acceptance": "pending for both",
   "full_package_check": {
-    "ok": false,
-    "reason": "An additional proof file is outside the dated 54-file release audit",
-    "extra_file": "Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
-    "sha256": "ca68264fbe3744ab73ec6449345b7d828ad5410adcfa874e21958de363ccec1a"
+    "ok": true,
+    "proofs": 55,
+    "catalogue_weight": 1288,
+    "report": "../release-package-check.json"
   },
-  "not_a_claim": "The additional Buchi proof has not been validated by this check."
+  "buchi_candidate": {
+    "status": "locally_verified",
+    "audit": "../verification/2026-12-04-buchi-h3-audit/report.json",
+    "same_target_prs": [
+      122852,
+      175269
+    ],
+    "submitted_duplicate": false
+  },
+  "previous_state": "The prior focused report excluded Buchi H3; its successful audit now covers that file."
 }

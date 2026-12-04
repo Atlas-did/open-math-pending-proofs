@@ -143,3 +143,13 @@ mo-181683 的 PR #190196 也已使用准确 lease 整理为单个上游父提交
 - [官方本地 checker verdict](platform/erdos853-shorter-verdict.json)
 - [固定检查器输入哈希](platform/erdos853-shorter-check-inputs.json)
 - [更短证明门槛审计](platform/shorter-proof-audit.json)
+
+## Büchi H3 的验证与查重（2026-12-04）
+
+`Buchi.buchi_problem_M5.R1.H2.R1.H3` 已通过本地 Lean 4.33.1、准确目标和公理审计，
+耗时 163.951 秒。当前上游两份 OMA 依赖与验证快照一致，当前 lint 通过。
+它只排除 c≤6 的有限规范化半降量，不解决无界 Büchi 问题。
+已存在同题 [PR #122852](https://github.com/lefttosolve2/open-math-agents/pull/122852) 和
+[PR #175269](https://github.com/lefttosolve2/open-math-agents/pull/175269)，后者 Files 清单确认准确路径。
+不重复提交。当前本地清单增加为 55 条 / 1288 目录权重；上文 54 条的筛选仍是历史快照。
+验证证据：[独立审计](verification/2026-12-04-buchi-h3-audit/report.json)。

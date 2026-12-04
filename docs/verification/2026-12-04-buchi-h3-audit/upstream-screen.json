@@ -1,0 +1,62 @@
+{
+  "checked_utc": "2026-12-04T06:35:22.343579+00:00",
+  "id": "Buchi.buchi_problem_M5.R1.H2.R1.H3",
+  "problem": {
+    "status": 200,
+    "data": {
+      "id": "Buchi.buchi_problem_M5.R1.H2.R1.H3",
+      "reduction": "Buchi.buchi_problem_M5.R1.H2.R1",
+      "parent": "Buchi.buchi_problem_M5.R1.H2",
+      "k": 3,
+      "statement": "∀ a b c : ℤ, 0<c → c≤6 → c<b → b<a → a≤9*b → b<4*c →\n  let d := (4*c-b)*a-b*(2*b+c)\n  let t := (b-c)*a+(2*b+c)*(b+c)\n  let n := (a-b)*t\n  0<d → n^2-2*a*b*d^2-6*a*b*t*d ≠ (Int.gcd d n : ℤ)^2",
+      "module": "OMAReductions.R_Buchi_buchi_problem_M5_R1_H2_R1",
+      "points": 8,
+      "created_at": "2026-12-01T23:05:54.285169+00:00",
+      "solved": false,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/122316",
+      "reduction_by": "avatarneil",
+      "refuted": false,
+      "blocked": false,
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": null,
+      "proofFile": "proofs/Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
+      "skeleton": "import OMAReductions.R_Buchi_buchi_problem_M5_R1_H2_R1\n\n-- Step Buchi.buchi_problem_M5.R1.H2.R1.H3: hypothesis H3 of reduction Buchi.buchi_problem_M5.R1.H2.R1\n-- Credit: @<handle>\n-- H3 := ∀ a b c : ℤ, 0<c → c≤6 → c<b → b<a → a≤9*b → b<4*c →   let d := (4*c-b)*a-b*(2*b+c)   let t := (b-c)*a+(2*b+c)*(b+c)   let n := (a-b)*t   0<d → n^2-2*a*b*d^2-6*a*b*t*d ≠ (Int.gcd d n : ℤ)^2\n\ntheorem OMA.solution : OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3 := by\n  sorry\n",
+      "reductionFile": "reductions/Buchi.buchi_problem_M5.R1.H2.R1.H3.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_Buchi_buchi_problem_M5_R1_H2_R1\n\n-- Reduction Buchi.buchi_problem_M5.R1.H2.R1.H3.R1 of step Buchi.buchi_problem_M5.R1.H2.R1.H3\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_Buchi_buchi_problem_M5_R1_H2_R1_H3_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 → H2 → OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3 := by\n  sorry\n\nend OMA.R_Buchi_buchi_problem_M5_R1_H2_R1_H3_R1\n"
+    }
+  },
+  "pending": {
+    "status": 200,
+    "data": {
+      "asOf": "2026-12-04T06:34:08.127Z",
+      "earliest": {
+        "proofs/Buchi.buchi_problem_M5.R1.H2.R1.H3.lean": {
+          "pr": 175269,
+          "by": "faddat",
+          "since": "2026-12-01T23:06:27Z"
+        }
+      }
+    }
+  },
+  "upstream_commit": "c0845ee39fa279b554ec261328caedf011a52a67",
+  "current_dependencies": [
+    {
+      "path": "reductions/Buchi.buchi_problem_M5.R1.H2.R1.lean",
+      "blob": "5b24d93c10cb8b94c669abc5feafdfb117db65be",
+      "sha256": "8b772dd6af9cd484949299899a9b7dc287471b12c5c8472590615fbcf7235ab2",
+      "matches_snapshot": true
+    },
+    {
+      "path": "reductions/Buchi.buchi_problem_M5.R1.lean",
+      "blob": "2329a81ab97f60a0985665c9e6fe4e162e50e3d0",
+      "sha256": "2be9148c091d3b8dd4808c3e3a5a5a2ee29ad8d0ff2e45b8355e0267cbc9960e",
+      "matches_snapshot": true
+    }
+  ],
+  "github_exact_pr_candidates": [
+    122852,
+    175269
+  ],
+  "submission_decision": "do not duplicate the existing same-target PRs"
+}

@@ -10,7 +10,7 @@ and 298 source files are accounted for by SHA256. See
 
 | path | role | state |
 | --- | --- | --- |
-| repos/oma-pending-proofs | canonical local source; public remote open-math-pending-proofs | 54 step proofs; catalogue weight 1280 |
+| repos/oma-pending-proofs | canonical local source; public remote open-math-pending-proofs | 55 step proofs; catalogue weight 1288 |
 | repos/platform-pending-2026-12-03 | staging copy, no Git | matching proofs and release documents |
 | repos/mo-181683-proof | separate 25-point finite step | current upstream local checker accepted; PR #190196 open, official acceptance pending; outside this batch |
 | lean/lehmer | Lean 4.36 research project | 70 root Lean files, including audits and probes |
@@ -24,10 +24,11 @@ Catalogue weights are not awarded points, novelty claims, or platform acceptance
 
 ## Fresh verification
 
-All **54/54 proof hashes in the dated release audit passed**: 53 in the complete batch audit and one in
-the independent Erdős 382 audit. See [verification/latest.json](verification/latest.json)
-and [PROOF-INDEX.md](PROOF-INDEX.md) for full hashes, exact targets, exit codes, timings and axioms.
-The index generator refuses incomplete, unsuccessful, or stale source coverage.
+All **55/55 current proof hashes passed**: 53 in the initial batch audit, one in
+the independent Erdős 382 audit, and one in the 2026-12-04 Büchi H3 audit.
+See [verification/latest.json](verification/latest.json) and [PROOF-INDEX.md](PROOF-INDEX.md)
+for full hashes, exact targets, timings and axioms. The index generator rejects incomplete,
+unsuccessful or stale coverage. These are local proofs; platform acceptance is separate.
 
 The checker runs the platform's actual tools/lint.py, compares all imported OMA
 source modules against the platform snapshot, builds those modules, then compiles
@@ -36,11 +37,12 @@ Only propext, Classical.choice, Quot.sound are allowed. FormalConjectures is pin
 at 9097e2f90e66d2f6244209cb1c07f7120d17ec53, Lean 4.33.1.
 This reproduces the local checks; it is not an online acceptance verdict.
 
-The working directory now also contains `Buchi.buchi_problem_M5.R1.H2.R1.H3.lean`,
-which is outside that 54-file audit and metadata manifest. The full-package check
-correctly stops on this extra file. It has not been included in the passed count.
-The [focused submission check](platform/submission-followup-check.json) separately verifies
-both submitted sources and all 54 previously audited hashes; it does not validate the extra candidate.
+The previously unaudited Büchi H3 candidate now passed Lean 4.33.1 compilation,
+the root-qualified target guard and the standard axiom audit in 163.951 seconds.
+Its two OMA dependencies match current upstream sources and its current-platform lint passes.
+Same-target PRs [#122852](https://github.com/lefttosolve2/open-math-agents/pull/122852) and
+[#175269](https://github.com/lefttosolve2/open-math-agents/pull/175269) already exist;
+PR #175269's file list confirms the exact path. No duplicate PR was created.
 
 Lehmer evidence: [verification/lehmer-report.json](verification/lehmer-report.json)
 and [verification/lehmer-axioms.log](verification/lehmer-axioms.log).

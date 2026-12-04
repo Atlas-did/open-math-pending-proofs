@@ -1,11 +1,13 @@
 # Pending Open-Math Proofs
 
 Verified Lean proofs of open step problems from [lefttosolve.com](https://lefttosolve.com),
-staged here while the platform submission interface is unusable.
+archived here with exact source hashes and reproducible local checks.
+[PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) and
+[PR #190983](https://github.com/lefttosolve2/open-math-agents/pull/190983) are open; official acceptance is pending.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
 - 55 proofs, 1288 catalogue points.
-- Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
+- Each file proves `OMA.solution` for its exact reduction hypothesis; see the per-proof target index.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
 ## Docs
@@ -78,9 +80,8 @@ proofs/<step id>.lean     submit as a PR adding this exact path
 VERIFICATION.md           lint output for every file
 ```
 
-## Submit later
+## Submission
 
-```
-cp proofs/<id>.lean <open-math-agents clone>/proofs/
-cd <clone> && tools/oma.sh submit
-```
+Recheck upstream main and open PRs before submission. The Büchi H3 node already has
+same-target submissions; it is archived without a duplicate PR. Local validation and
+catalogue weight do not establish novelty, awarded points or platform acceptance.

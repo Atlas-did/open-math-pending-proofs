@@ -1,6 +1,6 @@
 # Verification
 
-Release date: 2026-12-03; 54/54 current proofs passed.
+Release date: 2026-12-04; 55/55 current proofs passed.
 
 The checker runs the platform's `tools/lint.py`, compares all imported OMA source modules
 against the platform snapshot, builds those modules, and compiles each proof with the
@@ -16,6 +16,7 @@ This is a local reproduction of those checks, not a platform acceptance verdict.
 - [Full source hashes, targets, axioms and timings](docs/verification/latest.json)
 - [Audit report 1](docs/verification/2026-12-03-release-audit/report.json)
 - [Audit report 2](docs/verification/2026-12-03-erdos382-certificate/report.json)
+- [Audit report 3](docs/verification/2026-12-04-buchi-h3-audit/report.json)
 
 ## Reproduce
 
@@ -35,6 +36,7 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 
 | proof | lint target | result |
 | --- | --- | --- |
+| `Buchi.buchi_problem_M5.R1.H2.R1.H3` | `OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3` | passed |
 | `Erdos382.erdos_382.parts.ii.R1.H2.R1.H1` | `OMA.R_Erdos382_erdos_382_parts_ii_R1_H2_R1.H1` | passed |
 | `Erdos853.erdos_853.parts.i.R1.H2.R1.H1` | `OMA.R_Erdos853_erdos_853_parts_i_R1_H2_R1.H1` | passed |
 | `arxiv-2511.05603.R1.H1` | `OMA.R_arxiv_2511_05603_R1.H1` | passed |
@@ -95,4 +97,3 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 - Catalogue points do not establish novelty, awarded points or platform acceptance.
 - Online duplicate and PR checks are separate from kernel verification.
 - The separate mo-181683 proof is not included in this batch.
-| Buchi.buchi_problem_M5.R1.H2.R1.H3 | step | true | OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3 |
