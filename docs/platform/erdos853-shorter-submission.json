@@ -3,8 +3,7 @@
   "branch": "codex/erdos853-finite-gaps-shorter",
   "base": "7f5e0bbdd1037c502ba75c1568f45719830447b6",
   "checked_upstream": "cdaa0f49331ffc5c3d264d5526e79387a888fb13",
-  "fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930",
-  "head": "8d0f0c438a000abac15355c121006874be4ea35b",
+  "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
   "tree": "25ac48b881b15eedf5ca34eb878f64629b920e7b",
   "blob": "60fc8e35c2dd597d9cf92ff450fc0f7bf8bccbf9",
   "file": "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
@@ -12,16 +11,45 @@
   "old_length": 2181,
   "new_length": 1530,
   "exact_diff": "M\tproofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
-  "status": "branch_published_pr_not_observed_after_failed_creation",
+  "status": "pr_open",
   "api_blob_attempt": "HTTP 502 before any tree, commit or ref mutation",
   "remote_head_verified": true,
   "creation_attempt_utc": "2026-12-04T06:16:13.467821+00:00",
-  "creation_error": "unexpected end of JSON input\n",
   "remote_source_sha256_verified": true,
-  "graphql_creation_error": "gh: Something went wrong while executing your query on 2026-12-04T06:18:33Z. Please include `D05A:1F8A4F:EA298B:2D00298:6B125B2F` when reporting this issue.\n",
-  "checked_utc": "2026-12-04T06:20:00.690270+00:00",
-  "exact_head_pr_query": [],
-  "complete_author_title_search_count": 0,
-  "pending_mcp_form": true,
-  "next_action": "Reconcile actual remote PR state before any retry; MCP form requires user Submit"
+  "checked_utc": "2026-12-04T06:28:50.165717+00:00",
+  "pending_mcp_form": false,
+  "next_action": "Observe the official verdict for PR #190983 and this exact head; no new PR creation required",
+  "previous_head": "8d0f0c438a000abac15355c121006874be4ea35b",
+  "previous_fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930",
+  "history_simplification": "One parent: checked upstream ancestor; identical source and tree",
+  "github_compare": {
+    "status": "diverged",
+    "ahead_by": 1,
+    "behind_by": 3533,
+    "total_commits": 1,
+    "merge_base": "7f5e0bbdd1037c502ba75c1568f45719830447b6",
+    "files": [
+      {
+        "filename": "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+        "status": "modified"
+      }
+    ]
+  },
+  "simplified_creation_attempt_utc": "2026-12-04T06:25:37.277286+00:00",
+  "pr_number": 190983,
+  "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/190983",
+  "pr_state": "open",
+  "remote_diff_verified": true,
+  "remote_changed_files": [
+    "proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean"
+  ],
+  "current_commits": 1,
+  "check_run_count": 0,
+  "online_acceptance": "pending; no official verdict observed",
+  "historical_failed_creation_evidence": {
+    "exact_head_pr_query": [],
+    "complete_author_title_search_count": 0,
+    "creation_error": "unexpected end of JSON input\n",
+    "graphql_creation_error": "gh: Something went wrong while executing your query on 2026-12-04T06:18:33Z. Please include `D05A:1F8A4F:EA298B:2D00298:6B125B2F` when reporting this issue.\n"
+  }
 }

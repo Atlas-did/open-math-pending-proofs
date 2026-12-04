@@ -66,15 +66,16 @@ module-import and unused-tactic warnings remain in older modules.
 
 ## Platform progress and remaining external failure
 
-- Erdos853 finite gaps 74..106: current upstream local checker accepted the shorter proof
-  (1530 effective characters versus 2181). The one-file replacement branch is published and
-  its source hash matches. REST and GraphQL creation failed; no exact-head PR was observed
-  on recheck. An MCP creation form is awaiting user Submit; it is not a created PR.
-
+- Erdos853 finite gaps 74..106: the shorter proof (1530 effective characters versus 2181)
+  passed the current upstream local checker. [PR #190983](https://github.com/lefttosolve2/open-math-agents/pull/190983)
+  is open, with exactly one commit and one modified proof file. The remote source hash matches.
+  Its head is 242da3633015f08d65b3d2bd550d33969fb41b94. Official acceptance remains pending.
+  The previous creation form no longer needs submission.
 - mo-181683.R2.H1 passed the latest upstream local checker. The exact one-file branch was
-  subsequently pushed and its remote SHA verified at 1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f.
+  subsequently pushed and its remote SHA verified at f4c4ba14074b7dd007b88e51bb708e31f7459745.
   [PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) exists and is open, not merged.
   On 2026-12-04 the API returned zero check-runs, zero commit statuses and zero ordinary comments.
+  Its history now has one checked upstream parent; the proof and tree are unchanged.
   The earlier failed creation request is historical evidence only; do not create a duplicate PR.
   Batch-check workflow existence does not prove this PR/head pair has entered its census.
 - In the earlier 2026-12-03 snapshot, of the 54 archived proofs, 24 targets had upstream proof files, 29 were reported by the

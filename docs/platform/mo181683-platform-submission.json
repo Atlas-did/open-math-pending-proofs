@@ -2,17 +2,15 @@
   "created_utc": "2026-12-03T16:36:34.847089+00:00",
   "status": "pr_open",
   "branch": "codex/mo-181683-r2-h1-certified",
-  "head": "1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f",
+  "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
   "base": "7f5e0bbdd1037c502ba75c1568f45719830447b6",
-  "fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930",
   "file": "proofs/mo-181683.R2.H1.lean",
   "proof_sha256": "d9fa2bfecc8aa9c450eaccc13f390316a58a8210c0544260153bff47863d3669",
   "exact_local_diff": "A\tproofs/mo-181683.R2.H1.lean",
-  "method": "Non-force Git push with known fork and checked upstream parents",
+  "method": "Single-parent history cleanup with exact remote lease; identical proof and tree",
   "pr_created": true,
-  "checked_utc": "2026-12-04T04:58:39.671943+00:00",
+  "checked_utc": "2026-12-04T06:28:44.576436+00:00",
   "next_action": "Check official check-proof outcome before claiming platform acceptance",
-  "latest_exact_author_search": "complete; zero open matching PRs at this check",
   "request_source": "User explicitly requested gh CLI/API instead of the prior MCP form",
   "actual_creation_attempt": "POST /repos/lefttosolve2/open-math-agents/pulls via gh API; HTTP 502",
   "exact_head_query_after_attempt": {
@@ -24,18 +22,31 @@
     "total_count": 0,
     "incomplete_results": false
   },
-  "owner_decision": "Publish personal mathematical work now; postpone official platform submission",
   "number": 190196,
   "url": "https://github.com/lefttosolve2/open-math-agents/pull/190196",
   "pr_state": "open",
-  "actual_head": "1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f",
+  "actual_head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
   "created_utc_verified": "2026-12-04T04:55:10Z",
   "confirmation_method": "GitHub MCP search plus exact-head REST listing, PR details and proof blob SHA256",
-  "online_acceptance": "pending; no check-runs, statuses or bot comments at verification",
+  "online_acceptance": "pending; no official verdict observed after history cleanup",
   "remote_changed_files": [
     "proofs/mo-181683.R2.H1.lean"
   ],
   "remote_source_matches_accepted_sha256": true,
   "previous_record_status": "deferred_by_owner",
-  "record_note": "This remote observation supersedes the earlier local no-PR/deferred status. The PR was observed, not created, during this verification."
+  "record_note": "This remote observation supersedes the earlier local no-PR/deferred status. The PR was observed, not created, during this verification.",
+  "previous_head": "1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f",
+  "prepared_head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+  "local_linear_branch": "codex/mo-181683-r2-h1-linear",
+  "previous_fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930",
+  "history_simplification": "One checked upstream parent; identical proof and tree",
+  "history_prepared_utc": "2026-12-04T06:27:29.423022+00:00",
+  "latest_dependency_check": "Current main reduction and statement SHA256 matched the accepted checker inputs before preparing this history",
+  "current_commits": 1,
+  "check_run_count": 0,
+  "historical_superseded_fields": {
+    "latest_exact_author_search": "complete; zero open matching PRs at this check",
+    "owner_decision": "Publish personal mathematical work now; postpone official platform submission",
+    "fork_parent": "b46ed0b8b873271d72a1d5582f733475f7859930"
+  }
 }

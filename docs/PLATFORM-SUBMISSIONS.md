@@ -6,7 +6,7 @@
 
 [PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) 已存在、open、未合并；当前没有官方检查结果，平台验收仍待确认。
 2026-12-04 通过 GitHub API 复核：head 为
-`1aa453cd627aff8cc7b58dbf7f2bf86d03b0987f`，只改动一个证明文件；
+`f4c4ba14074b7dd007b88e51bb708e31f7459745`，只改动一个证明文件；
 check-runs 为 0、commit statuses 为 0、普通评论为 0。
 远端证明与通过本地检查的源码 SHA256 一致（见工作区 results/mo181683-platform-submission.json）。
 尚未证明被批量检查器收录，也没有平台验收结论。
@@ -120,24 +120,26 @@ Git 精确文件清单以提交 `14ce91258ec02eb5bdbcda25173143268dd691e8` 为�
 Lehmer 支线新增四条不限制素因子数量的局部同余声明，已编译和公理审计。
 它们作为个人研究成果公开；仍未关闭完整 A037225 节点。
 
-## 已验证的更短证明替换（2026-12-04）
+## 已提交的更短证明替换（2026-12-04）
+
+[PR #190983](https://github.com/lefttosolve2/open-math-agents/pull/190983) 已创建，当前 open，未合并，官方验收待确认。
+准确 head：`242da3633015f08d65b3d2bd550d33969fb41b94`。远端 PR 只有一个提交，
+仅替换 `proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean`，源码哈希与本地 accepted 版本一致。
 
 对当前上游已有的 26 条本地证明，按官方 `tools/prooflen.py` 比较，8 条满足
 “至少短 5% 且少 20 个有效字符”的替换门槛。这不表示新增解决了 8 道题。
+本轮选择完整节点：偶素数间隙 74..106。有效字符从 2181 减至 1530（少 651，约 29.8%）。
+当前上游本地检查器与准确目标审计返回 accepted。这里只是更短证明替换，不解决无界素数间隙猜想。
 
-本轮选择完整节点 `Erdos853.erdos_853.parts.i.R1.H2.R1.H1`：偶素数间隙 74..106。
-有效字符从 2181 减至 1530（少 651，约 29.8%）；当前上游检查器与准确目标审计返回 accepted。
-这里只是更短证明替换，不声称解决无界素数间隙猜想。
+首次 REST 和 GraphQL 创建失败，连接器也只渲染了表单。后将分支历史简化为单个上游父提交，
+保持证明源码和文件树完全不变；GitHub compare 返回准确的单文件差异，随后 CLI/API 成功创建 PR。
+这些观察不能证明所有历史创建错误都由提交历史引起。先前的创建表单无需再提交。
 
-[替换分支源码](https://github.com/Atlas-did/open-math-agents/blob/codex/erdos853-finite-gaps-shorter/proofs/Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean)
-已推送。远端 head 为 `8d0f0c438a000abac15355c121006874be4ea35b`，源码 SHA256 与本地 accepted 版本一致。
-本地差异核对只有该文件的 M（替换）操作。
+mo-181683 的 PR #190196 也已使用准确 lease 整理为单个上游父提交；其证明、文件树与已通过本地检查的版本一致。
+该 PR 当前 head 为 `f4c4ba14074b7dd007b88e51bb708e31f7459745`，仍仅新增一个证明文件。
+两个 PR 当前均未观察到官方 verdict；没有把本地 accepted 当成线上验收。
 
-创建 PR 的 REST 请求得到空 JSON 错误，GraphQL mutation 也返回 GitHub 服务错误。
-随后精确 head 查询及完整作者/标题查询均未发现 PR。MCP 已渲染创建表单，待用户 Submit；
-不能把该表单视为已创建。下次操作前必须再次核对远端，避免重复创建。
-
-- [提交与错误记录](platform/erdos853-shorter-submission.json)
+- [Erdős 853 实际提交状态](platform/erdos853-shorter-submission.json)
 - [官方本地 checker verdict](platform/erdos853-shorter-verdict.json)
 - [固定检查器输入哈希](platform/erdos853-shorter-check-inputs.json)
 - [更短证明门槛审计](platform/shorter-proof-audit.json)
