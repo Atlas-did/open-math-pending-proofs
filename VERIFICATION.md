@@ -120,3 +120,4 @@ prevents regeneration of a verified index. No GitHub writes are performed.
 | oeis-a243374.R1.H1 | step | true | OMA.R_oeis_a243374_R1.H1 |
 | oeis-a238268.R1.H1 | step | true | OMA.R_oeis_a238268_R1.H1 |
 | oeis-a230223.R1.H1 | step | true | OMA.R_oeis_a230223_R1.H1 |
+| oeis-a228428.R1.H1 | step | true | OMA.R_oeis_a228428_R1.H1 |
