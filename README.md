@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 85 proofs, 1769 catalogue points.
+- 86 proofs, 1783 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -97,6 +97,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a261176.R1.H1` | 12 | Delacorte layouts for n<=6 |
 | `oeis-a279040.R1.H1` | 22 | 503222=2*251611, least Goldbach prime 523 |
 | `oeis-a307542.R1.H1` | 14 | 63274 = 293 + 62981 |
+| `oeis-a316141.R1.H1` | 14 | n in (3,300] as p + F(k)*L(m) with p an odd prime |
 | `oeis-a361930.R1.H1` | 14 | P^4 = p + q^2 + r^3, primes P <= 100 |
 | `oeis-a362018.R1.H1` | 29 | 327^2 digits not a subsequence of 2^327 |
 | `oeis-a369831.R1.H1` | 16 | 24 first rows give 23 permanents |
