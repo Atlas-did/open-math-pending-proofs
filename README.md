@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 71 proofs, 1569 catalogue points.
+- 72 proofs, 1585 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -46,6 +46,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a083414.R1.H1` | 16 | i*n+k prime for coprime k, n<=30 |
 | `oeis-a087811.R1.H1` | 26 | primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200 |
 | `oeis-a087952.R1.H1` | 32 | prime = 1 mod n in (n^2, 2n^2) |
+| `oeis-a088910.R1.H1` | 16 | n <= 100 as signed sum of at most 5 distinct prime squares |
 | `oeis-a090530.R1.H1` | 16 | prime p <= 300: explicit multiple k with k-1, k+1 prime |
 | `oeis-a092950.R1.H1` | 32 | alternating-sum prime reached, n<=300 |
 | `oeis-a095017.R1.H1` | 16 | twin primes in (2^n, 2^(n+1)], n<=24 |
