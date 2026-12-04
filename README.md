@@ -4,7 +4,7 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 staged here while the platform submission interface is unusable.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 74 proofs, 1623 catalogue points.
+- 75 proofs, 1637 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
@@ -74,6 +74,7 @@ staged here while the platform submission interface is unusable.
 | `oeis-a214496.R1.H1` | 14 | twin primes (3^n+k)3^n +-1 |
 | `oeis-a214498.R1.H1` | 14 | twin primes (3^n+k)2^n +-1 |
 | `oeis-a216539.R1.H1` | 19 | 37 has no 3-term prime AP |
+| `oeis-a224794.R1.H1` | 14 | odd non-cubes m <= 300 are 2p - q^3 (explicit primes) |
 | `oeis-a228144.R1.H1` | 14 | primes j*10^k + m*10^n - 1 |
 | `oeis-a232186.R1.H1` | 14 | n=p+q and p^3+nq^2 prime, n<=100 |
 | `oeis-a234429.R1.H1.R1.H1` | 15 | digitSum(p^2)=m, m≡1 mod 9, m<=109 |
