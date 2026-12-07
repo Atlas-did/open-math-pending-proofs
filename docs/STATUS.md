@@ -7,6 +7,13 @@ and 298 source files are accounted for by SHA256. See
 [the publication record](GITHUB-PUBLICATION.md). [Open Math Agents PR #190196](https://github.com/lefttosolve2/open-math-agents/pull/190196) is open; official acceptance is pending.
 
 
+## 2026-12-08 update (autonomous check)
+
+- All 91 proofs in this archive are present at `proofs/<id>.lean` on upstream `lefttosolve2/open-math-agents@main` (54,323 proof files total); nothing here is awaiting submission.
+- The 14-file web upload in `Atlas-did/open-math-agents` (PR #1, branch `batch-2026-12-04`) was superseded: all 14 paths already exist upstream, 7 overwrote existing files at the PR base. PR #1 was closed on 2026-12-08.
+- Local checker sanity run (2026-12-08): `oeis-a095017.R1.H1.lean` passed lint, import build and compile in 99s; axioms limited to propext / Classical.choice / Quot.sound.
+- Desk probes returned only research-level targets (BSD Hasse-Weil continuation, semisimple Lie algebra simplicity); no warmup queue. New submissions require fresh proof work, not a re-upload.
+
 ## Deliverables
 
 | path | role | state |
