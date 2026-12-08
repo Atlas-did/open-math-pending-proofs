@@ -716,3 +716,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Built a consolidated teaching docx `ISP教学四课-2026-12-08.docx` (133 KB): lessons 1-4, the 4×4
   worksheet, FAQ and progress sheet, with the diagrams. Ready to send on the next IM turn.
 - Platform: runs unchanged (11:45 completed, 11:12 queued).
+
+### Round note: 2026-12-08 (goal round 116)
+
+- Math: formalized `ker_ne_bot_of_nilpotent` (NilpotentKernel.lean): a nonzero nilpotent operator on
+  a nontrivial space has nontrivial kernel (else injectivity would survive powers). Compiles status 0
+  / zero errors; added to the Lean index.
+- Platform: runs unchanged (11:45:completed | 11:12:queued).
