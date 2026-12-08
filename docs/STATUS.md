@@ -634,3 +634,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Desk sample returned only research-level targets (Grand Riemann Hypothesis H2, A201596 H2 on prime
   triple gaps, Filling Area Conjecture H1); no finite problem.
 - Platform: no new batch run; PR #227101 unchanged.
+
+### Round note: 2026-12-08 (goal round 104)
+
+- Tried a fresh PR from bot3/oeis-a276717 (current-base commit) to bypass the stale PR head: POST
+  /pulls returned 500 again, so #227101 stays the only submission.
+- Teaching: added an 8-question ISP FAQ (closed subspaces, Hilbert vs Banach, boundedness, Lomonosov,
+  eigenvectors, the "talking vectors" equivalence, and the verification status of the Claude paper).
+- Platform: no new batch run.
