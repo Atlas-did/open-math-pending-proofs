@@ -412,3 +412,15 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Study track: added `第04讲 读论文的方法` and `第03讲 自测题（含答案）`; both indexed.
 - Math practice: Exercise 1 of the ISP lecture formalized in `ISPExercise1.lean` (Lean 4.36).
 - Platform: batch-check still queued; PR #227101 open; PR creation 500.
+
+### Round note: 2026-12-08 (goal round 75, overnight)
+
+- Literature check corrected an earlier date: the Claude ISP paper was posted 2026-12-02 (not
+  November) and is still being independently audited; the 第03讲 wording now says "claimed, under
+  verification".
+- Found and read Müller–Tomilov, arXiv:2612.00340 (2026-11-30): a shorter proof of the OpenAI
+  negative solution to the hyperinvariant subspace problem, with explicit weights, Domar's theorem
+  and an irrational-rotation variant.
+- Added Obsidian lecture `第05讲 超不变子空间问题：比 ISP 弱，却先被解决` (definitions, construction,
+  Domar theorem, proof skeleton, ISP/HSP comparison, 4 exercises); indexed in the frontier README.
+- Platform: batch-check still queued; PR #227101 open; no new finite desk problem.
