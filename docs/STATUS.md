@@ -723,3 +723,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   a nontrivial space has nontrivial kernel (else injectivity would survive powers). Compiles status 0
   / zero errors; added to the Lean index.
 - Platform: runs unchanged (11:45:completed | 11:12:queued).
+
+### Round note: 2026-12-08 (goal round 117)
+
+- Added `docs/PLATFORM-BLOCKED-2026-12-08.md`: full evidence of the GitHub-side blocker (stale PR head,
+  census absence, 63 artifacts scanned, stuck queued run, 500 on PR creation) and a four-step recovery
+  plan. Another fresh-PR attempt returned 500.
