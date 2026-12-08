@@ -577,3 +577,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   The PR JSON still reports the old head sha; GitHub's PR head refresh appears delayed.
 - a306225's push hit an internal server error and will be retried.
 - Scanned 18 published verdict artifacts (bv-*): PR 227101 not among them yet.
+
+### Round note: 2026-12-08 (goal round 97)
+
+- GitHub PR metadata is lagging badly on this repository: the fork branch tip is 5e20fb10 (confirmed
+  by API and ls-remote), but PR 227101 still reports head f13cfd8, one old commit, mergeable null
+  ("unknown") after 20 minutes and after a PR body edit. Same repo id, same branch. This matches the
+  repo-wide merge-ref/metadata backlog; nothing on our side can force it.
+- refs/pull/227101/merge exists now, so once GitHub refreshes the head the batch census should see it.
+- Retried and completed the a306225 rebased push; all eight bot3 branches now exist.
