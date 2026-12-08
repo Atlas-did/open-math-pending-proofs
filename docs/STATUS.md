@@ -663,3 +663,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   (`lake build LehmerResearch KPhiUniform`, job bash-7766396585ea4f1a). The result will be recorded
   when it finishes; individual files already compiled this session.
 - Platform: no new batch run; PR #227101 unchanged.
+
+### Round note: 2026-12-08 (goal round 108)
+
+- Full Lehmer build finished successfully: `lake build LehmerResearch KPhiUniform` →
+  "Build completed successfully (18287 jobs)." Warnings only (deprecated push_neg, unused tactic);
+  no errors. This upgrades the evidence from per-file compiles to a full Lake build.
