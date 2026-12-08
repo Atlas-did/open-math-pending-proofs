@@ -974,3 +974,12 @@ can be resumed on request.
 - Implication: delta=3 needs a Seymour vertex near s, not s itself (consistent with the 2026
   distance bound). Documented in lecture 06 sections 14-15.
 - Platform: seven PRs open; #227682 merged; site still reports a349787 unsolved.
+
+### Round note: 2026-12-09 (SNC goal round 3/200)
+
+- delta=3 follow-up: literature (Wikipedia) agrees that minimum-outdegree vertices need not be
+  Seymour vertices, while a Seymour vertex exists nearby. Empirically checked 10,881 random
+  tournaments with delta=3 (n=8,9): in every one there is a minimum vertex s and a Seymour v with
+  v=s or s->v (distance <=1); zero failures.
+- Plan: aim at the distance-1 statement for delta=3 (a special case of Sadhukhan-Sen Conjecture 1.4).
+- Platform: 7/7 PRs open; site still reports a349787 unsolved.
