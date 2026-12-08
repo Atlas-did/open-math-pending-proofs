@@ -245,3 +245,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   `POST /pulls` returns HTTP 500/502 (also seen earlier as 429 "Too many pull requests" for this
   repository); GraphQL returns an internal error with an incident id. Retried three times with
   backoff, all failed. Branches and proofs stay ready for retry.
+
+### Round note: 2026-12-08 (goal round 55)
+
+- All 8 self-proven step branches are now pushed to the fork (a283875 retried successfully).
+- Lehmer: recompiled `Lehmer5.lean` (93s); four key declarations audited, axioms exactly
+  propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-lehmer5.log`.
+- Pull-request creation still returns HTTP 500/502 from GitHub; retrying with backoff.
