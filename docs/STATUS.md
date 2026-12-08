@@ -586,3 +586,13 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   repo-wide merge-ref/metadata backlog; nothing on our side can force it.
 - refs/pull/227101/merge exists now, so once GitHub refreshes the head the batch census should see it.
 - Retried and completed the a306225 rebased push; all eight bot3 branches now exist.
+
+### Round note: 2026-12-08 (goal round 98)
+
+- Downloaded and scanned all 63 published bv-* verdict artifacts of the 11:45Z run: PR #227101 does
+  not appear in any of them, confirming it was excluded by the census at run start (before its merge
+  ref existed).
+- Important timing consequence: batch-check uses a non-cancelling concurrency group, so the next
+  census may not start until this long run ends; our PR may therefore miss this whole cycle.
+- GitHub still reports the PR head as the old commit f13cfd8 although the fork branch tip is 5e20fb10;
+  the metadata backlog persists.
