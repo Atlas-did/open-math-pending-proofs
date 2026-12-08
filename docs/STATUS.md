@@ -1103,3 +1103,10 @@ can be resumed on request.
   36 cases had |B|=2; in all of them every a in A had exactly one in-A out-neighbour, pointed to both
   B-vertices, d+(a)=3, and d++(a)>=4. Zero failures on both checks. Logged as lecture 06 section 29.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 19/200)
+
+- SNC: proved the |B|=2 sum bound in Lean: sum_{a in A} d+(a) <= 9, via arc splitting (A->A plus
+  A->B), e(A)<=3 and e(A,B)<=|A||B|=6. DeltaThree.lean compiles status 0, zero errors.
+  Next: lower bound 9 from d+(a)>=3 and |A|=3, then equality forcing.
+- Platform: seven PRs open.
