@@ -955,3 +955,11 @@ can be resumed on request.
 - #227682 (merged) appears in rej.tsv/reviewed.tsv as a closed PR, not via this route.
 - GitHub API is currently returning 502 on blob/merge-upstream calls, which blocked the plan to rewrite
   each branch onto current main; will retry.
+
+### Round note: 2026-12-08 (SNC goal round 1/200)
+
+- SNC study: proved the delta=2 case by hand (min outdegree 2 => the min vertex is Seymour) and
+  formalized it in Lean (`DeltaTwo.lean`, status 0, zero errors); the delta=1 lemma stays in
+  `DeltaOne.lean`. Proof and Lean notes appended to the vault lecture 06.
+- Platform: seven PRs still open (#227704, #227672, #227679, #227680, #227694, #227697, #227709);
+  #227682 remains merged; the site still reports oeis-a349787 solved=false.
