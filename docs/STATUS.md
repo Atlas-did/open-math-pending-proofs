@@ -268,3 +268,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   `results/local-recheck-2026-12-08-oeis158110.log`.
 - Pull-request creation on lefttosolve2 still returns HTTP 500; the ego-browser fallback needs a
   fresh task-space API and was not completed. Branches stay ready.
+
+### Round note: 2026-12-08 (goal round 58)
+
+- Lehmer: recompiled `LehmerSmallOmega.lean` (64s); `totient_four_ordered_ne`,
+  `totient_ne_of_squarefree_small_omega`, `a037225_small_omega` audited, axioms exactly
+  propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-smallomega2.log`.
+- The web fallback is also down: the GitHub compare URL for the fork branch returns HTTP 500.
+  Manual click-to-create links are recorded in `docs/PENDING-PRS.md`, but the server must recover first.

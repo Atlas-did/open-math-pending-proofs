@@ -19,3 +19,16 @@ Proof sources: `docs/independent/oeis-a306225...` (one file) and the compiled fi
 `D:/MathResearch/lean/platform-check/.../Solution_*.lean`. Retry with:
 
     gh pr create --repo lefttosolve2/open-math-agents --base main --head Atlas-did:<branch> --title "proof: <step>"
+
+## Manual fallback: click-to-create links
+
+When the API keeps returning 500, open each link and press "Create pull request":
+
+- oeis-a306225: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a306225-h2r1h1?expand=1
+- oeis-a276717: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a276717-h2r1h1?expand=1
+- oeis-a283875: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a283875-h2r1h1?expand=1
+- oeis-a303363: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a303363-h2r1h1?expand=1
+- oeis-a338019: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a338019-h2r1h1?expand=1
+- oeis-a349787: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a349787-h2r1h1?expand=1
+- oeis-a087952: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a087952-h2r1h1?expand=1
+- oeis-a256119: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a256119-h2r1h1?expand=1
