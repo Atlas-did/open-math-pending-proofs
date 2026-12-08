@@ -836,3 +836,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - The next creation (a306225) immediately returned 500 again, so creation is still tightly rate
   limited. Plan: open the remaining five branches one per attempt, spaced out, never in a burst.
 - #227101 (a276717) still has the stale head; close/reopen from bot3/oeis-a276717 later.
+
+### Round note: 2026-12-08 (goal round 134)
+
+- PR #227672: still mergeable=unknown, and GET refs/pull/227672/merge returns Not Found — GitHub's
+  merge-ref computation is still broken for the repo (which is why batch-check exists). The PR itself
+  is open with one file.
+- Retry for a306225 returned 500 again: creation rate limit is roughly one PR per long window.
+- Batch runs unchanged (11:45 completed, 11:12 queued).
