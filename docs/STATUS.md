@@ -314,3 +314,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   this repository"; one attempt per round is being made to avoid triggering abuse limits.
 - Lehmer: recompiled `KPhiReviewAudit.lean` (106s) and `Lehmer5Audit.lean` (47s), axiom prints clean.
   Log at `results/local-recheck-2026-12-08-audits.log`.
+
+### Round note: 2026-12-08 (goal round 63)
+
+- PR #227101 still open, no review comments (checked via REST).
+- Next PR attempt returns HTTP 500; the repository-level PR creation throttle is still active.
+- Lehmer: recompiled `LehmerExtensionExamples.lean` (32s, axiom print clean) and
+  `LehmerExtensionProbe.lean` (28s, probe file). Log at
+  `results/local-recheck-2026-12-08-extension-examples.log`.
