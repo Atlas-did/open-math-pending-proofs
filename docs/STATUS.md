@@ -184,3 +184,13 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   `docs/blocked/agoh-h2/`; worknote updated. Do not submit this step.
 - Local ASR capability installed (faster-whisper + av pinned + yt-dlp in Python 3.12 venv);
   transcription of external videos now possible without platform subtitles.
+
+### Round note: 2026-12-08 (goal round 49)
+
+- Lehmer: recompiled `KPhi.lean` (185s); four declarations audited
+  (`k_totient_two_ne`, `odd_of_k_totient_eq`, `squarefree_of_k_totient_eq`, `k_totient_four_ordered`),
+  axioms exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-kphi.log`.
+- Archive counts re-checked: 91 proof files, README's 91 / 1887 points still consistent.
+- Local ASR pipeline documented (faster-whisper, 8-minute chunking); full Tao ISP transcript at
+  `D:/MathResearch/tools/asr/tao_full.txt`.
