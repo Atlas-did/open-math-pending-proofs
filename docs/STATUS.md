@@ -203,3 +203,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Formalize pool re-sampled (Lyapunov, ultimate core model, cosmic censorship, BSD rank ≥ 2,
   Grothendieck–Teichmüller): all are conceptual questions without a crisp Lean statement; no
   submission this round.
+
+### Round note: 2026-12-08 (goal round 51)
+
+- Lehmer: recompiled `KPhiSmallOmega.lean` (82s, exit 0); `k_totient_ne_of_small_omega`,
+  `quotient_le_two`, `totient_lower_bound` audited, axioms exactly propext / Classical.choice /
+  Quot.sound. Log at `results/local-recheck-2026-12-08-smallomega.log`.
+- Platform: upstream tree API returned an empty body (rate limit); no new-step scan this round.
