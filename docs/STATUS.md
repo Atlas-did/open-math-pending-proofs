@@ -779,3 +779,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Math: proved `rshift_pow_zero_on_zeroPrefix` — the shift is nilpotent of index at most d-k on
   zeroPrefix k. Both Exercise2 and ISPExercise2 compile status 0 / zero errors; Lean index updated.
 - Platform: runs unchanged (11:45:completed | 11:12:queued); PR head f13cfd82.
+
+### Round note: 2026-12-08 (goal round 126)
+
+- Teaching correctness: added a caveat to Lesson 1 that the finite-dimensional model also has the
+  kernel-chain invariant subspaces span{e_0,...,e_{j-1}}, which the infinite ℓ² unilateral shift does
+  not have; the model demonstrates tails, not a classification.
+- Platform: runs unchanged (11:45:completed | 11:12:queued).
