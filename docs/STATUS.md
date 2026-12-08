@@ -283,3 +283,14 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   both in-file axiom audits show only propext / Classical.choice / Quot.sound. Log at
   `results/local-recheck-2026-12-08-obstructions.log`.
 - Pull-request creation still returns HTTP 502; retried once this round, no change.
+
+### Round note: 2026-12-08 (goal round 60)
+
+- Scanned all 24,872 reductions for self-proven hypotheses: 44 such steps exist; after availability
+  checks only the 8 already prepared are unclaimed. The free-step opportunity set is exhausted.
+- Lehmer: recompiled `Lehmer4.lean` (62s) and `Lehmer2.lean` (32s); all audited declarations depend
+  only on propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-lehmer24.log`.
+- Desk sampling found four new available steps (Erdos1065, a Beal 1-point step, oeis-a039824,
+  Erdos5); all are research-level, none is a finite check.
+- PR creation still returns HTTP 502.
