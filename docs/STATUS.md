@@ -224,3 +224,13 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   (compile ok, lint ok, axioms propext/Classical.choice/Quot.sound). Submission is **blocked**:
   the Atlas-did fork returns HTTP 500 on git access and on ref creation, so no PR could be opened.
   Proof kept at `docs/independent/oeis-a306225.R1.H2.R1.H1.lean`.
+
+### Round note: 2026-12-08 (goal round 53)
+
+- Fork access recovered: the branch `bot/oeis-a306225-h2r1h1` was pushed to
+  `Atlas-did/open-math-agents` (commit `fe50436`) via git plumbing after the contents API returned 500.
+- Pull-request creation is **blocked by token permissions**: the PAT authenticates as Atlas-did but
+  `POST /repos/lefttosolve2/open-math-agents/pulls` returns 403 "Resource not accessible by
+  personal access token"; `gh` is not logged in (keyring entry missing). No PR was opened.
+- Needs the owner: run `gh auth login` (browser/device flow) or issue a token with
+  Pull requests: write on lefttosolve2/open-math-agents. Proof and branch are ready.
