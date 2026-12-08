@@ -1008,3 +1008,11 @@ can be resumed on request.
   lecture 06 section 19. Remaining unverified: the generic-rank = maximum-matching argument in the
   block setting.
 - Platform: 7/7 PRs open; site still reports a349787 unsolved.
+
+### Round note: 2026-12-09 (SNC goal round 7/200)
+
+- SNC: wrote the self-contained proof that generic rank equals the maximum matching size (both
+  directions: nonzero minor yields a matching; max matching gives a nonvanishing monomial), and
+  explained the paper's block-diagonal use for L and N. Added as lecture 06 section 20.
+  Remaining: Section 4 (extremal construction) and the delta=3 Lean formalization.
+- Platform: 7/7 PRs open; site still reports a349787 unsolved.
