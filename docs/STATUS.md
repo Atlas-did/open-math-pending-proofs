@@ -754,3 +754,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   303363, 338019, 349787, 087952, 256119), so none has been claimed by someone else; the pending
   proofs remain valid targets.
 - Platform: runs unchanged (11:45 completed, 11:12 queued); PR head stale.
+
+### Round note: 2026-12-08 (goal round 122)
+
+- Desk sample: oeis-a256555.R1.H2 (14 pts, open tail; H1 is the finite box but two open PRs already
+  claim it: #212391 and the batch #192982, so H1 is off-limits) and
+  opg-seymours-self-minor-conjecture.R2.H1 (30 pts, graph minors, research-level).
+- Platform: runs unchanged; PR head stale.
