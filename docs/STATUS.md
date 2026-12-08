@@ -260,3 +260,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   token are fine. On `lefttosolve2/open-math-agents` every `POST /pulls` returns 500/502, and even
   fork-side blob creation returns 500 — the target repo is under a repo-level throttle/outage.
 - Branches remain pushed and ready; retry later.
+
+### Round note: 2026-12-08 (goal round 57)
+
+- Lehmer: recompiled `OEIS158110.lean` (30s); `coeff_L_one`, `coeff_L_two`, `constantCoeff_L`,
+  `hasSubst_L` audited, axioms exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-oeis158110.log`.
+- Pull-request creation on lefttosolve2 still returns HTTP 500; the ego-browser fallback needs a
+  fresh task-space API and was not completed. Branches stay ready.
