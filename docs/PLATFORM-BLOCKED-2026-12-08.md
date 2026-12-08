@@ -15,6 +15,13 @@
 - POST /pulls returns HTTP 500 (repo-level rate limit) for new PRs; /api/pending open-rejections for
   Atlas-did returns 0 entries, so the platform has not registered the PR as pending either.
 
+## Update (21:4x local)
+
+- A brief API window allowed creating PR #227672 for a303363.R1.H2.R1.H1 (head 920819a, one file).
+- The next creations returned 500 again, so the window is roughly one PR per long interval.
+- Even the new PR has no refs/pull/227672/merge and mergeable=unknown: merge-ref computation is
+  broken repo-wide, which is exactly why the batch census exists.
+
 ## Interpretation
 
 Two independent GitHub-side failures: (1) stale PR metadata and (2) batch census not picking the PR

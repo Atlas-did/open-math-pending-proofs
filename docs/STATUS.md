@@ -844,3 +844,8 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   is open with one file.
 - Retry for a306225 returned 500 again: creation rate limit is roughly one PR per long window.
 - Batch runs unchanged (11:45 completed, 11:12 queued).
+
+### Round note: 2026-12-08 (goal round 135)
+
+- a306225 retry: 500 again. Updated PLATFORM-BLOCKED with the #227672 success window and the
+  merge-ref absence for the new PR.
