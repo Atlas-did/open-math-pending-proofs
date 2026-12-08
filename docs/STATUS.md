@@ -506,3 +506,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Sources used: the local 64-minute Tao transcript (tao_full.txt), Badea's Hexagon explainer
   (2612.00458, 2026-12-04), and the Anthropic paper timeline.
 - Platform: batch-check still in_progress (11:45Z), PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 87)
+
+- Teaching: Lesson 1 delivered to the user (Hilbert space, bounded operators, invariant subspaces,
+  the right shift's tails, no eigenvectors). Draft for Lesson 2 (三 dead ends + limit of finite
+  dimensional operators) is in the vault at 数学前沿/教学·ISP 第2课（草稿）.
+- Platform: batch-check still in_progress (11:45Z, >40 min); PR #227101 open; site still unsolved.
