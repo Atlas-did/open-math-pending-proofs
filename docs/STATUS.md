@@ -869,3 +869,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - a087952 and a256119 creation attempts both returned 500; five PRs remain open, two branches still
   unsubmitted. Rate-limit window is closed again.
 - Batch runs unchanged (11:45:completed | 11:12:queued).
+
+### Round note: 2026-12-08 (goal round 139)
+
+- #227694 opened for a087952 (head 074f97e, one file). a256119 then returned 502, so it is the last
+  branch without a PR. Six PRs are open now: #227101 (stale head), #227672, #227679, #227680, #227682,
+  #227694.
