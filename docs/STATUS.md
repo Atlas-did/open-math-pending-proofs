@@ -345,3 +345,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: `Tamarkin.lean` (29s) and `Wieferich.lean` (28s) recompiled; in-line audits:
   Tamarkin lemmas only propext/Classical.choice/Quot.sound, `add_pow_modEq_sq` only propext.
   Log at `results/local-recheck-2026-12-08-tamarkin.log`.
+
+### Round note: 2026-12-08 (goal round 67)
+
+- Diagnosed the merger path: `check-proof.yml` does not run for fork PRs until approved, but
+  `batch-check.yml` (every 30 min, trusted, on main) compiles open PRs in a sandbox and emits verdicts
+  that `backlog.yml` consumes. So PR #227101 is in the batch queue; the platform page still reports
+  the step unsolved (checked via the site API).
+- Lehmer: `Mcriterion.lean` (29s) and `Structure.lean` (28s) recompiled. Log at
+  `results/local-recheck-2026-12-08-mcriterion.log`.
