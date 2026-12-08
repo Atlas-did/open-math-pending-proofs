@@ -568,3 +568,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   verdicts.jsonl). Downloaded them and searched for PR 227101: not present yet, so our shard has
   either not been published or has no verdict for us yet. done.tsv in bv-3 alone lists 21,459 routes.
 - Platform: run still in_progress; PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 96)
+
+- Root-cause attempt: our PR was absent from the batch census. Rebuilt seven branches on the current
+  upstream main (7656699a) and force-pushed #227101's branch to the new commit 5e20fb10; the fork
+  branch tip is confirmed by the API, and refs/pull/227101/merge now exists (it did not before).
+  The PR JSON still reports the old head sha; GitHub's PR head refresh appears delayed.
+- a306225's push hit an internal server error and will be retried.
+- Scanned 18 published verdict artifacts (bv-*): PR 227101 not among them yet.
