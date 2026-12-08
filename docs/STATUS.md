@@ -710,3 +710,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   one-dimensional invariant subspace, over any field. Compiles status 0 / zero errors. Added to the
   Lean index and Lesson 1 notes.
 - Platform: no change (11:45 completed, 11:12 queued; PR head stale).
+
+### Round note: 2026-12-08 (goal round 115)
+
+- Built a consolidated teaching docx `ISP教学四课-2026-12-08.docx` (133 KB): lessons 1-4, the 4×4
+  worksheet, FAQ and progress sheet, with the diagrams. Ready to send on the next IM turn.
+- Platform: runs unchanged (11:45 completed, 11:12 queued).
