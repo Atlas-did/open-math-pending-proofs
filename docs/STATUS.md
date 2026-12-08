@@ -863,3 +863,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   in fact created it. So five PRs are open now: #227101 (a276717, stale head), #227672 (a303363),
   #227679 (a306225), #227680 (a283875), #227682 (a349787).
 - Remaining branches to submit: a087952, a256119. The a087952 attempt returned 502.
+
+### Round note: 2026-12-08 (goal round 138)
+
+- a087952 and a256119 creation attempts both returned 500; five PRs remain open, two branches still
+  unsubmitted. Rate-limit window is closed again.
+- Batch runs unchanged (11:45:completed | 11:12:queued).
