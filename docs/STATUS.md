@@ -276,3 +276,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-smallomega2.log`.
 - The web fallback is also down: the GitHub compare URL for the fork branch returns HTTP 500.
   Manual click-to-create links are recorded in `docs/PENDING-PRS.md`, but the server must recover first.
+
+### Round note: 2026-12-08 (goal round 59)
+
+- Lehmer: recompiled `LehmerObstructions.lean` (29s) and `LehmerResidueThree.lean` (exit 0);
+  both in-file axiom audits show only propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-obstructions.log`.
+- Pull-request creation still returns HTTP 502; retried once this round, no change.
