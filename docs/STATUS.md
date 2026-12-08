@@ -849,3 +849,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 
 - a306225 retry: 500 again. Updated PLATFORM-BLOCKED with the #227672 success window and the
   merge-ref absence for the new PR.
+
+### Round note: 2026-12-08 (goal round 136)
+
+- Three new PRs now open: #227672 (a303363), #227679 (a306225), #227680 (a283875), each one file, plus
+  the older #227101 (a276717). The window then closed again (500/502), so three branches remain:
+  a349787, a087952, a256119.
+- Note: the fine-grained token in the fork's git config lacks PR permissions; use gh's classic token.
