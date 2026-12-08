@@ -761,3 +761,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   claim it: #212391 and the batch #192982, so H1 is off-limits) and
   opg-seymours-self-minor-conjecture.R2.H1 (30 pts, graph minors, research-level).
 - Platform: runs unchanged; PR head stale.
+
+### Round note: 2026-12-08 (goal round 123)
+
+- Math: proved `zeroPrefix_succ_lt` — the invariant chain is strictly decreasing:
+  zeroPrefix (k+1) < zeroPrefix k for k < d. Both Exercise2.lean and ISPExercise2.lean compile
+  status 0 / zero errors; Lean index updated.
+- Platform: runs unchanged (11:45:completed | 11:12:queued).
