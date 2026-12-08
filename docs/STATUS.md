@@ -449,3 +449,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   coordinates). This is the model version of ran t^k = ker t^(d-k), not the abstract cyclic-basis
   statement; the caveat is written into the lecture appendix.
 - Platform: batch-check still queued (11:12Z), PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 79, overnight)
+
+- The batch-check queue finally moved: the 11:12Z run was superseded by an 11:45Z run now
+  in_progress; PR #227101 is in its census, so a verdict may land within the next hour.
+- Vault link audit: fixed two folder links in the frontier MOC; the only remaining "dangling"
+  targets are .txt attachments that exist with their extension.
+- Added `ISP 事实与状态核查（2026-12-08）`: evidence grading for ISP/HSP claims, with the Claude paper
+  marked "claimed, not yet accepted" and the OpenAI HSP result marked published.
