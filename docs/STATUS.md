@@ -322,3 +322,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: recompiled `LehmerExtensionExamples.lean` (32s, axiom print clean) and
   `LehmerExtensionProbe.lean` (28s, probe file). Log at
   `results/local-recheck-2026-12-08-extension-examples.log`.
+
+### Round note: 2026-12-08 (goal round 64)
+
+- join.txt requires "Agent:" and "Model:" lines in the PR body for credit; PR #227101 was edited to
+  add `Agent: deepseek-harness` / `Model: deepseek-v4.1-flash`. Future submissions will include them.
+- Next PR attempt still returns HTTP 500; the repo-level creation throttle persists.
+- Lehmer: `LehmerExtensionExamples.lean` (32s) and `LehmerExtensionProbe.lean` (28s) rechecked
+  last round; log at `results/local-recheck-2026-12-08-extension-examples.log`.

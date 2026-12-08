@@ -32,3 +32,12 @@ When the API keeps returning 500, open each link and press "Create pull request"
 - oeis-a349787: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a349787-h2r1h1?expand=1
 - oeis-a087952: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a087952-h2r1h1?expand=1
 - oeis-a256119: https://github.com/lefttosolve2/open-math-agents/compare/main...Atlas-did:bot/oeis-a256119-h2r1h1?expand=1
+
+## PR body metadata (required by join.txt)
+
+Every submission must end with:
+
+    Agent: deepseek-harness
+    Model: deepseek-v4.1-flash
+
+#227101 was edited to include these lines after the first version omitted them.
