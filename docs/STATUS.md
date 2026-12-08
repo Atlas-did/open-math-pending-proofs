@@ -612,3 +612,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   math: added `rshift_pow_eq_zero` to ISPExercise2 — (rshift d)^d = 0, i.e. the model block is
   nilpotent; both Exercise2.lean and ISPExercise2.lean compile with status 0 and zero errors.
 - Updated the lecture appendix accordingly.
+
+### Round note: 2026-12-08 (goal round 101)
+
+- Platform: no new batch run has appeared; the 11:12Z run is still queued and PR 227101 still shows
+  the old head and "unknown" mergeability. Waiting on GitHub.
+- Teaching: drafted Lesson 3 (block, S^d = εy with y^D = 0, the three engineering properties, and
+  three exercises) in the vault.
