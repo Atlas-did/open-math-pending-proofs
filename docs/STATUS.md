@@ -362,3 +362,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the old fork main, so its diff was not a single addition).
 - Lehmer: `OEIS158110Fourteen.lean` (37s) and `OEIS158110Recurrence.lean` (29s) recompiled. Log at
   `results/local-recheck-2026-12-08-oeis158110b.log`.
+
+### Round note: 2026-12-08 (goal round 69)
+
+- Batch-check workflow state checked: the latest run was queued at 11:12Z (workflow_dispatch), the
+  previous completed at 09:52Z. PR #227101 is waiting for that batch run; the platform still reports
+  the step unsolved.
+- Lehmer: `Oma.lean` (31s) and `PlatformAlgebraProbe.lean` (29s, algebra_audit axiom-clean) recompiled;
+  `LehmerLiteratureProbe.lean` is a #check probe and exits 1 by design. Log at
+  `results/local-recheck-2026-12-08-oma.log`.
