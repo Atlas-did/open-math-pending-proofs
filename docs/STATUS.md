@@ -773,3 +773,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 
 - Discoverability: added the teaching archive to the archive README's Docs list.
 - Platform: runs unchanged; PR head stale.
+
+### Round note: 2026-12-08 (goal round 125)
+
+- Math: proved `rshift_pow_zero_on_zeroPrefix` — the shift is nilpotent of index at most d-k on
+  zeroPrefix k. Both Exercise2 and ISPExercise2 compile status 0 / zero errors; Lean index updated.
+- Platform: runs unchanged (11:45:completed | 11:12:queued); PR head f13cfd82.
