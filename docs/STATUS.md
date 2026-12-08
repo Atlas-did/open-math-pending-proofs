@@ -476,3 +476,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Study track: added Mermaid dependency diagrams to 第03讲 (Lemma 1 → Lemma 2 → tower → Fibers →
   Splitting → Limit) and a comparison chart to 第05讲 (ISP vs HSP, claimed vs negated).
 - Platform: the 11:45Z batch-check is still in_progress; PR #227101 still open.
+
+### Round note: 2026-12-08 (goal round 83)
+
+- Correction: `ISPExercise2.lean` did NOT compile when first reported in round 78. The elaboration
+  error was hidden because only the tail of the compiler output was printed. The proof had a wrong
+  case split in the positive branch of the iterate lemma; it is fixed now, and all three files were
+  re-verified with exit status 0 and zero errors (ISPExercise1/2/3).
+- Platform: batch-check still in_progress (11:45Z); PR #227101 open.
