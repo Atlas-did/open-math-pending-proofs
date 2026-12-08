@@ -540,3 +540,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   T e1 = e2 + εe3, see span{e2} stops being invariant, compute T²e1 = 2εe4 and T³=0. Numbers checked
   with numpy.
 - Platform: batch unchanged (64 shards still in_progress at the same publish step); PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 92)
+
+- Strong evidence for the pending eight: copied them into `proofs/` and ran the official
+  `tools/verify_proofs.py` against the live 2026-12-08 snapshot and pinned Lean project. Output:
+  "Lint passed for 8 proofs; building 8 imports", then all eight OK (35-79 s each).
+- Added `docs/VERIFIED-2026-12-08-eight-steps.md`; README counts updated to 99 proofs / 2011 points.
+- Platform: batch-check still in_progress (11:45Z); PR #227101 open.
