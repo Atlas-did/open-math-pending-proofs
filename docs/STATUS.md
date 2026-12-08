@@ -152,3 +152,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   depends on exactly propext / Classical.choice / Quot.sound. Log at
   `results/local-recheck-2026-12-08-omega7.log`.
 - Platform: checked all sampled reductions for an in-file proof of one of the 28 unclaimed steps; none.
+
+### Round note: 2026-12-08 (goal round 45)
+
+- Extended `tools/verify_proofs.py` to audit problem proofs (non-step): the target guard now uses the
+  linter's `type_of% @…` expression instead of assuming a Prop-valued step def.
+- Regression: `mo-457782` now passes the full local pipeline (lint + dependency build + compile +
+  axiom audit) in 95s; report at `D:/MathResearch/tmp/verify-mo2/report.json`.
+- Step proofs unchanged: `oeis-a100593.R1.H2` style targets still take the `_root_.` guard.

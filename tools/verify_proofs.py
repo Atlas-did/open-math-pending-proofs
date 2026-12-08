@@ -152,11 +152,13 @@ def main():
         proof, row = pair
         lint = row["lint"]
         target, theorem = lint["target"], lint["theorem"]
-        if lint["type"] != "step" or lint.get("skipAxiomsOf"):
-            raise RuntimeError("This checker expects ordinary step proofs")
+        if lint.get("skipAxiomsOf"):
+            raise RuntimeError("This checker does not audit proofs that skip axioms")
+        # Step proofs name a Prop-valued def; problem proofs carry a type_of% expression.
+        target_expr = ("_root_." + target) if lint["type"] == "step" else target
         guarded = project / ("LocalReleaseAudit_" + uuid.uuid4().hex + ".lean")
         nonce = "LOCAL_RELEASE_AUDIT_" + uuid.uuid4().hex
-        trailer = (f"\nexample : _root_.{target} := _root_.{theorem}\n"
+        trailer = (f"\nexample : {target_expr} := _root_.{theorem}\n"
                    f'#print "{nonce}"\n#print axioms {theorem}\n')
         guarded.write_bytes(proof.read_bytes() + trailer.encode("utf-8"))
         try:
