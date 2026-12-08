@@ -1063,3 +1063,11 @@ can be resumed on request.
   |B|=1 contradiction (forcing a 2-cycle in A). Only |B|=2 remains, needing the double count
   sum_{a in A} d+(a) = e(A)+e(A,B).
 - Platform: seven PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 14/200)
+
+- SNC: empirical check for delta=4: 2635 random tournaments on 10 vertices with min outdegree 4, zero
+  cases where no minimum vertex is Seymour; logged as evidence (not proof). Also recorded in the
+  lecture why the remaining |B|=2 Lean step is heavy (arcs-in-A <= 3 via an injection to 2-subsets,
+  and the double count sum d+(a) = e(A)+e(A,B)).
+- Platform: 7/7 PRs open.
