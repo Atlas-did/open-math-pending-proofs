@@ -793,3 +793,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   tracker dates it 2026-10-06), while Müller–Tomilov's paper says "recently". Softened the notes to
   "2026 (reported October)" so the teaching material does not overstate a date.
 - Platform: no new batch run; PR head still stale.
+
+### Round note: 2026-12-08 (goal round 128)
+
+- Math: proved `rshift_mem_ker_pow` — the kernel chain ker(rshift^j) is invariant as well
+  ((t^j)(t x) = t^(j+1)x = t((t^j)x) = 0). Both files compile status 0 / zero errors; Lean index
+  updated. This complements the tail chain (zeroPrefix) with the other invariant family visible only
+  in the finite-dimensional model.
+- Platform: runs unchanged (11:45:completed | 11:12:queued).
