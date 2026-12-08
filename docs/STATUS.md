@@ -890,3 +890,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   #227697 a256119, #227709 a338019 (created from a renamed bot3b branch after the original
   branch kept returning 500; head 205dc41, one file).
 - #227101 is still open with the stale head; closing it returned 500 and will be retried.
+
+### Round note: 2026-12-08 (goal round 142)
+
+- Confirmed via the web UI that #227101 is Closed (the PATCH attempts returned 500 but took effect).
+- Verified all eight replacement PRs are open with one file each: #227704, #227672, #227679, #227680,
+  #227682, #227694, #227697, #227709. Submission line is now clean: one PR per step.
