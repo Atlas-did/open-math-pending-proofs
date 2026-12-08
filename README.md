@@ -28,6 +28,7 @@ See `docs/VERIFIED-2026-12-08-eight-steps.md`; official verifier passes all 8 wi
 - docs/STATUS.md — repository map, verification matrix, audit responses
 - docs/PROOF-INDEX.md — per-proof sha256 and lint status
 - docs/FINDINGS.md — false/skipped steps
+- docs/teaching-isp/ — self-contained ISP course (lessons, worksheet, FAQ, Lean index)
 
 | step | points | idea |
 | --- | --- | --- |

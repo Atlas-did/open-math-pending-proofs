@@ -768,3 +768,8 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   zeroPrefix (k+1) < zeroPrefix k for k < d. Both Exercise2.lean and ISPExercise2.lean compile
   status 0 / zero errors; Lean index updated.
 - Platform: runs unchanged (11:45:completed | 11:12:queued).
+
+### Round note: 2026-12-08 (goal round 124)
+
+- Discoverability: added the teaching archive to the archive README's Docs list.
+- Platform: runs unchanged; PR head stale.
