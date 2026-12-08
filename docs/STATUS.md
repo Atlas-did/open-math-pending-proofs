@@ -1024,3 +1024,11 @@ can be resumed on request.
   |H|<=d, and the final M+d violation). Added as lecture 06 section 21, with an explicit list of what
   is checked vs not (Proposition 2.1 not line-checked; nothing formalized).
 - Platform: 7/7 PRs open; latest batch run: 2026-12-08T14:28:46Z in_progress.
+
+### Round note: 2026-12-09 (SNC goal round 9/200)
+
+- SNC: wrote up Section 2 (Proposition 2.1): the minimal-counterexample subset deficit (Lemma 2.2,
+  with the arc-deletion increment estimate (5)) and the transitive-tournament blow-up (Lemma 2.3,
+  block counting giving <= m(|F2(S)\F(S)|-|F(S)\S|)+n < 0). The proof logic of the whole preprint is
+  now expounded; nothing formalized.
+- Platform: 7/7 PRs open; a349787 solved=false.
