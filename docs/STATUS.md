@@ -801,3 +801,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   updated. This complements the tail chain (zeroPrefix) with the other invariant family visible only
   in the finite-dimensional model.
 - Platform: runs unchanged (11:45:completed | 11:12:queued).
+
+### Round note: 2026-12-08 (goal round 129)
+
+- Correction: the round-126 caveat was wrong. For our rshift, ker(t^j) = zeroPrefix (d-j) — the same
+  tail chain, not a second family span{e_0,...,e_{j-1}}. (Check: (t^j f)(i) = f(i-j) for i >= j, so
+  the kernel forces f to vanish off the last j coordinates.) The lesson now states this correctly,
+  notes that the full classification is not formalized, and keeps the infinite-dimensional warning.
+- Platform: another PR-creation attempt on a second branch returned 500; runs unchanged.
