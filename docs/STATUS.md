@@ -105,3 +105,10 @@ module-import and unused-tactic warnings remain in older modules.
 
 Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 [current research publication and unfinished platform submission](PLATFORM-SUBMISSIONS.md).
+
+### Round note: 2026-12-08 (goal round 39)
+
+- Live catalog checked: upstream commit still `9097e2f`; 3,925 listed problems; verifier environment reusable.
+- Pool scan: 18,668 local reductions -> 1,943 hypotheses with a numeric bound and 362 with an in-file proof of an H step. Sampling 60+ free-step candidates found every one already merged upstream or marked solved on the platform.
+- New-reduction sample: 85 of the 1,262 reductions added since the 12-04 snapshot downloaded; only 4 had bounded hypotheses, 3 of them already taken, 1 research-level (prime-sum inequality).
+- Conclusion: the easy finite-check pool is currently saturated. New submissions need original work on a research-level step; the platform's 1,262 new reductions are mostly split subgoals of open problems, not decidable checks.
