@@ -210,3 +210,17 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   `quotient_le_two`, `totient_lower_bound` audited, axioms exactly propext / Classical.choice /
   Quot.sound. Log at `results/local-recheck-2026-12-08-smallomega.log`.
 - Platform: upstream tree API returned an empty body (rate limit); no new-step scan this round.
+
+### Round note: 2026-12-08 (goal round 52)
+
+- Full live snapshot completed: downloaded and extracted the whole lefttosolve2/open-math-agents
+  repository (24,872 reductions, 40,491 statements, 55,360 proofs) to
+  `D:/MathResearch/repos/platform-live-2026-12-08-full`; 6,202 reductions are new since the 12-04
+  snapshot. The 792 MB zip was deleted after extraction.
+- Scanned the new reductions: 1,026 small-statement candidates, of which 42 reductions already
+  contain a theorem proving one of their own H hypotheses. Availability check (upstream proof,
+  open PRs, platform solved flag) left 8 unclaimed.
+- Prepared and locally verified a step proof for `oeis-a306225.R1.H2.R1.H1`
+  (compile ok, lint ok, axioms propext/Classical.choice/Quot.sound). Submission is **blocked**:
+  the Atlas-did fork returns HTTP 500 on git access and on ref creation, so no PR could be opened.
+  Proof kept at `docs/independent/oeis-a306225.R1.H2.R1.H1.lean`.
