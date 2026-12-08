@@ -681,3 +681,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 
 - Study track: added `Lean 形式化索引（ISP 教学）` to the vault: five files, their theorems, rerun
   commands and status; linked from the MOC. Platform: no new batch run, PR unchanged.
+
+### Round note: 2026-12-08 (goal round 111)
+
+- Math: proved `rshift_mem_zeroPrefix` — zeroPrefix k (functions vanishing on the first k
+  coordinates, i.e. the shift's tail subspaces) is invariant under the right shift. Both
+  Exercise2.lean and ISPExercise2.lean compile status 0 / zero errors; lecture and Lean index notes
+  updated.
+- Platform: runs unchanged (11:45:completed | 11:12:queued); PR #227101 still stale.
