@@ -605,3 +605,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   Combined with the stale PR head (still f13cfd8 while the branch tip is 5e20fb10), this looks like a
   GitHub Actions/metadata backlog outside our control.
 - PR still open, zero comments, platform still reports the step unsolved.
+
+### Round note: 2026-12-08 (goal round 100)
+
+- Milestone round 100. Platform cycle blocked (no new batch run, PR metadata stale), so time went to
+  math: added `rshift_pow_eq_zero` to ISPExercise2 — (rshift d)^d = 0, i.e. the model block is
+  nilpotent; both Exercise2.lean and ISPExercise2.lean compile with status 0 and zero errors.
+- Updated the lecture appendix accordingly.
