@@ -403,3 +403,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Obsidian frontier math: added `第03讲 不变子空间问题：反例是怎么造出来的` (blocks, Lemma 1/2,
   three-step proof, Tao's reading, 5 exercises) and `第03讲 习题提示与解答`; both indexed.
 - Platform: batch-check 11:12Z still queued, PR #227101 open; kept the retry policy.
+
+### Round note: 2026-12-08 (goal round 74, overnight)
+
+- Desk sample: oeis-a238577.R1.H2 (open tail n>300), Erdos11 two_pow_two R2.H1 (finite certificate,
+  12 pts), Poincare smooth_implication R1.H2 — all research-level or dependent on unformalized
+  geometry; no new finite problem.
+- Study track: added `第04讲 读论文的方法` and `第03讲 自测题（含答案）`; both indexed.
+- Math practice: Exercise 1 of the ISP lecture formalized in `ISPExercise1.lean` (Lean 4.36).
+- Platform: batch-check still queued; PR #227101 open; PR creation 500.
