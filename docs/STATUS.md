@@ -856,3 +856,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the older #227101 (a276717). The window then closed again (500/502), so three branches remain:
   a349787, a087952, a256119.
 - Note: the fine-grained token in the fork's git config lacks PR permissions; use gh's classic token.
+
+### Round note: 2026-12-08 (goal round 137)
+
+- Discovered #227682 already open for a349787 (head 2702604, one file) — an earlier 502 response had
+  in fact created it. So five PRs are open now: #227101 (a276717, stale head), #227672 (a303363),
+  #227679 (a306225), #227680 (a283875), #227682 (a349787).
+- Remaining branches to submit: a087952, a256119. The a087952 attempt returned 502.
