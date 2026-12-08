@@ -596,3 +596,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   census may not start until this long run ends; our PR may therefore miss this whole cycle.
 - GitHub still reports the PR head as the old commit f13cfd8 although the fork branch tip is 5e20fb10;
   the metadata backlog persists.
+
+### Round note: 2026-12-08 (goal round 99)
+
+- The 11:45Z batch run completed successfully, but #227101 was excluded from its census and the 63
+  verdict artifacts do not mention it, so the completed cycle did not check us.
+- The older 11:12Z run remains stuck "queued"; no newer scheduled batch run has appeared in the list.
+  Combined with the stale PR head (still f13cfd8 while the branch tip is 5e20fb10), this looks like a
+  GitHub Actions/metadata backlog outside our control.
+- PR still open, zero comments, platform still reports the step unsolved.
