@@ -786,3 +786,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   kernel-chain invariant subspaces span{e_0,...,e_{j-1}}, which the infinite ℓ² unilateral shift does
   not have; the model demonstrates tails, not a classification.
 - Platform: runs unchanged (11:45:completed | 11:12:queued).
+
+### Round note: 2026-12-08 (goal round 127)
+
+- Accuracy pass: the exact month of the OpenAI hyperinvariant result is only reported (a third-party
+  tracker dates it 2026-10-06), while Müller–Tomilov's paper says "recently". Softened the notes to
+  "2026 (reported October)" so the teaching material does not overstate a date.
+- Platform: no new batch run; PR head still stale.
