@@ -642,3 +642,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Teaching: added an 8-question ISP FAQ (closed subspaces, Hilbert vs Banach, boundedness, Lomonosov,
   eigenvectors, the "talking vectors" equivalence, and the verification status of the Claude paper).
 - Platform: no new batch run.
+
+### Round note: 2026-12-08 (goal round 105)
+
+- Math: formalized `adjoint_mem_orthogonal` in Lean 4.36: if M is invariant under T then Mᗮ is
+  invariant under T† (three-line proof via ⟨x, T†y⟩ = ⟨Tx, y⟩). `AdjointOrthogonal.lean` compiles
+  with status 0 and zero errors. Added a concept card 正交补与伴随 and linked it from the MOC.
+- Platform: no new batch run; PR #227101 still has the stale head.
