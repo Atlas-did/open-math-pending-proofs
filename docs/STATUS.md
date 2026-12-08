@@ -491,3 +491,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   lectures 01-05 plus the exercise sheet and the self-test) and queued it for IM delivery; a cleaned
   rebuild (frontmatter stripped, 476 paragraphs) is ready at the same path.
 - Platform: batch-check still in_progress (11:45Z), PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 85)
+
+- Mobile study package upgraded: added appendix A (ISP fact/status check) to the docx
+  (`数学前沿学习包-01-05讲-2026-12-08.docx`, now 55.7 KB). It will be sent on the next IM turn.
+- Platform: batch-check still in_progress (11:45Z, ~35 min), PR #227101 open.
