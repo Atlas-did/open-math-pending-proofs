@@ -378,3 +378,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   and audited today, with timings and axiom results.
 - Lehmer: `A037225OmegaEight.lean` (44s) and `KPhiSmallOmegaAudit.lean` (28s, in-file clean) recompiled.
 - Batch-check is still queued (11:12Z run not started); PR #227101 still waiting; next PR attempt 502.
+
+### Round note: 2026-12-08 (goal round 71)
+
+- Lehmer repository README updated with a "Local re-verification, 2026-12-08" section linking the new
+  logs and the 31-file summary (commit `79cc4fd2ac`).
+- PR audit: #190196 adds one 10k-line file (plausible), #190983 carries 76 deletions and may be
+  rejected by the "exactly one file" rule, #227101 is clean (+6, one file). Batch-check run at
+  11:12Z is still queued, so no verdict yet. Next PR attempt returns 500.
