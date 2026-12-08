@@ -497,3 +497,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Mobile study package upgraded: added appendix A (ISP fact/status check) to the docx
   (`数学前沿学习包-01-05讲-2026-12-08.docx`, now 55.7 KB). It will be sent on the next IM turn.
 - Platform: batch-check still in_progress (11:45Z, ~35 min), PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 86)
+
+- Teaching upgrade after user feedback ("too dry"): wrote a story-version construction lecture
+  (第03讲·构造篇（重讲）), generated two explanatory diagrams (block-fuel-rod.png, block-stairs.png)
+  and embedded them, and built `ISP构造篇-故事版-2026-12-08.docx` (90.7 KB) for mobile reading.
+- Sources used: the local 64-minute Tao transcript (tao_full.txt), Badea's Hexagon explainer
+  (2612.00458, 2026-12-04), and the Anthropic paper timeline.
+- Platform: batch-check still in_progress (11:45Z), PR #227101 open.
