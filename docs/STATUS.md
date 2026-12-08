@@ -338,3 +338,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: recompiled `KPhiSmallOmegaBundleAudit.lean` (78s) and `LehmerLiteratureAudit.lean` (30s);
   `lemma_2_1_counterexample` axiom print clean. Log at
   `results/local-recheck-2026-12-08-bundle-audit.log`.
+
+### Round note: 2026-12-08 (goal round 66)
+
+- PR #227101 remains open (no merge yet); next PR attempt still HTTP 500.
+- Lehmer: `Tamarkin.lean` (29s) and `Wieferich.lean` (28s) recompiled; in-line audits:
+  Tamarkin lemmas only propext/Classical.choice/Quot.sound, `add_pow_modEq_sq` only propext.
+  Log at `results/local-recheck-2026-12-08-tamarkin.log`.
