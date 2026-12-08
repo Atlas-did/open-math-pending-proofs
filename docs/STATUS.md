@@ -1016,3 +1016,11 @@ can be resumed on request.
   explained the paper's block-diagonal use for L and N. Added as lecture 06 section 20.
   Remaining: Section 4 (extremal construction) and the delta=3 Lean formalization.
 - Platform: 7/7 PRs open; site still reports a349787 unsolved.
+
+### Round note: 2026-12-09 (SNC goal round 8/200)
+
+- SNC: wrote up Section 4's extremal contradiction end to end (F1/F2 coordinate images, compatible
+  families, the extremal M+d choice, inequalities (18), complement families (19), pruning with
+  |H|<=d, and the final M+d violation). Added as lecture 06 section 21, with an explicit list of what
+  is checked vs not (Proposition 2.1 not line-checked; nothing formalized).
+- Platform: 7/7 PRs open; latest batch run: 2026-12-08T14:28:46Z in_progress.
