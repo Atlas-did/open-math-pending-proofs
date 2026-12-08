@@ -741,3 +741,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   (four lessons, 4×4 worksheet, FAQ, progress sheet, Lean index, story version), seven concept cards,
   and a README with sources.
 - Platform: runs unchanged; PR head stale.
+
+### Round note: 2026-12-08 (goal round 120)
+
+- Consistency audit of the archive: 99 proof files, README says "99 proofs, 2011 points", PROOF-INDEX
+  has 99 rows, and the summed per-proof points equal exactly 2011. No drift.
+- Platform: runs unchanged (11:45 completed, 11:12 queued); PR head stale.
