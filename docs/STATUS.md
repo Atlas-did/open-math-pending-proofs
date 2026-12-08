@@ -943,3 +943,15 @@ can be resumed on request.
 - The site still reports solved=false for that step (29 points): its solved sync presumably lags the
   merge; recheck later.
 - The other seven PRs remain open.
+
+### Round note: 2026-12-08 (batch resumed; census diagnosis)
+
+- A new batch-check run started 14:28Z (first since 11:45Z) and is still in progress; its bcensus
+  artifact is available.
+- The census does NOT contain our seven open PRs. Reading tools/batch_heads.py: it lists open PRs
+  newest-first by CREATED_AT with CENSUS_HEAD_BUDGET=600, so older PRs are skipped when the backlog is
+  large. Our base 7656699a is only 451 commits behind main (compare API), so ancestry depth is
+  probably not the blocker; ordering/budget is.
+- #227682 (merged) appears in rej.tsv/reviewed.tsv as a closed PR, not via this route.
+- GitHub API is currently returning 502 on blob/merge-upstream calls, which blocked the plan to rewrite
+  each branch onto current main; will retry.
