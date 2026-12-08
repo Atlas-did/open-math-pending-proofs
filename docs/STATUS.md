@@ -121,3 +121,15 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Checked before submitting: upstream main already carries a `proofs/mo-457782.lean` from another
   author, and two open PRs mention the id. Not submitted to avoid a duplicate; the independent
   proof is kept at `docs/independent/mo-457782.lean` as evidence.
+
+### Round note: 2026-12-08 (goal round 42)
+
+- Added `tools/check_target.py`: before working, checks upstream `proofs/<id>.lean`, open PRs mentioning
+  the id, and the platform `solved` flag; prints `available` only when all three are clear.
+- Scanned the 85 new reductions: 220 H steps, 60 checked, 47 without upstream proof or open PR.
+- Proved the finite base of the Agrawal congruence step
+  `AgrawalConjecture.agrawal_conjecture.R2.H1.R1.H1` (`∀ n r, ..., r ≤ 4 → n² ≡ 1 mod r`):
+  lint ok, Lean 4.33.1 compiles, axioms `[propext, Classical.choice, Quot.sound]`.
+- Re-check before submitting caught it: the platform records the step as solved on 2026-12-07 by
+  @moopmopper (PR #221396). Not submitted; the proof is kept at
+  `docs/independent/AgrawalConjecture.agrawal_conjecture.R2.H1.R1.H1.lean`.
