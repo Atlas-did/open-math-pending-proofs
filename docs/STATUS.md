@@ -513,3 +513,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the right shift's tails, no eigenvectors). Draft for Lesson 2 (三 dead ends + limit of finite
   dimensional operators) is in the vault at 数学前沿/教学·ISP 第2课（草稿）.
 - Platform: batch-check still in_progress (11:45Z, >40 min); PR #227101 open; site still unsolved.
+
+### Round note: 2026-12-08 (goal round 88)
+
+- Batch-check internals: the 11:45Z run has 66 jobs (census and early done, 64 check shards still
+  in_progress), so the queue is genuinely computing; #227101 waits in one of the shards.
+- Teaching: saved Lesson 1 as a note with a right-shift tails diagram and worked solutions to the
+  three exercises (数学前沿/教学·ISP 第1课).
