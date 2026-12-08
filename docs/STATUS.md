@@ -1040,3 +1040,10 @@ can be resumed on request.
   match the preprint. Not locally built; no check-runs visible for the file's latest commit (adc7f12),
   so compilation/axiom status remains unverified by us. Written up as lecture 06 section 23.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 11/200)
+
+- SNC: wrote up Sections 5-6 (weighted forms via Seacrest/Farkas; directed-cycle corollaries) and
+  recorded the OpenAI Lean build configuration (toolchain v4.34.1, mathlib d13f23b, no Lean CI),
+  explaining why no independent build was attempted. Lecture 06 now covers the whole preprint.
+- Platform: 7/7 PRs open.
