@@ -963,3 +963,14 @@ can be resumed on request.
   `DeltaOne.lean`. Proof and Lean notes appended to the vault lecture 06.
 - Platform: seven PRs still open (#227704, #227672, #227679, #227680, #227694, #227697, #227709);
   #227682 remains merged; the site still reports oeis-a349787 solved=false.
+
+### Round note: 2026-12-09 (SNC goal round 2/200)
+
+- SNC: found a 9-vertex oriented graph with minimum outdegree 3 in which the minimum-outdegree
+  vertex s has d+(s)=3, d++(s)=2 — so s is not a Seymour vertex. Other minimum vertices (a0,a1,a2)
+  and b1 are Seymour, so this disproves only the "every minimum vertex" strengthening, not the
+  conjecture. Construction: s->A, A a 3-cycle, A->B complete, b0->b1, B->C complete, C a 3-cycle,
+  C->A complete; d+ = (3,3,3,4,3,4,4,4,3), d++ = (4,4,4,3,3,3,3,3,2).
+- Implication: delta=3 needs a Seymour vertex near s, not s itself (consistent with the 2026
+  distance bound). Documented in lecture 06 sections 14-15.
+- Platform: seven PRs open; #227682 merged; site still reports a349787 unsolved.
