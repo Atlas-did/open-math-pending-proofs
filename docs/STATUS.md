@@ -306,3 +306,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   is pushed and waiting for a PR slot.
 - PR creation is rate-limited to roughly one per window (each additional POST returns 500/502),
   so the remaining six rebased branches will be submitted over subsequent rounds.
+
+### Round note: 2026-12-08 (goal round 62)
+
+- PR #227101 remains open with no review comments yet; mergeable state unknown.
+- PR creation for the remaining branches still hits "Too many pull requests are being created for
+  this repository"; one attempt per round is being made to avoid triggering abuse limits.
+- Lehmer: recompiled `KPhiReviewAudit.lean` (106s) and `Lehmer5Audit.lean` (47s), axiom prints clean.
+  Log at `results/local-recheck-2026-12-08-audits.log`.
