@@ -649,3 +649,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   invariant under T† (three-line proof via ⟨x, T†y⟩ = ⟨Tx, y⟩). `AdjointOrthogonal.lean` compiles
   with status 0 and zero errors. Added a concept card 正交补与伴随 and linked it from the MOC.
 - Platform: no new batch run; PR #227101 still has the stale head.
+
+### Round note: 2026-12-08 (goal round 106)
+
+- Math: added the self-adjoint corollary — if T = T† and M is T-invariant then Mᗮ is T-invariant
+  (`selfAdjoint_orthogonal_invariant`). `AdjointOrthogonal.lean` now has both theorems, compiles
+  status 0 / zero errors. Updated the concept card 正交补与伴随.
+- Platform: no new batch run; PR #227101 unchanged.
