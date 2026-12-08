@@ -809,3 +809,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the kernel forces f to vanish off the last j coordinates.) The lesson now states this correctly,
   notes that the full classification is not formalized, and keeps the infinite-dimensional warning.
 - Platform: another PR-creation attempt on a second branch returned 500; runs unchanged.
+
+### Round note: 2026-12-08 (goal round 130)
+
+- Re-ran the official verifier on all eight staged proofs (second independent pass): lint passed, all
+  eight OK (38-93 s each). Evidence remains reproducible.
+- Platform: runs unchanged (11:45:completed | 11:12:queued).
