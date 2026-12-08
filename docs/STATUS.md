@@ -371,3 +371,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: `Oma.lean` (31s) and `PlatformAlgebraProbe.lean` (29s, algebra_audit axiom-clean) recompiled;
   `LehmerLiteratureProbe.lean` is a #check probe and exits 1 by design. Log at
   `results/local-recheck-2026-12-08-oma.log`.
+
+### Round note: 2026-12-08 (goal round 70)
+
+- Added `docs/VERIFICATION-SUMMARY-2026-12-08.md`: one table covering all 31 Lehmer files recompiled
+  and audited today, with timings and axiom results.
+- Lehmer: `A037225OmegaEight.lean` (44s) and `KPhiSmallOmegaAudit.lean` (28s, in-file clean) recompiled.
+- Batch-check is still queued (11:12Z run not started); PR #227101 still waiting; next PR attempt 502.
