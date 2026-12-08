@@ -133,3 +133,15 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Re-check before submitting caught it: the platform records the step as solved on 2026-12-07 by
   @moopmopper (PR #221396). Not submitted; the proof is kept at
   `docs/independent/AgrawalConjecture.agrawal_conjecture.R2.H1.R1.H1.lean`.
+
+### Round note: 2026-12-08 (goal round 43)
+
+- Fresh `check_target.py` pass over the 78 H steps parsed from the 85 sampled new reductions: 28 are
+  still unclaimed (no upstream proof, no open PR, platform not solved). List saved as
+  `docs/platform-available-2026-12-08.json`.
+- Triage of those 28: the statements are again research-level (Agoh-Giuga, Andrica, Artin, Beal,
+  Maxwell, min-modulus); no kernel-decidable finite check among them except subset searches over
+  `ZMod 390` that are far too large to decide.
+- Lehmer: independently re-compiled `OmegaEight.lean` (80s, exit 0); `LehmerEight.eight_le_omega`
+  depends on exactly propext / Classical.choice / Quot.sound. Log committed to the research repo
+  (`results/local-recheck-2026-12-08-omega.log`).

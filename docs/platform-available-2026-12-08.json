@@ -1,0 +1,142 @@
+[
+ {
+  "id": "AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n : ℕ, Odd n → Squarefree n → 3 ≤ n.primeFactors.card →     (∀ p ∈ n.primeFactors, p * (p - 1) ∣ n / p - 1) →     n % 4 = 1 → (n.primeFactors.filter (fun p => p % 4 = 3)).card % 4 = 0 → False  /-- In the 3 mod 4 branch, every prime factor is 3 mod 4 and the index is at least four. -/ def H2 : Prop :=   ∀ n k : ℕ, Odd n → Squarefree n → 3 ≤ n.primeFactors.card →     (∀ p ∈ n.primeFactors, p * "
+ },
+ {
+  "id": "AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n : ℕ, Odd n → Squarefree n → 3 ≤ n.primeFactors.card →     (∀ p ∈ n.primeFactors, p * (p - 1) ∣ n / p - 1) → False"
+ },
+ {
+  "id": "AgohGiuga.agoh_giuga.variants.giuga.R2.H1.R1.H2.R1.H2.R1.H3",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n : ℕ, n.Composite → Squarefree n → Odd n → 3 ∣ n → ¬ (5 ∣ n) →     n % 180 = 21 → 4000000000000000 ≤ n.primeFactors.card →     (∃ p ∈ n.primeFactors, p % 30 = 11) →     (∃ p ∈ n.primeFactors, p % 4 = 1) →     4 ∣ (n.primeFactors.filter (fun p => p % 4 = 3)).card →     4 ≤ (n.primeFactors.filter (fun p => p % 4 = 3)).card →     (∀ p ∈ n.primeFactors, p = 3 ∨ p % 30 = 11 ∨ p % 30 = 17 ∨ p % 30"
+ },
+ {
+  "id": "AgohGiuga.agoh_giuga.variants.giuga.R2.H3.R1.H3.R1.H1.R1.H4",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n k : ℕ, let P := n.primeFactors;   n.Composite → Squarefree n → Odd n → ¬ (3 ∣ n) →   n % 12 = 11 → 16 ≤ k → k % 8 = 0 →   (P.card + k) % 144 = 1 → 10 ^ 82 ≤ P.card →   (∀ p ∈ P, 11 ≤ p ∧ p % 12 = 11) →   (∀ p ∈ P, p * (p - 1) ∣ (n / p - 1)) →   (∀ p ∈ P, ∀ q ∈ P, ¬ (p ∣ (q - 1))) →   (∑ p ∈ P, p) % 24 = (k + n) % 24 →   ∑ p ∈ P, (1 / (p : ℚ)) - 1 / (n : ℚ) = (k : ℚ) →   11 ^ P.card ≤ n → 10"
+ },
+ {
+  "id": "AgrawalConjecture.agrawal_conjecture.R1.H1.R1.H2.R1.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n p : ℕ, 21 ≤ n → ¬ n.Prime → Odd n → 3 ≤ n.minFac →     p.Prime → (p % 6 = 1 ∨ p % 6 = 5) → 2 ≤ n % p → n % p + 2 ≤ p →     (p + 2) * n.minFac ≤ n →     ∃ q k : ℕ, q.Prime ∧ 1 ≤ k ∧ q ^ k ∣ n ∧       ¬ (X ^ p - 1 : (ZMod (q ^ k))[X]) ∣ (X - 1) ^ n - (X ^ n - 1)"
+ },
+ {
+  "id": "AgrawalConjecture.agrawal_conjecture.R2.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n r : ℕ, 1 < n → ¬ n.Prime → Squarefree n → 0 < r → n.Coprime r →     (∀ p : ℕ, p.Prime → p ∣ n → passes p r (n / p)) → (n^2 : ZMod r) = 1  /-- A repeated prime can pass the local prime-exponent test modulo its square only at prime-power periods dividing 24. -/ def H2 : Prop :=   ∀ p q k : ℕ, p.Prime → q.Prime → 0 < k → p.Coprime q →     passes (p^2) (q^k) p → (q = 2 ∧ k ≤ 3) ∨ (q = 3 ∧ k = 1"
+ },
+ {
+  "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ (n r : ℕ), n > 1 → 2 ≤ r → n.gcd r = 1 → ¬ n.Prime → Squarefree n →     (3 : ZMod n) ^ n = 3 →     let R := Polynomial (ZMod n)     let X : R := Polynomial.X     let I : Ideal R := Ideal.span ({X ^ r - 1} : Set R)     Ideal.Quotient.mk I ((X - 1) ^ n) = Ideal.Quotient.mk I (X ^ n - 1) →     Ideal.Quotient.mk I ((X + 2) ^ n) = Ideal.Quotient.mk I (X ^ n + 2) →     (n ^ 2 : ZMod r) = 1  /-- Non"
+ },
+ {
+  "id": "AlspachConjecture.alspach_conjecture.variants.even.R1.H1.R1.H4",
+  "checked": "2026-12-08",
+  "statement": "   ∀ (n : ℕ), Even n → 10 ≤ n →     ∀ (m : Multiset ℕ), (∀ x ∈ m, 3 ≤ x ∧ x ≤ n) → (∀ x ∈ m, Even x) →       m.sum = n.choose 2 - n / 2 →       ∃ L : List (List (Fin n)),         ((∀ l ∈ L, 3 ≤ l.length ∧ l.Nodup ∧ ∀ p ∈ l.zip (l.rotate 1), p.1.val / 2 ≠ p.2.val / 2) ∧           (L.flatMap fun l => (l.zip (l.rotate 1)).map fun p => s(p.1, p.2)).Nodup ∧           ∀ a b : Fin n, a.val / 2 ≠ b.val / "
+ },
+ {
+  "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ (n : ℕ), Odd n → 7 ≤ n →     ∀ (F : SimpleGraph (Fin n)) [DecidableRel F.Adj], (∀ v, F.degree v = 2) →     IsEmpty (F ≃g oberwolfachException9) → IsEmpty (F ≃g oberwolfachException11) →     IsEmpty (F ≃g cycleGraph n) →     (∃ a b c : Fin n, F.Adj a b ∧ F.Adj b c ∧ F.Adj c a) →     ∃ D : Fin ((n - 1) / 2) → SimpleGraph (Fin n),       (∀ i, Nonempty (D i ≃g F)) ∧       ∀ u v, (completeGraph (F"
+ },
+ {
+  "id": "AndrewsCurtis.andrews_curtis_conjecture.R2.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ r : RelatorTuple 2, NormallyGenerates r → localConditions r →     Equivalent r (standardRelators 2)  /-- Resolve the length-constrained tuples in ranks three and above. -/ def H2 : Prop :=   ∀ n : ℕ, 3 ≤ n → ∀ r : RelatorTuple n, NormallyGenerates r →     localConditions r → Equivalent r (standardRelators n)"
+ },
+ {
+  "id": "Andrica.andrica_conjecture.ferreira_large_n.R1.H1.R1.H1.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∃ N : ℕ, ∀ m : ℕ, N ≤ m → Even m → ∃ p : ℕ, m * (m + 1) < p ∧ p < (m + 1) ^ 2 ∧ p.Prime  /-- A prime in `(m(m+1), (m+1)^2)` for every sufficiently large odd `m`. -/ def H2 : Prop :=   ∃ N : ℕ, ∀ m : ℕ, N ≤ m → Odd m → ∃ p : ℕ, m * (m + 1) < p ∧ p < (m + 1) ^ 2 ∧ p.Prime"
+ },
+ {
+  "id": "Andrica.andrica_conjecture.ferreira_large_n.R2.H1",
+  "checked": "2026-12-08",
+  "statement": " ∀ᶠ n : ℕ in atTop,   let p := n.nth Nat.Prime   Real.sqrt p / 2 < ∑ k ∈ Finset.Ioc p (p + 2 * p.sqrt), ArithmeticFunction.vonMangoldt k  /-- An upper bound for the contribution of higher prime powers on the same interval. -/ def H2 : Prop := ∀ᶠ n : ℕ in atTop,   let p := n.nth Nat.Prime   (∑ k ∈ Finset.Ioc p (p + 2 * p.sqrt) with ¬ k.Prime, ArithmeticFunction.vonMangoldt k)     ≤ Real.sqrt p / 2"
+ },
+ {
+  "id": "Andrica.andrica_conjecture.R1.H2.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ x : ℕ, 1000 < x →     0 < ∑ n ∈ Finset.Ioo (x ^ 2) (x * (x + 1)), ArithmeticFunction.vonMangoldt n  /-- A local bound on gaps around large nonsquare composite prime powers. -/ def H2 : Prop :=   ∀ n : ℕ, 1000 ^ 2 < n → IsPrimePow n → ¬ n.Prime → ¬ IsSquare n →     ∃ p q : ℕ, p.Prime ∧ q.Prime ∧ p < n ∧ n < q ∧ q - p < n.sqrt"
+ },
+ {
+  "id": "Andrica.andrica_conjecture.R1.H2.R2.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ p k : ℕ, p.Prime → 1 < k → Odd k →     let x := (p ^ k).sqrt     x ^ 2 < p ^ k → p ^ k < x * (x + 1) →     ∃ q : ℕ, q.Prime ∧ x ^ 2 < q ∧ q < x * (x + 1)  private theorem prime_power_of_psi_lt {a b : ℕ}     (h : Chebyshev.psi (a : ℝ) < Chebyshev.psi (b : ℝ)) :     ∃ p k : ℕ, p.Prime ∧ 0 < k ∧ a < p ^ k ∧ p ^ k ≤ b := by   have hab : a ≤ b := by     by_contra! hba     exact (not_le_of_gt h) (C"
+ },
+ {
+  "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ a : ℤ, ¬ IsSquare a → 2 ≤ a.natAbs → ∀ k : ℕ, 1 ≤ k → ∃ y B : ℕ, ∀ b : ℕ, B ≤ b →     k * (@Finset.filter ℕ       (fun p => p.Prime ∧ (a : ZMod p) ≠ 0 ∧         ∃ q : ℕ, q.Prime ∧ y < q ∧ q ∣ p - 1 ∧ (a : ZMod p) ^ ((p - 1) / q) = 1)       (fun _ => Classical.propDecidable _) (Finset.range b)).card ≤     ((Finset.range b).filter Nat.Prime).card"
+ },
+ {
+  "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R2.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ (K : Type) [Field K] [NumberField K], ExtendedRiemannHypothesis K  /-- Hooley's conditional Artin theorem, first half (`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.parts.i`). -/ def H2 : Prop :=   ∀ (a : ℤ), ¬IsSquare a → a ≠ -1 → HooleyHypothesis a →     ∃ x > 0, (S a).HasDensity x {p | p.Prime}"
+ },
+ {
+  "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ (K : Type) [Field K] [NumberField K], ExtendedRiemannHypothesis K  /-- Hooley's conditional Artin theorem (`ArtinPrimitiveRootsConjecture.conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`). -/ def H2 : Prop :=   ∀ (a m b : ℕ), a = b ^ m → (∀ u v, 1 < u → b ≠ v ^ u) → 1 < m →     Odd m → ¬ b.squarefreePart ≡ 1 [MOD 4] →     HooleyHypothesis a →     (S a).Ha"
+ },
+ {
+  "id": "Arxiv.0805.3777.isGenericRank_of_le_critical.R1.H2.R3.H2.R2.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ a b c : ℕ, 3 ≤ a → a ≤ b → b ≤ c → c < (a - 1) * (b - 1) →     (b = c → 6 ≤ a) →     ¬(a = 5 ∧ c = b + 1) →     (∀ k : ℕ, 2 ≤ k → (a, b, c) ≠ (3, 2 * k, 2 * k + 1)) →     (∀ k : ℕ, 2 ≤ k → (a, b, c) ≠ (3, 2 * k + 1, 2 * k + 3)) →     let r := a * b * c ⌈/⌉ (a + b + c - 2)     let D := 2 * (a * b * c) + 1     ∃ x : Fin r → Fin a → Fin D, ∃ y : Fin r → Fin b → Fin D, ∃ z : Fin r → Fin c → Fin D"
+ },
+ {
+  "id": "Arxiv.2501.03234.conjecture_4_2.R1.H2.R2.H1",
+  "checked": "2026-12-08",
+  "statement": " ∀ (p : ℕ) [Fact p.Prime], 100000 ≤ p → p % 3 = 1 →   let sign (x : ZMod p) : ℤ := if x = 0 then 0 else (-1)^x.val   let representatives := (univ : Finset (ZMod p)).filter fun a =>     Odd a.val ∧ Odd (a⁻¹).val ∧ 3 < a.val ∧ a.val < (a⁻¹).val   (p : ℤ) + 5 < 6 * ∑ a ∈ representatives, ∑ x : ZMod p, sign x * sign (a*x)"
+ },
+ {
+  "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ A : Finset (ZMod 390), A.card = 9 → (0 : ZMod 390) ∈ A →     AddSubgroup.closure (A : Set (ZMod 390)) = ⊤ →     (∀ a ∈ A, ∀ b ∈ A, ¬ IsUnit (b - a)) →     ∃ a ∈ A, ∃ d : ℕ, 0 < d ∧ d ∣ 390 ∧ ∃ r < d,       390 / d < ((A.erase a).powerset.filter         (fun S => (∑ x ∈ S, (x - a)).val % d = r)).card  /-- Projected subset sums exceed one residue class’s capacity modulo a divisor of 420. -/ def"
+ },
+ {
+  "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H4.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ k p : ℕ, 8 ≤ k → p.Prime → p < minModulus k →     ∀ B : Finset (ZMod p), B.card = k → ¬ IsValidMod B"
+ },
+ {
+  "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H4.R1.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n N : ℕ, 10 ≤ n → 2 ^ (n - 1) ≤ N → N < minModulus n → ¬ N.Prime →     ∀ A : Finset (ZMod N), A.card = n → (0 : ZMod N) ∈ A →       AddSubgroup.closure (A : Set (ZMod N)) = ⊤ →       (∀ p : ℕ, p.Prime → p < minModulus (n - 2) →         ∀ (φ : ZMod p →+ ZMod N), Function.Injective φ →         ∀ (B : Finset (ZMod p)) (c u v w : ZMod N),           let T := A.image (fun a => a - c)           u ∈ "
+ },
+ {
+  "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ n : ℕ, 0 < n → ∀ (q : Fin n → ℝ) (a : Fin n → EuclideanSpace ℝ (Fin 3)),     Function.Injective a → (∀ i, q i ≠ 0) →     ∀ T : Finset (EuclideanSpace ℝ (Fin 3)), (∀ x ∈ T, x ∈ nondegenerateEquilibria q a) →     ∃ (q' : Fin (n + n^2) → ℝ) (a' : Fin (n + n^2) → EuclideanSpace ℝ (Fin 3)),       (Function.Injective a' ∧ (∀ i, q' i ≠ 0) ∧ (∑ i, q' i) ≠ 0 ∧       (∀ x ∈ equilibria q' a', HasNondege"
+ },
+ {
+  "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∃ C d : ℕ, ∀ n : ℕ, 0 < n →     ∀ (q' : Fin (n + n^2) → ℝ) (a' : Fin (n + n^2) → EuclideanSpace ℝ (Fin 3)),       (Function.Injective a' ∧ (∀ i, q' i ≠ 0) ∧ (∑ i, q' i) ≠ 0 ∧       (∀ x ∈ equilibria q' a', HasNondegenerateHessianAt (potential q' a') x) ∧       (∀ i, ∃ c : ℚ, q' i = c) ∧       (∃ (I : Finset (Fin (n + n^2))) (τ : ℝ), I.card = n^2 ∧ 0 < τ ∧         (∀ i ∈ I, q' i = τ) ∧         ∀"
+ },
+ {
+  "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R2.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∃ B e : ℕ, ∀ (n : ℕ), 0 < n → ∀ (p : Fin n → ℝ) (b : Fin n → EuclideanSpace ℝ (Fin 3)),     Function.Injective b → (∀ i, p i ≠ 0) →     (∀ x ∈ equilibria p b, HasNondegenerateHessianAt (potential p b) x) →     affineSpan ℝ (Set.range b) = ⊤ →     ∀ k : ℕ, (k : ℕ∞) ≤ (equilibria p b).encard →     ∃ (m s : ℕ) (q : Fin m → ℝ), 0 < m ∧ (∀ i, q i ≠ 0) ∧       m + s + 1 ≤ B * (n + 1)^e ∧       let μ "
+ },
+ {
+  "id": "BealConjecture.beal_conjecture.R1.H1.R1.H3.R1.H3.R2.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ p : ℕ, ∀ X Y Z : ℤ, p.Prime → 113 ≤ p →     X ≠ 0 → Y ≠ 0 → Z ≠ 0 →     X.natAbs.Coprime Y.natAbs → X.natAbs.Coprime Z.natAbs → Y.natAbs.Coprime Z.natAbs →     X ^ 5 + Y ^ 3 = Z ^ p →     (5 : ℤ) ∣ X → (3125 : ℤ) ∣ X ^ 5 → ¬ (5 : ℤ) ∣ Y → ¬ (5 : ℤ) ∣ Z →     ¬ (3 : ℤ) ∣ Y → ¬ (3 : ℤ) ∣ Z → Z % 2 = 1 →     (29 : ℤ) ∣ X * Y → ((11 : ℤ) ∣ Y ∨ (19 : ℤ) ∣ X) →     (Y ^ 4 % 25 = 11 ∨ Y ^ 4 % 25 = 2"
+ },
+ {
+  "id": "BealConjecture.beal_conjecture.R1.H1.R1.H3.R1.H3.R2.H2",
+  "checked": "2026-12-08",
+  "statement": "   ∀ p : ℕ, ∀ X Y Z : ℤ, p.Prime → 113 ≤ p →     X ≠ 0 → Y ≠ 0 → Z ≠ 0 →     X.natAbs.Coprime Y.natAbs → X.natAbs.Coprime Z.natAbs → Y.natAbs.Coprime Z.natAbs →     X ^ 5 + Y ^ 3 = Z ^ p →     (5 : ℤ) ∣ X → (3125 : ℤ) ∣ X ^ 5 → ¬ (5 : ℤ) ∣ Y → ¬ (5 : ℤ) ∣ Z →     ¬ (3 : ℤ) ∣ Y → ¬ (3 : ℤ) ∣ Z → Z % 2 = 1 →     (29 : ℤ) ∣ X * Y → ((11 : ℤ) ∣ Y ∨ (19 : ℤ) ∣ X) →     (Y ^ 4 % 25 = 11 ∨ Y ^ 4 % 25 = 2"
+ },
+ {
+  "id": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1",
+  "checked": "2026-12-08",
+  "statement": "   ∀ {p u v w : ℕ}, p.Prime → 5 ≤ p → 0 < u → 0 < v → 17 ≤ w →     u.Coprime v → u.Coprime w → v.Coprime w →     (u % 8 = 1 ∨ u % 8 = 7) → w % 16 = 1 → u ^ 2 < w →     (∀ q : ℕ, q.Prime → q ∣ w → q % 4 = 1) →     (16 * w) % p = (16 * u ^ 2 + v ^ 2) % p →     (3 ∣ u ∨ 3 ∣ v ∨ w % 3 = 2) →     (u ^ 2) ^ p + (2 ^ (p - 3)) ^ 2 * (v ^ 2) ^ p ≠ w ^ p"
+ }
+]
