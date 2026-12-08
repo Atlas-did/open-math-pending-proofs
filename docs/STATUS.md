@@ -695,3 +695,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Study track: added a checkbox-based learning progress sheet (教学·ISP 学习进度表) covering the four
   lessons, exercises, self-test and optional Lean reruns, with completion criteria.
 - Platform: runs unchanged (11:45 completed, 11:12 queued), PR head still stale.
+
+### Round note: 2026-12-08 (goal round 113)
+
+- Math: in ToyMatrix.lean added the statement that e2 is not an eigenvector of the toy operator for
+  ε ≠ 0 (no c with T e2 = c e2), strengthening the "span{e2} stops being invariant" observation.
+  Compiles status 0 / zero errors; worksheet updated.
+- Platform: queried /api/pending?view=open-rejections (0 entries); runs still 11:45 completed, 11:12
+  queued; PR head stale.
