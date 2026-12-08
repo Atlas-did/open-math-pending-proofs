@@ -669,3 +669,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Full Lehmer build finished successfully: `lake build LehmerResearch KPhiUniform` →
   "Build completed successfully (18287 jobs)." Warnings only (deprecated push_neg, unused tactic);
   no errors. This upgrades the evidence from per-file compiles to a full Lake build.
+
+### Round note: 2026-12-08 (goal round 109)
+
+- Math: formalized the 4×4 worksheet in Lean (`ToyMatrix.lean`): toyM^3 = 0,
+  toyM^2 · e1 = 2ε e4, toyM · e2 = ε e4 ≠ 0 for ε ≠ 0. All examples compile with status 0 and zero
+  errors; worksheet updated.
+- Platform: no new batch run; PR #227101 unchanged.
