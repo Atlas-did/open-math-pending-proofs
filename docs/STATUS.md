@@ -160,3 +160,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Regression: `mo-457782` now passes the full local pipeline (lint + dependency build + compile +
   axiom audit) in 95s; report at `D:/MathResearch/tmp/verify-mo2/report.json`.
 - Step proofs unchanged: `oeis-a100593.R1.H2` style targets still take the `_root_.` guard.
+
+### Round note: 2026-12-08 (goal round 46)
+
+- Worknote added for the unclaimed Agoh–Giuga step
+  `AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2`: statement, numerical search (no counterexample
+  below 3e6), and a proof sketch. See `docs/worknotes/agoh-h2.md`.
+- No submission this round; the finite-check pool remains exhausted.
