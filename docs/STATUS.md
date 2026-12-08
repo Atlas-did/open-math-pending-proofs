@@ -234,3 +234,14 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   personal access token"; `gh` is not logged in (keyring entry missing). No PR was opened.
 - Needs the owner: run `gh auth login` (browser/device flow) or issue a token with
   Pull requests: write on lefttosolve2/open-math-agents. Proof and branch are ready.
+
+### Round note: 2026-12-08 (goal round 54)
+
+- gh login confirmed: `gh auth token` works once USERPROFILE/APPDATA are set in the environment
+  (non-interactive processes had no HOME, which is why the first auth check failed).
+- Prepared 8 self-proven steps end to end: modules staged, built, proofs compiled, platform lint ok.
+  Branches pushed to the fork for 7 of them (a283875 hit a transient commit_refs_rules error).
+- Pull-request creation is blocked by GitHub server errors, not by permissions:
+  `POST /pulls` returns HTTP 500/502 (also seen earlier as 429 "Too many pull requests" for this
+  repository); GraphQL returns an internal error with an incident id. Retried three times with
+  backoff, all failed. Branches and proofs stay ready for retry.
