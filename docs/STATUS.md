@@ -992,3 +992,11 @@ can be resumed on request.
   to the other, so its >=3 out-neighbours lie in {s} cup C, giving |N++(a)|>=3 = d+(a). Hence every
   a in A is Seymour. Written up as lecture 06 section 17 (not yet Lean).
 - Platform: seven PRs open; #227682 merged; site still reports a349787 unsolved.
+
+### Round note: 2026-12-09 (SNC goal round 5/200)
+
+- SNC: wrote a structured exposition of the OpenAI preprint's Section 3 pruning lemma (conflict/
+  coverage, Z and H, augmented bipartite graph, vertex cover via matching, rank-nullity chain (12),
+  Lemma 3.2 on kernels of maximum-support-rank matrices). Added as lecture 06 section 18, with a list
+  of three points still to verify. delta=3 Lean formalization deferred (hand proof is in section 17).
+- Platform: 7/7 PRs open; site still reports a349787 unsolved.
