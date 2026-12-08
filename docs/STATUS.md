@@ -917,3 +917,21 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   glossary). Source at docs/teaching-isp/10-五页讲义.md; docx built at
   C:/Users/finef/.dsh/im/ISP-5页讲义-2026-12-08.docx (39 KB) for delivery on the next IM turn.
 - batch-check runs unchanged.
+
+### Completion note: 2026-12-08 (goal round 146)
+
+Objective items verified:
+1. Snapshot present: data/catalog.json, 24,872 reductions, 40,491 statements; official verifier with
+   lint + pinned Lean + axiom audit runs locally and passed twice on the eight proofs.
+2. Eight finite steps selected (one PR per step, all eight open, one file each): #227704 a276717,
+   #227672 a303363, #227679 a306225, #227680 a283875, #227682 a349787, #227694 a087952,
+   #227697 a256119, #227709 a338019.
+3. Lehmer: 31 files recompiled, 20 logs, index, README/RESEARCH-LOG updated, full lake build
+   18,287 jobs successful.
+4. Archive: 99 proofs / 2,011 points, README = index = file count, pushed to origin.
+5. Every round recorded here.
+6. Vault: 1,015 links, 0 missing; ISP four-lesson arc, FAQ, solutions, five-page lecture, Lean index.
+7. Waiting-period math: seven Lean files (all status 0) and several concept cards.
+
+External remainder: GitHub's batch census/merge has not run since 11:45Z; that is platform-side and
+can be resumed on request.
