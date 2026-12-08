@@ -424,3 +424,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Added Obsidian lecture `第05讲 超不变子空间问题：比 ISP 弱，却先被解决` (definitions, construction,
   Domar theorem, proof skeleton, ISP/HSP comparison, 4 exercises); indexed in the frontier README.
 - Platform: batch-check still queued; PR #227101 open; no new finite desk problem.
+
+### Round note: 2026-12-08 (goal round 76, overnight)
+
+- Math practice: Exercise 3 of the ISP lecture formalized in `ISPExercise3.lean` (Lean 4.36):
+  for any `t : E →ₗ[K] E` and `D`, the diagonal operator on `Fin D → E` preserves the submodule of
+  functions supported on one coordinate. Compiles; note added to the lecture appendix.
+- Platform: batch-check still queued (11:12Z), PR #227101 open.
+- Lehmer: no new lemma attempted this round; the verification track is complete pending the user's
+  next direction.
