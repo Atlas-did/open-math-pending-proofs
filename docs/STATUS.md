@@ -175,3 +175,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Delegated a focused Lean proof attempt for the unclaimed Agoh–Giuga step H2 to a subagent
   (workspace `D:/MathResearch/work/agoh-h2/`); if it passes lint + compile + axiom audit the parent
   agent submits it.
+
+### Round note: 2026-12-08 (goal round 48)
+
+- Agoh–Giuga step H2 is **not provable**: a focused Lean session machine-checked
+  `Target ↔ OpenCore` (`OMA.R_AgohGiuga_agoh_giuga_R1_H2_R1.H3`), and that core is the open
+  Carmichael–Giuga existence question (Agoh–Giuga). Evidence archived at
+  `docs/blocked/agoh-h2/`; worknote updated. Do not submit this step.
+- Local ASR capability installed (faster-whisper + av pinned + yt-dlp in Python 3.12 venv);
+  transcription of external videos now possible without platform subtitles.

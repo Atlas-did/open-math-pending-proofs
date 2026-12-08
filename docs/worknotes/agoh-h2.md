@@ -35,3 +35,21 @@ should be impossible).
 
 No Lean proof yet. The local environment can verify both step and problem proofs
 (`tools/verify_proofs.py`), so the next step is to formalise the sketch above.
+
+
+## UPDATE 2026-12-08: BLOCKED (machine-checked equivalence)
+
+A focused Lean session proved that the step hypothesis is **equivalent** to the parent reduction's
+open core `OMA.R_AgohGiuga_agoh_giuga_R1_H2_R1.H3`:
+
+```
+theorem target_iff_open_core : Target ↔ OpenCore
+```
+
+That core says: no composite squarefree integer satisfies both Korselt's criterion (Carmichael) and
+Giuga's divisibility condition. Such numbers are exactly the counterexamples to the Agoh–Giuga
+conjecture; Borwein's computation shows any such number has at least 19,908 decimal digits, and
+existence is open. Therefore this step cannot be proved from current mathematics; do not submit.
+
+Evidence: `docs/blocked/agoh-h2/AgohH2.lean` (compiles, axioms only propext/Classical.choice/Quot.sound),
+`docs/blocked/agoh-h2/STATUS.md`, and the build/compile logs beside them.

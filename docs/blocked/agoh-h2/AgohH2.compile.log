@@ -1,0 +1,2 @@
+'AgohH2.target_iff_open_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AgohH2.carmichael_giuga_of_target_hypotheses' depends on axioms: [propext, Classical.choice, Quot.sound]
