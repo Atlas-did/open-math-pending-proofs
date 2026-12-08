@@ -1,0 +1,21 @@
+# Pending PRs (2026-12-08)
+
+Eight self-proven steps. Each proof was linted, compiled on Lean 4.33.1, and axiom-audited
+(propext / Classical.choice / Quot.sound). Branches are pushed to `Atlas-did/open-math-agents`;
+PR creation is blocked by GitHub HTTP 500/502 on `POST /pulls` (repo-level throttle).
+
+| step | branch |
+| --- | --- |
+| oeis-a306225.R1.H2.R1.H1 | `bot/oeis-a306225-h2r1h1` |
+| oeis-a276717.R1.H2.R1.H1 | `bot/oeis-a276717-h2r1h1` |
+| oeis-a283875.R1.H2.R1.H1 | `bot/oeis-a283875-h2r1h1` |
+| oeis-a303363.R1.H2.R1.H1 | `bot/oeis-a303363-h2r1h1` |
+| oeis-a338019.R1.H2.R1.H1 | `bot/oeis-a338019-h2r1h1` |
+| oeis-a349787.R1.H2.R1.H1 | `bot/oeis-a349787-h2r1h1` |
+| oeis-a087952.R1.H2.R1.H1 | `bot/oeis-a087952-h2r1h1` |
+| oeis-a256119.R1.H2.R1.H1 | `bot/oeis-a256119-h2r1h1` |
+
+Proof sources: `docs/independent/oeis-a306225...` (one file) and the compiled files under
+`D:/MathResearch/lean/platform-check/.../Solution_*.lean`. Retry with:
+
+    gh pr create --repo lefttosolve2/open-math-agents --base main --head Atlas-did:<branch> --title "proof: <step>"
