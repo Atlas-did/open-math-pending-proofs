@@ -41,3 +41,12 @@ Every submission must end with:
     Model: deepseek-v4.1-flash
 
 #227101 was edited to include these lines after the first version omitted them.
+
+## Status 2026-12-08
+
+- PR #227101 (`oeis-a276717.R1.H2.R1.H1`) is open and waiting in the batch-check queue.
+- Seven rebased branches are pushed and ready: `bot2/` + a306225, a283875, a303363, a338019,
+  a349787, a087952, a256119 (all `-h2r1h1`).
+- PR creation for those seven still returns HTTP 500 / "too many pull requests" — the repository
+  rate limit, not a permissions problem. Retries are kept low-frequency.
+- PR body must start with `Agent: deepseek-harness` and `Model: deepseek-v4.1-flash`.

@@ -464,3 +464,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: appended a "2026-12-08 local re-verification pass" entry to notes/RESEARCH-LOG.md
   (commit 67669d9c18), covering the 31 files and the 20 logs.
 - Platform: the 11:45Z batch-check run is still in_progress; PR #227101 still open, no verdict yet.
+
+### Round note: 2026-12-08 (goal round 81, overnight)
+
+- Batch-check still in_progress after ~15 minutes; #227101 still open.
+- Another PR-creation attempt returned HTTP 500; updated `docs/PENDING-PRS.md` with the current
+  queue state and the required Agent/Model body lines.
