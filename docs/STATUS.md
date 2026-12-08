@@ -1055,3 +1055,11 @@ can be resumed on request.
   d+(a) <= (|A|-1) + |B|; and the high case |B|>=3 => s is Seymour. Remaining: |B|<=2 (forced
   structure and the double count sum d+(a) = e(A)+e(A,B)). Documented in a new appendix note.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 13/200)
+
+- SNC: completed the small-B branches of the delta=3 Lean proof. DeltaThree.lean now compiles
+  (status 0, zero errors) with: bridge, out-degree bound, |B|>=3 case, |B|=0 contradiction, and
+  |B|=1 contradiction (forcing a 2-cycle in A). Only |B|=2 remains, needing the double count
+  sum_{a in A} d+(a) = e(A)+e(A,B).
+- Platform: seven PRs open.
