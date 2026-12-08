@@ -656,3 +656,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   (`selfAdjoint_orthogonal_invariant`). `AdjointOrthogonal.lean` now has both theorems, compiles
   status 0 / zero errors. Updated the concept card 正交补与伴随.
 - Platform: no new batch run; PR #227101 unchanged.
+
+### Round note: 2026-12-08 (goal round 107)
+
+- Verification: started a background full build of the Lehmer project targets
+  (`lake build LehmerResearch KPhiUniform`, job bash-7766396585ea4f1a). The result will be recorded
+  when it finishes; individual files already compiled this session.
+- Platform: no new batch run; PR #227101 unchanged.
