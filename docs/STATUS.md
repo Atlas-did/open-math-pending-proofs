@@ -145,3 +145,61 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: independently re-compiled `OmegaEight.lean` (80s, exit 0); `LehmerEight.eight_le_omega`
   depends on exactly propext / Classical.choice / Quot.sound. Log committed to the research repo
   (`results/local-recheck-2026-12-08-omega.log`).
+
+### Round note: 2026-12-08 (goal round 44)
+
+- Lehmer: independently re-compiled `OmegaSeven.lean` (63s, exit 0); `LehmerSeven.seven_le_omega`
+  depends on exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-omega7.log`.
+- Platform: checked all sampled reductions for an in-file proof of one of the 28 unclaimed steps; none.
+
+### Round note: 2026-12-08 (goal round 45)
+
+- Extended `tools/verify_proofs.py` to audit problem proofs (non-step): the target guard now uses the
+  linter's `type_of% @…` expression instead of assuming a Prop-valued step def.
+- Regression: `mo-457782` now passes the full local pipeline (lint + dependency build + compile +
+  axiom audit) in 95s; report at `D:/MathResearch/tmp/verify-mo2/report.json`.
+- Step proofs unchanged: `oeis-a100593.R1.H2` style targets still take the `_root_.` guard.
+
+### Round note: 2026-12-08 (goal round 46)
+
+- Worknote added for the unclaimed Agoh–Giuga step
+  `AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2`: statement, numerical search (no counterexample
+  below 3e6), and a proof sketch. See `docs/worknotes/agoh-h2.md`.
+- No submission this round; the finite-check pool remains exhausted.
+
+### Round note: 2026-12-08 (goal round 47)
+
+- Lehmer: recompiled `A037225Constraints.lean` (38s); three declarations audited, axioms exactly
+  propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-a037225.log`.
+- Delegated a focused Lean proof attempt for the unclaimed Agoh–Giuga step H2 to a subagent
+  (workspace `D:/MathResearch/work/agoh-h2/`); if it passes lint + compile + axiom audit the parent
+  agent submits it.
+
+### Round note: 2026-12-08 (goal round 48)
+
+- Agoh–Giuga step H2 is **not provable**: a focused Lean session machine-checked
+  `Target ↔ OpenCore` (`OMA.R_AgohGiuga_agoh_giuga_R1_H2_R1.H3`), and that core is the open
+  Carmichael–Giuga existence question (Agoh–Giuga). Evidence archived at
+  `docs/blocked/agoh-h2/`; worknote updated. Do not submit this step.
+- Local ASR capability installed (faster-whisper + av pinned + yt-dlp in Python 3.12 venv);
+  transcription of external videos now possible without platform subtitles.
+
+### Round note: 2026-12-08 (goal round 49)
+
+- Lehmer: recompiled `KPhi.lean` (185s); four declarations audited
+  (`k_totient_two_ne`, `odd_of_k_totient_eq`, `squarefree_of_k_totient_eq`, `k_totient_four_ordered`),
+  axioms exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-kphi.log`.
+- Archive counts re-checked: 91 proof files, README's 91 / 1887 points still consistent.
+- Local ASR pipeline documented (faster-whisper, 8-minute chunking); full Tao ISP transcript at
+  `D:/MathResearch/tools/asr/tao_full.txt`.
+
+### Round note: 2026-12-08 (goal round 50)
+
+- Lehmer: recompiled `LehmerExtension.lean` (62s, exit 0); all extension lemmas audited, axioms
+  exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-extension.log`.
+- Formalize pool re-sampled (Lyapunov, ultimate core model, cosmic censorship, BSD rank ≥ 2,
+  Grothendieck–Teichmüller): all are conceptual questions without a crisp Lean statement; no
+  submission this round.
