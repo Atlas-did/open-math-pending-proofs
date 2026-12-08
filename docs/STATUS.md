@@ -458,3 +458,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   targets are .txt attachments that exist with their extension.
 - Added `ISP 事实与状态核查（2026-12-08）`: evidence grading for ISP/HSP claims, with the Claude paper
   marked "claimed, not yet accepted" and the OpenAI HSP result marked published.
+
+### Round note: 2026-12-08 (goal round 80, overnight)
+
+- Lehmer: appended a "2026-12-08 local re-verification pass" entry to notes/RESEARCH-LOG.md
+  (commit 67669d9c18), covering the 31 files and the 20 logs.
+- Platform: the 11:45Z batch-check run is still in_progress; PR #227101 still open, no verdict yet.
