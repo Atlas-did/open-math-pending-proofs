@@ -145,3 +145,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: independently re-compiled `OmegaEight.lean` (80s, exit 0); `LehmerEight.eight_le_omega`
   depends on exactly propext / Classical.choice / Quot.sound. Log committed to the research repo
   (`results/local-recheck-2026-12-08-omega.log`).
+
+### Round note: 2026-12-08 (goal round 44)
+
+- Lehmer: independently re-compiled `OmegaSeven.lean` (63s, exit 0); `LehmerSeven.seven_le_omega`
+  depends on exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-omega7.log`.
+- Platform: checked all sampled reductions for an in-file proof of one of the 28 unclaimed steps; none.
