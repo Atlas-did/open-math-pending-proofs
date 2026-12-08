@@ -747,3 +747,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Consistency audit of the archive: 99 proof files, README says "99 proofs, 2011 points", PROOF-INDEX
   has 99 rows, and the summed per-proof points equal exactly 2011. No drift.
 - Platform: runs unchanged (11:45 completed, 11:12 queued); PR head stale.
+
+### Round note: 2026-12-08 (goal round 121)
+
+- Target check: all eight step IDs still report solved=false on the site (276717, 306225, 283875,
+  303363, 338019, 349787, 087952, 256119), so none has been claimed by someone else; the pending
+  proofs remain valid targets.
+- Platform: runs unchanged (11:45 completed, 11:12 queued); PR head stale.
