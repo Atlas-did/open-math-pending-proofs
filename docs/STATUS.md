@@ -703,3 +703,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   Compiles status 0 / zero errors; worksheet updated.
 - Platform: queried /api/pending?view=open-rejections (0 entries); runs still 11:45 completed, 11:12
   queued; PR head stale.
+
+### Round note: 2026-12-08 (goal round 114)
+
+- Math: formalized `eigenvector_span_invariant` (EigenInvariant.lean): an eigenvector spans a
+  one-dimensional invariant subspace, over any field. Compiles status 0 / zero errors. Added to the
+  Lean index and Lesson 1 notes.
+- Platform: no change (11:45 completed, 11:12 queued; PR head stale).
