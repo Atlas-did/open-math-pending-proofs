@@ -1096,3 +1096,10 @@ can be resumed on request.
   d++(a)>=4. The theorem's conclusion (some minimum vertex is Seymour) is unchanged; the lecture's
   section 17 has been corrected. Lean infrastructure (arcs<=3, double count) is unaffected.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 18/200)
+
+- SNC: empirically checked the corrected |B|=2 structure: among random n=8 tournaments with delta=3,
+  36 cases had |B|=2; in all of them every a in A had exactly one in-A out-neighbour, pointed to both
+  B-vertices, d+(a)=3, and d++(a)>=4. Zero failures on both checks. Logged as lecture 06 section 29.
+- Platform: 7/7 PRs open.
