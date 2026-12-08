@@ -881,3 +881,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - a256119 already has PR #227697 (an earlier 502 created it). Seven PRs are now open: #227101
   (a276717, stale head), #227672, #227679, #227680, #227682, #227694, #227697.
 - Only a338019 still lacks a PR; this round's attempt returned 500.
+
+### Round note: 2026-12-08 (goal round 141) — MILESTONE
+
+- All eight steps now have open PRs:
+  #227704 a276717 (fresh from bot3 branch, supersedes the stale #227101),
+  #227672 a303363, #227679 a306225, #227680 a283875, #227682 a349787, #227694 a087952,
+  #227697 a256119, #227709 a338019 (created from a renamed bot3b branch after the original
+  branch kept returning 500; head 205dc41, one file).
+- #227101 is still open with the stale head; closing it returned 500 and will be retried.
