@@ -386,3 +386,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - PR audit: #190196 adds one 10k-line file (plausible), #190983 carries 76 deletions and may be
   rejected by the "exactly one file" rule, #227101 is clean (+6, one file). Batch-check run at
   11:12Z is still queued, so no verdict yet. Next PR attempt returns 500.
+
+### Round note: 2026-12-08 (goal round 72)
+
+- Platform pipeline still stalled: the 11:12Z batch-check run is queued (no start), PR #227101 open
+  with no verdict, and new PR creation returns HTTP 500.
+- Lehmer: `OmegaSevenAudit.lean` (28s) and `OmegaEightAudit.lean` (29s) recompiled, in-file axiom
+  audits clean. Log at `results/local-recheck-2026-12-08-omega-audits.log`.
