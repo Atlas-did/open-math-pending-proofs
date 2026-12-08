@@ -393,3 +393,13 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   with no verdict, and new PR creation returns HTTP 500.
 - Lehmer: `OmegaSevenAudit.lean` (28s) and `OmegaEightAudit.lean` (29s) recompiled, in-file axiom
   audits clean. Log at `results/local-recheck-2026-12-08-omega-audits.log`.
+
+### Round note: 2026-12-08 (overnight study session)
+
+- User set new long-term directions (studying/teaching plus autonomous math). Goal updated to
+  include them (revision 10) and `docs/LONG-TERM-2026-12-08.md` records the four tracks.
+- Obsidian algebra notes audited: 26 files, 365 links, zero dangling note links; generated
+  `近世代数 概念索引.md` (43 concepts to lectures) and linked it from the MOC.
+- Obsidian frontier math: added `第03讲 不变子空间问题：反例是怎么造出来的` (blocks, Lemma 1/2,
+  three-step proof, Tao's reading, 5 exercises) and `第03讲 习题提示与解答`; both indexed.
+- Platform: batch-check 11:12Z still queued, PR #227101 open; kept the retry policy.
