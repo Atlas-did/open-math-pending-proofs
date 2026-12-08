@@ -676,3 +676,8 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   toyM^2 · e1 = 2ε e4, toyM · e2 = ε e4 ≠ 0 for ε ≠ 0. All examples compile with status 0 and zero
   errors; worksheet updated.
 - Platform: no new batch run; PR #227101 unchanged.
+
+### Round note: 2026-12-08 (goal round 110)
+
+- Study track: added `Lean 形式化索引（ISP 教学）` to the vault: five files, their theorems, rerun
+  commands and status; linked from the MOC. Platform: no new batch run, PR unchanged.
