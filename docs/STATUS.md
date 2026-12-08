@@ -734,3 +734,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 
 - Vault quality: audited every wikilink in 概念, 数学前沿 and 近世代数 — 1,015 links, 0 missing.
 - Platform: runs unchanged (11:45:completed | 11:12:queued); PR head still stale.
+
+### Round note: 2026-12-08 (goal round 119)
+
+- Preservation: archived the teaching set in the public repo under `docs/teaching-isp/` — nine notes
+  (four lessons, 4×4 worksheet, FAQ, progress sheet, Lean index, story version), seven concept cards,
+  and a README with sources.
+- Platform: runs unchanged; PR head stale.
