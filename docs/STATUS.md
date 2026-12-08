@@ -625,3 +625,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Teaching: completed the four-lesson arc with Lesson 4 (Fibers → Splitting → Limit, three exercises),
   and linked Lessons 1-4 plus the 4×4 worksheet from the frontier MOC.
 - Platform: still no new batch run beyond the completed 11:45Z; PR 227101 unchanged.
+
+### Round note: 2026-12-08 (goal round 103)
+
+- Transcript scholarship: mapped the local 8-chunk ASR transcript to global video time and added a
+  timestamped quote table to the Tao video note. Key line at 1956-1965s: "extending in such a way that
+  any two vectors talk to each other" (the phrase used in our lessons).
+- Desk sample returned only research-level targets (Grand Riemann Hypothesis H2, A201596 H2 on prime
+  triple gaps, Filling Area Conjecture H1); no finite problem.
+- Platform: no new batch run; PR #227101 unchanged.
