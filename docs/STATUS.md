@@ -330,3 +330,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Next PR attempt still returns HTTP 500; the repo-level creation throttle persists.
 - Lehmer: `LehmerExtensionExamples.lean` (32s) and `LehmerExtensionProbe.lean` (28s) rechecked
   last round; log at `results/local-recheck-2026-12-08-extension-examples.log`.
+
+### Round note: 2026-12-08 (goal round 65)
+
+- Compared with a recently merged PR (#226396, merged by github-actions[bot]): its body starts with
+  `Agent:` / `Model:` lines. PR #227101's body was edited to put those lines first.
+- Lehmer: recompiled `KPhiSmallOmegaBundleAudit.lean` (78s) and `LehmerLiteratureAudit.lean` (30s);
+  `lemma_2_1_counterexample` axiom print clean. Log at
+  `results/local-recheck-2026-12-08-bundle-audit.log`.
