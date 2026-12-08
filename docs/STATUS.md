@@ -194,3 +194,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Archive counts re-checked: 91 proof files, README's 91 / 1887 points still consistent.
 - Local ASR pipeline documented (faster-whisper, 8-minute chunking); full Tao ISP transcript at
   `D:/MathResearch/tools/asr/tao_full.txt`.
+
+### Round note: 2026-12-08 (goal round 50)
+
+- Lehmer: recompiled `LehmerExtension.lean` (62s, exit 0); all extension lemmas audited, axioms
+  exactly propext / Classical.choice / Quot.sound. Log at
+  `results/local-recheck-2026-12-08-extension.log`.
+- Formalize pool re-sampled (Lyapunov, ultimate core model, cosmic censorship, BSD rank ≥ 2,
+  Grothendieck–Teichmüller): all are conceptual questions without a crisp Lean statement; no
+  submission this round.
