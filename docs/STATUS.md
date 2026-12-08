@@ -533,3 +533,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   100, i.e. each shard publishes verdicts every 10 checks and can handle ~1000 pull requests; the
   whole run can therefore take hours before our PR (#227101) is reached. No action needed but wait.
 - Teaching: Lesson 2 now has the dead-ends diagram and worked answers.
+
+### Round note: 2026-12-08 (goal round 91)
+
+- Teaching: added a concrete 4×4 toy worksheet (K=ℂ², t=[[0,1],[0,0]], D=2, ε=0.1): students verify
+  T e1 = e2 + εe3, see span{e2} stops being invariant, compute T²e1 = 2εe4 and T³=0. Numbers checked
+  with numpy.
+- Platform: batch unchanged (64 shards still in_progress at the same publish step); PR #227101 open.
