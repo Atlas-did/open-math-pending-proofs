@@ -440,3 +440,12 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   concept cards in the vault's 概念 folder: 不变子空间, 超不变子空间, 算子换位子, 加权移位,
   Domar 定理, block 分解; both ISP lectures now link their concept cards.
 - Platform: batch-check still queued (11:12Z), PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 78, overnight)
+
+- Math practice: completed `ISPExercise2.lean` (Lean 4.36). It formalizes the block property on
+  the finite-dimensional model `Fin d → K`: for the right shift `rshift` and `k ≤ d`,
+  `range (rshift^k) = ker (rshift^(d-k)) = zeroPrefix k` (functions vanishing on the first k
+  coordinates). This is the model version of ran t^k = ker t^(d-k), not the abstract cyclic-basis
+  statement; the caveat is written into the lecture appendix.
+- Platform: batch-check still queued (11:12Z), PR #227101 open.
