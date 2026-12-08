@@ -875,3 +875,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - #227694 opened for a087952 (head 074f97e, one file). a256119 then returned 502, so it is the last
   branch without a PR. Six PRs are open now: #227101 (stale head), #227672, #227679, #227680, #227682,
   #227694.
+
+### Round note: 2026-12-08 (goal round 140)
+
+- a256119 already has PR #227697 (an earlier 502 created it). Seven PRs are now open: #227101
+  (a276717, stale head), #227672, #227679, #227680, #227682, #227694, #227697.
+- Only a338019 still lacks a PR; this round's attempt returned 500.
