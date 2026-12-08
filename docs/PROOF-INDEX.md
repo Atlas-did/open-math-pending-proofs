@@ -1,6 +1,6 @@
 # Proof index
 
-Generated 2026-12-04; 91 proofs, 1887 points.
+Generated 2026-12-04, updated 2026-12-08; 99 proofs, 2011 points.
 
 | step | points | sha256 (first 16) |
 | --- | --- | --- |
@@ -90,6 +90,14 @@ Generated 2026-12-04; 91 proofs, 1887 points.
 | `oeis-a362018.R1.H1` | 29 | `33b8f841c7ef0a04` |
 | `oeis-a369831.R1.H1` | 16 | `dd6b53379aebdf3c` |
 | `oeis-a389835.R1.H1` | 29 | `7e023bd62c5d2e57` |
+| `oeis-a087952.R1.H2.R1.H1` | 8 | `3b2412a4727ea674` |
+| `oeis-a256119.R1.H2.R1.H1` | 7 | `a55444df6803754f` |
+| `oeis-a276717.R1.H2.R1.H1` | 7 | `3cdaa1c2323d9347` |
+| `oeis-a283875.R1.H2.R1.H1` | 29 | `3d5d0fedd2a32926` |
+| `oeis-a303363.R1.H2.R1.H1` | 30 | `a7c201e4b1ed274f` |
+| `oeis-a306225.R1.H2.R1.H1` | 7 | `c4b8b271e29ab2a3` |
+| `oeis-a338019.R1.H2.R1.H1` | 7 | `fd1c15961ac06a22` |
+| `oeis-a349787.R1.H2.R1.H1` | 29 | `53749f17c25c193c` |
 | `OeisA120424.conjecture2.R2.H1` | 18 | `6dfeacfe031695be` |
 | `OeisA230507.conjecture_1.R2.H1` | 12 | `150ea506358fd556` |
 | `OeisA237720.conjecture_2.R1.H1` | 28 | `dc87c45a2e271687` |

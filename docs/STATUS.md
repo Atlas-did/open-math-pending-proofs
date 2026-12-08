@@ -548,3 +548,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   "Lint passed for 8 proofs; building 8 imports", then all eight OK (35-79 s each).
 - Added `docs/VERIFIED-2026-12-08-eight-steps.md`; README counts updated to 99 proofs / 2011 points.
 - Platform: batch-check still in_progress (11:45Z); PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 93)
+
+- Updated `docs/PROOF-INDEX.md` to 99 proofs / 2011 points and added sha256 (first 16 hex) for the
+  eight new proofs.
+- Platform: batch-check still in_progress; PR #227101 open.
