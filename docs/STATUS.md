@@ -561,3 +561,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   open PRs (checked via the API). Reworded the section to date the claim (commit c58da29c09).
 - Platform: batch-check still in_progress; only the census artifact exists, so no verdicts have been
   published yet; PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 95)
+
+- Verdict artifacts are now appearing (bv-3, bv-18, bv-21, bv-41, bv-54; each carries a
+  verdicts.jsonl). Downloaded them and searched for PR 227101: not present yet, so our shard has
+  either not been published or has no verdict for us yet. done.tsv in bv-3 alone lists 21,459 routes.
+- Platform: run still in_progress; PR #227101 open.
