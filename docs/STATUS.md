@@ -554,3 +554,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Updated `docs/PROOF-INDEX.md` to 99 proofs / 2011 points and added sha256 (first 16 hex) for the
   eight new proofs.
 - Platform: batch-check still in_progress; PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 94)
+
+- Housekeeping: the Lehmer README still claimed PRs #3/#4 were open; the repository now shows no
+  open PRs (checked via the API). Reworded the section to date the claim (commit c58da29c09).
+- Platform: batch-check still in_progress; only the census artifact exists, so no verdicts have been
+  published yet; PR #227101 open.
