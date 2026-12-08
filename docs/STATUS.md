@@ -828,3 +828,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   and the fork's pull/new URL redirect to the compare page and render "Looks like something went
   wrong!" — so PR creation is broken at GitHub's compare/PR service for this repository, not only at
   the REST API. Browser diagnostics saved (compare.png, prnew.png).
+
+### Round note: 2026-12-08 (goal round 133)
+
+- API RECOVERED briefly: PR #227672 opened for a303363.R1.H2.R1.H1 — head 920819a, base efa09b7,
+  exactly one file. No check-runs yet (fork PR; batch will handle it).
+- The next creation (a306225) immediately returned 500 again, so creation is still tightly rate
+  limited. Plan: open the remaining five branches one per attempt, spaced out, never in a burst.
+- #227101 (a276717) still has the stale head; close/reopen from bot3/oeis-a276717 later.
