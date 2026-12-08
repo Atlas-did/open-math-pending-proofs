@@ -433,3 +433,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Platform: batch-check still queued (11:12Z), PR #227101 open.
 - Lehmer: no new lemma attempted this round; the verification track is complete pending the user's
   next direction.
+
+### Round note: 2026-12-08 (goal round 77, overnight)
+
+- Study track: created `数学前沿 MOC.md` (two main lines, lecture table, learning route) and six
+  concept cards in the vault's 概念 folder: 不变子空间, 超不变子空间, 算子换位子, 加权移位,
+  Domar 定理, block 分解; both ISP lectures now link their concept cards.
+- Platform: batch-check still queued (11:12Z), PR #227101 open.
