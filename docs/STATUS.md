@@ -903,3 +903,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   check-run: GitHub still withholds pull_request workflows for this fork's PRs (first-time contributor
   approval). So the batch census remains the only channel.
 - batch-check runs unchanged (11:45 completed, 11:12 queued).
+
+### Round note: 2026-12-08 (goal round 144)
+
+- Added docs/SUBMISSION-STATUS.md: one row per step with PR number, state, head and file count, plus
+  the two things being waited on (batch census, workflow approval).
+- batch-check runs unchanged.
