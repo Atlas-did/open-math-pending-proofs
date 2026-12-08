@@ -896,3 +896,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Confirmed via the web UI that #227101 is Closed (the PATCH attempts returned 500 but took effect).
 - Verified all eight replacement PRs are open with one file each: #227704, #227672, #227679, #227680,
   #227682, #227694, #227697, #227709. Submission line is now clean: one PR per step.
+
+### Round note: 2026-12-08 (goal round 143)
+
+- check-proof.yml is active again (13:50-13:53 runs, successes), but none of our eight PR heads has any
+  check-run: GitHub still withholds pull_request workflows for this fork's PRs (first-time contributor
+  approval). So the batch census remains the only channel.
+- batch-check runs unchanged (11:45 completed, 11:12 queued).
