@@ -484,3 +484,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   case split in the positive branch of the iterate lemma; it is fixed now, and all three files were
   re-verified with exit status 0 and zero errors (ISPExercise1/2/3).
 - Platform: batch-check still in_progress (11:45Z); PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 84)
+
+- Built a mobile study package `数学前沿学习包-01-05讲-2026-12-08.docx` (python-docx, 506 paragraphs,
+  lectures 01-05 plus the exercise sheet and the self-test) and queued it for IM delivery; a cleaned
+  rebuild (frontmatter stripped, 476 paragraphs) is ready at the same path.
+- Platform: batch-check still in_progress (11:45Z), PR #227101 open.
