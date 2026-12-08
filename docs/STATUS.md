@@ -1000,3 +1000,11 @@ can be resumed on request.
   Lemma 3.2 on kernels of maximum-support-rank matrices). Added as lecture 06 section 18, with a list
   of three points still to verify. delta=3 Lean formalization deferred (hand proof is in section 17).
 - Platform: 7/7 PRs open; site still reports a349787 unsolved.
+
+### Round note: 2026-12-09 (SNC goal round 6/200)
+
+- SNC: verified the pruning lemma's identity NL=AB entry by entry (L,N,B,A coordinate conventions;
+  each entry equals [p->i][s->j] a_pi b_sj), and rewrote Lemma 3.2's rank argument in full. Added as
+  lecture 06 section 19. Remaining unverified: the generic-rank = maximum-matching argument in the
+  block setting.
+- Platform: 7/7 PRs open; site still reports a349787 unsolved.
