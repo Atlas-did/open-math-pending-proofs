@@ -821,3 +821,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Teaching: wrote full solutions for the nine exercises of Lessons 2-4 (exercise sheet in the vault,
   linked from the MOC), replacing the earlier hints where needed.
 - Platform: runs unchanged (11:45 completed, 11:12 queued).
+
+### Round note: 2026-12-08 (goal round 132)
+
+- Tried the browser path around the API: ego-browser is logged in to GitHub, but both the compare page
+  and the fork's pull/new URL redirect to the compare page and render "Looks like something went
+  wrong!" — so PR creation is broken at GitHub's compare/PR service for this repository, not only at
+  the REST API. Browser diagnostics saved (compare.png, prnew.png).
