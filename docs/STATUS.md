@@ -1032,3 +1032,11 @@ can be resumed on request.
   block counting giving <= m(|F2(S)\F(S)|-|F(S)\S|)+n < 0). The proof logic of the whole preprint is
   now expounded; nothing formalized.
 - Platform: 7/7 PRs open; a349787 solved=false.
+
+### Round note: 2026-12-09 (SNC goal round 10/200)
+
+- SNC: static audit of OpenAI's Lean formalization (openai/math, 43 files, 4904 lines): zero
+  sorry/admit/axiom declarations, no native_decide/unsafe/extern; Main's statement and definitions
+  match the preprint. Not locally built; no check-runs visible for the file's latest commit (adc7f12),
+  so compilation/axiom status remains unverified by us. Written up as lecture 06 section 23.
+- Platform: 7/7 PRs open.
