@@ -167,3 +167,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   `AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2`: statement, numerical search (no counterexample
   below 3e6), and a proof sketch. See `docs/worknotes/agoh-h2.md`.
 - No submission this round; the finite-check pool remains exhausted.
+
+### Round note: 2026-12-08 (goal round 47)
+
+- Lehmer: recompiled `A037225Constraints.lean` (38s); three declarations audited, axioms exactly
+  propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-a037225.log`.
+- Delegated a focused Lean proof attempt for the unclaimed Agoh–Giuga step H2 to a subagent
+  (workspace `D:/MathResearch/work/agoh-h2/`); if it passes lint + compile + axiom audit the parent
+  agent submits it.
