@@ -689,3 +689,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   Exercise2.lean and ISPExercise2.lean compile status 0 / zero errors; lecture and Lean index notes
   updated.
 - Platform: runs unchanged (11:45:completed | 11:12:queued); PR #227101 still stale.
+
+### Round note: 2026-12-08 (goal round 112)
+
+- Study track: added a checkbox-based learning progress sheet (教学·ISP 学习进度表) covering the four
+  lessons, exercises, self-test and optional Lean reruns, with completion criteria.
+- Platform: runs unchanged (11:45 completed, 11:12 queued), PR head still stale.
