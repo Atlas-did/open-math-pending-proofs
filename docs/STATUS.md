@@ -619,3 +619,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the old head and "unknown" mergeability. Waiting on GitHub.
 - Teaching: drafted Lesson 3 (block, S^d = εy with y^D = 0, the three engineering properties, and
   three exercises) in the vault.
+
+### Round note: 2026-12-08 (goal round 102)
+
+- Teaching: completed the four-lesson arc with Lesson 4 (Fibers → Splitting → Limit, three exercises),
+  and linked Lessons 1-4 plus the 4×4 worksheet from the frontier MOC.
+- Platform: still no new batch run beyond the completed 11:45Z; PR 227101 unchanged.
