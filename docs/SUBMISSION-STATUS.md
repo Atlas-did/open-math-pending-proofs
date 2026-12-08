@@ -9,10 +9,14 @@ One open PR per step, each adding exactly one file. All eight proofs pass the of
 | oeis-a303363.R1.H2.R1.H1 | #227672 | open | 920819ae | 1 |
 | oeis-a306225.R1.H2.R1.H1 | #227679 | open | 3933e2b5 | 1 |
 | oeis-a283875.R1.H2.R1.H1 | #227680 | open | bb96483a | 1 |
-| oeis-a349787.R1.H2.R1.H1 | #227682 | open | 27026048 | 1 |
+| oeis-a349787.R1.H2.R1.H1 | #227682 | **merged** (8769826) | 27026048 | 1 |
 | oeis-a087952.R1.H2.R1.H1 | #227694 | open | 074f97ea | 1 |
 | oeis-a256119.R1.H2.R1.H1 | #227697 | open | 42ff2f6f | 1 |
 | oeis-a338019.R1.H2.R1.H1 | #227709 | open | 205dc412 | 1 |
+
+## Merged
+
+- oeis-a349787.R1.H2.R1.H1 — PR #227682 merged 2026-12-08, merge commit 8769826.
 
 ## Waiting on
 

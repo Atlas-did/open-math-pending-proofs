@@ -935,3 +935,11 @@ Objective items verified:
 
 External remainder: GitHub's batch census/merge has not run since 11:45Z; that is platform-side and
 can be resumed on request.
+
+### Round note: 2026-12-08 (after merge notification)
+
+- PR #227682 merged into main: closed+merged=true, merge commit 8769826; the PR's file list shows
+  proofs/oeis-a349787.R1.H2.R1.H1.lean added (+6). This is the first of the eight to land.
+- The site still reports solved=false for that step (29 points): its solved sync presumably lags the
+  merge; recheck later.
+- The other seven PRs remain open.

@@ -8,6 +8,10 @@ staged here while the platform submission interface is unusable.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
 
+## Merged upstream
+
+- oeis-a349787.R1.H2.R1.H1 — PR #227682 (2026-12-08, merge commit 8769826).
+
 ## Eight-step batch, 2026-12-08
 
 | step | points | idea |
