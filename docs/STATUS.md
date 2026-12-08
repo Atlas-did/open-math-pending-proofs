@@ -1047,3 +1047,11 @@ can be resumed on request.
   recorded the OpenAI Lean build configuration (toolchain v4.34.1, mathlib d13f23b, no Lean CI),
   explaining why no independent build was attempted. Lecture 06 now covers the whole preprint.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 12/200)
+
+- SNC: started the delta=3 Lean formalization in DeltaThree.lean and got three lemmas through
+  (status 0, zero errors): the bridge N+(A) subset A union B; the out-degree bound
+  d+(a) <= (|A|-1) + |B|; and the high case |B|>=3 => s is Seymour. Remaining: |B|<=2 (forced
+  structure and the double count sum d+(a) = e(A)+e(A,B)). Documented in a new appendix note.
+- Platform: 7/7 PRs open.
