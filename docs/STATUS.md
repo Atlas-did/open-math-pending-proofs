@@ -252,3 +252,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Lehmer: recompiled `Lehmer5.lean` (93s); four key declarations audited, axioms exactly
   propext / Classical.choice / Quot.sound. Log at `results/local-recheck-2026-12-08-lehmer5.log`.
 - Pull-request creation still returns HTTP 500/502 from GitHub; retrying with backoff.
+
+### Round note: 2026-12-08 (goal round 56)
+
+- PR outage diagnosed: the same token creates a pull request instantly on
+  `Atlas-did/oma-pending-proofs` (test PR #1, closed and branch deleted afterwards), so the API and
+  token are fine. On `lefttosolve2/open-math-agents` every `POST /pulls` returns 500/502, and even
+  fork-side blob creation returns 500 — the target repo is under a repo-level throttle/outage.
+- Branches remain pushed and ready; retry later.
