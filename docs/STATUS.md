@@ -526,3 +526,10 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Teaching: added a dead-ends diagram (对角/移位/紧扰动/有限维极限) to Lesson 2 and wrote worked
   answers to its three exercises.
 - Platform: batch jobs unchanged (2 completed, 64 check shards in_progress); PR #227101 open.
+
+### Round note: 2026-12-08 (goal round 90)
+
+- Batch-check anatomy: each of the 64 check shards is at "Publish 10" and has publish steps up to
+  100, i.e. each shard publishes verdicts every 10 checks and can handle ~1000 pull requests; the
+  whole run can therefore take hours before our PR (#227101) is reached. No action needed but wait.
+- Teaching: Lesson 2 now has the dead-ends diagram and worked answers.
