@@ -354,3 +354,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   the step unsolved (checked via the site API).
 - Lehmer: `Mcriterion.lean` (29s) and `Structure.lean` (28s) recompiled. Log at
   `results/local-recheck-2026-12-08-mcriterion.log`.
+
+### Round note: 2026-12-08 (goal round 68)
+
+- PR #227101 still open, no verdict comment yet; platform API still reports the step unsolved.
+- Stale PR #226994 confirmed closed after the merger's "exactly one file" rejection (it was based on
+  the old fork main, so its diff was not a single addition).
+- Lehmer: `OEIS158110Fourteen.lean` (37s) and `OEIS158110Recurrence.lean` (29s) recompiled. Log at
+  `results/local-recheck-2026-12-08-oeis158110b.log`.
