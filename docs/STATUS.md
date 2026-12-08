@@ -1086,3 +1086,13 @@ can be resumed on request.
   out-neighbours of A lie in T (DeltaThree.lean, status 0, zero errors). Together with
   arcs_in_le_three this supplies the counting tools for the |B|=2 case.
 - Platform: seven PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 17/200)
+
+- SNC CORRECTION: auditing the delta=3 hand proof found an error. In the |B|=2 case the claim
+  N+(a)=A\{a} cup B is false (that set has size 4 while d+(a)=3). The correct structure is: A is a
+  directed 3-cycle, a has a unique in-A out-neighbour a', and N+(a)={a'} cup B. Then
+  N++(a) contains {a''} cup (N+(B)\(A cup B)), and the same argument gives |N+(B)\(A cup B)|>=3, so
+  d++(a)>=4. The theorem's conclusion (some minimum vertex is Seymour) is unchanged; the lecture's
+  section 17 has been corrected. Lean infrastructure (arcs<=3, double count) is unaffected.
+- Platform: 7/7 PRs open.
