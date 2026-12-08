@@ -520,3 +520,9 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
   in_progress), so the queue is genuinely computing; #227101 waits in one of the shards.
 - Teaching: saved Lesson 1 as a note with a right-shift tails diagram and worked solutions to the
   three exercises (数学前沿/教学·ISP 第1课).
+
+### Round note: 2026-12-08 (goal round 89)
+
+- Teaching: added a dead-ends diagram (对角/移位/紧扰动/有限维极限) to Lesson 2 and wrote worked
+  answers to its three exercises.
+- Platform: batch jobs unchanged (2 completed, 64 check shards in_progress); PR #227101 open.
