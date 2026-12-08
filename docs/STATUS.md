@@ -909,3 +909,11 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 - Added docs/SUBMISSION-STATUS.md: one row per step with PR number, state, head and file count, plus
   the two things being waited on (batch census, workflow approval).
 - batch-check runs unchanged.
+
+### Round note: 2026-12-08 (goal round 145)
+
+- Item 6 closeout: assembled the single five-page lecture "不变子空间问题：五页读懂一个反例"
+  (problem, three dead ends, block/three properties, three-step proof, exercises, 4×4 example,
+  glossary). Source at docs/teaching-isp/10-五页讲义.md; docx built at
+  C:/Users/finef/.dsh/im/ISP-5页讲义-2026-12-08.docx (39 KB) for delivery on the next IM turn.
+- batch-check runs unchanged.
