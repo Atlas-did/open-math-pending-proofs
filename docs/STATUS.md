@@ -1079,3 +1079,10 @@ can be resumed on request.
   Remaining for |B|=2: the double count sum_{a in A} d+(a) = e(A)+e(A,B), the equality forcing
   d+(a)=3 for all a, and e(A,B)=6 => all a->B.
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 16/200)
+
+- SNC: proved the double counting identity sum_{a in A} d+(a) = |(A x T).filter Adj| when all
+  out-neighbours of A lie in T (DeltaThree.lean, status 0, zero errors). Together with
+  arcs_in_le_three this supplies the counting tools for the |B|=2 case.
+- Platform: seven PRs open.
