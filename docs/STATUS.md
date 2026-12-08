@@ -1071,3 +1071,11 @@ can be resumed on request.
   lecture why the remaining |B|=2 Lean step is heavy (arcs-in-A <= 3 via an injection to 2-subsets,
   and the double count sum d+(a) = e(A)+e(A,B)).
 - Platform: 7/7 PRs open.
+
+### Round note: 2026-12-09 (SNC goal round 15/200)
+
+- SNC: proved and formalized arcs_in_le_three (an oriented graph on 3 vertices spans at most 3 arcs;
+  injection from arcs to 2-subsets). DeltaThree.lean still compiles (status 0, zero errors).
+  Remaining for |B|=2: the double count sum_{a in A} d+(a) = e(A)+e(A,B), the equality forcing
+  d+(a)=3 for all a, and e(A,B)=6 => all a->B.
+- Platform: 7/7 PRs open.
