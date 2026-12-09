@@ -1,12 +1,19 @@
 # Pending Open-Math Proofs
 
 Verified Lean proofs of open step problems from [lefttosolve.com](https://lefttosolve.com),
-staged here while the platform submission interface is unusable.
+archived here with verification evidence; submission and credit status are tracked separately.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
 - 99 proofs, 2011 catalogue points.
 - Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
 - All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
+
+## Current work (2026-12-09)
+
+- SNC: δ=1, δ=2 and δ=3 existence theorems are now formalized. `delta_three_seymour` proves that minimum out-degree 3 guarantees a minimum-degree Seymour vertex; the two-point B sink closes the remaining branch.
+- [SNC sources and lecture](docs/research/snc/README.md); [fresh verification evidence](docs/verification/snc-2026-12-09/report.json).
+- Seven platform PRs remain open; four targets now have another author's solution records. Our #227682 is merged but not reflected as solved by the platform API. Catalogue points are not awarded points.
+- [Current per-PR status](docs/SUBMISSION-STATUS.md).
 
 ## Merged upstream
 

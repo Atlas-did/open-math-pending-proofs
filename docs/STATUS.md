@@ -1,4 +1,11 @@
-# Status Report (2026-12-04)
+# Status Report (updated 2026-12-09)
+
+## Current summary (2026-12-09)
+
+- 99 archived platform proof files; the dated 54/55/91-file sections below are historical release records.
+- SNC δ=1/2/3 existence theorems compiled and axiom-audited; δ=3 now closes the |B|=2 branch via a two-point sink.
+- Seven tracked PRs remain open; four targets have competing merged solution records. Our #227682 is merged but has no solved/credit record in the latest site API observation. See [SUBMISSION-STATUS](SUBMISSION-STATUS.md).
+- Full-proof OpenAI build verification and platform queue/credit follow-up remain active; see the latest notes at the end.
 
 Delivery verified (2026-12-04): mathematical results were advanced, published, and uploaded as actual platform PRs.
 See [the delivery audit](platform/goal-delivery-audit.json). Official acceptance remains pending. The four principal mathematical repositories
@@ -1110,3 +1117,22 @@ can be resumed on request.
   A->B), e(A)<=3 and e(A,B)<=|A||B|=6. DeltaThree.lean compiles status 0, zero errors.
   Next: lower bound 9 from d+(a)>=3 and |A|=3, then equality forcing.
 - Platform: seven PRs open.
+
+
+### Follow-up: 2026-12-09 (SNC equalities and refreshed platform audit)
+
+- Re-read the current work directory and the SNC round-19 files. The live archive has advanced to 99 platform proof files (the old 54/55-file narrative is historical).
+- Added and compiled three Lean lemmas: `delta_three_sum_eq_nine`, `delta_three_each_A_outdeg_eq_three`, and `delta_three_all_A_to_B`. They close the degree-sum equality and all A→B edges in the |B|=2 branch. The same round then completed the existence theorem via a sink of B (see the completion entry below).
+- Saved current DeltaOne/DeltaTwo/DeltaThree sources, Obsidian lecture and appendix in docs/research/snc. Fresh compile/axiom evidence is in docs/verification/snc-2026-12-09.
+- Seven PRs remain open with one changed file and no individual check-runs. Four corresponding targets are now solved via another author's merged PRs (#230237, #229877, #229807, #230193). Our #227682 is merged but the platform still reports its target unsolved. No awarded points for this eight-step set are confirmed by these API observations.
+- Batch check resumed (run 48216584686 in progress); no new census inclusion claim. Updated SUBMISSION-STATUS and removed stale create-PR instructions.
+- Next: finish |B|=2 in Lean; independently build/audit the OpenAI proof only after recording the pinned source and available toolchain/cache. No claim that its static no-sorry scan proves compilation.
+
+
+### SNC milestone: δ=3 complete (2026-12-09)
+
+- Compiled `delta_three_seymour` and `delta_three_B_two_each` with no errors. The latter uses `two_set_has_sink` and the inclusion N⁺(b)⊆N⁺⁺(a), avoiding the unnecessary directed-three-cycle classification.
+- δ=1 and δ=2 were recompiled along with the current δ=3 source. The audit records exact hashes, printed axioms and logs; no sorry-based completion is claimed.
+- Obsidian lecture 06 section 31 and its δ=3 appendix now contain the complete short hand proof and the final theorem statement. Copies and all three Lean sources are preserved under docs/research/snc.
+- Next local research exercise: δ=4 leaves only |B|=3, with degree-sum slack 16≤Σd⁺≤18. This is a precise next branch to study, not a claimed new platform solve.
+- Long-term objective remains active: independent build/axiom verification of the OpenAI full proof and resolution of platform queue/credit discrepancies remain outstanding.

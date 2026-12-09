@@ -1,0 +1,1 @@
+'delta_two_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,43 @@
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:138:0: warning: automatically included section variable(s) unused in theorem `arcs_in_le_three`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:198:0: warning: automatically included section variable(s) unused in theorem `sum_outdeg_eq_card_arcs`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:238:0: warning: automatically included section variable(s) unused in theorem `arcs_split`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:238:37: warning: Variable name `hdisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:261:0: warning: automatically included section variable(s) unused in theorem `arcs_split_disjoint`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaThree-audit.lean:423:0: warning: automatically included section variable(s) unused in theorem `two_set_has_sink`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'delta_three_sum_eq_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'delta_three_each_A_outdeg_eq_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'delta_three_all_A_to_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'two_set_has_sink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'delta_three_B_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]
+'delta_three_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]

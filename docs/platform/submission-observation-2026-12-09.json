@@ -1,0 +1,112 @@
+{
+  "checked_utc": "2026-12-09T03:44:17.479038+00:00",
+  "source": "GitHub MCP pull_request_read (get/get_check_runs) and lefttosolve.com/api/problems/<id>",
+  "rows": [
+    {
+      "id": "oeis-a276717.R1.H2.R1.H1",
+      "pr": 227704,
+      "state": "open",
+      "merged": false,
+      "head": "5e20fb1074da939f546c2d34efdc9d68c2510e5a",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": true,
+      "platform_solution_handle": "AaronChapman",
+      "platform_solution_pr": 230237,
+      "catalogue_points": 7
+    },
+    {
+      "id": "oeis-a303363.R1.H2.R1.H1",
+      "pr": 227672,
+      "state": "open",
+      "merged": false,
+      "head": "920819aefc34780978c4b57cf66f80b2eff72f3e",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": false,
+      "platform_solution_handle": null,
+      "platform_solution_pr": null,
+      "catalogue_points": 30
+    },
+    {
+      "id": "oeis-a306225.R1.H2.R1.H1",
+      "pr": 227679,
+      "state": "open",
+      "merged": false,
+      "head": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": true,
+      "platform_solution_handle": "AaronChapman",
+      "platform_solution_pr": 229877,
+      "catalogue_points": 7
+    },
+    {
+      "id": "oeis-a283875.R1.H2.R1.H1",
+      "pr": 227680,
+      "state": "open",
+      "merged": false,
+      "head": "bb96483a5fb42c4da500f67414ab2db2456c0971",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": false,
+      "platform_solution_handle": null,
+      "platform_solution_pr": null,
+      "catalogue_points": 29
+    },
+    {
+      "id": "oeis-a087952.R1.H2.R1.H1",
+      "pr": 227694,
+      "state": "open",
+      "merged": false,
+      "head": "074f97ea5f79459a84ff9dd87529211f179fd01d",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": false,
+      "platform_solution_handle": null,
+      "platform_solution_pr": null,
+      "catalogue_points": 8
+    },
+    {
+      "id": "oeis-a256119.R1.H2.R1.H1",
+      "pr": 227697,
+      "state": "open",
+      "merged": false,
+      "head": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": true,
+      "platform_solution_handle": "AaronChapman",
+      "platform_solution_pr": 229807,
+      "catalogue_points": 7
+    },
+    {
+      "id": "oeis-a338019.R1.H2.R1.H1",
+      "pr": 227709,
+      "state": "open",
+      "merged": false,
+      "head": "205dc4123679a3e8499d04fdbd107cd940d71916",
+      "changed_files": 1,
+      "check_runs": [],
+      "platform_solved": true,
+      "platform_solution_handle": "AaronChapman",
+      "platform_solution_pr": 230193,
+      "catalogue_points": 7
+    }
+  ],
+  "merged_own": {
+    "id": "oeis-a349787.R1.H2.R1.H1",
+    "pr": 227682,
+    "merged": true,
+    "merged_at": "2026-12-08T14:26:27Z",
+    "platform_solved": false,
+    "platform_solution": null,
+    "catalogue_points": 29
+  },
+  "batch_run": {
+    "id": 48216584686,
+    "status": "in_progress",
+    "created_at": "2026-12-09T02:53:01Z"
+  },
+  "attributed_points_in_this_eight_step_set_observed": 0
+}
