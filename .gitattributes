@@ -1,5 +1,7 @@
 # Preserve verified source bytes so archived SHA256 values remain reproducible.
 docs/research/snc/lean/*.lean -text whitespace=cr-at-eol
+docs/research/erdos-gyarfas-audit/lean/*.lean -text whitespace=cr-at-eol
+docs/verification/eg-pentagon-c8-2026-12-10/independent/*.lean -text whitespace=cr-at-eol
 docs/research/snc/lean/SmallFour.lean whitespace=cr-at-eol,-blank-at-eof
 docs/verification/eg-devallibus104-2026-12-09/*.lean -text whitespace=cr-at-eol
 docs/verification/eg-168-feasibility-2026-12-09/*.lean -text whitespace=cr-at-eol

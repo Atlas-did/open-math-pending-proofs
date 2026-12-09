@@ -93,8 +93,15 @@ plane graph, distinct face boundaries intersect in at most an edge or a vertex, 
 boundary is a simple C8. In a cubic plane graph, two faces meeting at a vertex share one of
 the three incident edges. Consequently, a C8-free fullerene has twelve vertex-disjoint
 pentagons and at least `12 * 5 = 60` vertices. The C60 witness here is C8-free and attains
-this lower bound. This hand argument is not yet formalized in Lean; it uses the stated
-polyhedral face-intersection fact. Uniqueness of the 60-vertex example requires a further
+this lower bound. The graph-theoretic core and the counting step are now formalized in Lean:
+[`PentagonC8.lean`](lean/PentagonC8.lean) proves that two 5-cycles sharing one
+edge, with internally disjoint complementary 4-edge paths, contain a simple
+8-cycle; [`FullereneLowerBound.lean`](lean/FullereneLowerBound.lean) proves the
+Euler arithmetic (`3V = 2E`, `V + F = E + 2`, `5F5 + 6F6 = 2E` imply `F5 = 12`)
+and that twelve pairwise disjoint 5-element faces force at least 60 vertices. The planar
+face-intersection fact and Euler's formula remain explicit hypotheses, not
+formalized topology. See the [audit report](../../verification/eg-pentagon-c8-2026-12-10/README.md).
+Uniqueness of the 60-vertex example requires a further
 classification and is not asserted by the counting argument.
 
 This explains the small-order enumeration without extending it incorrectly to every fullerene.
@@ -103,9 +110,11 @@ replay and a Mathlib certificate, not a novelty claim for the graph.
 
 ## Recommended next work
 
-First formalize the two-pentagon boundary lemma and the fullerene lower bound, with the face
-intersection hypotheses explicit. Then examine a single missing graph-level bridge in the
-planar manuscript's formalization (for example, completeness of the graph-to-token map).
+The two-pentagon boundary lemma and the 12×5=60 counting step are formalized, with the face
+intersection hypotheses explicit. The remaining frontier is the planar input: a face-boundary
+API, the face-intersection fact, and Euler's formula. Alternatively, examine a single missing
+graph-level bridge in the planar manuscript's formalization (for example, completeness of the
+graph-to-token map).
 For original counterexample searches, require an exact finite target and validate **all**
 powers `4,8,...,2^floor(log2 n)` for each graph. A 104-vertex graph avoiding 4/8/16 still has
 potential cycle lengths 32 and 64; avoiding only 4/8/16 never makes it a conjecture counterexample.

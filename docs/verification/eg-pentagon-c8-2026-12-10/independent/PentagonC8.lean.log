@@ -1,0 +1,5 @@
+'SNC.PentagonC8.two_pentagons_share_edge_yield_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.PentagonC8.no_C8_forbids_two_pentagons_sharing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.PentagonC8.two_pentagons_share_edge_yield_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.PentagonC8.two_pentagons_share_edge_yield_C8'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.PentagonC8.no_C8_forbids_two_pentagons_sharing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]

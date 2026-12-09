@@ -1,0 +1,57 @@
+{
+  "checked_utc": "2026-12-09T16:21:08.811073+00:00",
+  "project": "D:\\MathResearch\\lean\\lehmer",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "commands": [
+    "lake env lean PentagonC8.lean",
+    "lake env lean FullereneLowerBound.lean"
+  ],
+  "rows": [
+    {
+      "file": "PentagonC8.lean",
+      "sha256": "19908a9af2a37659ffc0efdaacee01814b3d2367dc4eed94d0135c2a9fa95213",
+      "exit_code": 0,
+      "seconds": 34,
+      "declarations": [
+        "SNC.PentagonC8.two_pentagons_share_edge_yield_C8",
+        "SNC.PentagonC8.two_pentagons_share_edge_yield_C8'",
+        "SNC.PentagonC8.no_C8_forbids_two_pentagons_sharing_edge"
+      ],
+      "axiom_lines": [
+        "'SNC.PentagonC8.two_pentagons_share_edge_yield_C8' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SNC.PentagonC8.no_C8_forbids_two_pentagons_sharing_edge' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "independent_elapsed_seconds": 79.335
+    },
+    {
+      "file": "FullereneLowerBound.lean",
+      "sha256": "a70ef8eb9cb54e713e2262617604b7a070896de6ec3db91064fae49bf3dd4bb4",
+      "exit_code": 0,
+      "seconds": 34,
+      "declarations": [
+        "SNC.Fullerene.fullerene_pentagon_count",
+        "SNC.Fullerene.twelve_disjoint_five_sets_card_ge_sixty",
+        "SNC.Fullerene.twelve_indexed_disjoint_five_sets_card_ge_sixty"
+      ],
+      "axiom_lines": [
+        "'SNC.Fullerene.fullerene_pentagon_count' depends on axioms: [propext, Quot.sound]",
+        "'SNC.Fullerene.twelve_disjoint_five_sets_card_ge_sixty' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SNC.Fullerene.twelve_indexed_disjoint_five_sets_card_ge_sixty' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ],
+      "independent_elapsed_seconds": 32.847
+    }
+  ],
+  "result": "Euler plus the cubic degree sum and face sizes give exactly twelve pentagons. Two 5-cycles sharing exactly one edge, whose complementary 4-edge paths are internally vertex-disjoint, contain a simple 8-cycle. Twelve pairwise disjoint 5-element faces force at least 60 vertices.",
+  "formal_scope": "Graph-theoretic cycle concatenation, the Euler arithmetic F5=12 from 3V=2E, V+F=E+2 and 5F5+6F6=2E, and the 12*5=60 counting step. Planar embeddings, face boundaries, Euler's formula itself, and the face-intersection fact are explicit hypotheses or prose, not formalized.",
+  "eg_use": "Supplies the two-pentagon boundary lemma and the counting step used in the hand argument that a C8-free fullerene has at least 60 vertices. It does not formalize the full fullerene lower bound.",
+  "novelty_claim": false,
+  "platform_acceptance_claim": false,
+  "source_copy": {
+    "PentagonC8.lean": "docs/research/erdos-gyarfas-audit/lean/PentagonC8.lean",
+    "FullereneLowerBound.lean": "docs/research/erdos-gyarfas-audit/lean/FullereneLowerBound.lean"
+  },
+  "supplied_checked_utc": "2026-12-10T00:00:00Z",
+  "timestamp_note": "The supplied timestamp was a date placeholder; checked_utc now records the independent replay finish.",
+  "independent_verification": "independent/report.json",
+  "all_six_declarations_independently_checked": true
+}

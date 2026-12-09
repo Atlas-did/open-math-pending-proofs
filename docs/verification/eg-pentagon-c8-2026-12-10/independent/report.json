@@ -1,0 +1,59 @@
+{
+  "started_utc": "2026-12-09T16:19:16.621363+00:00",
+  "rows": [
+    {
+      "file": "PentagonC8.lean",
+      "source_sha256": "19908a9af2a37659ffc0efdaacee01814b3d2367dc4eed94d0135c2a9fa95213",
+      "audit_source_sha256": "21e2248d04ea5af211ad48d09e8379037623cffba6d3935b2fde1bc505731210",
+      "audit_source": "PentagonC8.lean",
+      "exit_code": 0,
+      "elapsed_seconds": 79.335,
+      "axioms": {
+        "SNC.PentagonC8.two_pentagons_share_edge_yield_C8": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SNC.PentagonC8.no_C8_forbids_two_pentagons_sharing_edge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SNC.PentagonC8.two_pentagons_share_edge_yield_C8'": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "file": "FullereneLowerBound.lean",
+      "source_sha256": "a70ef8eb9cb54e713e2262617604b7a070896de6ec3db91064fae49bf3dd4bb4",
+      "audit_source_sha256": "9643e447f0a22ab4e6e5c707a90cedefade699425ec98826855a6f54a51a6e40",
+      "audit_source": "FullereneLowerBound.lean",
+      "exit_code": 0,
+      "elapsed_seconds": 32.847,
+      "axioms": {
+        "SNC.Fullerene.fullerene_pentagon_count": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SNC.Fullerene.twelve_disjoint_five_sets_card_ge_sixty": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SNC.Fullerene.twelve_indexed_disjoint_five_sets_card_ge_sixty": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "passed": true
+    }
+  ],
+  "finished_utc": "2026-12-09T16:21:08.811073+00:00",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "passed": true
+}
