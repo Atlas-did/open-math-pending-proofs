@@ -1,0 +1,5 @@
+# Preserve verified source bytes so archived SHA256 values remain reproducible.
+docs/research/snc/lean/*.lean -text whitespace=cr-at-eol
+docs/research/snc/openai-lean/OAI/Combinatorics/SecondNeighborhood/*.lean -text whitespace=cr-at-eol
+# Keep the archived upstream paper README unchanged, including its final blank line.
+docs/research/snc/openai-lean/upstream-artifacts/paper-README.md whitespace=-blank-at-eof
