@@ -1,0 +1,35 @@
+{
+  "date_local": "2026-12-09",
+  "sources": [
+    {
+      "name": "Ducoffe-Dumitru",
+      "url": "https://arxiv.org/abs/2609.28594",
+      "scope": "Downloaded PDF read independently; Theorem 3.7 explicitly gives ell >= 2n/3 + 1. Section 2 warns contraction-based results do not automatically apply to minimal cubic/bipartite counterexamples."
+    },
+    {
+      "name": "Heckman-Krakovski",
+      "url": "https://doi.org/10.37236/3252",
+      "crossref_metadata": "crossref-planar.json",
+      "scope": "Crossref abstract confirms 2013 result for 3-connected cubic planar graphs; no independent full proof review."
+    },
+    {
+      "name": "Rehwaldt archived source v1.0.1",
+      "url": "https://zenodo.org/records/24642730",
+      "file": "paper1_planar/lean/PlanarEG/MainTheorems.lean",
+      "scope": "Source and top-level declaration inspected. Header explicitly excludes graph-level reductions and enumeration completeness from Lean. Full artifact not independently rebuilt in this audit."
+    },
+    {
+      "name": "de Vallibus 104 graph",
+      "url": "https://zenodo.org/records/24723953",
+      "scope": "Supplied graph6 independently checked through length 16. Supplied Lean statements inspected; no_C4/no_C8/no_C16/has_C32 use Mathlib IsCycle. euler_sphere itself is an arithmetic equality with supporting rotation certificates elsewhere."
+    }
+  ],
+  "no_novelty_or_platform_acceptance_claim": true,
+  "local_references": "D:/MathResearch/research/erdos-gyarfas/references",
+  "fullerene_lower_bound": {
+    "result": "A C8-free fullerene has at least 60 vertices",
+    "status": "hand argument, not yet Lean formalized",
+    "dependencies": ["Euler: exactly twelve pentagonal faces", "Polyhedral face-intersection property", "Cubic faces meeting at a vertex share an edge"],
+    "uniqueness_of_C60_proved": false
+  }
+}

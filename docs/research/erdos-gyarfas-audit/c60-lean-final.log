@@ -1,0 +1,2 @@
+'TruncatedIcosahedron60.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TruncatedIcosahedron60.no_C8' depends on axioms: [propext, Classical.choice, Quot.sound]

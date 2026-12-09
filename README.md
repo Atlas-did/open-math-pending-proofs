@@ -16,6 +16,7 @@ archived here with verification evidence; submission and credit status are track
 - Platform (10:29 UTC): **ten current submissions, two merged and eight open**, including older #190196/#190983. #227694 has accepted exact-head evidence and +8 points despite a stale solved flag. #227682 is merged but has no linked score. The latest batch remains in progress; the two competing MO PRs have zero individual check runs and no exact verdict in the latest census. #227672/#227680 have upstream proofs despite stale API flags; the other four open OEIS targets have competing solved records.
 - The SNC platform root is `known` and has another author's solution. Our SNC work is independent study/formalization and reproduction, not a new platform root solve.
 - [Current per-PR status](docs/SUBMISSION-STATUS.md).
+- Erdős–Gyárfás: [independent graph and source-scope audit](docs/research/erdos-gyarfas-audit/README.md), including a Lean 4.36.0 C60 `no_C8` certificate, four-graph DFS replay, the corrected Theorem 3.7 bound, and limitations of the planar manuscript's formalization. These are research reproductions, not additional platform credit.
 
 ## Merged upstream
 

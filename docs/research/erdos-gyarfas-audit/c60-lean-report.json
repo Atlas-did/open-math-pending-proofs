@@ -1,0 +1,19 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "TruncatedIcosahedron60.lean"
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "exit_code": 0,
+  "elapsed_seconds": 72.54,
+  "source_sha256": "cf4cce8a9d0fa3b8e7bc8e68636ec910c6e51953bbea1915ff9404ed31901ad3",
+  "stdout": "'TruncatedIcosahedron60.cubic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'TruncatedIcosahedron60.no_C8' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "stderr": "",
+  "formal_scope": [
+    "cubic",
+    "no_C8"
+  ],
+  "identification_scope": "The geometric identification with C60 and fullerene face structure is checked separately in Python, not formalized here."
+}

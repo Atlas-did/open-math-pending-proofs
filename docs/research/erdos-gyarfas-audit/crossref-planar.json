@@ -1,0 +1,56 @@
+[
+  {
+    "title": [
+      "Erdös-Gyárfás Conjecture for Cubic Planar Graphs"
+    ],
+    "DOI": "10.37236/3252",
+    "URL": "https://doi.org/10.37236/3252",
+    "published": {
+      "date-parts": [
+        [
+          2013,
+          4,
+          9
+        ]
+      ]
+    },
+    "link": [
+      {
+        "URL": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v20i2p7/pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v20i2p7/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "abstract": "<jats:p>In 1995, Paul Erdös and András Gyárfás conjectured that for every graph of minimum degree at least 3, there exists a non-negative integer $m$ such that $G$ contains a simple cycle of length $2^m$. In this paper, we prove that the conjecture holds for 3-connected cubic planar graphs. The proof is long, computer-based in parts, and employs the Discharging Method in a novel way.</jats:p>"
+  },
+  {
+    "title": [
+      "Planar emulators conjecture is nearly true for cubic graphs"
+    ],
+    "DOI": "10.1007/978-88-7642-475-5_40",
+    "URL": "https://doi.org/10.1007/978-88-7642-475-5_40",
+    "published": {
+      "date-parts": [
+        [
+          2013
+        ]
+      ]
+    },
+    "link": [
+      {
+        "URL": "http://link.springer.com/content/pdf/10.1007/978-88-7642-475-5_40",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "abstract": null
+  }
+]
