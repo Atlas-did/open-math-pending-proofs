@@ -70,6 +70,13 @@ existing evidence directory.
 
 ## Related research audits (not part of the 99-proof platform archive)
 
+- [Existing de Vallibus 104 certificate rerun](eg-devallibus104-2026-12-09/README.md):
+  Lean 4.36.0 exit 0, exact source hash, ten standard-axiom outputs and measured
+  command-tree memory; evidence fixation without a new result or platform claim.
+- [168-vertex C16 feasibility measurement](eg-168-feasibility-2026-12-09/README.md):
+  Python enumeration and a bounded root-zero Lean Boolean probe only; universal
+  graph coverage and the Mathlib cycle bridge remain unproved.
+
 - [`snc-delta-four-2026-12-09/report.json`](snc-delta-four-2026-12-09/report.json):
   `DeltaFour.lean` proves `delta_four_seymour` for minimum out-degree 4; Lean
   4.36.0 exit 0, standard axioms only. This is a formalization of the Seymour

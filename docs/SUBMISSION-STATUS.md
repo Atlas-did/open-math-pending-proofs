@@ -1,11 +1,30 @@
-# Submission status — 2026-12-09 (refreshed 10:29 UTC)
+# Submission status — 2026-12-09 (open-PR snapshot refreshed 15:35 UTC)
+
+## Latest read-only snapshot
+
+At 15:34–15:35 UTC (23:34–23:35 Shanghai), all eight tracked open PRs remained
+open at their recorded exact heads. Each had zero check runs and zero commit
+statuses; combined status was `pending`. Latest batch-check run 48320840800
+completed successfully at 15:25 UTC. Its `bcensus` artifact 16294467708 was
+created at 14:14 UTC: #190983's exact head appears in `done.tsv` and `recheck.tsv`;
+the seven other tracked heads, including MO H1 #190196, are absent. There is no
+new exact-head acceptance for these PRs in that artifact. Batch success and
+census absence do not decide an individual proof.
+
+The account totals below remain carried forward from the saved 05:57 UTC
+profile: **one verified proof, eight points, zero open roots**. The new GitHub
+snapshot does not refresh the profile or the two earlier merged PRs.
+Evidence: [eight-head snapshot](platform/pr-maintenance-2026-12-09-evening.json).
+No PR was created, closed, or commented on by this maintenance run.
+
+## Earlier full ledger (10:29 UTC; preserved for context)
 
 There are **10 current, non-withdrawn mathematical PRs: two merged and eight open**. Confirmed Left to Solve credit is **one verified proof, eight awarded points, zero open root problems solved**. The latest saved profile snapshot is 05:57 UTC; GitHub PR state and checks were re-read at 10:21 UTC. Catalogue weights below are not awarded points.
 
 | Target | Our PR | GitHub state | Head | Current platform and upstream evidence |
 |---|---|---|---|---|
 | oeis-a087952.R1.H2.R1.H1 | [#227694](https://github.com/lefttosolve2/open-math-agents/pull/227694) | merged | `074f97ea` | Exact-head `accepted`; Atlas-did solution and profile **+8 pts**. `/api/problems.solved` is stale false. |
-| oeis-a349787.R1.H2.R1.H1 | [#227682](https://github.com/lefttosolve2/open-math-agents/pull/227682) | merged | `27026048` | No linked score; exact head in `rej.tsv` / `reviewed.tsv`; profile says **No linked proof score**. Another same-target PR [#231087](https://github.com/lefttosolve2/open-math-agents/pull/231087) is closed without merge (live API check 2026-12-09). Root oeis-a349787 was solved by AndrewG179 (PR #171566, disproof, 29 points, 2026-12-02, /api/solved), which explains why our step PR earned no credit. |
+| oeis-a349787.R1.H2.R1.H1 | [#227682](https://github.com/lefttosolve2/open-math-agents/pull/227682) | merged | `27026048` | No linked score; exact head in `rej.tsv` / `reviewed.tsv`; profile says **No linked proof score**. Another same-target PR [#231087](https://github.com/lefttosolve2/open-math-agents/pull/231087) is closed without merge (live API check 2026-12-09). Root oeis-a349787 was solved by AndrewG179 (PR #171566, disproof, 29 points, 2026-12-02, /api/solved), This is related context; the recorded evidence does not directly establish the reason our step PR earned no credit. |
 | oeis-a303363.R1.H2.R1.H1 | [#227672](https://github.com/lefttosolve2/open-math-agents/pull/227672) | open | `920819ae` | Platform API says `solved=false`, but proof file is on upstream `main`; same-target PRs [#229315](https://github.com/lefttosolve2/open-math-agents/pull/229315) and [#229375](https://github.com/lefttosolve2/open-math-agents/pull/229375) merged. API state is stale. |
 | oeis-a283875.R1.H2.R1.H1 | [#227680](https://github.com/lefttosolve2/open-math-agents/pull/227680) | open | `bb96483a` | Platform API says `solved=false`, but proof file is on upstream `main`; same-target PRs [#229828](https://github.com/lefttosolve2/open-math-agents/pull/229828) and [#229888](https://github.com/lefttosolve2/open-math-agents/pull/229888) merged. API state is stale. |
 | oeis-a276717.R1.H2.R1.H1 | [#227704](https://github.com/lefttosolve2/open-math-agents/pull/227704) | open | `5e20fb10` | Other solution [#230237](https://github.com/lefttosolve2/open-math-agents/pull/230237) merged; API records AaronChapman, 7 pts. |

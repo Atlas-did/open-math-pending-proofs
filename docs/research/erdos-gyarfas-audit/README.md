@@ -5,6 +5,13 @@ not an Erdős–Gyárfás counterexample, a new world record, or a platform-acce
 
 ## Concrete verification
 
+Later engineering follow-up: [the existing de Vallibus 104 Lean certificate was
+freshly recompiled](../../verification/eg-devallibus104-2026-12-09/README.md), with
+exact source bytes, ten axiom outputs, exit code, elapsed time and resource
+measurements archived. [The 168-point feasibility probe](../../verification/eg-168-feasibility-2026-12-09/README.md)
+is explicitly limited to a root-zero Boolean Lean search; it is not a completed
+Mathlib graph theorem.
+
 | Graph | Vertices | Planar / cubic / vertex connectivity | C4 | C8 | C16 |
 |---|---:|---|---:|---:|---:|
 | Truncated icosahedron C60 | 60 | yes / yes / 3 | 0 | 0 | 870 |

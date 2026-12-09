@@ -1,5 +1,13 @@
 # Status Report (updated 2026-12-09)
 
+Latest engineering evidence: [de Vallibus 104 certificate rerun](verification/eg-devallibus104-2026-12-09/README.md)
+passed in 46.305 seconds with ten standard-axiom outputs. [The 168-point measurement](verification/eg-168-feasibility-2026-12-09/README.md)
+is a limited feasibility probe, not a full Lean cycle theorem. [15:35 UTC PR snapshot](platform/pr-maintenance-2026-12-09-evening.json)
+confirms all eight tracked PRs still open, zero check runs/statuses each. Newest batch 48320840800
+completed successfully; its census has no new accepted verdict for those heads. Profile credit
+is still carried forward from 05:57 UTC (1 proof / 8 points / 0 open roots).
+Below, the timestamped 10:29 UTC summary is historical and does not supersede this update.
+
 ## Current summary (refreshed 2026-12-09 10:29 UTC; evidence timestamps are UTC)
 
 - [Detailed Chinese cross-platform report](PROGRESS-2026-12-09.md); [ten-PR status table](SUBMISSION-STATUS.md).

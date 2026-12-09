@@ -19,6 +19,10 @@
 
 ## 阅读顺序
 
+新增工程证据：[104 点证书复编](verification/eg-devallibus104-2026-12-09/README.md)、
+[168 点有限可行性评估](verification/eg-168-feasibility-2026-12-09/README.md)、
+[八条 PR 只读快照](platform/pr-maintenance-2026-12-09-evening.json)。
+
 1. [STATUS.md](STATUS.md)：当前成果、验证范围和仍需核对的线上状态。
 2. [PROOF-INDEX.md](PROOF-INDEX.md)：每条证明的目录分值、验证结果与 SHA256 摘要。
 3. [RELEASE-CHECK.md](RELEASE-CHECK.md)：本轮改动与待提交文件范围。
