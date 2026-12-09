@@ -1,0 +1,369 @@
+{
+  "started_utc": "2026-12-09T15:17:55.783609+00:00",
+  "finished_utc": "2026-12-09T15:18:42.198769+00:00",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "DeVallibusGraph104.lean"
+  ],
+  "project": "D:\\MathResearch\\lean\\lehmer",
+  "source": "DeVallibusGraph104.lean",
+  "source_bytes": 163472,
+  "source_sha256": "6bac27b122ba1356a626e9aac266bd637487b28bc724c2a2a5f2e4eaa07d7015",
+  "source_unchanged_during_run": true,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lake_manifest_sha256": "ca9f7c9e5093e2c8c96c31294e002a893c39a6784dbc8b58bcb678abbf526649",
+  "mathlib": {
+    "url": "https://github.com/leanprover-community/mathlib4",
+    "type": "git",
+    "subDir": null,
+    "scope": "",
+    "rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "name": "mathlib",
+    "manifestFile": "lake-manifest.json",
+    "inputRev": "v4.36.0",
+    "inherited": false,
+    "configFile": "lakefile.lean"
+  },
+  "exit_code": 0,
+  "timed_out": false,
+  "elapsed_seconds": 46.305,
+  "axioms": {
+    "DeVallibusGraph104.deVallibus104_cubic": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_card_edges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_connected": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_euler_sphere": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_no_C4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_no_C8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_no_C16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_no_C4_C8_C16": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_has_C32": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "DeVallibusGraph104.deVallibus104_aut_ge_4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "missing_axiom_outputs": [],
+  "unexpected_axioms": {},
+  "memory": {
+    "method": "psutil sampled command process tree; monitor excluded",
+    "sample_interval_seconds": 0.05,
+    "samples": 604,
+    "process_read_races_or_denials": 0,
+    "sampled_peak_tree_rss_bytes": 2591186944,
+    "sampled_peak_tree_private_bytes": 4525232128,
+    "processes": [
+      {
+        "pid": 63400,
+        "name": "lake.exe",
+        "sampled_peak_rss_bytes": 12922880,
+        "observed_os_peak_working_set_bytes": 13070336
+      },
+      {
+        "pid": 83508,
+        "name": "lake.exe",
+        "sampled_peak_rss_bytes": 467374080,
+        "observed_os_peak_working_set_bytes": 473235456
+      },
+      {
+        "pid": 54760,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7811072,
+        "observed_os_peak_working_set_bytes": 7921664
+      },
+      {
+        "pid": 82988,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 9023488,
+        "observed_os_peak_working_set_bytes": 9023488
+      },
+      {
+        "pid": 31552,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7852032,
+        "observed_os_peak_working_set_bytes": 7942144
+      },
+      {
+        "pid": 31428,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 9461760,
+        "observed_os_peak_working_set_bytes": 9461760
+      },
+      {
+        "pid": 4932,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7823360,
+        "observed_os_peak_working_set_bytes": 7917568
+      },
+      {
+        "pid": 53768,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 21286912,
+        "observed_os_peak_working_set_bytes": 21340160
+      },
+      {
+        "pid": 42696,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7827456,
+        "observed_os_peak_working_set_bytes": 7921664
+      },
+      {
+        "pid": 76496,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 6729728,
+        "observed_os_peak_working_set_bytes": 6729728
+      },
+      {
+        "pid": 87428,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7856128,
+        "observed_os_peak_working_set_bytes": 7946240
+      },
+      {
+        "pid": 88028,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 5820416,
+        "observed_os_peak_working_set_bytes": 5820416
+      },
+      {
+        "pid": 44136,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7823360,
+        "observed_os_peak_working_set_bytes": 7917568
+      },
+      {
+        "pid": 62040,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 5722112,
+        "observed_os_peak_working_set_bytes": 5722112
+      },
+      {
+        "pid": 56524,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7704576,
+        "observed_os_peak_working_set_bytes": 7704576
+      },
+      {
+        "pid": 78556,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 2068480,
+        "observed_os_peak_working_set_bytes": 2068480
+      },
+      {
+        "pid": 53516,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7766016,
+        "observed_os_peak_working_set_bytes": 7766016
+      },
+      {
+        "pid": 85320,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7704576,
+        "observed_os_peak_working_set_bytes": 7704576
+      },
+      {
+        "pid": 61244,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 5926912,
+        "observed_os_peak_working_set_bytes": 5926912
+      },
+      {
+        "pid": 86908,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 5124096,
+        "observed_os_peak_working_set_bytes": 5124096
+      },
+      {
+        "pid": 36264,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7823360,
+        "observed_os_peak_working_set_bytes": 7917568
+      },
+      {
+        "pid": 53536,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 11333632,
+        "observed_os_peak_working_set_bytes": 11333632
+      },
+      {
+        "pid": 16072,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7827456,
+        "observed_os_peak_working_set_bytes": 7921664
+      },
+      {
+        "pid": 22548,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 2985984,
+        "observed_os_peak_working_set_bytes": 2985984
+      },
+      {
+        "pid": 81444,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7860224,
+        "observed_os_peak_working_set_bytes": 7946240
+      },
+      {
+        "pid": 59568,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 3604480,
+        "observed_os_peak_working_set_bytes": 3604480
+      },
+      {
+        "pid": 82160,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7819264,
+        "observed_os_peak_working_set_bytes": 7913472
+      },
+      {
+        "pid": 72912,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 21274624,
+        "observed_os_peak_working_set_bytes": 22413312
+      },
+      {
+        "pid": 51420,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 2240512,
+        "observed_os_peak_working_set_bytes": 2240512
+      },
+      {
+        "pid": 36628,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 2068480,
+        "observed_os_peak_working_set_bytes": 2068480
+      },
+      {
+        "pid": 36244,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7831552,
+        "observed_os_peak_working_set_bytes": 7921664
+      },
+      {
+        "pid": 87204,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 10850304,
+        "observed_os_peak_working_set_bytes": 10850304
+      },
+      {
+        "pid": 61360,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7819264,
+        "observed_os_peak_working_set_bytes": 7913472
+      },
+      {
+        "pid": 82232,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 10952704,
+        "observed_os_peak_working_set_bytes": 10952704
+      },
+      {
+        "pid": 88048,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7823360,
+        "observed_os_peak_working_set_bytes": 7917568
+      },
+      {
+        "pid": 42628,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 9207808,
+        "observed_os_peak_working_set_bytes": 9244672
+      },
+      {
+        "pid": 18312,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7856128,
+        "observed_os_peak_working_set_bytes": 7942144
+      },
+      {
+        "pid": 81088,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 9080832,
+        "observed_os_peak_working_set_bytes": 9080832
+      },
+      {
+        "pid": 29812,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7823360,
+        "observed_os_peak_working_set_bytes": 7917568
+      },
+      {
+        "pid": 64772,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 12263424,
+        "observed_os_peak_working_set_bytes": 12263424
+      },
+      {
+        "pid": 51720,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7704576,
+        "observed_os_peak_working_set_bytes": 7704576
+      },
+      {
+        "pid": 72216,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 7766016,
+        "observed_os_peak_working_set_bytes": 7766016
+      },
+      {
+        "pid": 53724,
+        "name": "git.exe",
+        "sampled_peak_rss_bytes": 2293760,
+        "observed_os_peak_working_set_bytes": 2293760
+      },
+      {
+        "pid": 17984,
+        "name": "lean.exe",
+        "sampled_peak_rss_bytes": 2111107072,
+        "observed_os_peak_working_set_bytes": 2111135744
+      }
+    ],
+    "limitations": "Sampling may miss short peaks/processes. Summed RSS may double-count shared pages. Observed OS process peaks are individual processes, not a synchronized tree peak."
+  },
+  "log": "lean.log",
+  "source_copy": "DeVallibusGraph104.lean",
+  "provenance": "Existing certificate credited to @devallibus; evidence fixation only.",
+  "formal_scope": "Statements actually declared in the source; Euler arithmetic and rotation certificates do not by themselves assert a formal planar-embedding theorem.",
+  "novelty_claim": false,
+  "platform_acceptance_claim": false,
+  "audit_passed": true
+}
