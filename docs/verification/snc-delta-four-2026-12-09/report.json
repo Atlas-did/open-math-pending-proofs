@@ -1,0 +1,26 @@
+{
+  "exit_code": 0,
+  "seconds": 94.96199,
+  "sha256": "2c3df42003594e53f800650ecaf7006dc488a2020f1de8c4fc0dd22d462cc56e",
+  "axiom_lines": [
+    "'SNC.DeltaFour.delta_four_B_three_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SNC.DeltaFour.delta_four_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "checked_utc": "2026-12-09T14:46:46.166301+00:00",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "DeltaFour.lean"
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "source": "DeltaFour.lean",
+  "source_sha256": "2c3df42003594e53f800650ecaf7006dc488a2020f1de8c4fc0dd22d462cc56e",
+  "result": "Every finite oriented graph of minimum outdegree exactly 4 has a minimum-outdegree Seymour vertex.",
+  "formal_scope": "Seymour cardinality conclusion only, not a complete matching.",
+  "source_reference": "Bai--Li--Park, arXiv:2607.18047v2, Theorem 1.4 (strictly stronger statement).",
+  "novelty_claim": false,
+  "platform_acceptance_claim": false,
+  "finite_classification_used": false,
+  "warnings": "Unused section variables and deprecated push_neg remain; no errors."
+}

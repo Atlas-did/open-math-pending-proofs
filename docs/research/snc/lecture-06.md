@@ -848,7 +848,7 @@ theorem delta_four_second_degree_ge_three ... : 3 ≤ secondOutdeg G s
 theorem delta_four_only_obstruction ... : secondOutdeg G s = 3 ∨ 4 ≤ secondOutdeg G s
 ```
 
-所以若 s 本身不是 Seymour，唯一残余分支为 |B|=3。该分支允许总度数和 16 到 18，δ=4 完整加强命题仍开放。
+所以若 s 本身不是 Seymour，唯一残余分支为 |B|=3。该分支允许总度数和 16 到 18；`delta_four_seymour` 已用短计数完成这一分支。该命题是 Bai–Li–Park（arXiv:2607.18047v2）Theorem 1.4 已知结论的形式化。
 
 
 ## 34. 平台验收与积分的三个层次（2026-12-09）
@@ -886,12 +886,12 @@ theorem delta_four_only_obstruction ... : secondOutdeg G s = 3 ∨ 4 ≤ secondO
 
 只读刷新八个 PR 精确 head、左托平台 problem API、个人页和最近 batch census：#227694/#227682 仍合并，其余六条开放；四条开放目标有 AaronChapman 的解。#227694 精确 head 仍在 verdicts 中标为 accepted，`/api/solved` 和个人页确认 Atlas-did +8，但 `/api/problems.solved=false`。#227682 仍在 `rej.tsv` 与 `reviewed.tsv`，虽 GitHub check 成功并有 ledger，个人页写 No linked proof score，未找到 solved 行；原因尚未查明。batch 48228941307 在刷新时仍进行中。
 
-平台数据的 `solved` 标志、GitHub merge、官方 verifier verdict、个人积分是不同字段，分别记录；δ=4 的新结论只是有限结构，不表示完整解决。
+平台数据的 `solved` 标志、GitHub merge、官方 verifier verdict、个人积分是不同字段，分别记录；δ=4 的 Lean 结果是已知定理的形式化，不表示平台新解决。
 
 
 ## 38. 当前研究定位与平台总账（2026-12-09；证据时间为 UTC）
 
-平台根节点 `opg-seymours-second-neighbourhood-conjecture` 的本轮 API 是 kind=known，已有 AkiRA-COM-FP 的 solution（2026-11-27）。我们的 δ=1/2/3 和 43-file 完整证明复现属于独立学习/形式化/核验，不能算首次解决该根题。δ=4 最小出度强化命题仍缺完整图第二邻域下界，在查文献前不声称它是全球开放题。
+平台根节点 `opg-seymours-second-neighbourhood-conjecture` 的本轮 API 是 kind=known，已有 AkiRA-COM-FP 的 solution（2026-11-27）。我们的 δ=1/2/3 和 43-file 完整证明复现属于独立学习/形式化/核验，不能算首次解决该根题。δ=4 最小出度强化命题已由 Bai–Li–Park（arXiv:2607.18047v2）Theorem 1.4 解决，本地 `delta_four_seymour` 完成其较弱 Seymour 结论的形式化；不声称新结果。
 
 平台完整清单是 10 个未撤回 PR：2 merged、8 open；先前 8 个指新批次，另有 MO #190196 与 Erdős #190983。已确认记分为 1 条证明、8 分、0 个开放根题。#227682 虽已合并，但无 linked proof score，近期 census 是 rej/reviewed；原因未确认。
 
@@ -913,3 +913,19 @@ Theorem 1.2 已经给出一般最小出度加强命题的反例。取其 Section
 公理依赖不超出 propext / Classical.choice / Quot.sound。
 这是论文构造的独立形式化复现，不是原创反例或平台新验收。
 证据见 [minimum-counterexample/report.json](minimum-counterexample/report.json)。
+
+## 40. δ=4 的一般图计数证明完成 Lean 化
+
+Bai–Li–Park 的 Theorem 1.4 已覆盖 δ≤4，并给出更强的完全匹配结论。
+本地现已证明 `SNC.DeltaFour.delta_four_seymour`：最小出度四的有限定向图中，
+存在出度恰为四、精确第二出度至少四的顶点。
+
+残余 |A|=4、|B|=3 情形下，A 内每点至少一条出弧，总弧数≤6，
+所以必有内部出度恰为一的 a；最小出度迫使 a 指向 B 的全部三点。
+令 U=N⁺(B)\(A∪B)，由 B 总出度≥12、内部弧≤3、B→A 弧≤2 得到
+B→U 弧≥7，故 |U|≥3。全部 U 都在 a 的精确第二邻域内，再加一个 A 内
+第二邻点便有 d⁺⁺(a)≥4=d⁺(a)。证明不再依赖 SmallFour 分类或 Python 枚举。
+
+Lean 4.36.0 返回 exit 0（94.96 秒），公理仅 propext / Classical.choice / Quot.sound。
+这是已知定理的形式化，未证明匹配版本，也未新增平台验收。
+见 [证明与精确编译记录](DELTA4-COMPLETION.md)。

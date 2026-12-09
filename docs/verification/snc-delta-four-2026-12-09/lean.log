@@ -1,0 +1,72 @@
+DeltaFour.lean:33:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_in_le_four`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:93:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.sum_outdeg_eq_card_arcs`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:123:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_split`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:123:37: warning: Variable name `hdisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+DeltaFour.lean:146:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_split_disjoint`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:281:8: warning: automatically included section variable(s) unused in theorem `_private.DeltaFour.0.SNC.DeltaFour.arcCount_rows`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:285:8: warning: automatically included section variable(s) unused in theorem `_private.DeltaFour.0.SNC.DeltaFour.arcCount_le`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:288:8: warning: automatically included section variable(s) unused in theorem `_private.DeltaFour.0.SNC.DeltaFour.arcCount_union`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:326:8: warning: automatically included section variable(s) unused in theorem `_private.DeltaFour.0.SNC.DeltaFour.arcCount_reverse`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:351:8: warning: automatically included section variable(s) unused in theorem `_private.DeltaFour.0.SNC.DeltaFour.arcCount_internal`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+DeltaFour.lean:428:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'SNC.DeltaFour.delta_four_B_three_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.DeltaFour.delta_four_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]
