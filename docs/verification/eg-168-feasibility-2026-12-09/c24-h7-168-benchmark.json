@@ -1,0 +1,58 @@
+{
+  "started_utc": "2026-12-09T15:37:38.635351+00:00",
+  "finished_utc": "2026-12-09T15:37:38.779072+00:00",
+  "method": "Python exhaustive simple-path DFS; minimum root and first<last cycle representative",
+  "graph": "c24_h7_168.g6",
+  "graph6_sha256": "94617cd58ca3ae209a49c8188f4d3a740335118ca0da940afc66efa4084fcf45",
+  "vertices": 168,
+  "edges": 252,
+  "degree_set": [
+    3
+  ],
+  "elapsed_seconds": 0.144,
+  "observed_os_peak_process_working_set_bytes": 41984000,
+  "final_process_rss_bytes": 41984000,
+  "memory_scope": "This Python process only, including imports; not a Lean or process-tree benchmark.",
+  "is_lean_proof": false,
+  "novelty_claim": false,
+  "conclusion_scope": "Enumeration through the stated maximum length only; no claim about 32/64/128.",
+  "cycle_counts": {
+    "3": 48,
+    "5": 24,
+    "6": 48,
+    "7": 24
+  },
+  "first_witnesses": {
+    "6": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      2
+    ],
+    "7": [
+      0,
+      1,
+      4,
+      5,
+      8,
+      7,
+      2
+    ],
+    "5": [
+      0,
+      1,
+      5,
+      8,
+      2
+    ],
+    "3": [
+      1,
+      4,
+      5
+    ]
+  },
+  "dfs_calls": 443495,
+  "exhaustive_max_length": 16
+}

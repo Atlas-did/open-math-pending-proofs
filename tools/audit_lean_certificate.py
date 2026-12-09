@@ -101,7 +101,12 @@ def main() -> int:
     unexpected = {name: sorted(set(deps) - allowed) for name, deps in axioms.items()
                   if set(deps) - allowed}
     expected = re.findall(r'^#print axioms\s+([^\s]+)', original.decode('utf-8'), re.M)
-    missing = sorted(set(expected) - set(axioms))
+    resolved = {}
+    for name in expected:
+        matches = [key for key in axioms if key == name or key.endswith('.' + name)]
+        if len(matches) == 1:
+            resolved[name] = matches[0]
+    missing = sorted(set(expected) - set(resolved))
     current_hash = digest(source.read_bytes())
     manifest_path = project / 'lake-manifest.json'
     manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
@@ -122,6 +127,8 @@ def main() -> int:
         'timed_out': timed_out,
         'elapsed_seconds': round(elapsed, 3),
         'axioms': axioms,
+        'requested_axiom_outputs': expected,
+        'resolved_axiom_outputs': resolved,
         'missing_axiom_outputs': missing,
         'unexpected_axioms': unexpected,
         'memory': {

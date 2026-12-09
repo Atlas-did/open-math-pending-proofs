@@ -1,0 +1,1 @@
+'EGC16Probe.root_zero_search' depends on axioms: [propext, Classical.choice, Quot.sound]
