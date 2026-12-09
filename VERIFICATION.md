@@ -1,6 +1,8 @@
 # Verification
 
-Release date: 2026-12-04; 55/55 current proofs passed.
+Archive date: 2026-12-09; 99/99 archived proofs have a passing audit in one of four
+independent groups. The groups were produced in separate runs; the merged index re-checks
+every current source hash but does not claim a new single-run 99-file recompilation.
 
 The checker runs the platform's `tools/lint.py`, compares all imported OMA source modules
 against the platform snapshot, builds those modules, and compiles each proof with the
@@ -13,10 +15,15 @@ This is a local reproduction of those checks, not a platform acceptance verdict.
 ## Evidence
 
 - [Per-proof index](docs/PROOF-INDEX.md)
-- [Full source hashes, targets, axioms and timings](docs/verification/latest.json)
+- [Merged 99-file index: hashes, targets, axioms, groups](docs/verification/proofs-99.json)
+- [Verification guide](docs/verification/README.md)
+- [Unified 55-file release manifest](docs/verification/latest.json)
 - [Audit report 1](docs/verification/2026-12-03-release-audit/report.json)
 - [Audit report 2](docs/verification/2026-12-03-erdos382-certificate/report.json)
 - [Audit report 3](docs/verification/2026-12-04-buchi-h3-audit/report.json)
+
+The four groups are 55 (`unified-55`), 7 (`recent-7`), 29 (`remaining-29`) and
+8 (`batch-8`). Their catalogue weights are 1288 + 132 + 467 + 124 = 2011.
 
 ## Reproduce
 

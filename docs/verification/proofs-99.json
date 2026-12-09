@@ -1,0 +1,2019 @@
+{
+  "generated_utc": "2026-12-09T15:32:07Z",
+  "scope": "Four independent audit groups merged from existing reports. Every current file hash matches its audited hash. This is not a new single-run 99-file recompilation.",
+  "proof_count": 99,
+  "catalogue_points": 2011,
+  "points_meaning": "Catalogue weights of locally proved steps; not awarded points, novelty, or platform acceptance.",
+  "groups": {
+    "unified-55": {
+      "label": "2026-12-04 unified release manifest",
+      "report": "repos/oma-pending-proofs/docs/verification/latest.json",
+      "proof_count": 55,
+      "status": "passed",
+      "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "toolchain": null
+    },
+    "recent-7": {
+      "label": "2026-12-04 recent-seven private audit",
+      "report": "private/oma-audit-2026-12-04-recent-seven/report.json",
+      "proof_count": 7,
+      "status": "passed",
+      "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "toolchain": "leanprover/lean4:v4.33.1"
+    },
+    "remaining-29": {
+      "label": "2026-12-04 remaining-29 private audit",
+      "report": "private/oma-audit-2026-12-04-remaining29-run3/report.json",
+      "proof_count": 29,
+      "status": "passed",
+      "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "toolchain": "leanprover/lean4:v4.33.1"
+    },
+    "batch-8": {
+      "label": "2026-12-08 eight-step batch",
+      "report": "lean/platform-check/verify-batch-2026-12-08-b/report.json",
+      "proof_count": 8,
+      "status": "passed",
+      "upstream_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+      "toolchain": "leanprover/lean4:v4.33.1"
+    }
+  },
+  "problems": [],
+  "rows": [
+    {
+      "file": "Buchi.buchi_problem_M5.R1.H2.R1.H3.lean",
+      "step": "Buchi.buchi_problem_M5.R1.H2.R1.H3",
+      "points": 8,
+      "group": "unified-55",
+      "sha256": "ca68264fbe3744ab73ec6449345b7d828ad5410adcfa874e21958de363ccec1a",
+      "bytes": 413,
+      "ok": true,
+      "target": "OMA.R_Buchi_buchi_problem_M5_R1_H2_R1.H3",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 163.951,
+      "idea": "finite check on the smallest normalized half-drop"
+    },
+    {
+      "file": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1.lean",
+      "step": "Erdos382.erdos_382.parts.ii.R1.H2.R1.H1",
+      "points": 28,
+      "group": "unified-55",
+      "sha256": "c4d20d569e131f2eed56411c205b5e9058994b33312dfd00388a70548f340362",
+      "bytes": 8739,
+      "ok": true,
+      "target": "OMA.R_Erdos382_erdos_382_parts_ii_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.338,
+      "idea": "gaps 9..12: prime-factor certificates on [436502026483,436502026495]"
+    },
+    {
+      "file": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1.lean",
+      "step": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+      "points": 57,
+      "group": "unified-55",
+      "sha256": "60cff800a408ca0b967f0f26212a4b89a7f71efca245e7f9c2575eea7f65c06f",
+      "bytes": 2170,
+      "ok": true,
+      "target": "OMA.R_Erdos853_erdos_853_parts_i_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.653,
+      "idea": "prime gaps 74..106, explicit witnesses"
+    },
+    {
+      "file": "OeisA120424.conjecture2.R2.H1.lean",
+      "step": "OeisA120424.conjecture2.R2.H1",
+      "points": 18,
+      "group": "recent-7",
+      "sha256": "6dfeacfe031695bec89e5719d99d58b5421a4974849f1ce69e5272fa5b19443e",
+      "bytes": 368,
+      "ok": true,
+      "target": "OMA.R_OeisA120424_conjecture2_R2.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.7,
+      "idea": "unit gap at n = 14 witnesses M < 14"
+    },
+    {
+      "file": "OeisA230507.conjecture_1.R2.H1.lean",
+      "step": "OeisA230507.conjecture_1.R2.H1",
+      "points": 12,
+      "group": "recent-7",
+      "sha256": "150ea506358fd556a0b508c994e463aa54691cd25a8cafe1ec5476f27d26c363",
+      "bytes": 34322,
+      "ok": true,
+      "target": "OMA.R_OeisA230507_conjecture_1_R2.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 51.055,
+      "idea": "positivity for n in (2,200] via explicit admissible triples"
+    },
+    {
+      "file": "OeisA237720.conjecture_2.R1.H1.lean",
+      "step": "OeisA237720.conjecture_2.R1.H1",
+      "points": 28,
+      "group": "recent-7",
+      "sha256": "dc87c45a2e2716874a798459521d31771be00a50b9415ddcd56117b188c40d1b",
+      "bytes": 486,
+      "ok": true,
+      "target": "OMA.R_OeisA237720_conjecture_2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 46.918,
+      "idea": "prime-count-one indices 6,23,24,111..120 verified by computation"
+    },
+    {
+      "file": "OeisA255916.conjecture_1.R2.H1.lean",
+      "step": "OeisA255916.conjecture_1.R2.H1",
+      "points": 18,
+      "group": "recent-7",
+      "sha256": "711a32a10b585d0115aa41af6e61430a79da454b1ea2e36e819a185be6e96f26",
+      "bytes": 354,
+      "ok": true,
+      "target": "OMA.R_OeisA255916_conjecture_1_R2.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 295.052,
+      "idea": "positivity for n <= 40"
+    },
+    {
+      "file": "OeisA93818.conjecture.R1.H1.lean",
+      "step": "OeisA93818.conjecture.R1.H1",
+      "points": 28,
+      "group": "recent-7",
+      "sha256": "9192f739b9cca61cc865170caf52a6339f0763893c9c1de89b2406258d8e8fae",
+      "bytes": 815,
+      "ok": true,
+      "target": "OMA.R_OeisA93818_conjecture_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.93,
+      "idea": "harmonic-gcd sequence hits 3,5,7,11,13 (witnesses 7,20,42,77,156)"
+    },
+    {
+      "file": "arxiv-2511.05603.R1.H1.lean",
+      "step": "arxiv-2511.05603.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "0d888c59d2d869b46e48f22f34f2872f86efd39210a5bc59cfe7f6e8a3acab9d",
+      "bytes": 25028,
+      "ok": true,
+      "target": "OMA.R_arxiv_2511_05603_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 66.069,
+      "idea": "two primes between n^2 and (n+1)^2, n<=100"
+    },
+    {
+      "file": "arxiv-2512.22413.R1.H1.lean",
+      "step": "arxiv-2512.22413.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "610e49f49fa29cb2b7563392f7a8db2a1be1e2081c88267735384d87072b44d1",
+      "bytes": 111544,
+      "ok": true,
+      "target": "OMA.R_arxiv_2512_22413_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 75.624,
+      "idea": "Sierpinski H1, n<=60"
+    },
+    {
+      "file": "arxiv-2602.08286.R1.H1.lean",
+      "step": "arxiv-2602.08286.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "da5199a078683178d6bcf355677dcc351d609a1b4158ed9455f763555c8ab39b",
+      "bytes": 8990,
+      "ok": true,
+      "target": "OMA.R_arxiv_2602_08286_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.237,
+      "idea": "Sun x^2+ny^2, n<=100"
+    },
+    {
+      "file": "mo-258197.R1.H1.lean",
+      "step": "mo-258197.R1.H1",
+      "points": 22,
+      "group": "remaining-29",
+      "sha256": "50a0b0f3ca674b9613469405b211a64c9874839ddf3d2f9011f35afd60dc15cc",
+      "bytes": 19761,
+      "ok": true,
+      "target": "OMA.R_mo_258197_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 96.751,
+      "idea": "rows 2..100 of the odd-number triangle contain two primes (explicit witnesses)"
+    },
+    {
+      "file": "mo-450771.R1.H1.lean",
+      "step": "mo-450771.R1.H1",
+      "points": 22,
+      "group": "remaining-29",
+      "sha256": "02d8ccb9819cbdb501cfc03f4bc2c56cf081f8d25231a6f367b541713ddfe502",
+      "bytes": 115010,
+      "ok": true,
+      "target": "OMA.R_mo_450771_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 180.595,
+      "idea": "n! + 1 triangular only for n = 2 (n <= 100)"
+    },
+    {
+      "file": "mse-1348354.R1.H1.lean",
+      "step": "mse-1348354.R1.H1",
+      "points": 18,
+      "group": "remaining-29",
+      "sha256": "40ed2a6c35dc1a4838afad28299c440803c96644b063b7e4785c05b5235f183d",
+      "bytes": 138568,
+      "ok": true,
+      "target": "OMA.R_mse_1348354_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 56.202,
+      "idea": "n! + 1 square only for n = 4, 5, 7 (n <= 150)"
+    },
+    {
+      "file": "oeis-a005563.R1.H1.lean",
+      "step": "oeis-a005563.R1.H1",
+      "points": 15,
+      "group": "remaining-29",
+      "sha256": "443a0584351d0502d187c94122e368e72b4a6f231a5bfd4cf408b2da0756f3b6",
+      "bytes": 1867,
+      "ok": true,
+      "target": "OMA.R_oeis_a005563_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 34.309,
+      "idea": "n^2 = k! + 1 for k <= 7 only at (5,4),(11,5),(71,7)"
+    },
+    {
+      "file": "oeis-a005843.R2.H1.lean",
+      "step": "oeis-a005843.R2.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "5bb60a5bd8905b6c289ff157e30449afc40a127bb8719a24c47099cea505fa6f",
+      "bytes": 4329,
+      "ok": true,
+      "target": "OMA.R_oeis_a005843_R2.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 36.492,
+      "idea": "Goldbach for 2n, 3<=n<=51"
+    },
+    {
+      "file": "oeis-a007491.R1.H1.lean",
+      "step": "oeis-a007491.R1.H1",
+      "points": 35,
+      "group": "unified-55",
+      "sha256": "83650e6835e4d0f5c376a46b82d1f6cd83bb1fc05f8094dbb0f25f3d350b1651",
+      "bytes": 6283,
+      "ok": true,
+      "target": "OMA.R_oeis_a007491_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.3,
+      "idea": "prime between n^2 and (n+1)^2, n<=100"
+    },
+    {
+      "file": "oeis-a007491.R2.H2.lean",
+      "step": "oeis-a007491.R2.H2",
+      "points": 17,
+      "group": "remaining-29",
+      "sha256": "f1af6060d459fbcb5c29796f0bab8b2bedf1fc63ff354ae6d31442373a03cd6e",
+      "bytes": 6322,
+      "ok": true,
+      "target": "OMA.R_oeis_a007491_R2.H2",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 33.428,
+      "idea": "Legendre gap n^2..(n+1)^2 for n <= 100 (explicit prime)"
+    },
+    {
+      "file": "oeis-a008621.R1.H1.lean",
+      "step": "oeis-a008621.R1.H1",
+      "points": 17,
+      "group": "remaining-29",
+      "sha256": "fc3836f94bf749d5374a19bdca66eb72bb403243c9589c3d8a00237a51c57311",
+      "bytes": 36194,
+      "ok": true,
+      "target": "OMA.R_oeis_a008621_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 36.653,
+      "idea": "primes in (n(n-1), n^2) and (n^2, n(n+1)) for 2 <= n <= 300"
+    },
+    {
+      "file": "oeis-a022552.R1.H1.lean",
+      "step": "oeis-a022552.R1.H1",
+      "points": 16,
+      "group": "remaining-29",
+      "sha256": "7891277a90014e5a243daa868e7cabb6b5dd2e9e886a408e14b40b5005cc43a5",
+      "bytes": 24234,
+      "ok": true,
+      "target": "OMA.R_oeis_a022552_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 34.968,
+      "idea": "n <= 500 as x^2+y^2+z^3 or +2 (explicit witnesses)"
+    },
+    {
+      "file": "oeis-a032448.R1.H1.lean",
+      "step": "oeis-a032448.R1.H1",
+      "points": 16,
+      "group": "remaining-29",
+      "sha256": "9754b61d8a59ba2445285146728907f9e6c9a3030e2d3221ae8bbcb1f875d1cf",
+      "bytes": 10922,
+      "ok": true,
+      "target": "OMA.R_oeis_a032448_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.665,
+      "idea": "prime p <= 300: explicit prime q <= p^2-1 with p | q+1"
+    },
+    {
+      "file": "oeis-a059965.R1.H1.lean",
+      "step": "oeis-a059965.R1.H1",
+      "points": 24,
+      "group": "unified-55",
+      "sha256": "79ade4468339f7a567d707217e9bfe1db2a85cc895f8fbe65a1d25db0f642470",
+      "bytes": 19487,
+      "ok": true,
+      "target": "OMA.R_oeis_a059965_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.02,
+      "idea": "three primes sum to n, n<=250"
+    },
+    {
+      "file": "oeis-a062251.R1.H1.lean",
+      "step": "oeis-a062251.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "72608c179ac429435fc3da4abf6baab2d81ede879b825e6ff8c36b0f88d370f7",
+      "bytes": 6531,
+      "ok": true,
+      "target": "OMA.R_oeis_a062251_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.129,
+      "idea": "primes p,q with p+1 = n(q+1)"
+    },
+    {
+      "file": "oeis-a063793.R1.H1.lean",
+      "step": "oeis-a063793.R1.H1",
+      "points": 16,
+      "group": "unified-55",
+      "sha256": "e56ca088c7bd33d85bd8c0a702c1a9a37672046b285abae3c8afd01457aff3e5",
+      "bytes": 4185,
+      "ok": true,
+      "target": "OMA.R_oeis_a063793_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.984,
+      "idea": "prime gaps p+1 for odd primes p<=100"
+    },
+    {
+      "file": "oeis-a063897.R1.H1.lean",
+      "step": "oeis-a063897.R1.H1",
+      "points": 20,
+      "group": "remaining-29",
+      "sha256": "036ce00d774fb4012c816f386f57f15f4ebce8fb976140fa161a39fa4cfec585",
+      "bytes": 864,
+      "ok": true,
+      "target": "OMA.R_oeis_a063897_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 37.571,
+      "idea": "k = 65704 has prime k - F_j for Fermat numbers j <= 4"
+    },
+    {
+      "file": "oeis-a065382.R1.H1.lean",
+      "step": "oeis-a065382.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "a4fc84ee9148a0e519061c988458d7c570b6e5ad60c8178fdb7c19ab3ea5cccd",
+      "bytes": 15573,
+      "ok": true,
+      "target": "OMA.R_oeis_a065382_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.846,
+      "idea": "prime between consecutive triangular numbers"
+    },
+    {
+      "file": "oeis-a069160.R1.H1.lean",
+      "step": "oeis-a069160.R1.H1",
+      "points": 24,
+      "group": "unified-55",
+      "sha256": "ad927cbf885838bf8dadc917933a457f94b1c7ddb45c593bbf068be44dacae70",
+      "bytes": 18715,
+      "ok": true,
+      "target": "OMA.R_oeis_a069160_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.398,
+      "idea": "prime between n^2 and (n+1)^2, n<=300"
+    },
+    {
+      "file": "oeis-a073316.R1.H1.lean",
+      "step": "oeis-a073316.R1.H1",
+      "points": 25,
+      "group": "unified-55",
+      "sha256": "1770206bf61ddcf2362790405aec1e2cb090a21ccc61ca2856becf62047d2dbb",
+      "bytes": 23302,
+      "ok": true,
+      "target": "OMA.R_oeis_a073316_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 38.028,
+      "idea": "d with 2j+d and 2n+d prime, n<=25"
+    },
+    {
+      "file": "oeis-a077391.R1.H1.lean",
+      "step": "oeis-a077391.R1.H1",
+      "points": 10,
+      "group": "remaining-29",
+      "sha256": "b4958d056ec39a6dc216da483f0c0689a96bef059331189773fa5b043755c5b6",
+      "bytes": 253,
+      "ok": true,
+      "target": "OMA.R_oeis_a077391_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.344,
+      "idea": "a(1), a(2) nonzero: finite search by decide"
+    },
+    {
+      "file": "oeis-a077510.R1.H1.lean",
+      "step": "oeis-a077510.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "a09b8a8a9b4f46cc581bd55828e93618fdb9c343bf4aa2e12dd0db8f0afb1610",
+      "bytes": 17329,
+      "ok": true,
+      "target": "OMA.R_oeis_a077510_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 60.673,
+      "idea": "next prime within pi(k) after k"
+    },
+    {
+      "file": "oeis-a078611.R1.H1.lean",
+      "step": "oeis-a078611.R1.H1",
+      "points": 12,
+      "group": "remaining-29",
+      "sha256": "a2daa5193997a8b3c7a146c938c1c6439ed381ab81ff9638078736dc69d0b8bd",
+      "bytes": 18661,
+      "ok": true,
+      "target": "OMA.R_oeis_a078611_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.0,
+      "idea": "prime p in (3,500]: k with p-k and p+k prime"
+    },
+    {
+      "file": "oeis-a083382.R1.H2.R1.H1.lean",
+      "step": "oeis-a083382.R1.H2.R1.H1",
+      "points": 22,
+      "group": "unified-55",
+      "sha256": "87972219bf1eb41743857accd3c0805e887ccf51537a0a2c34ccf53604e5f38b",
+      "bytes": 109618,
+      "ok": true,
+      "target": "OMA.R_oeis_a083382_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.985,
+      "idea": "prime in (row*n, (row+1)*n], n<=60"
+    },
+    {
+      "file": "oeis-a083396.R1.H1.lean",
+      "step": "oeis-a083396.R1.H1",
+      "points": 16,
+      "group": "remaining-29",
+      "sha256": "eb1ac06f81e90a439c54cb1270884cd52203bc3ccc67c177b950a0ca6ca27a66",
+      "bytes": 40531,
+      "ok": true,
+      "target": "OMA.R_oeis_a083396_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.351,
+      "idea": "for k <= 150 an n with n and n+2k brilliant (explicit factorisations)"
+    },
+    {
+      "file": "oeis-a083414.R1.H1.lean",
+      "step": "oeis-a083414.R1.H1",
+      "points": 16,
+      "group": "unified-55",
+      "sha256": "e115c8304607c9079d53e231e8e5aa94b1ba38321b0b00c8febe7a5fe9ed62cf",
+      "bytes": 21648,
+      "ok": true,
+      "target": "OMA.R_oeis_a083414_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 42.818,
+      "idea": "i*n+k prime for coprime k, n<=30"
+    },
+    {
+      "file": "oeis-a087811.R1.H1.lean",
+      "step": "oeis-a087811.R1.H1",
+      "points": 26,
+      "group": "unified-55",
+      "sha256": "04969f6e12c820b6ca332b3826af8394672d4eb36ee76c0997b485378e6ef617",
+      "bytes": 23879,
+      "ok": true,
+      "target": "OMA.R_oeis_a087811_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.608,
+      "idea": "primes in (n(n-1),n^2) and (n^2,n(n+1)), n<=200"
+    },
+    {
+      "file": "oeis-a087952.R1.H1.lean",
+      "step": "oeis-a087952.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "c581639c181b7c03328921d3b2ef40113181fac2fda3f943adcd1cf7b1d0bb8e",
+      "bytes": 18824,
+      "ok": true,
+      "target": "OMA.R_oeis_a087952_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.439,
+      "idea": "prime = 1 mod n in (n^2, 2n^2)"
+    },
+    {
+      "file": "oeis-a087952.R1.H2.R1.H1.lean",
+      "step": "oeis-a087952.R1.H2.R1.H1",
+      "points": 8,
+      "group": "batch-8",
+      "sha256": "3b2412a4727ea674f1b068a387ad925a4b38abb632cdaf2f5a71517b246598fe",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a087952_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 78.806,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a088910.R1.H1.lean",
+      "step": "oeis-a088910.R1.H1",
+      "points": 16,
+      "group": "remaining-29",
+      "sha256": "cbee865f6a77c059092ebdf55e7887909b1c43de70cfe54f969f64f07735777a",
+      "bytes": 22136,
+      "ok": true,
+      "target": "OMA.R_oeis_a088910_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 45.203,
+      "idea": "n <= 100 as signed sum of at most 5 distinct prime squares"
+    },
+    {
+      "file": "oeis-a090530.R1.H1.lean",
+      "step": "oeis-a090530.R1.H1",
+      "points": 16,
+      "group": "remaining-29",
+      "sha256": "0830b9d89fe880802c3c394abd3f920559600b1caf18fda6415597f160153759",
+      "bytes": 11779,
+      "ok": true,
+      "target": "OMA.R_oeis_a090530_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.71,
+      "idea": "prime p <= 300: explicit multiple k with k-1, k+1 prime"
+    },
+    {
+      "file": "oeis-a092950.R1.H1.lean",
+      "step": "oeis-a092950.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "797c05247a2f27a3b064a9ca8332e98df4f2a45ef3ea4c9a2edaca43ac4e0b5f",
+      "bytes": 22138,
+      "ok": true,
+      "target": "OMA.R_oeis_a092950_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.379,
+      "idea": "alternating-sum prime reached, n<=300"
+    },
+    {
+      "file": "oeis-a095017.R1.H1.lean",
+      "step": "oeis-a095017.R1.H1",
+      "points": 16,
+      "group": "unified-55",
+      "sha256": "39b84060be350d40c3e3a44331b966d2ab9ae7284154c8db2dec0f9ae0213fde",
+      "bytes": 2049,
+      "ok": true,
+      "target": "OMA.R_oeis_a095017_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.312,
+      "idea": "twin primes in (2^n, 2^(n+1)], n<=24"
+    },
+    {
+      "file": "oeis-a099501.R1.H1.lean",
+      "step": "oeis-a099501.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "8c100e8eee1044757b943139ce43c2a1d0295ce2a249dc2d6a05a8f455b11591",
+      "bytes": 5241,
+      "ok": true,
+      "target": "OMA.R_oeis_a099501_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.767,
+      "idea": "subset with product twice a square, n<=30"
+    },
+    {
+      "file": "oeis-a100801.R1.H1.lean",
+      "step": "oeis-a100801.R1.H1",
+      "points": 12,
+      "group": "remaining-29",
+      "sha256": "a5e32f67931d1a2e140e0da5a1d4581f0579113d1ccde94a35174c12a64d1341",
+      "bytes": 9343,
+      "ok": true,
+      "target": "OMA.R_oeis_a100801_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 57.713,
+      "idea": "digit-sum iteration reaches a multiple of n for n <= 200"
+    },
+    {
+      "file": "oeis-a101183.R1.H1.lean",
+      "step": "oeis-a101183.R1.H1",
+      "points": 16,
+      "group": "unified-55",
+      "sha256": "6fec63a3597a7752215af3a7076ffb23a34008f77257e719059960609102e24b",
+      "bytes": 341,
+      "ok": true,
+      "target": "OMA.R_oeis_a101183_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 60.974,
+      "idea": "single digits: f(n)=2n"
+    },
+    {
+      "file": "oeis-a103274.R1.H1.lean",
+      "step": "oeis-a103274.R1.H1",
+      "points": 32,
+      "group": "unified-55",
+      "sha256": "10fa1831febe23f160fe4c97849416a5e574d53d5b80335503f66106d9c1d211",
+      "bytes": 11314,
+      "ok": true,
+      "target": "OMA.R_oeis_a103274_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 61.05,
+      "idea": "prime p<=400 is 2q+r"
+    },
+    {
+      "file": "oeis-a108068.R1.H1.lean",
+      "step": "oeis-a108068.R1.H1",
+      "points": 24,
+      "group": "unified-55",
+      "sha256": "d24180319b26e7755d10f0eaa2cc00064373209e2a392f882af9c2a7a7a61452",
+      "bytes": 1714,
+      "ok": true,
+      "target": "OMA.R_oeis_a108068_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 46.433,
+      "idea": "a(720)=6 via factorial bound, so 6 is in the range"
+    },
+    {
+      "file": "oeis-a133411.R1.H1.lean",
+      "step": "oeis-a133411.R1.H1",
+      "points": 32,
+      "group": "remaining-29",
+      "sha256": "9d877445c0327e2d7bcd7620387fe7bdeb7517e00a25339cc516e3acc19bf8a5",
+      "bytes": 210,
+      "ok": true,
+      "target": "OMA.R_oeis_a133411_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.154,
+      "idea": "b(1) = a(1): both first terms are definitionally 1"
+    },
+    {
+      "file": "oeis-a154257.R1.H1.lean",
+      "step": "oeis-a154257.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "c6178e2259a79049c73ceb000f926ca73c97430b28264bd791c0d18dd01db7d5",
+      "bytes": 30020,
+      "ok": true,
+      "target": "OMA.R_oeis_a154257_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.738,
+      "idea": "n<=300: p + fib s + fib t"
+    },
+    {
+      "file": "oeis-a154258.R1.H1.lean",
+      "step": "oeis-a154258.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "3029d345b15627c5e4a0905f19286bf5214ff36e618c39d93a2a0b37fff32262",
+      "bytes": 30009,
+      "ok": true,
+      "target": "OMA.R_oeis_a154258_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.715,
+      "idea": "n<=300: p + fib s + fib t^2"
+    },
+    {
+      "file": "oeis-a154285.R1.H1.lean",
+      "step": "oeis-a154285.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "6086d0424c84666a0a43a2725248e4877457e8eead1c4ee0062e737bc7fcf163",
+      "bytes": 22321,
+      "ok": true,
+      "target": "OMA.R_oeis_a154285_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 51.601,
+      "idea": "n<=300: p + lucas s + lucas t"
+    },
+    {
+      "file": "oeis-a154940.R1.H1.lean",
+      "step": "oeis-a154940.R1.H1",
+      "points": 30,
+      "group": "unified-55",
+      "sha256": "5d88afbee4973e04f5e2f6980c06c18961ae29c686f7a1c8ade86adc2930f239",
+      "bytes": 29133,
+      "ok": true,
+      "target": "OMA.R_oeis_a154940_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 51.127,
+      "idea": "p + Lucas + Catalan, n<=300"
+    },
+    {
+      "file": "oeis-a155860.R1.H1.lean",
+      "step": "oeis-a155860.R1.H1",
+      "points": 36,
+      "group": "unified-55",
+      "sha256": "b2c9aa920e0bdc5a735e89c9b8800ab5ce7c52960b014f1460dbc5fd98dda610",
+      "bytes": 13616,
+      "ok": true,
+      "target": "OMA.R_oeis_a155860_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.476,
+      "idea": "odd m<=300: p+2^x+3*2^y"
+    },
+    {
+      "file": "oeis-a155904.R1.H1.lean",
+      "step": "oeis-a155904.R1.H1",
+      "points": 18,
+      "group": "remaining-29",
+      "sha256": "b8396327bf76d2017adff3c7c984b8d2a9615e30772f9faa70d2a0e2ab9e6cee",
+      "bytes": 34500,
+      "ok": true,
+      "target": "OMA.R_oeis_a155904_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 56.369,
+      "idea": "odd m <= 500 as p + 2^x + 5*2^y (explicit witnesses)"
+    },
+    {
+      "file": "oeis-a159802.R1.H1.lean",
+      "step": "oeis-a159802.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "5caaa5e1d6899de6ac0f24753d33465a257a719330adfa33e95a3638d198b540",
+      "bytes": 31554,
+      "ok": true,
+      "target": "OMA.R_oeis_a159802_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 57.997,
+      "idea": "prime in [4m^2+1, (2m+1)^2-2m) for 1 <= m <= 500"
+    },
+    {
+      "file": "oeis-a182049.R1.H1.lean",
+      "step": "oeis-a182049.R1.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "34685a70a4fb301662018a52bf4060d1ccc06d9dec18c451ad324c2f7161c9b2",
+      "bytes": 211,
+      "ok": true,
+      "target": "OMA.R_oeis_a182049_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.721,
+      "idea": "41! omits digit 9"
+    },
+    {
+      "file": "oeis-a188861.R1.H1.lean",
+      "step": "oeis-a188861.R1.H1",
+      "points": 24,
+      "group": "unified-55",
+      "sha256": "591ae8a4fafefe1915b9f0e80e03e9a844f9adfda540c3e5c902c2b243e9aab6",
+      "bytes": 263,
+      "ok": true,
+      "target": "OMA.R_oeis_a188861_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 46.664,
+      "idea": "n=1: all 16 arrays avoid the pattern"
+    },
+    {
+      "file": "oeis-a204844.R1.H1.lean",
+      "step": "oeis-a204844.R1.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "fc0218439a88ee226fc489efe44bd41b93fcd3e5bd3f6a2176e56b8c74fdade1",
+      "bytes": 927,
+      "ok": true,
+      "target": "OMA.R_oeis_a204844_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.953,
+      "idea": "999331 circular but not absolute"
+    },
+    {
+      "file": "oeis-a205321.R1.H1.lean",
+      "step": "oeis-a205321.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "1217a4b8cb8608dadceaf7c6c9d680b716a3ca7adb100899532eeadc89ebbd9a",
+      "bytes": 802,
+      "ok": true,
+      "target": "OMA.R_oeis_a205321_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.431,
+      "idea": "twin primes (2^n+k)2^n +-1"
+    },
+    {
+      "file": "oeis-a212487.R1.H1.lean",
+      "step": "oeis-a212487.R1.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "a792e0a7a8edd4d30486fa6c4bbfc9d3c4ae140be8f3780a0ed9cd193bc5c3c4",
+      "bytes": 585,
+      "ok": true,
+      "target": "OMA.R_oeis_a212487_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 42.021,
+      "idea": "twin primes (5^n+k)5^n +-1"
+    },
+    {
+      "file": "oeis-a212488.R1.H1.lean",
+      "step": "oeis-a212488.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "2a7b0f882b95dfff2521182756f3d79cedf97ce56b7ef4918de9c167062b46e4",
+      "bytes": 525,
+      "ok": true,
+      "target": "OMA.R_oeis_a212488_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.599,
+      "idea": "twin primes (5^n-k)5^n +-1"
+    },
+    {
+      "file": "oeis-a213883.R1.H1.lean",
+      "step": "oeis-a213883.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "009cfb52d50c757267a7a91d7d5687da8a439c23d1126be5701a3ed4262185c3",
+      "bytes": 610,
+      "ok": true,
+      "target": "OMA.R_oeis_a213883_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.852,
+      "idea": "primes (10^k-j)10^n - 1"
+    },
+    {
+      "file": "oeis-a214495.R1.H1.lean",
+      "step": "oeis-a214495.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "ca1c20029c2ec65ddb0ea58c165f03bb060a63421f547ba778bf9914ebce866e",
+      "bytes": 700,
+      "ok": true,
+      "target": "OMA.R_oeis_a214495_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.697,
+      "idea": "twin primes (3^n-k)3^n +-1"
+    },
+    {
+      "file": "oeis-a214496.R1.H1.lean",
+      "step": "oeis-a214496.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "0f9b08684302ac9ebae011c419e25cdd6d960cfb4fef68327e8aa0d13fba94b3",
+      "bytes": 701,
+      "ok": true,
+      "target": "OMA.R_oeis_a214496_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.618,
+      "idea": "twin primes (3^n+k)3^n +-1"
+    },
+    {
+      "file": "oeis-a214498.R1.H1.lean",
+      "step": "oeis-a214498.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "eb209849248d483b8b41fb61302e8f3ba9be8d8d9e1f89b02f4bef7adea7eb32",
+      "bytes": 709,
+      "ok": true,
+      "target": "OMA.R_oeis_a214498_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.264,
+      "idea": "twin primes (3^n+k)2^n +-1"
+    },
+    {
+      "file": "oeis-a216539.R1.H1.lean",
+      "step": "oeis-a216539.R1.H1",
+      "points": 19,
+      "group": "unified-55",
+      "sha256": "0f1f3ced571fc5b6063cac8e77f761a9cf4a00d132ce9f921402528f163c5241",
+      "bytes": 1320,
+      "ok": true,
+      "target": "OMA.R_oeis_a216539_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.408,
+      "idea": "37 has no 3-term prime AP"
+    },
+    {
+      "file": "oeis-a224794.R1.H1.lean",
+      "step": "oeis-a224794.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "c441ee37ca38f9ab05c4744e29b7f85b2b58b6e92e3b8e35bbd47fc40909907e",
+      "bytes": 20508,
+      "ok": true,
+      "target": "OMA.R_oeis_a224794_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.17,
+      "idea": "odd non-cubes m <= 300 are 2p - q^3 (explicit primes)"
+    },
+    {
+      "file": "oeis-a228144.R1.H1.lean",
+      "step": "oeis-a228144.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "e199b395b5e4df1e19cabbee3b72b1d9eb99e0a45fdba3bd36f757c2f5123626",
+      "bytes": 658,
+      "ok": true,
+      "target": "OMA.R_oeis_a228144_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 41.421,
+      "idea": "primes j*10^k + m*10^n - 1"
+    },
+    {
+      "file": "oeis-a228428.R1.H1.lean",
+      "step": "oeis-a228428.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "d601c8c6a74de4b21dd3f892e21a9c07f1eda5db28462c6c8f8aae79d899645c",
+      "bytes": 32829,
+      "ok": true,
+      "target": "OMA.R_oeis_a228428_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.662,
+      "idea": "n <= 300 as x+y with p(99,x)+p(100,y) prime"
+    },
+    {
+      "file": "oeis-a228429.R1.H1.lean",
+      "step": "oeis-a228429.R1.H1",
+      "points": 14,
+      "group": "recent-7",
+      "sha256": "613e13130f4dbfdb0c0b66cce41153426dc41ecc893c4b8abea100b47a5cc3ac",
+      "bytes": 30443,
+      "ok": true,
+      "target": "OMA.R_oeis_a228429_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 88.49,
+      "idea": "n <= 300 as x+y with p(39,x)+p(40,y) prime"
+    },
+    {
+      "file": "oeis-a230140.R1.H1.lean",
+      "step": "oeis-a230140.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "f71afe18b7b759d361f9888d6b901852551f5a50b57ddfa583778a6220eb5d30",
+      "bytes": 33530,
+      "ok": true,
+      "target": "OMA.R_oeis_a230140_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.684,
+      "idea": "n in (2,200] as x+y+z with 6x-1, 6y-1, 6z-1 in A230138"
+    },
+    {
+      "file": "oeis-a230223.R1.H1.lean",
+      "step": "oeis-a230223.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "13862414604e987d684b5325bed4c4bf7f568def49fd7858df0fcc4c177d51cc",
+      "bytes": 24312,
+      "ok": true,
+      "target": "OMA.R_oeis_a230223_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.858,
+      "idea": "even n in (35,300] as four-term sums of A230223 terms"
+    },
+    {
+      "file": "oeis-a232186.R1.H1.lean",
+      "step": "oeis-a232186.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "21975374d04169d3c90e4f9d7464dbde7590cdef7668eb5090f035d29695d53c",
+      "bytes": 7651,
+      "ok": true,
+      "target": "OMA.R_oeis_a232186_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 50.454,
+      "idea": "n=p+q and p^3+nq^2 prime, n<=100"
+    },
+    {
+      "file": "oeis-a234429.R1.H1.R1.H1.lean",
+      "step": "oeis-a234429.R1.H1.R1.H1",
+      "points": 15,
+      "group": "unified-55",
+      "sha256": "8aadd9a5fc209fc0751f23b24b9cc4db87e9510cf28ee15d43ac7fbf50173452",
+      "bytes": 2603,
+      "ok": true,
+      "target": "OMA.R_oeis_a234429_R1_H1_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.669,
+      "idea": "digitSum(p^2)=m, m≡1 mod 9, m<=109"
+    },
+    {
+      "file": "oeis-a234429.R1.H2.R1.H1.lean",
+      "step": "oeis-a234429.R1.H2.R1.H1",
+      "points": 15,
+      "group": "unified-55",
+      "sha256": "37522d1455a43308befc0d5d46cec4e1728868a7300df9db25508615fed4ac80",
+      "bytes": 2663,
+      "ok": true,
+      "target": "OMA.R_oeis_a234429_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 49.836,
+      "idea": "m≡4 mod 9, m<=112"
+    },
+    {
+      "file": "oeis-a234429.R1.H3.R1.H1.lean",
+      "step": "oeis-a234429.R1.H3.R1.H1",
+      "points": 15,
+      "group": "unified-55",
+      "sha256": "0cee285018d9c2c83464b2a30ae041e0d2d01f9bff82b69ee68345ce7cb8177f",
+      "bytes": 2726,
+      "ok": true,
+      "target": "OMA.R_oeis_a234429_R1_H3_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 48.91,
+      "idea": "m≡7 mod 9, m<=115"
+    },
+    {
+      "file": "oeis-a237710.R1.H1.lean",
+      "step": "oeis-a237710.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "bc78a340b309d9a168c5fb75e92528aa646e9a66f5647fe0f97dd63f39c92bd2",
+      "bytes": 6739,
+      "ok": true,
+      "target": "OMA.R_oeis_a237710_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 52.995,
+      "idea": "pi(n-p) a square, n<=100"
+    },
+    {
+      "file": "oeis-a238268.R1.H1.lean",
+      "step": "oeis-a238268.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "05ca03d45a9cd2f895ed32b087089f3624972369012f1feb49221d37e7788de7",
+      "bytes": 27928,
+      "ok": true,
+      "target": "OMA.R_oeis_a238268_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 37.475,
+      "idea": "n in [4,300] as sum of two numbers of the form p or 2p"
+    },
+    {
+      "file": "oeis-a240130.R1.H1.lean",
+      "step": "oeis-a240130.R1.H1",
+      "points": 15,
+      "group": "remaining-29",
+      "sha256": "d5dc7f70535d2efac741a14334589d38e5f21653f03423e173f2e6d7ce521099",
+      "bytes": 15509,
+      "ok": true,
+      "target": "OMA.R_oeis_a240130_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.872,
+      "idea": "prime p <= 500: explicit k with p^2 + k^2 prime"
+    },
+    {
+      "file": "oeis-a240232.R1.H1.lean",
+      "step": "oeis-a240232.R1.H1",
+      "points": 23,
+      "group": "remaining-29",
+      "sha256": "7f2e54c00241332fbde44b397047224516e56bd9662c2c671cbd27ae82a09f14",
+      "bytes": 10825,
+      "ok": true,
+      "target": "OMA.R_oeis_a240232_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 36.008,
+      "idea": "prime p <= 300: explicit a with p+a and p+a^2 prime"
+    },
+    {
+      "file": "oeis-a240708.R1.H1.lean",
+      "step": "oeis-a240708.R1.H1",
+      "points": 11,
+      "group": "remaining-29",
+      "sha256": "adc1e72bc8017ddb0a8af3fded9bf54d7e0fcaff1f756852da732f3986704641",
+      "bytes": 87002,
+      "ok": true,
+      "target": "OMA.R_oeis_a240708_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.832,
+      "idea": "2n for 3 <= n <= 300 as sum of two A240699 terms"
+    },
+    {
+      "file": "oeis-a240712.R1.H1.lean",
+      "step": "oeis-a240712.R1.H1",
+      "points": 11,
+      "group": "remaining-29",
+      "sha256": "03b8da1728e9232bebbf6d06ef733de6b949831eeea23feb01f6c2a430eea883",
+      "bytes": 76958,
+      "ok": true,
+      "target": "OMA.R_oeis_a240712_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.706,
+      "idea": "2n for 4 < n <= 300 as sum of two A240710 terms"
+    },
+    {
+      "file": "oeis-a241535.R1.H1.lean",
+      "step": "oeis-a241535.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "9f8c7dc2530f75f87629768e4c25ab08a5402064bd9f34f3460461436bbccc74",
+      "bytes": 16763,
+      "ok": true,
+      "target": "OMA.R_oeis_a241535_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.099,
+      "idea": "even semiprimes 22 < n <= 600 are sums of two semiprimes"
+    },
+    {
+      "file": "oeis-a243374.R1.H1.lean",
+      "step": "oeis-a243374.R1.H1",
+      "points": 14,
+      "group": "remaining-29",
+      "sha256": "7e74acdb9d605ada28dbba4d0b1ec12c9c08a4febcf0abe71b5e528ab3bcc9cb",
+      "bytes": 21408,
+      "ok": true,
+      "target": "OMA.R_oeis_a243374_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.214,
+      "idea": "n <= 200 ending in 1,3,7,9: k with both concatenations prime"
+    },
+    {
+      "file": "oeis-a256119.R1.H2.R1.H1.lean",
+      "step": "oeis-a256119.R1.H2.R1.H1",
+      "points": 7,
+      "group": "batch-8",
+      "sha256": "a55444df6803754fda0c941d12453a8e07b7bbec045c79e7fd7de1984750bf00",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a256119_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 79.176,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a258173.R1.H1.lean",
+      "step": "oeis-a258173.R1.H1",
+      "points": 15,
+      "group": "unified-55",
+      "sha256": "b1360b4663f71e761578cdb88668a8c36637da390d01b4aa38aee8d976f924fc",
+      "bytes": 225,
+      "ok": true,
+      "target": "OMA.R_oeis_a258173_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 52.414,
+      "idea": "empty walk weight 1"
+    },
+    {
+      "file": "oeis-a261176.R1.H1.lean",
+      "step": "oeis-a261176.R1.H1",
+      "points": 12,
+      "group": "unified-55",
+      "sha256": "8b68e05f14e573475656c47dd45bbe4b87dbcaafeaf6eed2aa4a0f351cf92fb5",
+      "bytes": 1593,
+      "ok": true,
+      "target": "OMA.R_oeis_a261176_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 47.091,
+      "idea": "Delacorte layouts for n<=6"
+    },
+    {
+      "file": "oeis-a276717.R1.H2.R1.H1.lean",
+      "step": "oeis-a276717.R1.H2.R1.H1",
+      "points": 7,
+      "group": "batch-8",
+      "sha256": "3cdaa1c2323d9347fca8e00227613dd77dde695f6eb601bfb8b294519f6c7f54",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a276717_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.628,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a279040.R1.H1.lean",
+      "step": "oeis-a279040.R1.H1",
+      "points": 22,
+      "group": "unified-55",
+      "sha256": "e47f74a563c1424de85f5143ebf0f152318e93fd05c2a7a1f4c69c8c467f3984",
+      "bytes": 496,
+      "ok": true,
+      "target": "OMA.R_oeis_a279040_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 62.872,
+      "idea": "503222=2*251611, least Goldbach prime 523"
+    },
+    {
+      "file": "oeis-a283875.R1.H2.R1.H1.lean",
+      "step": "oeis-a283875.R1.H2.R1.H1",
+      "points": 29,
+      "group": "batch-8",
+      "sha256": "3d5d0fedd2a3292658c5a457d7eeb13443b6cea786ea0b4ef7796380db889014",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a283875_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 34.765,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a303363.R1.H2.R1.H1.lean",
+      "step": "oeis-a303363.R1.H2.R1.H1",
+      "points": 30,
+      "group": "batch-8",
+      "sha256": "a7c201e4b1ed274fda9a922e44b2d4e07f9f88a2a0749782d0adb796883bcc94",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a303363_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.683,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a306225.R1.H2.R1.H1.lean",
+      "step": "oeis-a306225.R1.H2.R1.H1",
+      "points": 7,
+      "group": "batch-8",
+      "sha256": "c4b8b271e29ab2a30139af17b8df3e853c7ab9d2e608ad5e7e9511939559c9ea",
+      "bytes": 305,
+      "ok": true,
+      "target": "OMA.R_oeis_a306225_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 34.802,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a307542.R1.H1.lean",
+      "step": "oeis-a307542.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "f160a207f039628ae316b7fef22dd772e361f45bc2c70b1d60ace510bd3292c7",
+      "bytes": 460,
+      "ok": true,
+      "target": "OMA.R_oeis_a307542_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 45.523,
+      "idea": "63274 = 293 + 62981"
+    },
+    {
+      "file": "oeis-a316141.R1.H1.lean",
+      "step": "oeis-a316141.R1.H1",
+      "points": 14,
+      "group": "recent-7",
+      "sha256": "5e21fee636afbcef21197299105ffa283c2b2839804660efcb3b99d43c22ea0d",
+      "bytes": 36072,
+      "ok": true,
+      "target": "OMA.R_oeis_a316141_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 83.892,
+      "idea": "n in (3,300] as p + F(k)*L(m) with p an odd prime"
+    },
+    {
+      "file": "oeis-a338019.R1.H2.R1.H1.lean",
+      "step": "oeis-a338019.R1.H2.R1.H1",
+      "points": 7,
+      "group": "batch-8",
+      "sha256": "fd1c15961ac06a22dafab75d9b27ae690cc03863e2f2add98947649fd4e0eea0",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a338019_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.114,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a349787.R1.H2.R1.H1.lean",
+      "step": "oeis-a349787.R1.H2.R1.H1",
+      "points": 29,
+      "group": "batch-8",
+      "sha256": "53749f17c25c193c8d24e4934ac9334d6bbc7c77d26b8fb6e36ba85eec446bdf",
+      "bytes": 217,
+      "ok": true,
+      "target": "OMA.R_oeis_a349787_R1_H2_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 35.031,
+      "idea": "finite range, reduction's H1_holds"
+    },
+    {
+      "file": "oeis-a361930.R1.H1.lean",
+      "step": "oeis-a361930.R1.H1",
+      "points": 14,
+      "group": "unified-55",
+      "sha256": "9b079d10a4696768cdabf6ed38d3cc53f211410e94a2b486a523d54fc48f1641",
+      "bytes": 3658,
+      "ok": true,
+      "target": "OMA.R_oeis_a361930_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 39.827,
+      "idea": "P^4 = p + q^2 + r^3, primes P <= 100"
+    },
+    {
+      "file": "oeis-a362018.R1.H1.lean",
+      "step": "oeis-a362018.R1.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "33b8f841c7ef0a044220745e0eefa7cdfe013c21d8f3274049db2a72ce53c4fd",
+      "bytes": 241,
+      "ok": true,
+      "target": "OMA.R_oeis_a362018_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 40.885,
+      "idea": "327^2 digits not a subsequence of 2^327"
+    },
+    {
+      "file": "oeis-a369831.R1.H1.lean",
+      "step": "oeis-a369831.R1.H1",
+      "points": 16,
+      "group": "unified-55",
+      "sha256": "dd6b53379aebdf3c733833a0c05b56590aafaee8117d3f36a29bf44c11c54f5c",
+      "bytes": 307,
+      "ok": true,
+      "target": "OMA.R_oeis_a369831_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 43.097,
+      "idea": "24 first rows give 23 permanents"
+    },
+    {
+      "file": "oeis-a389835.R1.H1.lean",
+      "step": "oeis-a389835.R1.H1",
+      "points": 29,
+      "group": "unified-55",
+      "sha256": "7e023bd62c5d2e57bde9942f1525b8e3fda53a987e3ff645e47081ba89180396",
+      "bytes": 463,
+      "ok": true,
+      "target": "OMA.R_oeis_a389835_R1.H1",
+      "target_guard": true,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "lint_exit_code": 0,
+      "compile_exit_code": 0,
+      "compile_seconds": 37.171,
+      "idea": "wt(Fib 4366)=1611, 1611e>4366"
+    }
+  ]
+}

@@ -1,11 +1,17 @@
 # MathResearch 文档中心
 
 主研究目录是 **D:\MathResearch\**，本身不是 Git 仓库。本文件是整个工作区的文档入口。
-会话临时目录 C:\Users\finef\.dsh\im 不属于成果目录。最后核对：2026-12-04。
+会话临时目录 C:\Users\finef\.dsh\im 不属于成果目录。状态入口更新：2026-12-09。
 
 ## 当前状态
 
-- 55 条本地 step 证明，目录权重 1288；本轮重新编译并核对当前源码哈希、公理依赖。
+- 档案有 99 个 step 证明文件，目录权重 2011，均不等于平台得分或首次解答数。
+- 99 条现由四组独立审计覆盖：55 条（2026-12-04 统一发布，权重 1288）、
+  7 条（recent-seven，132）、29 条（remaining-29，467）、8 条（2026-12-08 批次，124）。
+  合并索引 [proofs-99.json](verification/proofs-99.json) 逐条核对当前 SHA256；
+  四组来自不同运行，未声称一次新的 99 条统一重编。
+- [跨平台最新报告](PROGRESS-2026-12-09.md)、[研究方向核对](REVIEW-2026-12-09.md)
+  与 [Erdős–Gyárfás 审计](research/erdos-gyarfas-audit/README.md) 是当前入口。
 - 新补完 Erdős 382 间隔 9–12 的证书；间隔 ≥13 仍开放。
 - Lehmer 主工程与成果副本各有 70 个根目录 Lean 源文件；results/ 的 20 个导出另计。
 - A037225 新推论：合数反例 ω≥8，商二正整数解满足 512∣n−1。完整猜想未解决。
@@ -47,4 +53,5 @@ propext、Classical.choice、Quot.sound。
 
 2026-12-04 更新：[平台提交状态](PLATFORM-SUBMISSIONS.md)，[A158110 递推与 a₁₄](A158110-RECURRENCE.md)。
 
-个人成果公开归档已完成，新增 135 份材料；[发布入口](GITHUB-PUBLICATION.md)。平台提交暂缓。
+个人成果历史公开归档记录见 [发布入口](GITHUB-PUBLICATION.md)。平台提交已实际发生，
+当前验收/积分以 [逐 PR 状态](SUBMISSION-STATUS.md) 和上述最新报告为准。

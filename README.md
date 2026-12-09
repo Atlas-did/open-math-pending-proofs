@@ -5,7 +5,7 @@ archived here with verification evidence; submission and credit status are track
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
 - 99 archived proof files; historical catalogue weight 2011, not awarded points or first-solve claims.
-- Exact target declarations and proof scopes are recorded per file. The unified `docs/verification/latest.json` still covers the earlier 55-file release; the eight newer steps have a separate audit. A fresh single 99-file verification is not claimed.
+- Exact target declarations and proof scopes are recorded per file. All 99 files have a passing audit in one of four independent groups: 55 in the unified 2026-12-04 release, 7 in the recent-seven audit, 29 in the remaining-29 audit, and 8 in the 2026-12-08 batch. The merged [99-file index](docs/verification/proofs-99.json) re-checks every current SHA256; a fresh single-run 99-file recompilation is not claimed.
 - Confirmed platform credit: **one verified proof, eight awarded points, zero open roots solved**. Read [the cross-platform report](docs/PROGRESS-2026-12-09.md).
 
 ## Current work (2026-12-09)
