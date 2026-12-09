@@ -30,6 +30,8 @@ Equivalently: some minimum-outdegree vertex is a Seymour vertex.
 - The tight examples in arXiv:2606.30588 occur at delta = 3r+2 (5, 8, 11, ...),
   so delta = 3 is not covered by the tightness construction.
 
+- General statement is false at delta = 5: Sadhukhan-Sen Theorem 1.2 (q = r = 1) gives a 21-vertex oriented graph whose unique minimum-outdegree vertex has outdegree 5 and second outdegree 4. Hence the property holds at delta <= 3, fails at delta = 5, and delta = 4 is the remaining open case.
+
 - Caveat: Kaneko-Locke's proof might implicitly give distance 0 at delta = 3;
   their paper does not state it. Literature check is still recommended.
 
