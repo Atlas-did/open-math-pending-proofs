@@ -1,4 +1,13 @@
-# Status Report (updated 2026-12-09)
+# Status Report (updated 2026-12-10)
+
+Latest research delivery: two-pentagon C8, Euler arithmetic and disjoint-face counting
+interfaces are committed at `2e463a9`; all six declarations independently compile and
+use only standard axioms. This is not a full formal theorem about plane fullerenes.
+[Source/audit](verification/eg-pentagon-c8-2026-12-10/README.md).
+[Three-candidate screening](platform/candidate-screen-2026-12-10/README.md) selected no new
+target and performed no platform write. Ego actually opened the public site this round;
+the older bootstrap-failure observation below is historical. Browser update is available,
+but no upgrade was performed. Account points and PR states were not refreshed in this screen.
 
 Latest engineering evidence: [de Vallibus 104 certificate rerun](verification/eg-devallibus104-2026-12-09/README.md)
 passed in 46.305 seconds with ten standard-axiom outputs. [The 168-point measurement](verification/eg-168-feasibility-2026-12-09/README.md)

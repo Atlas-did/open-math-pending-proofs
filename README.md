@@ -8,7 +8,10 @@ archived here with verification evidence; submission and credit status are track
 - Exact target declarations and proof scopes are recorded per file. All 99 files have a passing audit in one of four independent groups: 55 in the unified 2026-12-04 release, 7 in the recent-seven audit, 29 in the remaining-29 audit, and 8 in the 2026-12-08 batch. The merged [99-file index](docs/verification/proofs-99.json) re-checks every current SHA256; a fresh single-run 99-file recompilation is not claimed.
 - Confirmed platform credit: **one verified proof, eight awarded points, zero open roots solved**. Read [the cross-platform report](docs/PROGRESS-2026-12-09.md).
 
-## Current work (2026-12-09)
+## Current work (2026-12-10)
+
+- EG interfaces: [two-pentagon C8 and conditional 60-vertex counting lemmas](docs/verification/eg-pentagon-c8-2026-12-10/README.md) independently compile with standard axioms. Plane embeddings, Euler's formula itself and the face-intersection bridge remain outside the formalization. Research commit `2e463a9`; no platform solve is claimed.
+- [New candidate screening](docs/platform/candidate-screen-2026-12-10/README.md) checked three exact finite combinatorial nodes. None was selected or claimed: two need substantial graph arguments and one has unconfirmed upstream availability after HTTP 429.
 
 - SNC: δ=1/2/3 and now δ=4 minimum-outdegree Seymour existence theorems are formalized. `SNC.DeltaFour.delta_four_seymour` handles every finite oriented graph with minimum outdegree exactly four. Its direct counting proof requires no finite classification; Lean 4.36.0 exits 0 with standard axioms only. This is the cardinality consequence of Bai--Li--Park, arXiv:2607.18047v2, Theorem 1.4; the stronger matching conclusion is not formalized here. [Completion and exact compiler receipt](docs/research/snc/DELTA4-COMPLETION.md).
 - [SNC sources and lecture](docs/research/snc/README.md); [δ=1–4 and finite-configuration audit](docs/verification/snc-2026-12-09/report.json).

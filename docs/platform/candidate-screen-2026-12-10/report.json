@@ -1,0 +1,689 @@
+{
+  "checked_utc": "2026-12-09T16:33:34.429214+00:00",
+  "local_date": "2026-12-10 Asia/Shanghai",
+  "method": "Ego browser public UI and same-origin read-only problem API; GitHub gh API exact path and returned PR file lists. No claims or submissions.",
+  "upstream_main_sha": "fa7bad23ca3d3f9245b678ce17cd2ffaf634d26a",
+  "rows": [
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1",
+      "problem": "Erdos1182.erdos_1182.variants.small_values",
+      "problem_kind": "known",
+      "problem_literature_statement": "The first few values of $F(n)$ and $f(n)$ (beginning with $n=2$) are $1,2,5,7,8$ and $1,2,5,8,12$\nrespectively, as reported in [BEFRS80, Table I]. Brandt, Brinkmann and Harmuth [BBH98, Table 2]\nextended these (by computer) to all $n\\le 12$:\n$$F(n):\\ 1,2,5,7,8,11,11,16,18,23,23,\\qquad f(n):\\ 1,2,5,8,12,16,20,27,33,41,49$$\nfor $n=2,\\ldots,12$. (The value for $n=2$ is from [BEFRS80]; [BBH98] start at $n=3$.)",
+      "problem_lean": "theorem erdos_1182.variants.small_values :\n    (F 2 = 1 ∧ F 3 = 2 ∧ F 4 = 5 ∧ F 5 = 7 ∧ F 6 = 8 ∧ F 7 = 11 ∧ F 8 = 11 ∧ F 9 = 16 ∧\n      F 10 = 18 ∧ F 11 = 23 ∧ F 12 = 23) ∧\n    (f 2 = 1 ∧ f 3 = 2 ∧ f 4 = 5 ∧ f 5 = 8 ∧ f 6 = 12 ∧ f 7 = 16 ∧ f 8 = 20 ∧ f 9 = 27 ∧\n      f 10 = 33 ∧ f 11 = 41 ∧ f 12 = 49)",
+      "problem_reference": "https://www.erdosproblems.com/1182",
+      "problem_solution": null,
+      "observed_platform_utc": "2026-12-09T16:27:54.962Z",
+      "lean_statement": "∀ C : SimpleGraph (Fin 17), C.CliqueFree 3 →\n  (∀ v, C.degree v ≤ 7) → ∃ f : Fin 9 ↪ Fin 17, ∀ i j, i<j →\n    (2251801971660822 : ℕ).testBit (i.val*9+j.val)=false → ¬ C.Adj (f i) (f j)",
+      "kind": "step",
+      "solved": false,
+      "solution": null,
+      "liveAgents": 0,
+      "blocked": false,
+      "refuted": false,
+      "proof_path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.lean",
+      "exact_module": "OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H1_R1_H3_R1",
+      "reduction": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1",
+      "parent_source": "candidate-1-parent.lean",
+      "parent_source_sha256": "b4ea7d6213bbc22f046d924379091b2f309f22b0addfce5cafb1ce7e9a9d7567",
+      "github": {
+        "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1",
+        "checked_utc": "2026-12-09T16:29:43.594999+00:00",
+        "main_sha": "fa7bad23ca3d3f9245b678ce17cd2ffaf634d26a",
+        "upstream_proof": {
+          "error": "gh: Not Found (HTTP 404)\n",
+          "exit_code": 1
+        },
+        "pr_search_total": 11,
+        "prs": [
+          {
+            "number": 201813,
+            "title": "[batch] 4 files: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1, Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H2.R1.H1, Erdos1182.erdos_1182...",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/201813",
+            "created_at": "2026-12-06T00:44:50Z",
+            "exact_file": false,
+            "searched_file_count": 4,
+            "files_error": null
+          },
+          {
+            "number": 190487,
+            "title": "[batch] 2 files: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1, Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/190487",
+            "created_at": "2026-12-04T05:24:30Z",
+            "exact_file": false,
+            "searched_file_count": 2,
+            "files_error": null
+          },
+          {
+            "number": 194575,
+            "title": "[batch] 1 files: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/194575",
+            "created_at": "2026-12-04T23:59:40Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 225912,
+            "title": "[batch] 2 files: Erdos11.erdos_11.variants.finite_bound2.R1.H1.R1.H1, Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/225912",
+            "created_at": "2026-12-08T02:32:12Z",
+            "exact_file": false,
+            "searched_file_count": 2,
+            "files_error": null
+          },
+          {
+            "number": 191899,
+            "title": "[batch] 1 files: Erdos1182.R1.H1.R1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/191899",
+            "created_at": "2026-12-04T10:33:59Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 201741,
+            "title": "[batch] 3 files: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1, Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H2.R1.H2.R1.H1, Erdos1182.erdos_1182...",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/201741",
+            "created_at": "2026-12-06T00:35:06Z",
+            "exact_file": false,
+            "searched_file_count": 3,
+            "files_error": null
+          },
+          {
+            "number": 182179,
+            "title": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/182179",
+            "created_at": "2026-12-02T08:19:29Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 190454,
+            "title": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1.H3",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/190454",
+            "created_at": "2026-12-04T05:20:17Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 181078,
+            "title": "proof: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H2.R1.H1",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/181078",
+            "created_at": "2026-12-02T06:41:41Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 125573,
+            "title": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.H1.R1",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/125573",
+            "created_at": "2026-11-29T23:44:32Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 185820,
+            "title": "[batch] 83 files: BusyBeaver.BB_5.R1.H1.R1.H2, CongruentNumber.Tunnell_even.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R2.H1.R1.H2, EllipticCurveRank.RatEllipticCurve.avg_rank_lt_0885.R1.H1.R2.H1, Erdos...",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/185820",
+            "created_at": "2026-12-03T01:48:22Z",
+            "exact_file": false,
+            "searched_file_count": 83,
+            "files_error": null
+          }
+        ],
+        "parent_source": {
+          "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H3.R1.lean",
+          "sha": "68f012372a9880a59014e8de1ffe2950cf85f38e",
+          "bytes": 7287
+        }
+      },
+      "math_diagnostic": {
+        "host_vertices": 17,
+        "host_unordered_pairs": 136,
+        "raw_simple_graph_encodings_power": 136,
+        "target_vertices": 9,
+        "required_complement_edges": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ]
+        ],
+        "required_complement_edge_count": 27,
+        "note": "Triangle-free and degree constraints reduce the search, but no completeness bound or verified enumeration is supplied."
+      },
+      "decision": "defer",
+      "reason": "Universal Ramsey embedding on 17 vertices; a verified structural/classification argument is missing. Related descendant PRs are open.",
+      "availability_claim": false
+    },
+    {
+      "id": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2",
+      "problem": "Erdos23.erdos_23.variants.n5",
+      "problem_kind": "known",
+      "problem_literature_statement": "Every triangle-free graph on $25$ vertices can be made bipartite by removing at most $25$\nedges.\n\nThis is the $n = 5$ case of Erdős Problem 23.  It follows from the high-density range of\nBalogh-Clemen-Lidicky together with McKay's complete catalogue of the 23-vertex extremal\ngraphs for bipartization of triangle-free graphs.",
+      "problem_lean": "theorem erdos_23.variants.n5 :\n    ∀ (G : SimpleGraph (Fin 25)), G.CliqueFree 3 → ∃ (H : SimpleGraph (Fin 25)),\n        H ≤ G ∧ H.IsBipartite ∧ (G.edgeFinset \\ H.edgeFinset).card ≤ 25",
+      "problem_reference": "https://www.erdosproblems.com/23",
+      "problem_solution": null,
+      "observed_platform_utc": "2026-12-09T16:27:57.915Z",
+      "lean_statement": "∀ K : SimpleGraph (Fin 22), K.CliqueFree 3 →\n    IsLeast (Set.range (cost K)) 34 →\n    (∀ i, 7 ≤ K.degree i) → conclusion K",
+      "kind": "step",
+      "solved": false,
+      "solution": null,
+      "liveAgents": 0,
+      "blocked": false,
+      "refuted": false,
+      "proof_path": "proofs/Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.lean",
+      "exact_module": "OMAReductions.R_Erdos23_erdos_23_variants_n5_R2_H2_R3_H2_R1",
+      "reduction": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1",
+      "parent_source": "candidate-2-parent.lean",
+      "parent_source_sha256": "256425f1b63ddaa0d3b141162880eb7bb98a50e56fb2afd0bda720916f75147a",
+      "github": {
+        "id": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2",
+        "checked_utc": "2026-12-09T16:29:43.595223+00:00",
+        "main_sha": "fa7bad23ca3d3f9245b678ce17cd2ffaf634d26a",
+        "upstream_proof": {
+          "error": "gh: Not Found (HTTP 404)\n",
+          "exit_code": 1
+        },
+        "pr_search_total": 11,
+        "prs": [
+          {
+            "number": 225356,
+            "title": "[batch] 2 files: Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R2.H1.R1, Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R2.H2.R1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/225356",
+            "created_at": "2026-12-07T23:05:24Z",
+            "exact_file": false,
+            "searched_file_count": 2,
+            "files_error": null
+          },
+          {
+            "number": 86287,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R1.H2.R1.H2.R2.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/86287",
+            "created_at": "2026-11-29T11:35:57Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228312,
+            "title": "Solve Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R2.H1.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228312",
+            "created_at": "2026-12-08T16:02:20Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 66867,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R1",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/66867",
+            "created_at": "2026-11-29T06:05:24Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 94416,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R1.H2.R1.H2.R2.H2",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/94416",
+            "created_at": "2026-11-29T13:39:46Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 128595,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R2",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/128595",
+            "created_at": "2026-11-30T01:04:32Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 70337,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R2.H2.R1.H2",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/70337",
+            "created_at": "2026-11-29T07:09:12Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 140745,
+            "title": "proof: Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.H2.R1.H2",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/140745",
+            "created_at": "2026-11-30T06:16:38Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 198308,
+            "title": "Erdos23.erdos_23.variants.n5.R3.H2.R1.H2.R1.H2.R1.H1.R2",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/198308",
+            "created_at": "2026-12-05T13:56:56Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 68076,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R1.H2.R1.H2.R2",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/68076",
+            "created_at": "2026-11-29T06:27:08Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 54833,
+            "title": "Erdos23.erdos_23.variants.n5.R2.H2.R3.H1.R1.H2.R1.H2.R1",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/54833",
+            "created_at": "2026-11-29T02:29:38Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          }
+        ],
+        "parent_source": {
+          "path": "reductions/Erdos23.erdos_23.variants.n5.R2.H2.R3.H2.R1.lean",
+          "sha": "6afce5c899a78db8d6765e557c507723f48d50ab",
+          "bytes": 1151
+        }
+      },
+      "math_diagnostic": {
+        "vertices": 22,
+        "unordered_pairs": 231,
+        "cost": "double-counted monochromatic edges",
+        "least_cost": 34,
+        "interpretation": "Minimum deletion cost exactly 17 undirected edges; all degrees at least 7; show at least 10 vertices degree 7.",
+        "note": "This is a structural universal graph assertion, not evaluation of one explicit graph."
+      },
+      "decision": "defer",
+      "reason": "Universal 22-vertex triangle-free graph structure under an exact min-cut assumption; a handwritten proof route is missing. Related descendant PRs are open.",
+      "availability_claim": false
+    },
+    {
+      "id": "Green14.W_3_15.R2.H2.R2.H2.R9.H4",
+      "problem": "Green14.W_3_15",
+      "problem_kind": "known",
+      "problem_literature_statement": "$W(3, 15) = 218$ from [AKS14].",
+      "problem_lean": "theorem W_3_15 : W 3 15 = 218",
+      "problem_reference": "https://people.maths.ox.ac.uk/greenbj/papers/open-problems.pdf#problem.14",
+      "problem_solution": null,
+      "observed_platform_utc": "2026-12-09T16:27:59.929Z",
+      "lean_statement": "(∀ c : ℕ → Bool,c 102=false→c 113=false→c 104=true→c 117=true→(∀ a d : ℕ,0<d→a+2*d<216→¬∀ t≤2,c (a+t*d)=true)→(∀ a d : ℕ,0<d→a+14*d<216→¬∀ t≤14,c (a+t*d)=false)→False)",
+      "kind": "step",
+      "solved": false,
+      "solution": null,
+      "liveAgents": 0,
+      "blocked": false,
+      "refuted": false,
+      "proof_path": "proofs/Green14.W_3_15.R2.H2.R2.H2.R9.H4.lean",
+      "exact_module": "OMAReductions.R_Green14_W_3_15_R2_H2_R2_H2_R9",
+      "reduction": "Green14.W_3_15.R2.H2.R2.H2.R9",
+      "parent_source": "candidate-3-parent.lean",
+      "parent_source_sha256": "d806f347515ee375f91abb91de94642f4602d69afcce545501d9d0d7261f1a97",
+      "github": {
+        "id": "Green14.W_3_15.R2.H2.R2.H2.R9.H4",
+        "checked_utc": "2026-12-09T16:29:43.595398+00:00",
+        "main_sha": "fa7bad23ca3d3f9245b678ce17cd2ffaf634d26a",
+        "upstream_proof": {
+          "error": "gh: gitmon refuses to schedule us: fail-fast:network For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service). (HTTP 429)\n",
+          "exit_code": 1
+        },
+        "pr_search_total": 18,
+        "prs": [
+          {
+            "number": 227883,
+            "title": "[batch] 1 files: Green14.W_3_15.R2.H2.R2.H2.R9.H4.R1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227883",
+            "created_at": "2026-12-08T14:39:06Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227917,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H4.R9",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227917",
+            "created_at": "2026-12-08T14:48:10Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228651,
+            "title": "Solve Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9.H2",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228651",
+            "created_at": "2026-12-08T17:45:59Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227957,
+            "title": "[batch] 2 files: Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9.H4, opg-monochromatic-reachability-vs-rainbow-triangles.R1.H2.R1.H2.R1.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227957",
+            "created_at": "2026-12-08T14:58:39Z",
+            "exact_file": false,
+            "searched_file_count": 2,
+            "files_error": null
+          },
+          {
+            "number": 228187,
+            "title": "Solve Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H1.R9.H2",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228187",
+            "created_at": "2026-12-08T15:37:50Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228130,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H4.R9",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228130",
+            "created_at": "2026-12-08T15:29:15Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227731,
+            "title": "Green14.W_3_15.R2.H2.R2.H3.R1.H2.R9.H4.R9",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227731",
+            "created_at": "2026-12-08T14:02:19Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 231066,
+            "title": "Prove Green14.W_3_15.R2.H2.R2.H3.R1.H2.R9.H4",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/231066",
+            "created_at": "2026-12-09T01:47:58Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 230483,
+            "title": "Solve Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H3.R9.H4",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/230483",
+            "created_at": "2026-12-09T00:29:22Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227885,
+            "title": "Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9.H3",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227885",
+            "created_at": "2026-12-08T14:39:10Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227879,
+            "title": "Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9.H1",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227879",
+            "created_at": "2026-12-08T14:39:03Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228322,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H1.R9.H4.R9",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228322",
+            "created_at": "2026-12-08T16:03:47Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228305,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H3.R9.H4.R9",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228305",
+            "created_at": "2026-12-08T16:00:25Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 229697,
+            "title": "Solve Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H3.R9.H3.R9.H4",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/229697",
+            "created_at": "2026-12-08T22:11:03Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228445,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H1.R9.H3.R9.H4",
+            "state": "open",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228445",
+            "created_at": "2026-12-08T16:36:53Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227797,
+            "title": "Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227797",
+            "created_at": "2026-12-08T14:17:21Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 227968,
+            "title": "Green14.W_3_15.R2.H2.R2.H3.R1.H4.R9.H2.R9.H4",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/227968",
+            "created_at": "2026-12-08T15:00:57Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          },
+          {
+            "number": 228475,
+            "title": "Green14.W_3_15.R2.H2.R2.H2.R9.H1.R9.H3.R9.H1.R9.H4",
+            "state": "closed",
+            "url": "https://github.com/lefttosolve2/open-math-agents/pull/228475",
+            "created_at": "2026-12-08T16:47:05Z",
+            "exact_file": false,
+            "searched_file_count": 1,
+            "files_error": null
+          }
+        ],
+        "parent_source": {
+          "path": "reductions/Green14.W_3_15.R2.H2.R2.H2.R9.lean",
+          "sha": "09da178fd719ca490ee4edca32f7bbf8e75dc06b",
+          "bytes": 1910
+        }
+      },
+      "math_diagnostic": {
+        "variables": 216,
+        "negative_three_AP_clauses": 11556,
+        "positive_fifteen_AP_clauses": 1560,
+        "initial_fixed_literals": 4,
+        "unit_propagation_fixed_literals": 6,
+        "unit_propagation_rounds": 2,
+        "unit_propagation_conflict": false,
+        "is_proof": false,
+        "note": "Only a feasibility diagnostic; no SAT search, no Lean proof, no exhaustive-assignment claim."
+      },
+      "decision": "availability-unconfirmed",
+      "reason": "GitHub proof-file query returned HTTP 429; do not equate it to absence. SAT/UNSAT feasibility needs a verified certificate, and the simple propagation diagnostic did not close it.",
+      "availability_claim": false
+    }
+  ],
+  "selection": "No new task claimed. No candidate is approved as immediately tractable/available. Green14 is only a possible bounded technical prototype after availability and proof-certificate checks.",
+  "search_scope": "One 30-card known-combinatorics result page, three selected known variants and one exact child from each. This is not an exhaustive platform search.",
+  "pr_search_limitations": "PR title/body search is relevance-based and may match descendants; returned file lists were checked (all under 100), but unindexed/unrelated-title submissions may be missed. No zero-exact-file result establishes universal absence.",
+  "literature_scope": "Checked platform root statements, pinned FormalConjectures reference lists and parent reduction sources; original articles were not fully independently reproved or reviewed.",
+  "problem_vs_discovery": "All three selected catalogue variants are known results, even where their broader original problem is open. A future step proof would be known-result formalization, not an original open-root solve.",
+  "browser": {
+    "task_space": 30,
+    "finished": true,
+    "update_available": true,
+    "upgraded": false,
+    "read_only": true
+  },
+  "platform_home_observation": {
+    "open_count_in_title": 32740,
+    "submission_notice": "Proof submissions are delayed. New proofs may take a few days to appear."
+  },
+  "platform_writes": false,
+  "novelty_claim": false
+}
