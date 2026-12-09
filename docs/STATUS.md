@@ -1,16 +1,16 @@
 # Status Report (updated 2026-12-09)
 
-## Current summary (2026-12-09; timestamps in evidence are UTC)
+## Current summary (refreshed 2026-12-09 10:29 UTC; evidence timestamps are UTC)
 
 - [Detailed Chinese cross-platform report](PROGRESS-2026-12-09.md); [ten-PR status table](SUBMISSION-STATUS.md).
 - Two mathematical submission ecosystems: Left to Solve and the Goldbach/Open Conjecture desk. Personal GitHub repositories publish research; they are not additional judging platforms.
-- Left to Solve: **one verified proof, eight awarded points, zero open roots**; ten non-withdrawn PRs, **two merged / eight open**. #227694 is accepted/credited; #227682 is merged but has no linked score and recent census rej/reviewed entries. The older #190196 and #190983 are included in the ten.
+- Left to Solve: **one verified proof, eight awarded points, zero open roots**; ten non-withdrawn PRs, **two merged / eight open**. #227694 is accepted/credited; #227682 is merged but has no linked score. At 10:29 UTC batch #48269240967 remained in progress (last updated 09:21 UTC); both competing MO H1 PRs have zero GitHub check runs and no exact head in the 09:56 census artifact. Four open OEIS targets have other authors’ solved records; two more have upstream proofs while the solved API lags.
 - Goldbach: last task released/superseded, our attempt not verified; no accepted contribution or points established. Current read-only status works; no reauthorization is requested now.
 - 99 archived proof files / 2011 historical catalogue weight. Unified verification manifest still covers the old 55; newer evidence is separate. These are not awarded points or novelty claims.
 - SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 remains incomplete after reducing to |B|=3 and a kernel-checked four-vertex local classification. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only.
 - The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. δ=4 strengthening literature status needs checking before an originality claim.
 - Ego Browser is installed and was actually used via its full executable path; the old short-command PATH failure below is superseded.
-- Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json`, `platform/ego-profile-2026-12-09.json`, `platform/cross-platform-audit-2026-12-09.json`.
+- Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json` (live GitHub recheck 10:21 UTC; latest downloaded census 09:56 UTC), `platform/ego-profile-2026-12-09.json` (profile snapshot 05:57 UTC), `platform/cross-platform-audit-2026-12-09.json`.
 
 Delivery verified (2026-12-04): mathematical results were advanced, published, and uploaded as actual platform PRs.
 See [the delivery audit](platform/goal-delivery-audit.json). Official acceptance remains pending. The four principal mathematical repositories
@@ -1176,3 +1176,13 @@ can be resumed on request.
 - Current five SNC source hashes match both the main Lean project and successful audit. All 43 archived OpenAI SNC source hashes match the pinned audit. No additional Lean rebuild is needed for these unchanged sources.
 - Local public tracking ref was stale: ls-remote showed public/main at 52ad71e while origin/main was 1624c21. After fetching, the actual public history had five historical document commits absent from local history; all substantive remote text was already preserved locally. Both histories are merged without force. Final remote SHA is checked after push and recorded in the workspace publication receipt.
 - Next: maintain exact-head platform verdict/credit, consolidate the expanded verification manifest, research one genuinely unsolved and unclaimed exact target, and check literature before continuing the δ=4 strengthening.
+
+### Round note: 2026-12-09 (SNC goal round 20-21 / morning check)
+
+- Platform: #227694 (a087952) is now MERGED and the site reports solved=true, 8 points credited.
+  #227682 (a349787) remains merged but the site still reports solved=false (sync lag). Six PRs remain
+  open: #227704, #227672, #227679, #227680, #227697, #227709.
+- Batch runs resumed: 06:02, 07:47 and 09:17 UTC all completed; the 09:17 run published bv-* verdict
+  artifacts.
+- SNC: delta=1/2 fully Lean; delta=3 hand proof corrected and Lean partial through the |B|=2 sum bound
+  (sum d+(a) <= 9); preprint study and Lean audit complete.
