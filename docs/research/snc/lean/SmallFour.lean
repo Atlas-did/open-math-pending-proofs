@@ -52,4 +52,19 @@ theorem four_vertex_two_missing_rows :
       ∃ v, (m v).val = 0 ∧ v ∈ good E := by
   decide
 
+/-- Strengthened form: the row can be chosen with internal out-degree exactly
+one, so that its total out-degree is exactly four once all three cross-arcs are
+present. -/
+theorem four_vertex_two_missing_rows_min :
+    ∀ E : EdgeCode, ∀ m : V → Fin 3,
+      (Finset.univ.sum (fun v => (m v).val)) ≤ 2 →
+      (∀ v, 1 + (m v).val ≤ (out E v).card) →
+      ∃ v, (m v).val = 0 ∧ (out E v).card = 1 ∧ v ∈ good E := by
+  decide
+
+#print axioms four_vertex_local_good_structure
+#print axioms four_vertex_two_missing_rows
+#print axioms four_vertex_two_missing_rows_min
+
 end SNC.SmallFour
+

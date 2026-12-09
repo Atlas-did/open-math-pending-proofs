@@ -22,5 +22,21 @@
   "novelty_claim": false,
   "platform_acceptance_claim": false,
   "finite_classification_used": false,
-  "warnings": "Unused section variables and deprecated push_neg remain; no errors."
+  "warnings": "Unused section variables and deprecated push_neg remain; no errors.",
+  "warm_rerun_seconds": 39,
+  "warm_rerun_log": "verify-rerun.log",
+  "supporting_smallfour": {
+    "file": "SmallFour.lean",
+    "sha256": "a4b96cf467116effd34fb8191802ebeec6dae3c32b018a174a39fd715452f4d8",
+    "exit_code": 0,
+    "seconds": 90,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "smallfour-verify.log",
+    "note": "Independent kernel-checked classification, not used by the final delta_four_seymour proof."
+  },
+  "source_copy_sha256": "2c3df42003594e53f800650ecaf7006dc488a2020f1de8c4fc0dd22d462cc56e"
 }

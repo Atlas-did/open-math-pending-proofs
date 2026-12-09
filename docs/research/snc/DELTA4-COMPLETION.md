@@ -40,3 +40,19 @@ propext、Classical.choice、Quot.sound，无 sorryAx。现有 unused-section-va
 
 δ=4 的本地形式化缺口已关闭；平台未新增验收或积分，也不声称新数学结果。
 原论文的更强匹配结论不在本次交付范围。
+
+## 独立复核补记（2026-12-09 晚）
+
+- 热重跑 `lake env lean DeltaFour.lean`：exit 0，39 秒；公理仍是
+  propext / Classical.choice / Quot.sound。日志：
+  [verify-rerun.log](../../verification/snc-delta-four-2026-12-09/verify-rerun.log)。
+- `SmallFour.lean` 的加强引理 `four_vertex_two_missing_rows_min` 单独重编译：
+  exit 0，90 秒，标准三公理；源码 SHA256
+  `a4b96cf467116effd34fb8191802ebeec6dae3c32b018a174a39fd715452f4d8`。
+  `delta_four_seymour` 的最终证明不依赖此分类。日志：
+  [smallfour-verify.log](../../verification/snc-delta-four-2026-12-09/smallfour-verify.log)。
+- 机器可读报告已补充 `warm_rerun_seconds`、`supporting_smallfour` 和
+  `source_copy_sha256` 字段：[report.json](../../verification/snc-delta-four-2026-12-09/report.json)。
+- 逐字节源码副本与主工程
+  `lean/lehmer/DeltaFour.lean` 的 SHA256 一致：
+  `2c3df42003594e53f800650ecaf7006dc488a2020f1de8c4fc0dd22d462cc56e`。

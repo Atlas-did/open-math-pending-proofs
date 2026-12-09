@@ -8,8 +8,8 @@
 - Left to Solve: **one verified proof, eight awarded points, zero open roots**; ten non-withdrawn PRs, **two merged / eight open**. #227694 is accepted/credited; #227682 is merged but has no linked score. At 10:29 UTC batch #48269240967 remained in progress (last updated 09:21 UTC); both competing MO H1 PRs have zero GitHub check runs and no exact head in the 09:56 census artifact. Four open OEIS targets have other authors’ solved records; two more have upstream proofs while the solved API lags.
 - Goldbach: last task released/superseded, our attempt not verified; no accepted contribution or points established. Current read-only status works; no reauthorization is requested now.
 - 99 archived proof files / 2011 historical catalogue weight. Unified verification manifest still covers the old 55; newer evidence is separate. These are not awarded points or novelty claims.
-- SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 remains incomplete after reducing to |B|=3 and a kernel-checked four-vertex local classification. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only.
-- The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. δ=4 strengthening literature status needs checking before an originality claim.
+- SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 is **known in the literature**, and its Seymour consequence is now formalized: Bai–Li–Park, arXiv:2607.18047v2, Theorem 1.4 proves that δ⁺≤4 guarantees a minimum-outdegree strong Seymour vertex. The Lean theorem `delta_four_seymour` proves the weaker conclusion d⁺⁺(v)≥d⁺(v) for a vertex of out-degree exactly 4; Lean 4.36.0 exits 0 with standard axioms only. This is formalization of a known result, not new mathematics. Evidence: [δ=4 audit](verification/snc-delta-four-2026-12-09/report.json). The unrestricted minimum-outdegree strengthening is false at δ=5 (Sadhukhan–Sen Theorem 1.2; Bai–Li–Park Remark 3.3); the 21-vertex Lean reproduction records that boundary. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only; this is a reproduction, not an original proof.
+- The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. No originality claim is made for the δ=4 strengthening.
 - Ego Browser is installed and its full executable path has been located. The latest task launch failed with `Failed to connect to ego_cli bootstrap`; it did not produce a fresh browser observation. The saved profile snapshot remains 05:57 UTC. Git HTTP/1.1 pushes to both research-archive remotes succeeded; no new repository permissions are needed.
 - Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json` (live GitHub recheck 10:21 UTC; latest downloaded census 09:56 UTC), `platform/ego-profile-2026-12-09.json` (profile snapshot 05:57 UTC), `platform/cross-platform-audit-2026-12-09.json`.
 
@@ -1158,6 +1158,14 @@ can be resumed on request.
 - δ=4: in the remaining |B|=3 case, `delta_four_B_three_edge_bounds` proves e(A)≥4 and e(A,B)≥10; at most two of the 12 possible A→B arcs are missing. Lean 4.36 compile and standard-axiom audit pass. The complete δ=4 strengthening remains open.
 - Platform: #227694 is merged, accepted in the exact-head batch verdict, appears under Atlas-did with 8 points in `/api/solved` and +8 in the owner profile. Its `/api/problems.solved` field is stale false. #227682 is merged, check-successful, and ledgered, but the profile says “No linked proof score” and `/api/solved` has no row. Do not count it as awarded. Six other tracked PRs remain open; four have competing merged solutions.
 - Read `SUBMISSION-STATUS.md` and `platform/submission-followup-2026-12-09.json` for exact heads, state, credits and current batch-census evidence.
+
+
+### δ=4 completion (2026-12-09 22:45 +08:00)
+
+- `DeltaFour.lean` now proves `delta_four_seymour`: every finite oriented graph with minimum out-degree 4 has a vertex of out-degree exactly 4 whose exact second out-degree is at least 4. Lean 4.36.0 exits 0 (94.96 s first run, 39 s warm rerun), axioms are only propext / Classical.choice / Quot.sound, and the source contains no `sorry`/`admit`. Source SHA256 `2c3df420…cc56e`.
+- The final proof uses a short counting route and does not depend on the `SmallFour` classification: some `a∈A` has exactly one internal out-arc, minimum degree forces all three A→B arcs, and at least seven arcs from B reach `U=N⁺(B)\(A∪B)`, so `|U|≥3` and `d⁺⁺(a)≥1+|U|≥4`.
+- Literature: Bai–Li–Park, arXiv:2607.18047v2, Theorem 1.4 already proves the stronger complete-matching statement for δ⁺≤4. This Lean result is a formalization of the known theorem's Seymour consequence, not a new mathematical result. The earlier “remains open/not complete” entries above are superseded.
+- Evidence: `docs/verification/snc-delta-four-2026-12-09/report.json`, `lean.log` and `verify-rerun.log`; archived source in `docs/research/snc/lean/DeltaFour.lean`.
 
 
 ### Round note: 2026-12-09 (current continuation)
