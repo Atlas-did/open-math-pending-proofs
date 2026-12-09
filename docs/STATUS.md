@@ -10,7 +10,7 @@
 - 99 archived proof files / 2011 historical catalogue weight. Unified verification manifest still covers the old 55; newer evidence is separate. These are not awarded points or novelty claims.
 - SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 remains incomplete after reducing to |B|=3 and a kernel-checked four-vertex local classification. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only.
 - The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. δ=4 strengthening literature status needs checking before an originality claim.
-- Ego Browser is installed and was actually used via its full executable path; the old short-command PATH failure below is superseded.
+- Ego Browser is installed and its full executable path has been located. The latest task launch failed with `Failed to connect to ego_cli bootstrap`; it did not produce a fresh browser observation. The saved profile snapshot remains 05:57 UTC. Git HTTP/1.1 pushes to both research-archive remotes succeeded; no new repository permissions are needed.
 - Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json` (live GitHub recheck 10:21 UTC; latest downloaded census 09:56 UTC), `platform/ego-profile-2026-12-09.json` (profile snapshot 05:57 UTC), `platform/cross-platform-audit-2026-12-09.json`.
 
 Delivery verified (2026-12-04): mathematical results were advanced, published, and uploaded as actual platform PRs.

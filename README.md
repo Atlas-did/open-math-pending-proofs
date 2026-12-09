@@ -17,6 +17,7 @@ archived here with verification evidence; submission and credit status are track
 - The SNC platform root is `known` and has another author's solution. Our SNC work is independent study/formalization and reproduction, not a new platform root solve.
 - [Current per-PR status](docs/SUBMISSION-STATUS.md).
 - Erdős–Gyárfás: [independent graph and source-scope audit](docs/research/erdos-gyarfas-audit/README.md), including a Lean 4.36.0 C60 `no_C8` certificate, four-graph DFS replay, the corrected Theorem 3.7 bound, and limitations of the planar manuscript's formalization. These are research reproductions, not additional platform credit.
+- The EG audit also records the hand argument that a C8-free fullerene has at least 60 vertices. Its planar-topology dependencies and the uniqueness of the 60-vertex case are not formalized here.
 
 ## Merged upstream
 
