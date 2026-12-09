@@ -1,0 +1,4 @@
+'SNCMinimumCounterexample.oriented' depends on axioms: [propext, Quot.sound]
+'SNCMinimumCounterexample.minimum_is_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNCMinimumCounterexample.unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNCMinimumCounterexample.no_minimum_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]

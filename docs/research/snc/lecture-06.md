@@ -895,4 +895,21 @@ theorem delta_four_only_obstruction ... : secondOutdeg G s = 3 ∨ 4 ≤ secondO
 
 平台完整清单是 10 个未撤回 PR：2 merged、8 open；先前 8 个指新批次，另有 MO #190196 与 Erdős #190983。已确认记分为 1 条证明、8 分、0 个开放根题。#227682 虽已合并，但无 linked proof score，近期 census 是 rej/reviewed；原因未确认。
 
-Ego Browser 已通过完整可执行路径实际读取个人页；旧 shell 短命令未识别不代表未安装。详见跨平台进展报告及机器可读证据。
+Ego Browser 的既有个人页快照与最新启动情况分别记录；最近一次启动遇到 bootstrap 连接失败，不能把找到完整可执行路径当成已刷新页面。详见跨平台进展报告及机器可读证据。
+
+## 39. 最小出度加强版的已知反例（2026-12-09）
+
+逐字核对 [Sadhukhan–Sen, arXiv:2606.30588v2](https://arxiv.org/html/2606.30588v2) 后，
+Theorem 1.2 已经给出一般最小出度加强命题的反例。取其 Section 3 构造的 q=r=1，
+四个循环相连的块大小为 1、5、4、11，唯一最小出度点 s 满足 d⁺(s)=5、d⁺⁺(s)=4。
+因此“每张定向图都有一个最小出度的 Seymour 顶点”是假的。我们的 δ=1/2/3 定理仍有效，
+δ=4 仍是单独待核查、待证明或反驳的边界命题；不能计划把同一断言推广到 δ=5。
+
+论文 Conjecture 1.4 要求的是最小出度点到 Seymour 顶点的距离 ≤floor(δ/3)，
+并非要求两点相同。δ=4 时该距离界是 1，所以 Theorem 1.5 本身不蕴含本项目的加强目标。
+
+本轮将上述 21 点实例写成显式 `Digraph (Fin 21)`，并由 Lean 4.36.0 普通 decide
+核验定向性、度数表、唯一最小出度点及不存在最小出度 Seymour 顶点；编译 exit 0，
+公理依赖不超出 propext / Classical.choice / Quot.sound。
+这是论文构造的独立形式化复现，不是原创反例或平台新验收。
+证据见 [minimum-counterexample/report.json](minimum-counterexample/report.json)。

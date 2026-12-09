@@ -1,0 +1,22 @@
+{
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "SNCMinimumCounterexample.lean"
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "exit_code": 0,
+  "elapsed_seconds": 14.316,
+  "source_sha256": "47b19c192507742d122dfb7c80e86deb48c097a5dc0b98da61eb8df16b372819",
+  "axiom_lines": [
+    "'SNCMinimumCounterexample.oriented' depends on axioms: [propext, Quot.sound]",
+    "'SNCMinimumCounterexample.minimum_is_five' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SNCMinimumCounterexample.unique_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'SNCMinimumCounterexample.no_minimum_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "source": "https://arxiv.org/html/2606.30588v2",
+  "source_scope": "Theorem 1.2 / Section 3, q=r=1; independent reproduction, no novelty claim",
+  "result": "21-vertex oriented graph, unique minimum-outdegree vertex with d+=5 and exact d++=4",
+  "delta_four_settled": false
+}
