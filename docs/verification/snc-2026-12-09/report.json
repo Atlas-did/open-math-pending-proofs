@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-09T03:48:13.566422+00:00",
+  "checked_utc": "2026-12-09T05:58:19.005806+00:00",
   "project": "D:\\MathResearch\\lean\\lehmer",
   "toolchain": "leanprover/lean4:v4.36.0",
   "rows": [
@@ -7,7 +7,7 @@
       "file": "DeltaOne.lean",
       "sha256": "47d2c6f3263c1734ee7b9a560c3fbe6c53af26752b495d3167c8a5ee7831cece",
       "exit_code": 0,
-      "seconds": 26.224,
+      "seconds": 27.915,
       "declarations": [
         "delta_one_seymour"
       ],
@@ -19,7 +19,7 @@
       "file": "DeltaTwo.lean",
       "sha256": "71bcf56595e45a969ecac0cc64d688987d4f9288382acfed1658f73f70d7c5ae",
       "exit_code": 0,
-      "seconds": 26.707,
+      "seconds": 67.119,
       "declarations": [
         "delta_two_seymour"
       ],
@@ -31,7 +31,7 @@
       "file": "DeltaThree.lean",
       "sha256": "fd923a0e0b5ffe0472edaee296116c84b4d38ad4362fb587a12b44a6399883d5",
       "exit_code": 0,
-      "seconds": 26.647,
+      "seconds": 27.524,
       "declarations": [
         "delta_three_sum_eq_nine",
         "delta_three_each_A_outdeg_eq_three",
@@ -48,8 +48,40 @@
         "'delta_three_B_two_each' depends on axioms: [propext, Classical.choice, Quot.sound]",
         "'delta_three_seymour' depends on axioms: [propext, Classical.choice, Quot.sound]"
       ]
+    },
+    {
+      "file": "DeltaFour.lean",
+      "sha256": "6cfdcee0469e7cf0cea4f1c2e1e4ff0783d1bb802e198637429773edddede0eb",
+      "exit_code": 0,
+      "seconds": 26.962,
+      "declarations": [
+        "SNC.DeltaFour.delta_four_second_degree_ge_three",
+        "SNC.DeltaFour.delta_four_only_obstruction",
+        "SNC.DeltaFour.delta_four_B_three_edge_bounds"
+      ],
+      "axiom_lines": [
+        "'SNC.DeltaFour.delta_four_second_degree_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SNC.DeltaFour.delta_four_only_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SNC.DeltaFour.delta_four_B_three_edge_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    {
+      "file": "SmallFour.lean",
+      "sha256": "b06fd63f481548e9ea53de31e06fb9072cb155deda758054081f903e7d715d25",
+      "exit_code": 0,
+      "seconds": 57.384,
+      "declarations": [
+        "SNC.SmallFour.four_vertex_local_good_structure",
+        "SNC.SmallFour.four_vertex_two_missing_rows"
+      ],
+      "axiom_lines": [
+        "'SNC.SmallFour.four_vertex_local_good_structure' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'SNC.SmallFour.four_vertex_two_missing_rows' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
     }
   ],
   "delta_three_complete": true,
+  "delta_four_complete": false,
+  "delta_four_partial_result": "For minimum out-degree 4, the chosen minimum vertex has at least 3 exact second neighbours; in the |B|=3 branch, e(A) >= 4 and e(A,B) >= 10. Exhaustive kernel-checked classification of the four-vertex induced orientation proves at least two locally good vertices and that with at most two missing A-to-B arcs one locally good vertex has a complete A-to-B row. This does not yet prove any such vertex is Seymour in the full graph; the |B|=3 branch is unresolved.",
   "result": "Every finite oriented graph with minimum out-degree exactly 3 has a minimum-out-degree Seymour vertex."
 }

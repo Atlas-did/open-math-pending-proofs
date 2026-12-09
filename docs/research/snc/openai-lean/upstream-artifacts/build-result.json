@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "seconds": 132.702,
+  "command": "lake build OAI.Combinatorics.SecondNeighborhood.Main",
+  "log": "D:\\MathResearch\\repos\\openai-snc-adc7f124\\snc-build.log"
+}

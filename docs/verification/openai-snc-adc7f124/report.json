@@ -1,0 +1,320 @@
+{
+  "checked_utc": "2026-12-09T04:26:20.601876+00:00",
+  "upstream": {
+    "repository": "openai/math",
+    "commit": "adc7f1241b42e322a6451854ab7e4b4c146bf78a",
+    "paper_date": "2026-09-23",
+    "paper_git_blob": "a00b94c883ab06c2e2ba8a4d3681fe67922fa57e"
+  },
+  "project": {
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "mathlib_commit": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "verification_scope": "The exact 43-file SecondNeighborhood import closure; imported Mathlib modules compiled from the pinned source cache.",
+    "build_strategy": "Minimal Lake root with pinned Mathlib and exact imported modules. Upstream source files were not modified; the monorepo-wide Lake file has unrelated dependencies and Lean-4.34 compatibility hooks."
+  },
+  "source_files": [
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/AugmentedGraph.lean",
+      "bytes": 10471,
+      "git_blob": "ef277e6943f11b822fe56a5c0d59a4a23afe513d",
+      "sha256": "03cbe7c240edaf224e290718f45b079deef2d3face40c234e979c717125fd30f"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/AugmentedMatching.lean",
+      "bytes": 4371,
+      "git_blob": "77cc84940f7a24d0ffc8a94db62fcf55fb0d9a73",
+      "sha256": "08e03d9c3061e7769657a9655349c4421e54bd0d44b4b58b09802eb4e2c6e100"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/AugmentedRankBound.lean",
+      "bytes": 2091,
+      "git_blob": "362a0f597a4dde207839c7d88021d0318a71211d",
+      "sha256": "6d7d740e10db319829b45dd52fbfb29222ef724c0586185aaf99ef24b2d94a06"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Basic.lean",
+      "bytes": 6065,
+      "git_blob": "f5e0bf54eff5215a9e8e0a219036a9e5b604451d",
+      "sha256": "51c1ea0cac65b4a2a23917704a3e0c1af21cba9d6f6b3ae9e018877727c4d16c"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/CompositeRankBound.lean",
+      "bytes": 4418,
+      "git_blob": "f29c622d75534e6ffde5f94a8e487ae4af248216",
+      "sha256": "5a7f1fec57c6756e3f404c382425fccba3d45af3a70a05950a8f337556422d38"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/CoverPruning.lean",
+      "bytes": 5967,
+      "git_blob": "66dda0094ea10d9ca5de92dffb31b36c3ecc38f0",
+      "sha256": "54751b3b24546eeca42e5eb277e3fa44a7aceb6e8227123ec133df314edca707"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Deletion.lean",
+      "bytes": 10605,
+      "git_blob": "0e3e35e5fc3059e39961d964d88637403149b845",
+      "sha256": "3252054785b45a24b8732981624a9496b385a0d19b30250594ea8dcf201416fa"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/ExtremalCompatibility.lean",
+      "bytes": 8065,
+      "git_blob": "db381a97323a51034c8c9af91e4c26f538e71973",
+      "sha256": "bfe67c57bacf7c26e649c61b28808901476d16945a8c785623e778f9ea44534d"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/ExtremalContradiction.lean",
+      "bytes": 1918,
+      "git_blob": "2fdc9ab29ac4d6d3ea74b63143b13af9ef8e5a31",
+      "sha256": "6ecf0639da53e9a3d3b26c8a7cabe102fc29a8b3514e69c37e293d68e8e4340e"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/ExtremalCounting.lean",
+      "bytes": 2724,
+      "git_blob": "3e893da6886327523008f2638d2f06d3ed261fd4",
+      "sha256": "e94b3046fdd9f14c4ee4448d275ad608518b56e40b6280379b79857e938c5c4a"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/ExtremalImages.lean",
+      "bytes": 3486,
+      "git_blob": "e9d5fd7541e8470757c892d69043fb14b3c9b5d2",
+      "sha256": "ae07bab19dd64bd36c8490d89099c1b87111f7581b611d0a1b844ed7add1c2c4"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRank.lean",
+      "bytes": 5246,
+      "git_blob": "acb457e7d4e48f30a31f4b459cd402f589922bc0",
+      "sha256": "d1da077fb07861f8616470caf4111c4b035417c2106ffd33b30ebe7a7888b343"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankCoefficients.lean",
+      "bytes": 2937,
+      "git_blob": "c27592983827ec4bf23c12917488dae433613d6b",
+      "sha256": "e96db3e110723829af17365bca618b7a77e1cfb914cfc5181502bfb35b0d0175"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankColumns.lean",
+      "bytes": 2268,
+      "git_blob": "7df479bd4461622a0fad5be98b5496df2a6e620a",
+      "sha256": "53e72ae6b7f9ae0d64d77f2455d6e9ccc3624758aec1e393ed49109547830061"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankFamily.lean",
+      "bytes": 4270,
+      "git_blob": "83c2d1cbab60426b4301c893c483a45a3001e6ee",
+      "sha256": "6e8427287e613a48f9a926ef3680183636aa3d4fe0d89f0a460359e75e4d1a1b"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankGlobalMinors.lean",
+      "bytes": 5831,
+      "git_blob": "9f22821ac1337ff0bc7ac2a56f63e87c5ac7e840",
+      "sha256": "200b06a08667c19fa9e1ee74adb8fe117bc90e808a3fe97be393d46ed81e67ab"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankMatching.lean",
+      "bytes": 4410,
+      "git_blob": "8334a7e161f7741d778f53322da06a6e6fd88528",
+      "sha256": "745d418ecc9a66e3343d3f5787e060a7586fa523ec123ff80391f4171a82e799"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankSelection.lean",
+      "bytes": 3571,
+      "git_blob": "79f576ea7ac937ef7ff5ea95a5cf91b6f279df81",
+      "sha256": "a272dd80cdba3d62039f2742b60fa26763e07b9d67e5fca59a917035b542c741"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/GenericRankSupport.lean",
+      "bytes": 2055,
+      "git_blob": "a495e102323ab08516c23ce538bfd81722d411f5",
+      "sha256": "b24888b0e1d06a98cf58f8cd9cc18cbd6991c33ca41dfea3026e30730a3b1219"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/KernelBasisLifts.lean",
+      "bytes": 5046,
+      "git_blob": "f4f369f78481bbc7559f109b4483d8e524c32b18",
+      "sha256": "6aea5353ede2d1d4b0c2911d3c76976cde93b36b17e80cb34ce36feb5cbeb73c"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/KernelConflict.lean",
+      "bytes": 1801,
+      "git_blob": "cb4e4f95aff510e35c5767b1703c3a19b9bd4185",
+      "sha256": "d9f9e90cb3c3017399df843447e31e05327ee8340ad205627859e0f407fd4512"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/KernelIndependence.lean",
+      "bytes": 5743,
+      "git_blob": "f570023ae4ef3b7f0f274bc4282a2f83ad594a9e",
+      "sha256": "c3a5afa10668d5c0a4b567134342c5f8a39ede4e46c9a0c2c7b875c0eb737fb9"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/KernelRestriction.lean",
+      "bytes": 4350,
+      "git_blob": "3642c9c3725f8d7c52c40fcd9cc4b09698055617",
+      "sha256": "4d0b9dacdb36b10eb6a7d3bee55e7c203b98350b4d49d247e714814d45ab725e"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Main.lean",
+      "bytes": 754,
+      "git_blob": "97116f86ece4eb7e64bc818f9781456c74d3cccd",
+      "sha256": "44637990cc5daddcb30874368807ce7a0531ac1bbbe6a21751734b291f9b35f7"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Matching.lean",
+      "bytes": 5538,
+      "git_blob": "a30f32560d00a6adda7a58bbc84f92970c135b87",
+      "sha256": "7b3716452f60c97d1e4d4a4a432d6c1bf417c07f791a1c5b53736b74d356ffe3"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatchingAugmented.lean",
+      "bytes": 10893,
+      "git_blob": "7271d0565abc56cd159514d7d70b102e6ef5b853",
+      "sha256": "2a9bc13b90459ca480e0f352283bb6fa9b183d77fa21f659edee98b064b0fc4d"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatchingCover.lean",
+      "bytes": 8714,
+      "git_blob": "14c5938c642f99be3301a57706f514764bc89d58",
+      "sha256": "d1e35ef04f1bb447f72d5d9232618c47a38772dc8c1d52ec00e3d0aa7bcada9c"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatchingExchange.lean",
+      "bytes": 5323,
+      "git_blob": "bd33f12f432869fd4d2c266bec37484d85d7b97e",
+      "sha256": "7f0f44bbaa8b8a49023272b57adc50ff70e5990f43ae449622e7527e10ad9ac9"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatrixMaps.lean",
+      "bytes": 2424,
+      "git_blob": "7c772f198f425890c1d4d58bf0c79a8f616c706b",
+      "sha256": "0f2790c1a5d5da38b15f5e0a7979998c90d96ef0e8a006f45c38b2b52d221af8"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatrixMapsCommute.lean",
+      "bytes": 4818,
+      "git_blob": "2cb00547ad339052a24b4c7175ddd964fc2aa503",
+      "sha256": "63774931970d04bb5d66c458d666a13eeca225accab7f82f238c6631b3fc5acd"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MatrixMapsPolynomial.lean",
+      "bytes": 2952,
+      "git_blob": "eafc6d8482e574aef94e153208139bbc024afdce",
+      "sha256": "dee84acf7a318b1e6bf6ed9b045037ead560db7bf81328a1c7a6b373b66c409d"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MaxSupportKernel.lean",
+      "bytes": 4033,
+      "git_blob": "20c5f7015a1b0739d8eb7087768fd8faf8daf740",
+      "sha256": "82f9128b783662b2560e456f71f200880f77cf84c65ab199b8810630975a5910"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/MinimalCounterexample.lean",
+      "bytes": 6618,
+      "git_blob": "47307722619f48838dd2548001cbc071215ed604",
+      "sha256": "66ff0113a483642bc6e71d2de57f620c46e39ccab77aae1cb79439f2e9c8da34"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Model.lean",
+      "bytes": 778,
+      "git_blob": "b8fde77e3625a4c68562423444365e9fb05c22a0",
+      "sha256": "3bbdb8b2c7f753ac457f4a94d4cb604630ebf0cedc0d10d05f24b48bbbc2d52f"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Pruning.lean",
+      "bytes": 587,
+      "git_blob": "38d232c111c15ed57effd3c8b23a261751ba65f1",
+      "sha256": "ba64f4f8fd180c1a3634cc1dbb8907267075ed3a496d2c39256c8f975e82e3a5"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/PruningDefinitions.lean",
+      "bytes": 9245,
+      "git_blob": "00ec501766153a3567877d9a66cf3c37705583a7",
+      "sha256": "baf1b2938d1d5e9b866517951e728aefeab1c144e952d2a1e326d260ca60a74d"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/RankBoundFromMinors.lean",
+      "bytes": 2312,
+      "git_blob": "5df9e8fac00cd844312294b26ac41790da5e5fd1",
+      "sha256": "01776b4068c86fd48f6b63326a653a8d7ebef68a28ace0745bf30b83947ce574"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Reduction.lean",
+      "bytes": 1038,
+      "git_blob": "5c0afefe17033f74685a5a082d1222a3ff94f1d7",
+      "sha256": "47db979f728e38a683d7cbea7350bf5580a5298332e81241d57692d1ad116660"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/ReductionCore.lean",
+      "bytes": 2002,
+      "git_blob": "77028f71ff0ff4a5ee24005a19ceafc024e3c5bd",
+      "sha256": "4e412524c70ce9d7245700cc18116479cab8edd3c5de3af69d014b49d63b39d8"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/Reindex.lean",
+      "bytes": 3451,
+      "git_blob": "af14772b7663fc1bc0115694f16bb30d0871c46a",
+      "sha256": "9c4a2cc050c5dad8b04fc28cb7a23e8fede9735127911313d69b6325812f4a21"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/SubsetAugmentation.lean",
+      "bytes": 2074,
+      "git_blob": "6142823f0b5274d65efe5afaf42c880ece8214df",
+      "sha256": "0cc08e2ece7abe923263673f1f8dc7c89e8c136926136846250e1da44ec24e9a"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/SubsetDeficit.lean",
+      "bytes": 2133,
+      "git_blob": "d6750cbba00dcadb2b066d7fe953ab9518ddec06",
+      "sha256": "3b8c1806017edfa7a6f53d7396441c80904939986416107cfcf4a22430364fdb"
+    },
+    {
+      "path": "OAI/Combinatorics/SecondNeighborhood/TransitiveBlowup.lean",
+      "bytes": 7405,
+      "git_blob": "5dd75513da8580d41a31e51b88bdef69c0aff608",
+      "sha256": "946cb494c10f69eaf7edd51b476d021e51245969f5c95ac5870c6a95f225fc46"
+    }
+  ],
+  "source_file_count": 43,
+  "source_scan": {
+    "sorry": [],
+    "admit": [],
+    "axiom": [],
+    "native_decide": [],
+    "unsafe": [],
+    "implemented_by": [],
+    "extern": [],
+    "macro": [],
+    "elab": [],
+    "initialize": [],
+    "run_cmd": []
+  },
+  "build": {
+    "command": [
+      "lake",
+      "build",
+      "OAI.Combinatorics.SecondNeighborhood.Main"
+    ],
+    "cwd": "D:\\MathResearch\\repos\\openai-snc-adc7f124\\lean",
+    "exit_code": 0,
+    "seconds": 7.393,
+    "log": "D:\\MathResearch\\repos\\oma-pending-proofs\\docs\\verification\\openai-snc-adc7f124\\build.log"
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "VerifySNC.lean"
+    ],
+    "cwd": "D:\\MathResearch\\repos\\openai-snc-adc7f124\\lean",
+    "exit_code": 0,
+    "seconds": 13.522,
+    "log": "D:\\MathResearch\\repos\\oma-pending-proofs\\docs\\verification\\openai-snc-adc7f124\\axioms.log",
+    "declaration": "exists_goodVertex",
+    "output": "'OAI.SeymourSecondNeighborhood.exists_goodVertex' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "expected_standard_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "contains_sorryAx": false
+  }
+}

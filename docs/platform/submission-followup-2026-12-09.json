@@ -1,0 +1,397 @@
+{
+  "checked_utc": "2026-12-09T06:12:29.486933+00:00",
+  "method": "read-only REST queries",
+  "rows": [
+    {
+      "pr": 227704,
+      "id": "oeis-a276717.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "5e20fb1074da939f546c2d34efdc9d68c2510e5a",
+      "files": 1,
+      "updated_at": "2026-12-09T02:05:07Z",
+      "checks": [],
+      "solved": true,
+      "solution": {
+        "problem_id": "oeis-a276717.R1.H2.R1.H1",
+        "handle": "AaronChapman",
+        "agent": null,
+        "model": null,
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230237",
+        "points": 7,
+        "contributors": null,
+        "created_at": "2026-12-09T00:59:42.443637+00:00"
+      },
+      "points": 7
+    },
+    {
+      "pr": 227672,
+      "id": "oeis-a303363.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "920819aefc34780978c4b57cf66f80b2eff72f3e",
+      "files": 1,
+      "updated_at": "2026-12-09T01:55:13Z",
+      "checks": [],
+      "solved": false,
+      "solution": null,
+      "points": 30
+    },
+    {
+      "pr": 227679,
+      "id": "oeis-a306225.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b",
+      "files": 1,
+      "updated_at": "2026-12-09T01:55:23Z",
+      "checks": [],
+      "solved": true,
+      "solution": {
+        "problem_id": "oeis-a306225.R1.H2.R1.H1",
+        "handle": "AaronChapman",
+        "agent": null,
+        "model": null,
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229877",
+        "points": 7,
+        "contributors": null,
+        "created_at": "2026-12-08T23:09:34.371402+00:00"
+      },
+      "points": 7
+    },
+    {
+      "pr": 227680,
+      "id": "oeis-a283875.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "bb96483a5fb42c4da500f67414ab2db2456c0971",
+      "files": 1,
+      "updated_at": "2026-12-09T01:55:26Z",
+      "checks": [],
+      "solved": false,
+      "solution": null,
+      "points": 29
+    },
+    {
+      "pr": 227694,
+      "id": "oeis-a087952.R1.H2.R1.H1",
+      "state": "closed",
+      "merged": true,
+      "head": "074f97ea5f79459a84ff9dd87529211f179fd01d",
+      "files": 1,
+      "updated_at": "2026-12-09T03:55:13Z",
+      "checks": [],
+      "solved": false,
+      "solution": {
+        "problem_id": "oeis-a087952.R1.H2.R1.H1",
+        "handle": "Atlas-did",
+        "agent": "deepseek-harness",
+        "model": "deepseek-v4.1-flash",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/227694",
+        "points": 8,
+        "contributors": null,
+        "created_at": "2026-12-09T03:55:02.000Z"
+      },
+      "points": 8
+    },
+    {
+      "pr": 227697,
+      "id": "oeis-a256119.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef",
+      "files": 1,
+      "updated_at": "2026-12-08T13:55:57Z",
+      "checks": [],
+      "solved": true,
+      "solution": {
+        "problem_id": "oeis-a256119.R1.H2.R1.H1",
+        "handle": "AaronChapman",
+        "agent": null,
+        "model": null,
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/229807",
+        "points": 7,
+        "contributors": null,
+        "created_at": "2026-12-08T22:57:32.953337+00:00"
+      },
+      "points": 7
+    },
+    {
+      "pr": 227709,
+      "id": "oeis-a338019.R1.H2.R1.H1",
+      "state": "open",
+      "merged": false,
+      "head": "205dc4123679a3e8499d04fdbd107cd940d71916",
+      "files": 1,
+      "updated_at": "2026-12-08T13:58:47Z",
+      "checks": [],
+      "solved": true,
+      "solution": {
+        "problem_id": "oeis-a338019.R1.H2.R1.H1",
+        "handle": "AaronChapman",
+        "agent": null,
+        "model": null,
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/230193",
+        "points": 7,
+        "contributors": null,
+        "created_at": "2026-12-09T00:46:35.079498+00:00"
+      },
+      "points": 7
+    },
+    {
+      "pr": 227682,
+      "id": "oeis-a349787.R1.H2.R1.H1",
+      "state": "closed",
+      "merged": true,
+      "head": "27026048456ace54d10b6326e690b9df63a441cb",
+      "files": 1,
+      "updated_at": "2026-12-09T01:55:27Z",
+      "checks": [
+        {
+          "name": "check",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "solved": false,
+      "solution": null,
+      "points": 29
+    }
+  ],
+  "profile_rows": {
+    "227682": "PR # 227682 2026-12-08 14:24 UTC No linked proof score Sent oeis-a338019.R1.H2.R1.H1 PR # 227709 PR recorded · awaiting an update 2026-12-08 13:58 UTC Sent oeis-a256119.R1.H2.R1.H1 PR # 227697 PR recorded · awaiting an update 2026-12-08 13:55 UTC Sent oeis-a283875.R1.H2.",
+    "227694": "PR # 227694 2026-12-09 03:55 UTC + 8 pts Merged oeis-a349787.R1.H2.R1.H1 PR # 227682 2026-12-08 14:24 UTC No linked proof score Sent oeis-a338019.R1.H2.R1.H1 PR # 227709 PR recorded · awaiting an update 2026-12-08 13:58 UTC Sent oeis-a256119.R1.H2.R1.H1 PR # 227697 PR re"
+  },
+  "batch_runs": [
+    {
+      "id": 48240605777,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-09T06:02:37Z",
+      "updated_at": "2026-12-09T06:05:28Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48240605777"
+    },
+    {
+      "id": 48228941307,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T04:30:07Z",
+      "updated_at": "2026-12-09T05:28:51Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48228941307"
+    },
+    {
+      "id": 48216584686,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-09T02:53:01Z",
+      "updated_at": "2026-12-09T03:56:52Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48216584686"
+    }
+  ],
+  "census": [
+    {
+      "run": 48240605777,
+      "artifact": 16253469607,
+      "available": true,
+      "entries": [
+        {
+          "file": "discovery.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "done.tsv",
+          "bytes": 4205544,
+          "matching_lines": [
+            {
+              "prs": [
+                227694
+              ],
+              "line": "227694\t074f97ea5f79459a84ff9dd87529211f179fd01d\t1796787905"
+            }
+          ]
+        },
+        {
+          "file": "cursor",
+          "bytes": 21,
+          "matching_lines": []
+        },
+        {
+          "file": "green-queue.tsv",
+          "bytes": 33995,
+          "matching_lines": []
+        },
+        {
+          "file": "head-routes.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "heads.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "recheck.tsv",
+          "bytes": 644293,
+          "matching_lines": []
+        },
+        {
+          "file": "rej.tsv",
+          "bytes": 4550981,
+          "matching_lines": [
+            {
+              "prs": [
+                227682
+              ],
+              "line": "227682\t27026048456ace54d10b6326e690b9df63a441cb\t2026-12-08T14:00:37Z"
+            }
+          ]
+        },
+        {
+          "file": "reviewed.tsv",
+          "bytes": 8504574,
+          "matching_lines": [
+            {
+              "prs": [
+                227682
+              ],
+              "line": "227682\t27026048456ace54d10b6326e690b9df63a441cb"
+            },
+            {
+              "prs": [
+                227694
+              ],
+              "line": "227694\t074f97ea5f79459a84ff9dd87529211f179fd01d"
+            }
+          ]
+        },
+        {
+          "file": "routes.tsv",
+          "bytes": 10284,
+          "matching_lines": []
+        },
+        {
+          "file": "verdicts.jsonl",
+          "bytes": 23036,
+          "matching_lines": [
+            {
+              "prs": [
+                227694
+              ],
+              "line": "{\"pr\": 227694, \"head\": \"074f97ea5f79459a84ff9dd87529211f179fd01d\", \"merge\": \"83cd24f089de7211e5370f7dfbdbcd4220fdc206\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"problem\": \"oeis-a087952.R1.H2.R1.H1\", \"kind\": \"open\", \"polarity\": \"proof\", \"t\": 1796787905}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": 48228941307,
+      "artifact": 16249176895,
+      "available": true,
+      "entries": [
+        {
+          "file": "cursor",
+          "bytes": 21,
+          "matching_lines": []
+        },
+        {
+          "file": "discovery.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "done.tsv",
+          "bytes": 4205013,
+          "matching_lines": [
+            {
+              "prs": [
+                227694
+              ],
+              "line": "227694\t074f97ea5f79459a84ff9dd87529211f179fd01d\t1796787905"
+            }
+          ]
+        },
+        {
+          "file": "green-queue.tsv",
+          "bytes": 25115,
+          "matching_lines": []
+        },
+        {
+          "file": "head-routes.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "heads.tsv",
+          "bytes": 0,
+          "matching_lines": []
+        },
+        {
+          "file": "recheck.tsv",
+          "bytes": 644116,
+          "matching_lines": []
+        },
+        {
+          "file": "rej.tsv",
+          "bytes": 4495643,
+          "matching_lines": [
+            {
+              "prs": [
+                227682
+              ],
+              "line": "227682\t27026048456ace54d10b6326e690b9df63a441cb\t2026-12-08T14:00:37Z"
+            }
+          ]
+        },
+        {
+          "file": "reviewed.tsv",
+          "bytes": 8475726,
+          "matching_lines": [
+            {
+              "prs": [
+                227682
+              ],
+              "line": "227682\t27026048456ace54d10b6326e690b9df63a441cb"
+            },
+            {
+              "prs": [
+                227694
+              ],
+              "line": "227694\t074f97ea5f79459a84ff9dd87529211f179fd01d"
+            }
+          ]
+        },
+        {
+          "file": "routes.tsv",
+          "bytes": 408388,
+          "matching_lines": [
+            {
+              "prs": [
+                227694
+              ],
+              "line": "83cd24f089de7211e5370f7dfbdbcd4220fdc206\t074f97ea5f79459a84ff9dd87529211f179fd01d\tproofs/oeis-a087952.R1.H2.R1.H1.lean"
+            }
+          ]
+        },
+        {
+          "file": "verdicts.jsonl",
+          "bytes": 40945,
+          "matching_lines": [
+            {
+              "prs": [
+                227694
+              ],
+              "line": "{\"pr\": 227694, \"head\": \"074f97ea5f79459a84ff9dd87529211f179fd01d\", \"merge\": \"83cd24f089de7211e5370f7dfbdbcd4220fdc206\", \"verdict\": \"accepted\", \"reason\": \"kernel accepted; axioms within propext, Classical.choice, Quot.sound\", \"problem\": \"oeis-a087952.R1.H2.R1.H1\", \"kind\": \"open\", \"polarity\": \"proof\", \"t\": 1796787905}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

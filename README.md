@@ -4,20 +4,23 @@ Verified Lean proofs of open step problems from [lefttosolve.com](https://leftto
 archived here with verification evidence; submission and credit status are tracked separately.
 
 - Pinned upstream: `formal-conjectures` commit `9097e2f90e66d2f6244209cb1c07f7120d17ec53`, Lean 4.33.1.
-- 99 proofs, 2011 catalogue points.
-- Each file proves `theorem OMA.solution : OMA.<reduction>.H1`, importing exactly one module.
-- All pass `tools/lint.py`; all compiled and axiom-audited (within `[propext, Classical.choice, Quot.sound]`).
+- 99 archived proof files; historical catalogue weight 2011, not awarded points or first-solve claims.
+- Exact target declarations and proof scopes are recorded per file. The unified `docs/verification/latest.json` still covers the earlier 55-file release; the eight newer steps have a separate audit. A fresh single 99-file verification is not claimed.
+- Confirmed platform credit: **one verified proof, eight awarded points, zero open roots solved**. Read [the cross-platform report](docs/PROGRESS-2026-12-09.md).
 
 ## Current work (2026-12-09)
 
-- SNC: δ=1, δ=2 and δ=3 existence theorems are now formalized. `delta_three_seymour` proves that minimum out-degree 3 guarantees a minimum-degree Seymour vertex; the two-point B sink closes the remaining branch.
-- [SNC sources and lecture](docs/research/snc/README.md); [fresh verification evidence](docs/verification/snc-2026-12-09/report.json).
-- Seven platform PRs remain open; four targets now have another author's solution records. Our #227682 is merged but not reflected as solved by the platform API. Catalogue points are not awarded points.
+- SNC: δ=1, δ=2 and δ=3 existence theorems are formalized. `delta_three_seymour` proves that minimum out-degree 3 guarantees a minimum-degree Seymour vertex; the two-point B sink closes the remaining branch. For δ=4, `DeltaFour.lean` leaves only |B|=3 and proves at least 10 of the 12 A→B arcs are present. A separate exhaustive Lean classification of the 4-vertex induced orientation finds a locally good vertex in a complete A→B row, but the full δ=4 strengthening is not proved in this project; its literature status needs checking.
+- [SNC sources and lecture](docs/research/snc/README.md); [δ=1–4 and finite-configuration audit](docs/verification/snc-2026-12-09/report.json).
+- OpenAI’s exact 43-file SNC proof independently built at pinned Lean 4.34.1 / Mathlib d13f23b; main theorem axioms are standard only. [Source/build instructions](docs/research/snc/openai-lean/README.md); [report](docs/verification/openai-snc-adc7f124/report.json).
+- Platform: **ten current submissions, two merged and eight open**, including older #190196/#190983. #227694 has accepted exact-head evidence and +8 points despite a stale solved flag. #227682 is merged but has no linked score; recent census entries are rej/reviewed. See dated evidence in the per-PR table.
+- The SNC platform root is `known` and has another author's solution. Our SNC work is independent study/formalization and reproduction, not a new platform root solve.
 - [Current per-PR status](docs/SUBMISSION-STATUS.md).
 
 ## Merged upstream
 
-- oeis-a349787.R1.H2.R1.H1 — PR #227682 (2026-12-08, merge commit 8769826).
+- oeis-a087952.R1.H2.R1.H1 — PR #227694; accepted and credited 8 points.
+- oeis-a349787.R1.H2.R1.H1 — PR #227682 (2026-12-08, merge commit 8769826); linked score unconfirmed.
 
 ## Eight-step batch, 2026-12-08
 

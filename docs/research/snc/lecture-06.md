@@ -675,11 +675,17 @@ theorem exists_goodVertex (r : V → V → Prop) (hr : IsOriented r) : ∃ v, Go
 | `unsafe` / `implemented_by` | 0 |
 | `extern` 声明 | 0（唯一匹配是变量名 `hexternal`） |
 
-### 不能声称的部分
+### 独立构建与公理审计（2026-12-09，取代早期静态核查结论）
 
-我们**没有**在本地编译这个仓库：它依赖 openai/math 自己的 lakefile 与 Mathlib 缓存，
-本机没有对应工程。GitHub API 对该文件最新提交（`adc7f12`）也查不到 check-runs。
-所以「零 sorry」是静态事实，「能编译、公理只有标准三条」需要另外构建才能确认。
+固定上游 `openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a`。提交中的 Lean 工程固定 Lean **4.34.1**、Mathlib **d13f23b723b8a846827a245b89c10fc7d3f11612**。
+下载了 SNC 子树全部 43 个原始 Lean 文件，并逐一核对 Git blob 与 SHA256；内部导入闭包没有缺失。原仓库是多课题 monorepo，因此以最小 Lake 根构建这 43 个原文件及实际导入的 Mathlib 模块，使用同一 Mathlib 提交的预编译缓存。原始 `.lean` 文件没有修改。
+
+- `lake build OAI.Combinatorics.SecondNeighborhood.Main`：**1871 个构建任务成功**，约 133 秒。
+- 对 `OAI.SeymourSecondNeighborhood.exists_goodVertex` 运行 `#print axioms`：`[propext, Classical.choice, Quot.sound]`，没有 `sorryAx`。
+- 静态扫描 `sorry/admit/axiom/native_decide/unsafe/implemented_by/extern/macro/elab/initialize/run_cmd` 均无命中。
+- 上游该提交没有可见 Lean check-run；这次是本机 pinned build。
+
+复现文件、来源 manifest、日志和机器报告见仓库 `docs/research/snc/openai-lean/` 与 `docs/verification/openai-snc-adc7f124/`。这验证了该形式化在固定工具链上能编译且主定理通过 Lean 内核公理审计；数学原文的新颖性和同行接受情况仍需另行审查。
 
 ### 与预印本的对应
 
@@ -729,8 +735,7 @@ Lean 的模块划分与论文结构一致：
 - mathlib 固定 rev `d13f23b7…`
 - 仓库只有 lock-prs 一个 workflow，**没有 Lean CI**
 
-我们本地的 mathlib 是 v4.36.0，工具链也不同；要独立编译需要重新下载 Lean 4.34.1 与对应
-Mathlib 缓存（数 GB）。这一轮没有做，因此第 23 节的「零 sorry」仍只是静态扫描结论。
+这一节是初次可行性评估，已被第 23 节 2026-12-09 的 pinned 独立构建取代；缓存随后补齐并完成了 Lean 4.34.1 内核审计。
 
 ## 27. δ=4 的经验检查（本轮）
 
@@ -809,11 +814,85 @@ Mathlib 缓存（数 GB）。这一轮没有做，因此第 23 节的「零 sorr
     16 ≤ Σ d⁺(a) ≤ e(A)+e(A,B) ≤ 6+12=18。
 
 与 δ=3 的 9=9 相比，这里有 2 的余量，不再自动强迫所有边和每项出度取等。
-这给出了下一轮的明确问题：怎样利用这两个余量单位分类 A→A、A→B 的缺边？
-它是研究练习的候选，并未声称解决平台新节点。
+这给出了下一步问题：怎样利用两个余量单位分类 A→A、A→B 的缺边？已 Lean 证明在 |B|=3 时
+e(A)≥4 且 e(A,B)≥10，因此 12 条可能的 A→B 弧至多缺两条。接着要分析这至多两条缺边怎样分布，
+以及它们如何约束 A 内部弧和精确二邻域。完整 δ=4 加强结论仍未证明。
 
 ### 平台记录（2026-12-09 核查）
 
 七个自有 PR 仍 open；其中 a276717、a306225、a256119、a338019 的 solved API 已指向
 AaronChapman 的另四条合并 PR。自有 #227682 已合并，但 a349787 的 solved API 仍 false。
 所以 open、merged、平台 solved、授分必须分别记账；本轮没有确认这八步集合获得平台积分。
+
+
+## 32. OpenAI Lean 证明：固定版本的本地复核（2026-12-09）
+
+原 PDF 的 Git blob 是 `a00b94c883ab06c2e2ba8a4d3681fe67922fa57e`，15 页；与 `openai/math` 提交
+`adc7f1241b42e322a6451854ab7e4b4c146bf78a` 内的 `paper.pdf` blob 完全一致。逐页检查了删边增量估计 (5)、
+transitive-tournament blow-up (7)、剪枝引理和矩阵核证明、极值补集计数 (18)-(20)。关键费用关系是
+`|H| + (# Z 中删除后仍未覆盖的点)`；应用时两项分别至多 d 和 d′，因此从 M+2d 扣掉 d+d′ 后仍大于 M+d，
+与极大性矛盾。页 4 的删边过程还明确保证每步 Q 非空、`g(T∪Q)-g(T)<|Q|`。
+
+Lean 工程的 43 个原文件逐字节哈希已固定；Lean 4.34.1 / Mathlib `d13f23b7…` 下 SNC 根定理 build 1871 jobs
+成功；`#print axioms` 只含 `propext`, `Classical.choice`, `Quot.sound`。这确认形式化证明被固定版本内核检查，
+但不代替对原论文新颖性与可接受性的同行评审。
+
+## 33. δ=4 的第一条严格约束（Lean，2026-12-09）
+
+设最小出度点 s 的出度为 4，A=N⁺(s)，B=N⁺⁺(s)，则 |A|=4。桥引理给 `N⁺(a)⊆A∪B`，双计数得
+`Σ_{a∈A}d⁺(a)=e(A)+e(A,B)`。四点定向子图至多 C(4,2)=6 条内部弧，跨边至多 4|B|。最小出度给总和≥16，
+故 |B|≤2 时上界≤6+8=14，矛盾。`DeltaFour.lean` 形式化并编译：
+
+```lean
+theorem delta_four_second_degree_ge_three ... : 3 ≤ secondOutdeg G s
+theorem delta_four_only_obstruction ... : secondOutdeg G s = 3 ∨ 4 ≤ secondOutdeg G s
+```
+
+所以若 s 本身不是 Seymour，唯一残余分支为 |B|=3。该分支允许总度数和 16 到 18，δ=4 完整加强命题仍开放。
+
+
+## 34. 平台验收与积分的三个层次（2026-12-09）
+
+新合并 PR #227694 在官方 batch 的 exact-head verdict 为 accepted，平台 solution 归属 Atlas-did、points=8，个人页也显示 +8 pts；这条已确认计分。
+#227682 虽合并、官方 check 成功、credit ledger 有条目，个人页却显示 No linked proof score，solved 列表没有它；因此这条暂不计分。
+本次八条提交现在两条 merged、六条 open，其中四个 open 目标已由另一作者解决。step 的 escrow 规则意味着 ledger、solved 列表和个人得分要分别核对，不能凭分值字段推测实际已授分。
+
+
+## 35. δ=4、|B|=3 的弧数刚性（2026-12-09）
+
+令 A=N⁺(s)、B=N⁺⁺(s)，其中 |A|=4、|B|=3。上一节的双计数等式和最小出度下界给
+
+    16 ≤ e(A)+e(A,B) ≤ 6+12 = 18.
+
+新增 Lean 定理 `SNC.DeltaFour.delta_four_B_three_edge_bounds` 进一步推出
+
+    4 ≤ e(A) ≤ 6,   10 ≤ e(A,B) ≤ 12.
+
+所以剩余结构至多有两条 A→B 缺边，且 A 内至少有四条弧。`lake env lean DeltaFour.lean` 编译通过；
+主约束、唯一障碍二分和此边数界均只依赖标准三公理。源文件和审计日志在公开仓库 SNC 档案中。
+
+接下来可按缺边数 0、1、2 分类，进一步约束 A 内部的出度序列。暂时不把该加强问题当成平台新解或完整 δ=4 定理。
+
+
+## 36. δ=4：四点诱导子图的有限刚性（2026-12-09）
+
+上一轮得到 |A|=4、|B|=3、A→B 总共至多缺两条弧，且最小出度约束推出每个 a∈A 满足 d⁺_A(a) ≥ 1+m(a)，其中 m(a) 是该行缺失的 A→B 弧数。为穷尽研究 A 内部的 3⁶ 种定向，用六个无序点对、每对三态（无弧/正向/反向）编码 729 个小图，并由 Lean `decide` 内核检查。
+
+形式化得到：只要 A 内每个点出度非零，就至少有两个点局部满足 d⁺⁺_A≥d⁺_A；若恰有两个，则二者的 A 内出度都是 1。再加入 Σm(a)≤2 和 d⁺_A(a)≥1+m(a)，推出至少一个局部好点所在行 m(a)=0，即该点指向全部三个 B 点。证明文件 `SmallFour.lean` 编译通过，`#print axioms` 只有 propext、Classical.choice、Quot.sound。
+
+这仍只是结构引理：A 内局部的第二邻点计数不会自动给出全图的 d⁺⁺，还需用 B 点的最小出度≥4 控制新增二邻点，才能完成 δ=4。穷举只用于发现和形式化有限分类，没有被当作一般图定理。
+
+## 37. 平台状态刷新（2026-12-09 13:15 CST）
+
+只读刷新八个 PR 精确 head、左托平台 problem API、个人页和最近 batch census：#227694/#227682 仍合并，其余六条开放；四条开放目标有 AaronChapman 的解。#227694 精确 head 仍在 verdicts 中标为 accepted，`/api/solved` 和个人页确认 Atlas-did +8，但 `/api/problems.solved=false`。#227682 仍在 `rej.tsv` 与 `reviewed.tsv`，虽 GitHub check 成功并有 ledger，个人页写 No linked proof score，未找到 solved 行；原因尚未查明。batch 48228941307 在刷新时仍进行中。
+
+平台数据的 `solved` 标志、GitHub merge、官方 verifier verdict、个人积分是不同字段，分别记录；δ=4 的新结论只是有限结构，不表示完整解决。
+
+
+## 38. 当前研究定位与平台总账（2026-12-09；证据时间为 UTC）
+
+平台根节点 `opg-seymours-second-neighbourhood-conjecture` 的本轮 API 是 kind=known，已有 AkiRA-COM-FP 的 solution（2026-11-27）。我们的 δ=1/2/3 和 43-file 完整证明复现属于独立学习/形式化/核验，不能算首次解决该根题。δ=4 最小出度强化命题仍缺完整图第二邻域下界，在查文献前不声称它是全球开放题。
+
+平台完整清单是 10 个未撤回 PR：2 merged、8 open；先前 8 个指新批次，另有 MO #190196 与 Erdős #190983。已确认记分为 1 条证明、8 分、0 个开放根题。#227682 虽已合并，但无 linked proof score，近期 census 是 rej/reviewed；原因未确认。
+
+Ego Browser 已通过完整可执行路径实际读取个人页；旧 shell 短命令未识别不代表未安装。详见跨平台进展报告及机器可读证据。

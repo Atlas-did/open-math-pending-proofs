@@ -1,0 +1,34 @@
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaFour-audit.lean:33:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_in_le_four`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaFour-audit.lean:93:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.sum_outdeg_eq_card_arcs`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaFour-audit.lean:123:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_split`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaFour-audit.lean:123:37: warning: Variable name `hdisj` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hdisj
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+D:\MathResearch\repos\oma-pending-proofs\docs\verification\snc-2026-12-09\DeltaFour-audit.lean:146:0: warning: automatically included section variable(s) unused in theorem `SNC.DeltaFour.arcs_split_disjoint`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'SNC.DeltaFour.delta_four_second_degree_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.DeltaFour.delta_four_only_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SNC.DeltaFour.delta_four_B_three_edge_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

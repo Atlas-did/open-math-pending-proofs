@@ -1,11 +1,16 @@
 # Status Report (updated 2026-12-09)
 
-## Current summary (2026-12-09)
+## Current summary (2026-12-09; timestamps in evidence are UTC)
 
-- 99 archived platform proof files; the dated 54/55/91-file sections below are historical release records.
-- SNC δ=1/2/3 existence theorems compiled and axiom-audited; δ=3 now closes the |B|=2 branch via a two-point sink.
-- Seven tracked PRs remain open; four targets have competing merged solution records. Our #227682 is merged but has no solved/credit record in the latest site API observation. See [SUBMISSION-STATUS](SUBMISSION-STATUS.md).
-- Full-proof OpenAI build verification and platform queue/credit follow-up remain active; see the latest notes at the end.
+- [Detailed Chinese cross-platform report](PROGRESS-2026-12-09.md); [ten-PR status table](SUBMISSION-STATUS.md).
+- Two mathematical submission ecosystems: Left to Solve and the Goldbach/Open Conjecture desk. Personal GitHub repositories publish research; they are not additional judging platforms.
+- Left to Solve: **one verified proof, eight awarded points, zero open roots**; ten non-withdrawn PRs, **two merged / eight open**. #227694 is accepted/credited; #227682 is merged but has no linked score and recent census rej/reviewed entries. The older #190196 and #190983 are included in the ten.
+- Goldbach: last task released/superseded, our attempt not verified; no accepted contribution or points established. Current read-only status works; no reauthorization is requested now.
+- 99 archived proof files / 2011 historical catalogue weight. Unified verification manifest still covers the old 55; newer evidence is separate. These are not awarded points or novelty claims.
+- SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 remains incomplete after reducing to |B|=3 and a kernel-checked four-vertex local classification. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only.
+- The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. δ=4 strengthening literature status needs checking before an originality claim.
+- Ego Browser is installed and was actually used via its full executable path; the old short-command PATH failure below is superseded.
+- Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json`, `platform/ego-profile-2026-12-09.json`, `platform/cross-platform-audit-2026-12-09.json`.
 
 Delivery verified (2026-12-04): mathematical results were advanced, published, and uploaded as actual platform PRs.
 See [the delivery audit](platform/goal-delivery-audit.json). Official acceptance remains pending. The four principal mathematical repositories
@@ -1136,3 +1141,38 @@ can be resumed on request.
 - Obsidian lecture 06 section 31 and its δ=3 appendix now contain the complete short hand proof and the final theorem statement. Copies and all three Lean sources are preserved under docs/research/snc.
 - Next local research exercise: δ=4 leaves only |B|=3, with degree-sum slack 16≤Σd⁺≤18. This is a precise next branch to study, not a claimed new platform solve.
 - Long-term objective remains active: independent build/axiom verification of the OpenAI full proof and resolution of platform queue/credit discrepancies remain outstanding.
+
+
+### Research update: full SNC proof audit and δ=4 constraint (2026-12-09)
+
+- OpenAI `openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a`: all 43 SNC source files fetched, Git blob/SHA256-verified, and unchanged. Lean 4.34.1 with Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612` built Main in 1871 jobs (initial build ~133 s). Main theorem `OAI.SeymourSecondNeighborhood.exists_goodVertex` passed `#print axioms` with only propext/Classical.choice/Quot.sound. Evidence under `docs/verification/openai-snc-adc7f124/`; archived source/license and reproduction under `docs/research/snc/openai-lean/`.
+- Paper review: visually checked pages 4, 6, 11, 12 and their deletion/pruning/extremal formulas; the 15-page local PDF matches upstream blob `a00b94c…`. Updated lecture sections 23/25 to supersede the old “not built” status; added section 32. Independent compilation verifies the pinned formal statement, not originality or peer acceptance of the paper.
+- Added `DeltaFour.lean`, compiled and axiom-audited. `delta_four_second_degree_ge_three` proves |B|≥3 for outdegree-4 minimum vertices; `delta_four_only_obstruction` leaves only |B|=3 if the chosen vertex itself is not Seymour. `delta_four_B_three_edge_bounds` proves 4≤e(A)≤6 and 10≤e(A,B)≤12 in the remaining branch. This excludes |B|≤2 via 16≤Σd⁺≤6+4|B|≤14. Lecture section 35 records the next classification problem; full δ=4 strengthening is not yet proved.
+- Platform: #227694 merged, batch verdict accepted, solved record Atlas-did points=8 and profile +8 pts. #227682 has a successful check and ledger entry but no linked profile score or solved record. Six remaining PRs open; four have competing accepted solves. The current exact-head census evidence is archived in submission-followup-2026-12-09.json.
+
+
+### Current continuation (2026-12-09)
+
+- Pinned OpenAI proof build and kernel axiom audit complete: see `verification/openai-snc-adc7f124/report.json`. This corrects the dated static-only note above.
+- δ=4: in the remaining |B|=3 case, `delta_four_B_three_edge_bounds` proves e(A)≥4 and e(A,B)≥10; at most two of the 12 possible A→B arcs are missing. Lean 4.36 compile and standard-axiom audit pass. The complete δ=4 strengthening remains open.
+- Platform: #227694 is merged, accepted in the exact-head batch verdict, appears under Atlas-did with 8 points in `/api/solved` and +8 in the owner profile. Its `/api/problems.solved` field is stale false. #227682 is merged, check-successful, and ledgered, but the profile says “No linked proof score” and `/api/solved` has no row. Do not count it as awarded. Six other tracked PRs remain open; four have competing merged solutions.
+- Read `SUBMISSION-STATUS.md` and `platform/submission-followup-2026-12-09.json` for exact heads, state, credits and current batch-census evidence.
+
+
+### Round note: 2026-12-09 (current continuation)
+
+- δ=4 next-step search: exhaustive enumeration found a finite local classification on the four first-neighbours A. The Lean file `SmallFour.lean` proves for every oriented graph on four vertices with no sink that at least two vertices satisfy local d⁺⁺≥d⁺; if exactly two do, both have internal outdegree 1.
+- Combining this with the at-most-two missing A→B arcs and minimum-degree consequence `d⁺_A(a) ≥ 1 + missingRow(a)`, a second Lean theorem proves some locally good vertex has all three A→B arcs. Both theorems compile with only standard axioms. This is a local constraint only: outgoing edges from B and their contribution to full second neighbourhoods are not yet controlled, so δ=4 is not complete.
+- Latest read-only platform refresh at 2026-12-09 05:15 UTC: #227694 remains merged with accepted exact-head verdict and +8 profile points; `/api/problems.solved` still says false. #227682 remains merged with check success but no linked score or `/api/solved` row. The six open PRs and four competing solved targets are unchanged; run 48228941307 was still in progress and its artifact records #227694 accepted and #227682 in rej/reviewed.
+- Ego Browser could not be used because the `ego-browser` command is not installed/on PATH on this machine; browser verification was not performed. The MCP/API observations above are the current evidence.
+- New files: `docs/research/snc/lean/SmallFour.lean` and corresponding compile/audit log. Full δ=4 proof, the #227682 credit discrepancy, and final disposition of the six open PRs remain active tasks.
+
+
+### Cross-platform audit and publication follow-up — 2026-12-09
+
+- Corrected the eight-step-only count to ten current upstream submissions (2 merged, 8 open), including MO #190196 and Erdős #190983. Confirmed credit remains one proof / eight points / zero open roots.
+- Cross-platform API snapshot at 08:24 UTC records SNC root kind=known with AkiRA-COM-FP solution; MO finite step unsolved; Erdős finite target already solved by ehsanmok. Research PRs #3/#4 in lean-lehmer-notes remain open.
+- Ego full-path CLI succeeded. Profile reads confirm +8 and #227682 No linked proof score; no upgrade/install was performed.
+- Current five SNC source hashes match both the main Lean project and successful audit. All 43 archived OpenAI SNC source hashes match the pinned audit. No additional Lean rebuild is needed for these unchanged sources.
+- Local public tracking ref was stale; read-only ls-remote showed public/main at 52ad71e while origin/main was 1624c21. The public ancestor was 132 commits behind. This round prepares a reviewed fast-forward sync; final remote SHA is checked after push and recorded in the workspace publication receipt.
+- Next: maintain exact-head platform verdict/credit, consolidate the expanded verification manifest, research one genuinely unsolved and unclaimed exact target, and check literature before continuing the δ=4 strengthening.

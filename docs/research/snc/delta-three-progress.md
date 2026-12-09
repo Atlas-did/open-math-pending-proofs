@@ -156,3 +156,21 @@ x∈A 时 x→b（因为全部 A→B），与 b→x 矛盾；x∈B 时与 b 在 
 
 验证：`lake env lean DeltaThree.lean` exit 0；主定理和所有新增引理的 `#print axioms` 输出保存在仓库
 `docs/verification/snc-2026-12-09/`。更强的 d⁺⁺(a)≥4 仍只在手工证明中推导，未当作 Lean 已证结论。
+
+
+
+## 同日后续：δ=4 的首个排除引理
+
+`DeltaFour.lean` 的 `delta_four_second_degree_ge_three` 证明：当 `d⁺(s)=δ=4` 时，`d⁺⁺(s)≥3`；
+`delta_four_only_obstruction` 把情况精确分成 |B|=3 或 s 自己 Seymour。证明对 |B|≤2 用度数和下界 16 与弧数上界
+`6+4|B|≤14` 矛盾。`lake env lean DeltaFour.lean` exit 0，公理审计见 SNC round audit。
+尚未完成的是 |B|=3 分支。
+
+### δ=4 后续：四点诱导图的可计算分类
+
+`lean/SmallFour.lean` 用六个无序点对、每对三态（无弧/正向/反向）编码 A 上的全部 3⁶=729 个定向图，并由 `decide` 让 Lean 内核检查：
+
+1. 若每个 A 点在 A 内至少有一个出邻点，则至少两个点满足局部 `d⁺⁺_A ≥ d⁺_A`；若恰好两个，这两个点的 A 内出度都等于 1。
+2. 若每行缺失的 A→B 弧数 `m(a)` 总和至多 2，且由全图最小出度得到 `d⁺_A(a) ≥ 1+m(a)`，则存在 `m(a)=0` 且局部满足 Seymour 不等式的 a。
+
+两条声明均编译并通过公理审计，只依赖标准三公理。这是有限局部分类，不是 δ=4 完整证明：需要继续利用 B 的出度≥4，证明该 a 在全图的第二邻域也足够大。
