@@ -1,0 +1,9 @@
+{
+  "checked_utc": "2026-12-09T09:19:45.815811+00:00",
+  "model": "A=4 B=3, at most two absent A->B arcs; each A vertex outdegree>=4, B external lower=max(0,4-internalout)",
+  "checked": 48006,
+  "sufficient_witness": 48006,
+  "failed_sufficient_bound": 0,
+  "sample_failures": [],
+  "proof": false
+}

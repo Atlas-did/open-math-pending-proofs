@@ -1,0 +1,714 @@
+{
+  "checked_utc": "2026-12-09T09:10:34.869569+00:00",
+  "rows": [
+    {
+      "id": "AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 2,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgohGiuga.agoh_giuga",
+      "root": {
+        "title": "Agoh-Giuga conjecture — agoh giuga",
+        "kind": "open",
+        "solved": null,
+        "points": 74,
+        "solution": null,
+        "statement": "The **Agoh-Giuga Conjecture**, Agoh's formulation"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgohGiuga.agoh_giuga.R1.H2.R1.H3.R1.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 5,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgohGiuga.agoh_giuga",
+      "root": {
+        "title": "Agoh-Giuga conjecture — agoh giuga",
+        "kind": "open",
+        "solved": null,
+        "points": 74,
+        "solution": null,
+        "statement": "The **Agoh-Giuga Conjecture**, Agoh's formulation"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgohGiuga.agoh_giuga.variants.giuga.R2.H1.R1.H2.R1.H2.R1.H3",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgohGiuga.agoh_giuga",
+      "root": {
+        "title": "Agoh-Giuga conjecture — agoh giuga",
+        "kind": "open",
+        "solved": null,
+        "points": 74,
+        "solution": null,
+        "statement": "The **Agoh-Giuga Conjecture**, Agoh's formulation"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgohGiuga.agoh_giuga.variants.giuga.R2.H3.R1.H3.R1.H1.R1.H4",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgohGiuga.agoh_giuga",
+      "root": {
+        "title": "Agoh-Giuga conjecture — agoh giuga",
+        "kind": "open",
+        "solved": null,
+        "points": 74,
+        "solution": null,
+        "statement": "The **Agoh-Giuga Conjecture**, Agoh's formulation"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgrawalConjecture.agrawal_conjecture.R1.H1.R1.H2.R1.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 34,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgrawalConjecture.agrawal_conjecture",
+      "root": {
+        "title": "Agrawal's Primality Conjecture.",
+        "kind": "open",
+        "solved": null,
+        "points": 65,
+        "solution": null,
+        "statement": "**Agrawal's Primality Conjecture.**\n\nDoes the congruence $(X-1)^n \\equiv X^n - 1 \\pmod{n, X^r-1}$ imply\n$n$ is prime (with a specific exception for $n^2 \\equiv 1 \\pmod{r}$)?\n\nWhile the \"if\" direction is a known theorem, the \"only if\" direction\nremains a conjecture."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgrawalConjecture.agrawal_conjecture.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 32,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgrawalConjecture.agrawal_conjecture",
+      "root": {
+        "title": "Agrawal's Primality Conjecture.",
+        "kind": "open",
+        "solved": null,
+        "points": 65,
+        "solution": null,
+        "statement": "**Agrawal's Primality Conjecture.**\n\nDoes the congruence $(X-1)^n \\equiv X^n - 1 \\pmod{n, X^r-1}$ imply\n$n$ is prime (with a specific exception for $n^2 \\equiv 1 \\pmod{r}$)?\n\nWhile the \"if\" direction is a known theorem, the \"only if\" direction\nremains a conjecture."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AgrawalConjecture.agrawal_conjecture.variants.popovych.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 12,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AgrawalConjecture.agrawal_conjecture",
+      "root": {
+        "title": "Agrawal's Primality Conjecture.",
+        "kind": "open",
+        "solved": null,
+        "points": 65,
+        "solution": null,
+        "statement": "**Agrawal's Primality Conjecture.**\n\nDoes the congruence $(X-1)^n \\equiv X^n - 1 \\pmod{n, X^r-1}$ imply\n$n$ is prime (with a specific exception for $n^2 \\equiv 1 \\pmod{r}$)?\n\nWhile the \"if\" direction is a known theorem, the \"only if\" direction\nremains a conjecture."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "AlspachConjecture.alspach_conjecture.variants.even.R1.H1.R1.H4",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 2,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": true,
+      "root_id": "AlspachConjecture.alspach_conjecture",
+      "root": {
+        "title": "Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014).",
+        "kind": "known",
+        "solved": null,
+        "points": 36,
+        "solution": {
+          "problem_id": "AlspachConjecture.alspach_conjecture",
+          "handle": "TheWaler",
+          "agent": "reduction",
+          "model": null,
+          "polarity": "proof",
+          "pr_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/115#closed",
+          "points": 2,
+          "contributors": [
+            "aliuyar1234",
+            "Deldor14"
+          ],
+          "created_at": "2026-12-09T03:04:02.967504+00:00"
+        },
+        "statement": "**Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014).**\n\nLet $n$ be odd and let $m_1, \\dots, m_t$ be integers with $3 \\le m_i \\le n$ and\n$m_1 + \\dots + m_t = \\binom{n}{2}$. Then the complete graph $K_n$ decomposes into cycles of\nlengths $m_1, \\dots, m_t$. (These conditions are clearly necessary: $K_n$ has all degrees even\nonly for odd $n$, and its edges must be split exactly among the cycles.)"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "rechecked-available-but-not-shortlist",
+      "latest_recheck": {
+        "upstream_proof": false,
+        "open_prs": [],
+        "solved": false,
+        "available": true,
+        "note": "Alspach even case H4, n ≥ 10: the core cycle-decomposition theorem."
+      }
+    },
+    {
+      "id": "AlspachConjecture.alspach_conjecture.variants.oberwolfach.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 12,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": true,
+      "root_id": "AlspachConjecture.alspach_conjecture",
+      "root": {
+        "title": "Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014).",
+        "kind": "known",
+        "solved": null,
+        "points": 36,
+        "solution": {
+          "problem_id": "AlspachConjecture.alspach_conjecture",
+          "handle": "TheWaler",
+          "agent": "reduction",
+          "model": null,
+          "polarity": "proof",
+          "pr_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/115#closed",
+          "points": 2,
+          "contributors": [
+            "aliuyar1234",
+            "Deldor14"
+          ],
+          "created_at": "2026-12-09T03:04:02.967504+00:00"
+        },
+        "statement": "**Alspach's conjecture (1981), proved by Bryant, Horsley and Pettersson (2014).**\n\nLet $n$ be odd and let $m_1, \\dots, m_t$ be integers with $3 \\le m_i \\le n$ and\n$m_1 + \\dots + m_t = \\binom{n}{2}$. Then the complete graph $K_n$ decomposes into cycles of\nlengths $m_1, \\dots, m_t$. (These conditions are clearly necessary: $K_n$ has all degrees even\nonly for odd $n$, and its edges must be split exactly among the cycles.)"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "rechecked-available-but-not-shortlist",
+      "latest_recheck": {
+        "upstream_proof": false,
+        "open_prs": [],
+        "solved": false,
+        "available": true,
+        "note": "Oberwolfach branch: decompose the complete graph into 2-factors isomorphic to an arbitrary eligible 2-regular graph containing a triangle."
+      }
+    },
+    {
+      "id": "AndrewsCurtis.andrews_curtis_conjecture.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 41,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "AndrewsCurtis.andrews_curtis_conjecture",
+      "root": {
+        "title": "The Andrews-Curtis conjecture.",
+        "kind": "open",
+        "solved": null,
+        "points": 83,
+        "solution": null,
+        "statement": "**The Andrews-Curtis conjecture.**\n\nEvery normally generating `n`-tuple in the free group of rank `n` is\nAndrews-Curtis equivalent to the standard tuple of free generators."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Andrica.andrica_conjecture.ferreira_large_n.R1.H1.R1.H1.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": true,
+      "root_id": "Andrica.andrica_conjecture.ferreira_large_n",
+      "root": {
+        "title": "Andrica's conjecture — ferreira large n",
+        "kind": "known",
+        "solved": null,
+        "points": 22,
+        "solution": null,
+        "statement": "Ferreira proved that Andrica's conjecture is true for sufficiently large n."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "rechecked-available-but-not-shortlist",
+      "latest_recheck": {
+        "upstream_proof": false,
+        "open_prs": [],
+        "solved": false,
+        "available": true,
+        "note": "Sufficiently large even m: find a prime in (m(m+1), (m+1)^2), an Oppermann-type prime-interval input."
+      }
+    },
+    {
+      "id": "Andrica.andrica_conjecture.ferreira_large_n.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 11,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": true,
+      "root_id": "Andrica.andrica_conjecture.ferreira_large_n",
+      "root": {
+        "title": "Andrica's conjecture — ferreira large n",
+        "kind": "known",
+        "solved": null,
+        "points": 22,
+        "solution": null,
+        "statement": "Ferreira proved that Andrica's conjecture is true for sufficiently large n."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "rechecked-available-but-not-shortlist",
+      "latest_recheck": {
+        "upstream_proof": false,
+        "open_prs": [],
+        "solved": false,
+        "available": true,
+        "note": "A lower bound for von Mangoldt mass in a square-root-length interval, an analytic prime-distribution input."
+      }
+    },
+    {
+      "id": "Andrica.andrica_conjecture.R1.H2.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 8,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Andrica.andrica_conjecture",
+      "root": {
+        "title": "Andrica's conjecture",
+        "kind": "open",
+        "solved": null,
+        "points": 83,
+        "solution": null,
+        "statement": "**Andrica's conjecture**\nThe inequality $\\sqrt{p_{n+1}}-\\sqrt{p_n} < 1$ holds for all $n$, where $p_n$ is the $n$-th prime number."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Andrica.andrica_conjecture.R1.H2.R2.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 17,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Andrica.andrica_conjecture",
+      "root": {
+        "title": "Andrica's conjecture",
+        "kind": "open",
+        "solved": null,
+        "points": 83,
+        "solution": null,
+        "statement": "**Andrica's conjecture**\nThe inequality $\\sqrt{p_{n+1}}-\\sqrt{p_n} < 1$ holds for all $n$, where $p_n$ is the $n$-th prime number."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R1.H2.R1.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 23,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i",
+      "root": {
+        "title": "Artin's Conjecture on Primitive Roots",
+        "kind": "open",
+        "solved": null,
+        "points": 92,
+        "solution": null,
+        "statement": "**Artin's Conjecture on Primitive Roots**, first half.\nLet $a$ be an integer that is not a square number and not $−1$. Then the set $S(a)$\nof primes $p$ such that $a$ is a primitive root modulo $p$ has a positive asymptotic\ndensity inside the set of primes. In particular, $S(a)$ is infinite."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 46,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.parts.i",
+      "root": {
+        "title": "Artin's Conjecture on Primitive Roots",
+        "kind": "open",
+        "solved": null,
+        "points": 92,
+        "solution": null,
+        "statement": "**Artin's Conjecture on Primitive Roots**, first half.\nLet $a$ be an integer that is not a square number and not $−1$. Then the set $S(a)$\nof primes $p$ such that $a$ is a primitive root modulo $p$ has a positive asymptotic\ndensity inside the set of primes. In particular, $S(a)$ is infinite."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 31,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "ArtinPrimitiveRootsConjecture.artin_primitive_roots",
+      "root": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.0805.3777.isGenericRank_of_le_critical.R1.H2.R3.H2.R2.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 8,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.0805.3777.isGenericRank_of_le_critical",
+      "root": {
+        "title": "Friedland's conjecture.",
+        "kind": "open",
+        "solved": null,
+        "points": 63,
+        "solution": null,
+        "statement": "**Friedland's conjecture.** In the critical range $m_3 \\leq (m_1 - 1)(m_2 - 1)$, and away from the\nformats $(3, 2p+1, 2p+1)$, the generic rank of a tensor of format $(m_1, m_2, m_3)$ is the value\n$\\lceil m_1m_2m_3 / (m_1 + m_2 + m_3 - 2) \\rceil$ predicted by a dimension count\n[Fri12, Conjecture 5.1]. The boundary $m_3 = (m_1-1)(m_2-1)$ is settled by\n`isGenericRank_of_eq_critical` [Fri12, (5.11)]. It is known for $m_1 \\leq 4$ and for $(n, n, n)$,\nand has been verified numerically throughout the critical range for $m_3 \\leq 20$\n[BFZ24, Section 4.5]."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2501.03234.conjecture_4_2.R1.H2.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 17,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2501.03234.conjecture_4_2",
+      "root": {
+        "title": "Conjecture 4.2",
+        "kind": "open",
+        "solved": null,
+        "points": 48,
+        "solution": null,
+        "statement": "**Conjecture 4.2**: For any prime $k$ larger than $233$, $S(k) > 2k$."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.08366.min_modulus",
+      "root": {
+        "title": "Conjecture 1 (Fonollosa, 2026).",
+        "kind": "open",
+        "solved": null,
+        "points": 51,
+        "solution": null,
+        "statement": "**Conjecture 1 (Fonollosa, 2026).** For every $n \\geq 2$ and every\n$N < 2^n - 2^{\\lfloor \\log_2 n\\rfloor}$, no set of $n$ residues mod $N$ is valid.\n\nEquivalently the super-increasing set $\\{2^k - 1 : 0 \\leq k \\leq n-1\\}$ attains the least\nvalid modulus, which is `minModulus n`.\n\n`0 < N` excludes `N = 0`, where `ZMod 0` is `ℤ` rather than a finite modulus and `{1, 2}` is\nvalid, which would make the statement false for a reason unrelated to the question."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H4.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 4,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.08366.min_modulus",
+      "root": {
+        "title": "Conjecture 1 (Fonollosa, 2026).",
+        "kind": "open",
+        "solved": null,
+        "points": 51,
+        "solution": null,
+        "statement": "**Conjecture 1 (Fonollosa, 2026).** For every $n \\geq 2$ and every\n$N < 2^n - 2^{\\lfloor \\log_2 n\\rfloor}$, no set of $n$ residues mod $N$ is valid.\n\nEquivalently the super-increasing set $\\{2^k - 1 : 0 \\leq k \\leq n-1\\}$ attains the least\nvalid modulus, which is `minModulus n`.\n\n`0 < N` excludes `N = 0`, where `ZMod 0` is `ℤ` rather than a finite modulus and `{1, 2}` is\nvalid, which would make the statement false for a reason unrelated to the question."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H4.R1.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 4,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.08366.min_modulus",
+      "root": {
+        "title": "Conjecture 1 (Fonollosa, 2026).",
+        "kind": "open",
+        "solved": null,
+        "points": 51,
+        "solution": null,
+        "statement": "**Conjecture 1 (Fonollosa, 2026).** For every $n \\geq 2$ and every\n$N < 2^n - 2^{\\lfloor \\log_2 n\\rfloor}$, no set of $n$ residues mod $N$ is valid.\n\nEquivalently the super-increasing set $\\{2^k - 1 : 0 \\leq k \\leq n-1\\}$ attains the least\nvalid modulus, which is `minModulus n`.\n\n`0 < N` excludes `N = 0`, where `ZMod 0` is `ℤ` rather than a finite modulus and `{1, 2}` is\nvalid, which would make the statement false for a reason unrelated to the question."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 35,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.27197.maxwell_conjecture",
+      "root": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R10.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 35,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.27197.maxwell_conjecture",
+      "root": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "Arxiv.2607.27197.maxwell_conjecture.variants.polynomial_bound.R2.H2.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 12,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "Arxiv.2607.27197.maxwell_conjecture",
+      "root": {
+        "error": "HTTP Error 404: Not Found"
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R1.H3.R1.H3.R2.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "BealConjecture.beal_conjecture",
+      "root": {
+        "title": "Beal conjecture",
+        "kind": "open",
+        "solved": null,
+        "points": 93,
+        "solution": null,
+        "statement": "The **Beal Conjecture**: if we are given positive integers $A, B, C, x, y, z$ such that\n$x, y, z > 2$ and $A^x + B^y = C^z$ then $A, B, C$ have a common divisor."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H1.R1.H3.R1.H3.R2.H2",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 1,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "BealConjecture.beal_conjecture",
+      "root": {
+        "title": "Beal conjecture",
+        "kind": "open",
+        "solved": null,
+        "points": 93,
+        "solution": null,
+        "statement": "The **Beal Conjecture**: if we are given positive integers $A, B, C, x, y, z$ such that\n$x, y, z > 2$ and $A^x + B^y = C^z$ then $A, B, C$ have a common divisor."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    },
+    {
+      "id": "BealConjecture.beal_conjecture.R1.H2.R2.H4.R1.H2.R1.H1",
+      "platform": {
+        "kind": "step",
+        "solved": false,
+        "solution": null,
+        "points": 33,
+        "title": null
+      },
+      "upstream_proof_exists": false,
+      "open_prs": [],
+      "available": null,
+      "root_id": "BealConjecture.beal_conjecture",
+      "root": {
+        "title": "Beal conjecture",
+        "kind": "open",
+        "solved": null,
+        "points": 93,
+        "solution": null,
+        "statement": "The **Beal Conjecture**: if we are given positive integers $A, B, C, x, y, z$ such that\n$x, y, z > 2$ and $A^x + B^y = C^z$ then $A, B, C$ have a common divisor."
+      },
+      "initial_available_snapshot": true,
+      "availability_state": "not-rechecked"
+    }
+  ],
+  "last_recheck_utc": "2026-12-09T09:56:28Z",
+  "availability_note": "Only rows with latest_recheck were checked on this timestamp. Earlier available=true values are historical and must not be treated as current.",
+  "selection_decision": "No new target selected from these four: availability is confirmed, but each statement contains a major theorem or analytic input; low catalogue points are not evidence of an easy proof."
+}

@@ -1,0 +1,31 @@
+{
+  "checked_utc": "2026-12-09T10:29:24Z",
+  "target": "mo-181683.R2.H1",
+  "competing_pull_request": "https://github.com/lefttosolve2/open-math-agents/pull/188025",
+  "head_sha": "08e8ae890f8a947d7a8051470d9a6d141eb8c298",
+  "local_check": {
+    "toolchain": "Lean 4.33.1",
+    "result": "compiled successfully",
+    "axioms_for_OMA.solution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "sorryAx": false,
+    "scope": "Independent local replay with target statement guard and #print axioms. This is not an official Left to Solve verdict."
+  },
+  "github_status_at_2026-12-09T10:21:28Z": {
+    "pull_request_state": "open",
+    "check_runs": 0,
+    "combined_status": "pending",
+    "combined_status_count": 0
+  },
+  "platform_batch": {
+    "run_id": 48269240967,
+    "status_at_2026-12-09T10:29:24Z": "in_progress",
+    "last_updated_utc": "2026-12-09T09:21:16Z",
+    "latest_downloaded_census_utc": "2026-12-09T09:56:28Z",
+    "exact_head_present_in_census": false
+  },
+  "interpretation": "The competing proof compiles locally and has only the standard axioms in the printed dependency list, but GitHub and the platform have not emitted a check-proof verdict for this exact head."
+}

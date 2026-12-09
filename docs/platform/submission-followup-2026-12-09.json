@@ -1,5 +1,5 @@
 {
-  "checked_utc": "2026-12-09T06:12:29.486933+00:00",
+  "checked_utc": "2026-12-09T09:56:28Z",
   "method": "read-only REST queries",
   "rows": [
     {
@@ -168,6 +168,14 @@
     "227694": "PR # 227694 2026-12-09 03:55 UTC + 8 pts Merged oeis-a349787.R1.H2.R1.H1 PR # 227682 2026-12-08 14:24 UTC No linked proof score Sent oeis-a338019.R1.H2.R1.H1 PR # 227709 PR recorded · awaiting an update 2026-12-08 13:58 UTC Sent oeis-a256119.R1.H2.R1.H1 PR # 227697 PR re"
   },
   "batch_runs": [
+    {
+      "id": 48269240967,
+      "status": "in_progress",
+      "conclusion": null,
+      "created_at": "2026-12-09T09:17:40Z",
+      "updated_at": "2026-12-09T09:21:16Z",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48269240967"
+    },
     {
       "id": 48240605777,
       "status": "in_progress",
@@ -392,6 +400,127 @@
           ]
         }
       ]
+    },
+    {
+      "run_id": 48269240967,
+      "artifact_id": 16267152533,
+      "artifact_name": "bcensus",
+      "artifact_sha256": "b31c72917b8f8a6b895aae65dabab4934e266d08fdea270a4a17e3d5b5177151",
+      "downloaded_utc": "2026-12-09T09:56:28Z",
+      "head_presence": {
+        "done.tsv": [
+          {
+            "pr": 190983,
+            "head": "242da3633015f08d65b3d2bd550d33969fb41b94"
+          },
+          {
+            "pr": 227694,
+            "head": "074f97ea5f79459a84ff9dd87529211f179fd01d"
+          }
+        ],
+        "recheck.tsv": [
+          {
+            "pr": 190983,
+            "head": "242da3633015f08d65b3d2bd550d33969fb41b94"
+          }
+        ],
+        "rej.tsv": [
+          {
+            "pr": 227682,
+            "head": "27026048456ace54d10b6326e690b9df63a441cb"
+          }
+        ],
+        "reviewed.tsv": [
+          {
+            "pr": 227682,
+            "head": "27026048456ace54d10b6326e690b9df63a441cb"
+          },
+          {
+            "pr": 227694,
+            "head": "074f97ea5f79459a84ff9dd87529211f179fd01d"
+          }
+        ]
+      },
+      "not_present_exact_head": [
+        190196,
+        188025,
+        227672,
+        227680,
+        227704,
+        227679,
+        227697,
+        227709
+      ]
     }
-  ]
+  ],
+  "profile_snapshot_utc": "2026-12-09T05:57:10.867Z",
+  "latest_pr_refresh": {
+    "checked_utc": "2026-12-09T09:56:28Z",
+    "mo181683": [
+      {
+        "pr": 190196,
+        "state": "open",
+        "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+        "check_runs": 0
+      },
+      {
+        "pr": 188025,
+        "state": "open",
+        "head": "08e8ae890f8a947d7a8051470d9a6d141eb8c298",
+        "check_runs": 0
+      }
+    ],
+    "erdos853_replacement": {
+      "pr": 190983,
+      "state": "open",
+      "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+      "check_runs": 0
+    },
+    "oeis_solved_api_false_but_proof_on_main": [
+      "oeis-a303363.R1.H2.R1.H1",
+      "oeis-a283875.R1.H2.R1.H1"
+    ],
+    "oeis_other_author_solution_record": [
+      "oeis-a276717.R1.H2.R1.H1",
+      "oeis-a306225.R1.H2.R1.H1",
+      "oeis-a256119.R1.H2.R1.H1",
+      "oeis-a338019.R1.H2.R1.H1"
+    ]
+  },
+  "live_github_recheck": {
+    "checked_utc": "2026-12-09T10:21:28Z",
+    "authenticated_as": "Atlas-did",
+    "authored_pr_search_total": 12,
+    "superseded_closed_prs_excluded": [227101, 226994],
+    "active_submission_count": 10,
+    "active_counts": {"merged": 2, "open": 8},
+    "mo181683_competing_prs": [
+      {
+        "pr": 190196,
+        "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+        "state": "open",
+        "check_runs": 0,
+        "combined_status": "pending",
+        "combined_status_count": 0
+      },
+      {
+        "pr": 188025,
+        "head": "08e8ae890f8a947d7a8051470d9a6d141eb8c298",
+        "state": "open",
+        "check_runs": 0,
+        "combined_status": "pending",
+        "combined_status_count": 0
+      }
+    ],
+    "batch_run": {
+      "id": 48269240967,
+      "status": "in_progress",
+      "last_updated_utc": "2026-12-09T09:21:16Z",
+      "still_in_progress_rechecked_utc": "2026-12-09T10:29:24Z"
+    },
+    "profile_snapshot_utc": "2026-12-09T05:57:10.867Z",
+    "profile_refreshed_this_round": false,
+    "note": "Ego Browser CLI was not available on this shell PATH. GitHub PR state was refreshed independently; platform points remain tied to the saved profile snapshot."
+  },
+  "batch_error": null
 }
