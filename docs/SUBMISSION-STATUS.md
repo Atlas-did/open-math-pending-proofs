@@ -197,3 +197,17 @@ The three targets without an `ALREADY SOLVED` banner were re-read:
 
 No verdict yet. The other five tracked targets remain superseded by merged
 PRs (see the 15:16 UTC section).
+
+
+## GitHub-only refresh — 2026-12-10 15:56 UTC
+
+The three non-superseded tracked PRs were re-read. All remain open at the same
+exact heads and each combined status is `pending` with zero commit statuses.
+Check runs and target banners were not re-queried in this refresh; the latest
+banner read remains 15:16 UTC, and the latest profile read remains 14:18 UTC.
+
+| PR | target | state | head | combined status | commit statuses |
+| --- | --- | --- | --- | --- | ---: |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | open | `bb96483a5fb42c4da500f67414ab2db2456c0971` | pending | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | open | `920819aefc34780978c4b57cf66f80b2eff72f3e` | pending | 0 |
+| 190196 | mo-181683.R2.H1 | open | `f4c4ba14074b7dd007b88e51bb708e31f7459745` | pending | 0 |

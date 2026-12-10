@@ -1,12 +1,12 @@
 # Status Report (updated 2026-12-10)
 
 
-Latest target refresh, **2026-12-10 15:30 UTC**: five of eight tracked targets
-are superseded by other contributors' merged PRs; their PRs remain open but can
-no longer earn credit. The remaining three targets (#227680, #227672, #190196)
-are open/pending with zero statuses. The all-eight state/head read at 15:15 UTC
-still showed all eight PRs open at unchanged heads; checks were not re-queried
-for all eight then. The latest profile snapshot is 14:18 UTC: 1 verified proof,
+Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked
+targets are superseded by other contributors' merged PRs; their PRs remain open
+but can no longer earn credit. A 15:56 UTC GitHub refresh found the remaining
+three PRs (#227680, #227672, #190196) open at unchanged heads, with combined
+status `pending` and zero commit statuses. Check runs and target banners were
+not re-queried at 15:56 UTC. The latest profile snapshot is 14:18 UTC: 1 verified proof,
 8 points, 0 open roots, 0 statements in review. The latest batch census remains
 07:41 UTC. See [submission status](SUBMISSION-STATUS.md), [14:18 profile](platform/ego-profile-2026-12-10-1418.json),
 and [census](platform/pr-maintenance-2026-12-10-0741.json).
