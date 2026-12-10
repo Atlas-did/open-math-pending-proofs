@@ -35,14 +35,37 @@ def flags(t):
     return out
 
 def main():
+    args = sys.argv[1:]
+    csv_path = None
+    md = False
+    ids = []
+    i = 0
+    while i < len(args):
+        a = args[i]
+        if a == "--csv" and i + 1 < len(args):
+            csv_path = args[i + 1]; i += 2; continue
+        if a == "--md":
+            md = True; i += 1; continue
+        ids.append(a); i += 1
+    if csv_path:
+        with open(csv_path, encoding="utf-8") as f:
+            lines = [l for l in f.read().splitlines() if l.strip()]
+        ids += [l.split(",")[0] for l in lines[1:]]
     res = []
-    for pid in sys.argv[1:]:
+    for pid in ids:
         try:
             t = extract(fetch(pid))
             res.append({"id": pid, "target": t[:400], "flags": flags(t)})
         except Exception as e:
             res.append({"id": pid, "error": str(e)[:120]})
-    print(json.dumps(res, indent=1, ensure_ascii=False))
+    if md:
+        print("| id | flags | target |")
+        print("| --- | --- | --- |")
+        for r in res:
+            t = (r.get("target") or r.get("error") or "").replace("|", "\\|").replace("\n", " ")
+            print(f"| {r['id']} | {','.join(r.get('flags', [])) or '-'} | {t[:80]} |")
+    else:
+        print(json.dumps(res, indent=1, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()
