@@ -36,3 +36,17 @@ grep -R "exists_pruning_rank_coefficients" repos/openai-snc-adc7f124/lean
 ```
 
 按行号读取对应文件即可复核签名。
+
+
+## §6 极值矛盾对照（补充）
+
+| 讲义主张 | Lean 声明 | 签名要点 | 结果 |
+| --- | --- | --- | --- |
+| 坐标像增长 `|P|+|F₁²P| < 2|F₁P|` | `ExtremalImages.strict_leftImage_growth` | `P.card + (leftImage (leftImage P)).card < 2*(leftImage P).card` | 一致 |
+| 行版本 | `ExtremalImages.strict_rightImage_growth` | 对称 | 一致 |
+| 组装 (6) | `ExtremalContradiction.complement_gain` | `P.card+Q.card+2*uncovered < |leftCandidate Q|+|rightCandidate P|` | 一致 |
+| 费用化为目标严格增大 | `ExtremalCounting.objective_lt_of_pruning` | 用 `deletion_bound` 与增益推出 `objective P Q < objective P' Q'` | 一致 |
+| 极值矛盾收尾 | `ExtremalContradiction.no_strictSubsetGrowth_of_pruning` | 与 `exists_maximizing_pair` 的最大性矛盾 | 一致 |
+| 费用结构 | `PruningDefinitions.PruningResult` | `deletion_bound : (R\R').card+(C\C').card ≤ |H| + uncoveredZ` | 一致（旧 H + 新未覆盖 Z） |
+
+补充说明：讲义写 `|H| ≤ d`，Lean 中对应 `H_candidates_card_le_uncovered`（在 `no_strictSubsetGrowth_of_pruning` 内部使用），签名一致。
