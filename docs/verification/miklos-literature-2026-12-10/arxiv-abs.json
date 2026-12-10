@@ -1,0 +1,25 @@
+{
+  "checked_utc": "2026-12-10T05:28:58.311Z",
+  "spaceId": 5,
+  "url": "https://arxiv.org/abs/1905.05986",
+  "title": "[1905.05986] Edge Disjoint Caterpillar Realizations",
+  "body": "Skip to main content\nSearch\nSubmit\nDonate\nLog in\nMathematics > Combinatorics\n[Submitted on 15 May 2019]\nEdge Disjoint Caterpillar Realizations\nIstván Miklós, Geneva Schlafly, Yuheng Wang, Zhangyang Wei\nIn this paper, we consider the edge disjoint caterpillar realizations of tree degree sequences. We give the necessary and sufficient conditions when two tree degree sequences have edge disjoint caterpillar realizations. We conjecture that an arbitrary number of tree degree sequences have edge disjoint realizations if every vertex is a leaf in at most one tree. We prove that the conjecture is true if the number of tree degree sequences is at most $4$. We also prove that the conjecture is true if $n \\ge \\max\\{22k-11, 396\\}$, where $n$ is the number of vertices and $k$ is the number of tree degree sequences.\nSubjects:\tCombinatorics (math.CO)\nCite as:\tarXiv:1905.05986 [math.CO]\n \t(or arXiv:1905.05986v1 [math.CO] for this version)\n \t\nhttps://doi.org/10.48550/arXiv.1905.05986\nFocus to learn more\nSubmission history\nFrom: István Miklós [view email]\n[v1] Wed, 15 May 2019 07:18:01 UTC (20 KB)\n\nAccess Paper:\nView PDF\nHTML (experimental)\nTeX Source\nview license\nCurrent browse context:\nmath.CO\n< prev   |   next >\n\nnew | recent | 2019-05\nChange to browse by:\nmath\n\nReferences & Citations\nSciX\nGoogle Scholar\nSemantic Scholar\nExport BibTeX Citation\nBookmark\n \nBibliographic Tools\nBibliographic and Citation Tools\nBibliographic Explorer Toggle\nBibliographic Explorer (What is the Explorer?)\nConnected Papers Toggle\nConnected Papers (What is Connected Papers?)\nLitmaps Toggle\nLitmaps (What is Litmaps?)\nscite.ai Toggle\nscite Smart Citations (What are Smart Citations?)\nCode, Data, Media\nDemos\nRelated Papers\nAbout arXivLabs\nWhich authors of this paper are endorsers? | Disable MathJax (What is MathJax?)\nWe gratefully acknowledge support from our major funders, member institutions, and all contributors.\nAbout\n·\nHelp\n·\nContact\n·\nSubscribe\n·\nCopyright\n·\nPrivacy\n·\nAccessibility\n·\nOperational Status\n(opens in new tab)",
+  "links": [
+    {
+      "text": "View PDF",
+      "url": "https://arxiv.org/pdf/1905.05986"
+    },
+    {
+      "text": "HTML (experimental)",
+      "url": "https://arxiv.org/html/1905.05986v1"
+    },
+    {
+      "text": "View PDF",
+      "url": "https://arxiv.org/pdf/1905.05986"
+    },
+    {
+      "text": "HTML (experimental)",
+      "url": "https://arxiv.org/html/1905.05986v1"
+    }
+  ]
+}

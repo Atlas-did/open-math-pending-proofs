@@ -1,4 +1,17 @@
-# Submission status — 2026-12-09 (open-PR snapshot refreshed 15:35 UTC)
+# Submission status — 2026-12-10 (GitHub heads 05:56 UTC; profile 05:59 UTC)
+
+## GitHub refresh — 2026-12-10 05:56 UTC
+
+The eight tracked open PRs were independently re-read before and after their
+check and combined-status queries. All stayed open at the same exact heads;
+each returned zero check runs and zero commit statuses, with combined status
+`pending`. This is neither acceptance nor a rejection. [Exact-head evidence](platform/pr-maintenance-2026-12-10.json).
+An Ego Browser read-only refresh at 05:59 UTC confirms 1 verified proof / 8 points /
+0 open roots / 0 statements in review. The public profile lists 9 linked PRs
+(7 sent, 2 merged); GitHub has 8 tracked open and 2 merged mathematical PRs, so
+these counts use different scopes. No new census artifact was inspected. See
+[profile snapshot](platform/ego-profile-2026-12-10.json). Earlier merged-PR checks
+were not refreshed.
 
 ## Latest read-only snapshot
 

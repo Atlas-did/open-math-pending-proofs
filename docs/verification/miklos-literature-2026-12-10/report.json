@@ -1,0 +1,42 @@
+{
+  "checked_utc": "2026-12-10T05:29:31.348Z",
+  "url": "https://arxiv.org/html/1905.05986v1",
+  "title": "Edge Disjoint Caterpillar Realizations",
+  "html_record_sha256": "90859797ed1fb1f5d79065b2a11c65907fe1616f2b2950bf1a116e87fd5745eb",
+  "theorem_statements": {
+    "Theorem 4.4.": "Let 𝐃 be a 2 × 𝑛 tree degree matrix without common leaves. Then 𝐃 has a caterpillar realization.",
+    "Theorem 4.6.": "Let 𝐃 ∈ ℕ 3 × 𝑛 be a tree degree matrix without common leaves. Then 𝐃 has a caterpillar realization.",
+    "Theorem 4.8.": "Let 𝐃 ∈ ℕ 4 × 𝑛 be a tree degree matrix without common leaves. Then 𝐃 has a caterpillar realization.",
+    "Theorem 5.2.": "Let 𝑘 be an arbitrary positive integer. If any 𝐃 ′ ∈ ℕ 𝑘 × ( 4 ​ 𝑘 − 2 ) tree degree matrix without common leaves has a caterpillar realization, then any 𝐃 ∈ ℕ 𝑘 × 𝑛 tree degree matrix without common leaves and 𝑛 ≥ 4 ​ 𝑘 − 1 has a caterpillar realization.",
+    "Theorem 5.5.": "Let 𝐃 ∈ ℕ 𝑛 × 𝑘 be a tree degree sequence without common leaves. Assume that 𝑘 ≥ 5 and 𝑛 ≥ max ⁡ { 22 ​ 𝑘 − 11,396 } . Then 𝐃 has a caterpillar realization.",
+    "Lemma 2.4.": "Let 𝐃 = { { 𝑑 1 , 1 , 𝑑 1 , 2 , … ​ 𝑑 1 , 𝑛 } , { 𝑑 2 , 1 , 𝑑 2 , 2 , … ​ 𝑑 2 , 𝑛 } , … ​ { 𝑑 𝑘 , 1 , 𝑑 𝑘 , 2 , … ​ 𝑑 𝑘 , 𝑛 } } be a tree degree matrix without common leaves. Furthermore, assume each row is a path degree sequence. Then, 𝐃 has edge disjoint path realizations."
+  },
+  "appendix_context_in_k4_proof": "Theorem 4.8. Let 𝐃 ∈ ℕ 4 × 𝑛 be a tree degree matrix without common leaves. Then 𝐃 has a caterpillar realization. Proof. The proof is constructive and based on induction. The base cases of the induction are those tree degree matrices that contain only path degree sequences and the matrices with at most 10 vertices. If all rows are path degree sequences, then there exists a caterpillar realization by Lemma 2.4. Up to permuting rows and columns, there are only 14 tree degree matrices without common leaves. In the Appendix, we list these matrices and give a realization for each of them. Now assume that 𝐃 ∈ ℕ 4 × 𝑛 is a tree degree matrix without common leaves, where 𝑛 ≥ 11 and there is at least one row which is not a path degree sequence. Then there exists a column 𝑙 that contains a 1 in a row not containing a path degree sequence, and all other entries in the column are 2 , according to Lemma 4.3. Let 𝑖 be the row such that 𝑑 𝑖 , 𝑙 = 1 , and let 𝑗 be a column for which 𝑑 𝑖 , 𝑗 > 2 . Construct 𝐃 ′ in the following way: remove column 𝑙 , and subtract 1 from 𝑑 𝑖 , 𝑗 . Then 𝐃 ′ is a tree degree matrix without common leaves, and based on the inductive assumption, it has a caterpillar realization. Let 𝐺 ′ be such a realization. According to Lemma 4.7, the paths in the caterpillar realizations with color other than 𝑖 contain a rainbow matching avoiding 𝑣 𝑗 . By Lemma 4.5, 𝐃 has a caterpillar realization. ∎ 5Degree Sequences on Large Amount of Vertices For more than four tree degree sequences on a small number of vertices, it is hard to prove the existence of a rainbow matching of size 𝑘 − 1 within an arbitrary 𝑘 − 1 of the caterpillar realizations, while avoiding a prescribed vertex. It has been proved that edge disjoint tree realizations exist for any 𝐃 ∈ ℕ 𝑘 × 𝑛 tree degree matrix without common leaves with 𝑛 ≥ 4 ​ 𝑘 − 1 if edge disjoint tree realizations exist for any 𝐃 ∈ ℕ 𝑘 × ( 4 ​ 𝑘 − 2 ) tree degree matrix without common leaves [5]. We can prove a similar theorem with caterpillar realizations. For this, we need one more lemma on the lower bound of the length of the paths in caterpillar realizations. Lemma 5.1. Let 𝐺 be a caterpillar realization of 𝐃 ∈ ℕ 𝑘 × 𝑛 . Consider any 𝑘 − 1 of its caterpillars, and arrange them into increasing order based on the length of their paths containing their backbones, and the edges connecting leaves to the ends of the backbone. Then the 𝑙 𝑡 ​ ℎ longest path contains at least ( 𝑙 − 1 𝑙 ) ​ 𝑛 + 2 edges. Proof. The proof is based on contradiction. Assume that 𝑙 𝑡 ​ ℎ longest path has at most ( 𝑙 − 1 𝑙 ) ​ 𝑛 + 1 edges. Then this caterpillar has at most ( 𝑙 − 1 𝑙 ) ​ 𝑛 internal nodes, and thus, at least 𝑛 𝑙 leaves. Since the length of the paths are in increasing order, there are at least 𝑙 caterpillars with at least 𝑛 𝑙 leaves. The other 𝑘 − 𝑙 caterpillars have at least two leaves. Then there are at least 𝑙 × 𝑛 𝑙 + ( 𝑘 − 𝑙 ) × 2 = 𝑛 + 2 ​ ( 𝑘 − 𝑙 ) > 𝑛 leaves altogether, which produces a contradiction for 𝐃 is a tree degree matrix without common leaves. ∎ Theorem 5.2. Let 𝑘 be an arbitrary positive integer. If any 𝐃 ′ ∈ ℕ 𝑘 × ( 4 ​ 𝑘 − 2 ) tree degree matrix without common leaves has a caterpillar realization, then any 𝐃 ∈ ℕ 𝑘 × 𝑛 tree degree matrix without common leaves and 𝑛 ≥ 4 ​ 𝑘 − 1 has a caterpillar realization. Proof. The proof is still based on induction. The base cases are the tree degree matrices in",
+  "k5": {
+    "trivial_or_path_base": "n=10; n<10 impossible under the no-common-leaves condition",
+    "unconditional_large_n": "n>=396",
+    "conditional_reduction": "Proving every legal 5x18 instance suffices for every n>=19",
+    "sufficient_finite_remaining_checks": "n=11..18, not asserted to be the exact unresolved range in current literature"
+  },
+  "followup_literature_status": "Not comprehensively checked in this replay.",
+  "experiments": {
+    "claimed_samples": {
+      "n11": 150,
+      "n12": 150
+    },
+    "independently_replayed": false,
+    "reason": "No archived matrices, seeds or per-instance realizations were available in the candidate note."
+  },
+  "network_receipt": {
+    "checked_utc": "2026-12-10T05:33:21.535327+00:00",
+    "head": "4b7b547287e54af51b68d68621ee6dfe337fef99",
+    "verified_by": [
+      "GitHub MCP get_commit for both research repositories",
+      "git ls-remote origin/public refs/heads/main"
+    ],
+    "screenshot_path": "C:/Users/finef/ego/gh-check-20261210/shot.png",
+    "screenshot_observation": "ERR_CONNECTION_RESET",
+    "dns_cause_confirmed": false,
+    "reason": "The screenshot establishes a reset but does not identify the resolver, proxy, firewall, route or remote cause. No packet or DNS replay was performed."
+  }
+}

@@ -1,0 +1,8 @@
+D:\MathResearch\work\miklos-review-2026-12-10\EGBridgeAudit.lean:36:0: warning: automatically included section variable(s) unused in theorem `EGBridge.incident_pairs_share_of_degree_le_three`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'EGBridge.two_subsets_inter_of_card_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EGBridge.incident_pairs_share_of_degree_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]

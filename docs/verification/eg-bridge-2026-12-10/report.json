@@ -1,0 +1,21 @@
+{
+  "checked_start_utc": "2026-12-10T05:28:55.277288+00:00",
+  "checked_finish_utc": "2026-12-10T05:29:28.679638+00:00",
+  "source": "../../research/eg/lean/EGBridge.lean",
+  "sha256": "b7dd6ec572b1bd30776ef31e064b39333183685db81e417f7f7d71dabc9540cd",
+  "audit_sha256": "b310be543e204f421c890b39a4528a39f988821fa159e088c46aa28154614134",
+  "source_is_exact_prefix": true,
+  "project_toolchain": "leanprover/lean4:v4.36.0",
+  "seconds": 33.403,
+  "exit_code": 0,
+  "log": "D:\\MathResearch\\work\\miklos-review-2026-12-10\\EGBridgeAudit.lean:36:0: warning: automatically included section variable(s) unused in theorem `EGBridge.incident_pairs_share_of_degree_le_three`:\n  [Fintype V]\nconsider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:\n  omit [Fintype V] in theorem ...\n\nNote: This linter can be disabled with `set_option linter.unusedSectionVars false`\n'EGBridge.two_subsets_inter_of_card_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'EGBridge.incident_pairs_share_of_degree_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "log_file": "lean.log",
+  "audit_file": "EGBridgeAudit.lean",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "warning_count": 1,
+  "scope": "Two incident pairs share an edge at a vertex of degree at most three; no plane embedding theorem."
+}
