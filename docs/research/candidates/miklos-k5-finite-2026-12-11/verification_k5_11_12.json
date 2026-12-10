@@ -1,0 +1,38 @@
+{
+  "input": "results_k5_11_12.json",
+  "input_sha256": "b71c950798d7fdc44248395bcc424d87741b6c7ffd5c58fec28965517ae93527",
+  "independent_checks": {
+    "n11_matrix_classes": 2,
+    "n12_matrix_classes": 11,
+    "canonical_duplicates": 0,
+    "row_sums_and_positive_degrees": true,
+    "no_common_leaf_condition": true,
+    "all_saved_caterpillar_certificates": 65,
+    "degree_sequences_match": true,
+    "connected_with_n_minus_1_edges": true,
+    "nonleaf_induced_path": true,
+    "global_edge_disjointness": true
+  },
+  "orders": {
+    "11": {
+      "matrix_classes": 2,
+      "profile_class_counts": {
+        "()|()|()|()|()": 1,
+        "()|()|()|()|(3,)": 1
+      },
+      "solutions_verified": 2
+    },
+    "12": {
+      "matrix_classes": 11,
+      "profile_class_counts": {
+        "()|()|()|()|()": 1,
+        "()|()|()|()|(3,)": 2,
+        "()|()|()|()|(3, 3)": 2,
+        "()|()|()|()|(4,)": 1,
+        "()|()|()|(3,)|(3,)": 5
+      },
+      "solutions_verified": 11
+    }
+  },
+  "scope": "This verifies all saved matrices and certificates and checks the stated degree-profile orbit counts; it does not prove the general k=5 conjecture for n>=13."
+}
