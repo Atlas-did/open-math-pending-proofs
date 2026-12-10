@@ -70,3 +70,11 @@ It exited 0 in 36.248 seconds; both declarations use only
 machine-readable receipt are in the adjacent verification directory. The
 source SHA-256 is `0270e1b26155de2370a6d74bd535da3418d6df09bdf4fa2b4c167cef8f5d34fa`.
 This is not a rebuild of the external full refutation or a platform acceptance.
+
+## Publication and maintenance refresh (2026-12-10)
+
+- The upstream Lean source at `the-omega-institute/trureturing@a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4` was retrieved through GitHub MCP. Its Git blob `22a9101db8c4afc7395bfeaa7995e87b42354670` matches the saved source byte-for-byte. This establishes source identity only; it is not a local full-project rebuild or a new transitive-axiom audit.
+- Our fresh local Lean 4.36 / Mathlib `fc4f59e5…` build of the finite witness and REUF2F predicate-body bridge remains recorded in `docs/verification/sheffield-a4-2026-12-10/report.json`; both declarations compile with standard axioms only.
+- The eight tracked Left to Solve PRs were re-read at 10:42–10:46 UTC. All remain open at unchanged heads with zero check runs/statuses; the exact-head snapshot is `docs/platform/pr-maintenance-2026-12-10-1042-1046.json`. The 10:53 UTC public profile still shows 1 verified proof / 8 points / 0 open roots / 0 reviews (`docs/platform/ego-profile-2026-12-10-1053.json`).
+- The reviewed files were pushed through GitHub MCP to `Atlas-did/oma-pending-proofs` (remote `main` `80982934a1cbc247624715a9f08305dacc5c9062`) and the public mirror `Atlas-did/open-math-pending-proofs` (`main` `e996631cf3803b70f5c7ea317d4984f86e194cef`). The two remotes have separate commit histories; these are their distinct resulting heads. No PR, platform claim, account setting or cookie was changed.
+
