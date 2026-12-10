@@ -1,9 +1,10 @@
 # Status Report (updated 2026-12-10)
 
-At 07:23 UTC on 2026-12-10, all eight open PRs still had zero check runs and
-zero commit statuses; their heads were unchanged across the query. This GitHub
-[snapshot](platform/pr-maintenance-2026-12-10-0723.json) did not refresh platform
-credit or the census. A 05:59 UTC read-only profile refresh confirms 1 verified
+At 07:41 UTC on 2026-12-10, all eight open PRs still had zero check runs and
+zero commit statuses; their heads were unchanged across the query. The successful
+batch #48486955922 census has #190983's exact head in `done.tsv` and `recheck.tsv`
+without a new `accepted` verdict; seven other heads are absent. See the
+[full snapshot](platform/pr-maintenance-2026-12-10-0741.json). A 05:59 UTC read-only profile refresh confirms 1 verified
 proof / 8 points / 0 roots / 0 statements in review; see
 [profile snapshot](platform/ego-profile-2026-12-10.json). The [SNC lecture](research/snc/lecture-06.md) now corrects
 the tournament good-vertex arrow and the general-digraph feedback-property

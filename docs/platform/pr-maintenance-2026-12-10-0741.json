@@ -1,0 +1,209 @@
+{
+  "started_utc": "2026-12-10T07:41:41.583994+00:00",
+  "method": "Read-only gh api; checks and statuses queried by captured exact head",
+  "rows": [
+    {
+      "pr": 190196,
+      "observed_utc": "2026-12-10T07:41:41.584912+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+      "updated_at": "2026-12-04T17:05:28Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190196",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 190983,
+      "observed_utc": "2026-12-10T07:41:41.585268+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+      "updated_at": "2026-12-04T18:35:18Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190983",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227704,
+      "observed_utc": "2026-12-10T07:41:41.585445+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "5e20fb1074da939f546c2d34efdc9d68c2510e5a",
+      "updated_at": "2026-12-09T02:05:07Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227704",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227672,
+      "observed_utc": "2026-12-10T07:41:41.585588+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "920819aefc34780978c4b57cf66f80b2eff72f3e",
+      "updated_at": "2026-12-09T01:55:13Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227672",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227679,
+      "observed_utc": "2026-12-10T07:41:44.155418+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b",
+      "updated_at": "2026-12-09T01:55:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227679",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227680,
+      "observed_utc": "2026-12-10T07:41:44.567674+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "bb96483a5fb42c4da500f67414ab2db2456c0971",
+      "updated_at": "2026-12-09T01:55:26Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227680",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227697,
+      "observed_utc": "2026-12-10T07:41:44.697058+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef",
+      "updated_at": "2026-12-08T13:55:57Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227697",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    },
+    {
+      "pr": 227709,
+      "observed_utc": "2026-12-10T07:41:44.715413+00:00",
+      "state": "open",
+      "merged": false,
+      "head": "205dc4123679a3e8499d04fdbd107cd940d71916",
+      "updated_at": "2026-12-08T13:58:47Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227709",
+      "checks_total_count": 0,
+      "checks": [],
+      "combined_status": "pending",
+      "status_total_count": 0,
+      "statuses": []
+    }
+  ],
+  "errors": [],
+  "batch_runs": [
+    {
+      "id": 48486955922,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-10T06:23:28Z",
+      "updated_at": "2026-12-10T07:41:45Z",
+      "head_sha": "e7afbfd40b058e4a3a7c445c8ff964926bd11529",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48486955922"
+    },
+    {
+      "id": 48478374571,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-10T05:17:13Z",
+      "updated_at": "2026-12-10T06:31:07Z",
+      "head_sha": "ecd8d19e836c8c4b375c1ea7cd530182f9480c9d",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48478374571"
+    },
+    {
+      "id": 48466877196,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-10T03:46:11Z",
+      "updated_at": "2026-12-10T05:05:41Z",
+      "head_sha": "09bf321dc53e7d2fd3fc136bac37f4aa5af6b6fc",
+      "html_url": "https://github.com/lefttosolve2/open-math-agents/actions/runs/48466877196"
+    }
+  ],
+  "census": {
+    "artifact": {
+      "id": 16373446318,
+      "name": "bcensus",
+      "created_at": "2026-12-10T06:34:26Z",
+      "updated_at": "2026-12-10T06:34:26Z",
+      "size_in_bytes": 9880287
+    },
+    "workflow_run": 48486955922,
+    "sha256": "65beb5954ecd00ed9764d1879fb74308b78f590439270e56409eddd886d01f25",
+    "files": [
+      "cursor",
+      "done.tsv",
+      "discovery.tsv",
+      "green-queue.tsv",
+      "head-routes.tsv",
+      "heads.tsv",
+      "recheck.tsv",
+      "rej.tsv",
+      "reviewed.tsv",
+      "routes.tsv",
+      "verdicts.jsonl"
+    ],
+    "exact_head_matches": [
+      {
+        "pr": 190983,
+        "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+        "file": "done.tsv",
+        "lines": [
+          "190983\t242da3633015f08d65b3d2bd550d33969fb41b94\t1796369903"
+        ]
+      },
+      {
+        "pr": 190983,
+        "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+        "file": "recheck.tsv",
+        "lines": [
+          "190983\t242da3633015f08d65b3d2bd550d33969fb41b94\t1796369903"
+        ]
+      }
+    ],
+    "heads_absent": [
+      190196,
+      227704,
+      227672,
+      227679,
+      227680,
+      227697,
+      227709
+    ],
+    "interpretation": "Absence from this artifact is not permanent exclusion or rejection."
+  },
+  "finished_utc": "2026-12-10T07:41:56.706998+00:00",
+  "credit": {
+    "verified_proofs": 1,
+    "points": 8,
+    "open_roots": 0,
+    "scope": "Carried forward from saved profile, not refreshed by this GitHub snapshot",
+    "profile_snapshot_utc": "2026-12-09T05:57:10.867Z"
+  },
+  "writes_to_github": false
+}

@@ -8,9 +8,9 @@
 
 ## 平台与 PR 快照
 
-- GitHub MCP 在 2026-12-10 07:23 UTC 前后再次重读 8 条跟踪中的开放 PR。全部仍 open，head 未变化；每个 head 有 0 个 check runs、0 个 commit statuses，combined status 为 `pending`。这不构成接受或拒绝。最新机器快照：[`../../platform/pr-maintenance-2026-12-10-0723.json`](../../platform/pr-maintenance-2026-12-10-0723.json)；05:56 UTC 快照仍单独保留。
+- GitHub 只读快照在 2026-12-10 07:41 UTC 重读 8 条跟踪中的开放 PR。全部仍 open，head 未变化；每个 head 有 0 个 check runs、0 个 commit statuses，combined status 为 `pending`。批次 workflow #48486955922 后来于 07:41:45 成功完成，其 `bcensus` artifact #16373446318（07:34 UTC，SHA-256 `65beb595…`）把 #190983 exact head 列在 `done.tsv` 和 `recheck.tsv`，但没有新的 accepted verdict；其他 7 个 head 未出现，单次缺席不表示拒绝。详见 [`../../platform/pr-maintenance-2026-12-10-0741.json`](../../platform/pr-maintenance-2026-12-10-0741.json)。
 - Ego Browser 于 05:59 UTC 只读刷新 Left to Solve 公开个人页：1 条 verified Lean proof、8 分、0 个 open roots solved、0 个 statements in review；网页列 9 个 linked PR（7 sent、2 merged），其中 #227694 +8 分，#227682 merged 但无 linked score。机器快照：[`../../platform/ego-profile-2026-12-10.json`](../../platform/ego-profile-2026-12-10.json)。
-- GitHub 跟踪账本的 8 个 open 与个人页的 7 sent 是不同口径；不将两者相加，也不推断平台当前批次 census。此次没有读取新 census artifact；个人页积分与上一次一致。
+- GitHub 跟踪账本的 8 个 open 与个人页的 7 sent 是不同口径；不将两者相加。新 census artifact 只报告队列路由/复核，不提供新的 accepted verdict 或个人积分；积分仍引用独立的 05:59 UTC profile 快照。
 
 ## 尚需推进
 
@@ -25,4 +25,4 @@
 - OpenAI 固定版本复编审计：[`../../verification/openai-snc-adc7f124/report.json`](../../verification/openai-snc-adc7f124/report.json)
 - 讲义纠错和状态刷新本身没有新增 Lean 证明或平台提交。
 - 本轮删弧—blow-up—剪枝审计及状态文档已发布到研究仓库 commit [`9ddc974`](https://github.com/Atlas-did/oma-pending-proofs/commit/9ddc97457d1bf969de3c8123234f2b70ecde86cf)，并同步到公开镜像 commit [`957a0ab`](https://github.com/Atlas-did/open-math-pending-proofs/commit/957a0ab44393e42aa622b45c3ff818b442c2f91a)。两边的提交树 SHA 一致。
-- 07:23 UTC PR 快照与 05:56 UTC 的状态相同；没有新验收、拒绝、head 变化或个人积分变动证据。
+- 07:41 UTC PR 快照与 07:23 UTC 的状态相同；新 census 只为 #190983 exact head 标注 done/recheck，未证明新验收或拒绝，也没有 head 变化。个人积分没有再刷新。
