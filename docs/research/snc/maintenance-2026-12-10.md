@@ -16,7 +16,7 @@
 
 1. 逐行复核 OpenAI 论文第 2 节删边与传递锦标赛 blow-up 的每个不等式，确保第 22–26 节讲义没有省略条件；把关键不变量与 Lean 声明一一映射。
 2. δ=2/3 的数学与 Lean 工作已完成；如继续强化，应先核对既有论文与项目 Lean 结果，不把 δ=4 已有定理形式化重复宣称为新结果。
-3. 继续只读跟踪八条开放 PR。当前网络下 Git CLI 推送重置失败，GitHub MCP API 能读但该连接器没有工作流/census 下载工具；本轮尚未推送仓库更新。
+3. 继续只读跟踪八条开放 PR。Git CLI 直连因连接重置失败；改用已授权的 GitHub MCP API 发布了当前 18 个受跟踪文件树到 `Atlas-did/oma-pending-proofs`，提交为 [`a1c1edd`](https://github.com/Atlas-did/oma-pending-proofs/commit/a1c1edd105339894a5d2ad7e21a2714ce36b61c8)。公开镜像仓库同步仍需核验。GitHub 连接器没有工作流/census 下载工具，因此本轮没有新 census verdict。
 
 ## 本地交付
 
