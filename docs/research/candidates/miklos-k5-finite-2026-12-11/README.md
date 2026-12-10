@@ -46,6 +46,16 @@ search can be rerun and audited. The recursion is the completeness argument
 for the computational classification; the certificate checker validates the
 positive realizations separately from the MILP solver.
 
+### Scalability probe at n=15
+
+The current enumerator was started for `k=5,n=15` and interrupted after
+approximately five minutes without completing classification. It emits no
+class checkpoints until the entire enumeration returns, so there is no partial
+count to report. This is an implementation scalability limit only; it gives
+no evidence for or against realizability at `n=15`. Before resuming, improve
+the enumeration with partial checkpoints and stronger canonical pruning or
+enumerate branch-degree profiles first.
+
 ## Construction model
 
 For each row, the vertices of degree at least two are fixed as the backbone
@@ -102,3 +112,4 @@ the k=5 conjecture remains open in this project.
   `results_k5_14_milp.json`: matrix classes and certificates.
 - `verification_k5_11_12.json`, `verification_k5_13.json`,
   `verification_k5_14.json`: verification summaries.
+
