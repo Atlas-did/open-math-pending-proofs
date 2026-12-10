@@ -14,7 +14,7 @@
 
 ## 尚需推进
 
-1. 第 2 节删弧势函数、blow-up 的三个集合界，以及第 3–4 节剪枝—极值闭合已拆账并对照 Lean，见 [`deletion-audit-2026-12-10.md`](deletion-audit-2026-12-10.md)。后续独立复习重点是重放第 3 节最大匹配与局部最大秩系数的选择，尤其避免把共享变量误当成所有矩阵位点独立。
+1. 第 2 节删弧势函数、blow-up 的三个集合界，以及第 3–4 节剪枝—极值闭合已拆账并对照 Lean，见 [`deletion-audit-2026-12-10.md`](deletion-audit-2026-12-10.md)。其中最大匹配交换、共享系数的一次性选择、核向量独立性和最终秩界已另写成[续篇](matching-rank-pruning-2026-12-10.md)；没有把不同矩阵块错误地当作可独立选系数。
 2. δ=2/3 的数学与 Lean 工作已完成；如继续强化，应先核对既有论文与项目 Lean 结果，不把 δ=4 已有定理形式化重复宣称为新结果。
 3. 继续只读跟踪八条开放 PR。Git CLI 直连因连接重置失败；改用已授权的 GitHub MCP API 发布 18 个受跟踪文件到 [`Atlas-did/oma-pending-proofs`](https://github.com/Atlas-did/oma-pending-proofs/commit/a1c1edd105339894a5d2ad7e21a2714ce36b61c8)（commit `a1c1edd`），并同步到公开镜像 [`Atlas-did/open-math-pending-proofs`](https://github.com/Atlas-did/open-math-pending-proofs/commit/dd21ae9d18f91cf1d4ca5ecee97d38589edc2190)（commit `dd21ae9`）。GitHub 连接器没有工作流/census 下载工具，因此本轮没有新 census verdict。
 
@@ -26,3 +26,9 @@
 - 讲义纠错和状态刷新本身没有新增 Lean 证明或平台提交。
 - 本轮删弧—blow-up—剪枝审计及状态文档已发布到研究仓库 commit [`9ddc974`](https://github.com/Atlas-did/oma-pending-proofs/commit/9ddc97457d1bf969de3c8123234f2b70ecde86cf)，并同步到公开镜像 commit [`957a0ab`](https://github.com/Atlas-did/open-math-pending-proofs/commit/957a0ab44393e42aa622b45c3ff818b442c2f91a)。两边的提交树 SHA 一致。
 - 07:41 UTC PR 快照与 07:23 UTC 的状态相同；新 census 只为 #190983 exact head 标注 done/recheck，未证明新验收或拒绝，也没有 head 变化。个人积分没有再刷新。
+
+## 后续续记（2026-12-10）
+
+- 已按“尚需推进”第 1 项重放最大匹配—局部最大秩系数—核向量独立性链，并与固定版 Lean 43 文件导入闭包逐条对照。重点厘清了最小原冲突边数为何必要、同一 `a_{pi}`/`b_{sj}` 跨块复用时怎样用有限非零多项式乘积同时选值，以及 `|H|≥k+rank(NL)≥k+ℓ+t−|Z|` 的计数。详见 [`matching-rank-pruning-2026-12-10.md`](matching-rank-pruning-2026-12-10.md)。
+- 这是对已审计固定版本的推导复盘，没有改 Lean 源码或重复编译；既有固定版本 build 与公理收据仍见上方 `report.json`。
+- 本轮平台刷新更新在 [10:42–10:46 UTC 精确 head 快照](../../platform/pr-maintenance-2026-12-10-1042-1046.json) 和 [10:53 UTC profile](../../platform/ego-profile-2026-12-10-1053.json)：8 条跟踪 PR 仍 open、head 不变、checks/statuses 空；profile 仍 1 条 verified proof / 8 分 / 0 open roots。
