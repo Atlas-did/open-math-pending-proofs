@@ -1,0 +1,73 @@
+[
+ {
+  "id": "mse-1688329",
+  "target": "theorem main : ∀ (V : Type) [Fintype V] [DecidableEq V] [Nonempty V]\n    (G : SimpleGraph V) [DecidableRel G.Adj],\n    (∀ v, 3 ≤ G.degree v) → HasPowerOfTwoCycle G",
+  "flags": []
+ },
+ {
+  "id": "wp-erdos-gyarfas-conjecture-on-cycles-with-power-of-two-lengths-in-cubic-graphs",
+  "target": "theorem main :\n    ∀ (V : Type) [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj], 3 ≤ G.minDegree →\n      ∃ (v : V) (c : G.Walk v v), c.IsCycle ∧ ∃ k : ℕ, c.length = 2 ^ k",
+  "flags": []
+ },
+ {
+  "id": "mse-4941096",
+  "target": "theorem main : ¬ ∃ out : ℤ → Finset ℤ, exampleGraph out",
+  "flags": []
+ },
+ {
+  "id": "oeis-a354568",
+  "target": "theorem main : ∀ n k : ℕ, 1 ≤ k → 2 * k < n → (n, k) ≠ (5, 2) → (kneser n k).IsHamiltonian",
+  "flags": []
+ },
+ {
+  "id": "mse-4781908",
+  "target": "theorem main : ∀ (V : Type) [DecidableEq V] (G : SimpleGraph V) (k : ℕ),\n    (∃ S : Finset V, dominates G S ∧ S.card ≤ k) ↔\n    (∃ A B : Finset (V × Bool),\n      dominates (doubled G) A ∧ dominates (doubled G) B ∧\n        A.card + B.card + (A ∩ B).card ≤ 2*k)",
+  "flags": []
+ },
+ {
+  "id": "Erdos723.erdos_723.variants.leq_11",
+  "target": "theorem erdos_723.variants.leq_11 {P L : Type} [Membership P L] [Fintype P] [Fintype L] :\n    ∀ pp : ProjectivePlane P L, pp.order ≤ 11 → IsPrimePow pp.order",
+  "flags": []
+ },
+ {
+  "id": "Erdos23.erdos_23.variants.n5",
+  "target": "theorem erdos_23.variants.n5 :\n    ∀ (G : SimpleGraph (Fin 25)), G.CliqueFree 3 → ∃ (H : SimpleGraph (Fin 25)),\n        H ≤ G ∧ H.IsBipartite ∧ (G.edgeFinset \\ H.edgeFinset).card ≤ 25",
+  "flags": []
+ },
+ {
+  "id": "Erdos827.erdos_827.variants.n_five_le",
+  "target": "theorem erdos_827.variants.n_five_le : n 5 ≤ 37",
+  "flags": []
+ },
+ {
+  "id": "Erdos366.erdos_366.variants.weaker",
+  "target": "theorem erdos_366.variants.weaker :\n    ∃ n > 0, (3).Full n ∧ (3).Full (n + 1)",
+  "flags": []
+ },
+ {
+  "id": "Erdos1182.erdos_1182.variants.small_values",
+  "target": "theorem erdos_1182.variants.small_values :\n    (F 2 = 1 ∧ F 3 = 2 ∧ F 4 = 5 ∧ F 5 = 7 ∧ F 6 = 8 ∧ F 7 = 11 ∧ F 8 = 11 ∧ F 9 = 16 ∧\n      F 10 = 18 ∧ F 11 = 23 ∧ F 12 = 23) ∧\n    (f 2 = 1 ∧ f 3 = 2 ∧ f 4 = 5 ∧ f 5 = 8 ∧ f 6 = 12 ∧ f 7 = 16 ∧ f 8 = 20 ∧ f 9 = 27 ∧\n      f 10 = 33 ∧ f 11 = 41 ∧ f 12 = 49)",
+  "flags": []
+ },
+ {
+  "id": "Green14.W_3_15",
+  "target": "theorem W_3_15 : W 3 15 = 218",
+  "flags": [
+   "short"
+  ]
+ },
+ {
+  "id": "Green14.W_3_21_eq",
+  "target": "theorem W_3_21_eq : W 3 21 = 416",
+  "flags": [
+   "short"
+  ]
+ },
+ {
+  "id": "Green14.W_3_31_lower",
+  "target": "",
+  "flags": [
+   "short"
+  ]
+ }
+]
