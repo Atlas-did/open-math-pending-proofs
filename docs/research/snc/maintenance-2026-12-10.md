@@ -24,3 +24,4 @@
 - δ=4 已知定理的 Lean 形式化记录：[`DELTA4-COMPLETION.md`](DELTA4-COMPLETION.md)
 - OpenAI 固定版本复编审计：[`../../verification/openai-snc-adc7f124/report.json`](../../verification/openai-snc-adc7f124/report.json)
 - 讲义纠错和状态刷新本身没有新增 Lean 证明或平台提交。
+- 本轮删弧—blow-up—剪枝审计及状态文档已发布到研究仓库 commit [`9ddc974`](https://github.com/Atlas-did/oma-pending-proofs/commit/9ddc97457d1bf969de3c8123234f2b70ecde86cf)，并同步到公开镜像 commit [`957a0ab`](https://github.com/Atlas-did/open-math-pending-proofs/commit/957a0ab44393e42aa622b45c3ff818b442c2f91a)。两边的提交树 SHA 一致。
