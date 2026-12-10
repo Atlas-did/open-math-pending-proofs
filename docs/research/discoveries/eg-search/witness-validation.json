@@ -1,0 +1,26 @@
+{
+ "104_C32": {
+  "length": 32,
+  "distinct": 32,
+  "closed": true,
+  "all_edges": true
+ },
+ "104_C64": {
+  "length": 64,
+  "distinct": 64,
+  "closed": true,
+  "all_edges": true
+ },
+ "168_C32": {
+  "length": 32,
+  "distinct": 32,
+  "closed": true,
+  "all_edges": true
+ },
+ "168_C64": {
+  "length": 64,
+  "distinct": 64,
+  "closed": true,
+  "all_edges": true
+ }
+}
