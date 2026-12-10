@@ -30,6 +30,10 @@
 
 ## 阅读顺序
 
+- [Corrádi–Kátai and Sheffield–Xi source audit](research/candidates/CK-Sheffield-review-2026-12-10.md).
+- [Sheffield–Xi candidate status](research/candidates/sheffield-xi-2026-12-10.md): prior result found; withdrawn from new-target list.
+- [Sheffield–Xi finite-witness verification](verification/sheffield-a4-2026-12-10/README.md): pinned local build and axiom receipt.
+
 新增工程证据：[104 点证书复编](verification/eg-devallibus104-2026-12-09/README.md)、
 [168 点有限可行性评估](verification/eg-168-feasibility-2026-12-09/README.md)、
 [八条 PR 只读快照](platform/pr-maintenance-2026-12-09-evening.json)。
