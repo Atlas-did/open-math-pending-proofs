@@ -146,3 +146,22 @@ all eight head SHAs are unchanged from the 10:42–10:46 UTC snapshot:
 
 No new verdict. Check runs / commit statuses were not re-queried in this round;
 the 10:42 UTC record remains the latest check/status observation.
+
+
+## GitHub REST refresh — 2026-12-10 15:15 UTC
+
+Read-only REST check. All eight tracked PRs remain `open` with `merged_at = null`;
+heads unchanged from the 13:40 UTC refresh:
+
+| PR | state | merged | head |
+| --- | --- | --- | --- |
+| 227709 | open | no | 205dc412 |
+| 227704 | open | no | 5e20fb10 |
+| 227697 | open | no | 42ff2f6f |
+| 227680 | open | no | bb96483a |
+| 227679 | open | no | 3933e2b5 |
+| 227672 | open | no | 920819ae |
+| 190983 | open | no | 242da363 |
+| 190196 | open | no | f4c4ba14 |
+
+No new verdict or merge. Check runs / statuses were not re-queried this round.
