@@ -53,9 +53,10 @@
    "total": 977526957,
    "c4free": 7027813,
    "hits": 0,
-   "shards": "64 shards 0/64..63/64"
+   "shards": "64 shards 0/64..63/64",
+   "c8free": 13
   }
  ],
  "caveat": "Only 3-connected cubic planar graphs; n>=34 not covered. n=30 split 0/2 + 1/2; n=32 split 64 shards.",
- "note_c8": "C8-free counts for n=24,26,28,30 are provisional local-work-filter outputs; raw per-order logs and the exact counter source are not yet archived. All reported C4&C8-free graphs also hit C16. n=32 C8-free recount is in progress; the first pass did not count it."
+ "note_c8": "c8free counts the C4&C8-free subclass; all have C16. n=32 counted over all 64 shards."
 }

@@ -48,7 +48,7 @@ static int has_cycle(int L) {
 int main(int argc, char **argv) {
     FILE *f = fopen(argv[1], "r");
     char line[4096];
-    long total = 0, c4free = 0, hits = 0;
+    long total = 0, c4free = 0, c8free = 0, hits = 0;
     while (fgets(line, sizeof line, f)) {
         if (line[0] == 0 || line[0] == '\n') continue;
         total++;
@@ -56,10 +56,11 @@ int main(int argc, char **argv) {
         if (has_c4()) continue;
         c4free++;
         if (has_cycle(8)) continue;
+        c8free++;
         if (has_cycle(16)) continue;
         hits++;
         printf("HIT %s", line);
     }
-    printf("total %ld c4free %ld hits %ld\n", total, c4free, hits);
+    printf("total %ld c4free %ld c8free %ld hits %ld\n", total, c4free, c8free, hits);
     return 0;
 }
