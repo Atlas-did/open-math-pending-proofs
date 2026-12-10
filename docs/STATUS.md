@@ -23,6 +23,9 @@ The [deletion/pruning audit](research/snc/deletion-audit-2026-12-10.md) spells
 out the deletion-potential increment, transitive blow-up block counts, pruning
 cost and exact Lean-module mapping. The extremal chain is cross-referenced to
 the matching, vertex-cover, complement-gain and objective lemmas.
+The new [matching–rank continuation](research/snc/matching-rank-pruning-2026-12-10.md)
+replays why the augmented matching minimizes its original-conflict block and
+how one shared real coefficient assignment yields all global and local ranks.
 
 Latest independent follow-up: [EGBridge](research/eg/B-BRIDGE-2026-12-10.md) recompiled
 in 33.403 seconds, exit 0, both declarations using only standard axioms.
