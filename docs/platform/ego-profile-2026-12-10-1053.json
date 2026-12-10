@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-10 10:53 UTC",
+  "source": "Ego Browser read-only public profile page https://lefttosolve.com/a/Atlas-did",
+  "account": "Atlas-did",
+  "profile": {
+    "proofs": 1,
+    "points": 8,
+    "open_roots_solved": 0,
+    "statements_in_review": 0,
+    "linked_prs": 9,
+    "sent_prs": 7,
+    "merged_prs": 2,
+    "awarded_proof": "oeis-a087952.R1.H2.R1.H1, PR #227694, +8 points",
+    "other_merged_submission": "oeis-a349787.R1.H2.R1.H1, PR #227682, no linked proof score",
+    "merged_pr_timestamps_utc": {
+      "227694": "2026-12-09 03:55",
+      "227682": "2026-12-08 14:24"
+    }
+  },
+  "scope": "Public profile only. No claim, PR, account, or cookie operation."
+}

@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-12-10T10:42:33Z",
+  "finished_utc": "2026-12-10T10:46:22Z",
+  "method": "Read-only GitHub MCP PR detail, check-run, and combined-status queries",
+  "writes_to_github": false,
+  "rows": [
+    {"pr": 190196, "state": "open", "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 190983, "state": "open", "head": "242da3633015f08d65b3d2bd550d33969fb41b94", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 227704, "state": "open", "head": "5e20fb1074da939f546c2d34efdc9d68c2510e5a", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 227672, "state": "open", "head": "920819aefc34780978c4b57cf66f80b2eff72f3e", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 227679, "state": "open", "head": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 227680, "state": "open", "head": "bb96483a5fb42c4da500f67414ab2db2456c0971", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending", "note": "One combined-status API request returned HTTP 500; retry confirmed pending with zero statuses."},
+    {"pr": 227697, "state": "open", "head": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"},
+    {"pr": 227709, "state": "open", "head": "205dc4123679a3e8499d04fdbd107cd940d71916", "checks_total_count": 0, "statuses_total_count": 0, "combined_status": "pending"}
+  ],
+  "comparison": "All eight exact heads match the 2026-12-10 07:41 UTC snapshot. No individual check result or new verdict was observed.",
+  "latest_census_utc": "2026-12-10T07:41:56Z",
+  "profile_credit": "Not refreshed; prior saved observation remains 1 verified proof, 8 points, 0 roots at 05:59 UTC."
+}

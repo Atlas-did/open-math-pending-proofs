@@ -1,0 +1,38 @@
+{
+  "scope": "Finite graph witness and unfolded REUF2F predicate body only",
+  "started_utc": "2026-12-10T10:45:52.619876+00:00",
+  "finished_utc": "2026-12-10T10:46:28.870449+00:00",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "D:\\MathResearch\\repos\\oma-pending-proofs\\docs\\verification\\sheffield-a4-2026-12-10\\SheffieldA4.lean"
+  ],
+  "cwd": "D:\\MathResearch\\lean\\lehmer",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "manifest_sha256": "ca9f7c9e5093e2c8c96c31294e002a893c39a6784dbc8b58bcb678abbf526649",
+  "source": "SheffieldA4.lean",
+  "source_sha256": "0270e1b26155de2370a6d74bd535da3418d6df09bdf4fa2b4c167cef8f5d34fa",
+  "source_unchanged_during_run": true,
+  "exit_code": 0,
+  "elapsed_seconds": 36.248,
+  "axioms": {
+    "SheffieldA4.isTriangleRegular": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "SheffieldA4.isTriangleRegular_as_stated": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "ok": true,
+  "exclusions": [
+    "No arbitrary-order abelian exclusion audited locally",
+    "No upstream full Lean project rebuild",
+    "No platform submission or acceptance"
+  ]
+}
