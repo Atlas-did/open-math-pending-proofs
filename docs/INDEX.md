@@ -5,6 +5,9 @@
 
 ## 当前状态
 
+- [EG 的度三局部桥及独立复编](research/eg/B-BRIDGE-2026-12-10.md)；
+  [Miklós 文献范围与有限分类计划](research/candidates/miklos-k2-2026-12-10.md)，
+  已纠正条件归约与无条件大 n 结果的混淆。随机样本不计作完整有限验证。
 - 新交付：[五边形 C8 与条件计数接口](verification/eg-pentagon-c8-2026-12-10/README.md)，
   已独立复编全部六个声明；[本轮三候选筛选](platform/candidate-screen-2026-12-10/README.md)
   未选出可立即开工的新节点，没有领题或提交。

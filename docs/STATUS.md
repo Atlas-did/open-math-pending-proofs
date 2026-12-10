@@ -1,5 +1,26 @@
 # Status Report (updated 2026-12-10)
 
+At 05:56 UTC on 2026-12-10, all eight open PRs still had zero check runs and
+zero commit statuses; their heads were unchanged across the query. This GitHub
+[snapshot](platform/pr-maintenance-2026-12-10.json) did not refresh platform
+credit or the census. A 05:59 UTC read-only profile refresh confirms 1 verified
+proof / 8 points / 0 roots / 0 statements in review; see
+[profile snapshot](platform/ego-profile-2026-12-10.json). The [SNC lecture](research/snc/lecture-06.md) now corrects
+the tournament good-vertex arrow and the general-digraph feedback-property
+explanation, and marks superseded δ=3/4 progress as historical.
+
+The detailed [SNC maintenance record](research/snc/maintenance-2026-12-10.md)
+captures the current proof-audit scope and the next open reading task.
+
+Latest independent follow-up: [EGBridge](research/eg/B-BRIDGE-2026-12-10.md) recompiled
+in 33.403 seconds, exit 0, both declarations using only standard axioms.
+[Miklós candidate note](research/candidates/miklos-k2-2026-12-10.md) corrects Theorem 5.2:
+the n=4k−2 layer is a conditional base for larger n, not an already-proved universal layer.
+The appendix's fourteen small matrices belong to k=4. Both remote main branches were
+independently verified at `4b7b547287e54af51b68d68621ee6dfe337fef99` before this correction.
+The saved browser screenshot shows a connection reset; it alone does not diagnose DNS
+pollution. No system DNS, hosts file or proxy configuration was changed by this follow-up.
+
 Latest research delivery: two-pentagon C8, Euler arithmetic and disjoint-face counting
 interfaces are committed at `2e463a9`; all six declarations independently compile and
 use only standard axioms. This is not a full formal theorem about plane fullerenes.

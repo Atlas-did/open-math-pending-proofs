@@ -1,0 +1,26 @@
+# SNC 研究维护记录（2026-12-10）
+
+## 本轮结论
+
+- δ=1、2、3 的最小出度 Seymour 顶点结果已 Lean 形式化；δ=4 的基数版本也已形式化，是 Bai–Li–Park 已知强匹配定理的推论。源码、工具链和验收边界见本目录 `README.md`、`DELTA4-COMPLETION.md`。
+- OpenAI 2026-09-23 预印本的 43 个 SNC Lean 模块已在固定版本 `openai/math@adc7f1241b42e322a6451854ab7e4b4c146bf78a`、Lean 4.34.1 / Mathlib `d13f23b7…` 独立构建通过；主定理公理为 `propext`, `Classical.choice`, `Quot.sound`，无 `sorryAx`。这是固定版本的复编与依赖审计，不等于同行评审。
+- 校正第 06 讲：好点的见证应是 `x_n → x_i → x_j`；端点移动所得的反馈性质对任意有向图仍成立，缺口出现在锦标赛中依赖完全可比性的后续分类；第二出邻域定义显式排除 `v` 与一步出邻点，以对齐 Lean 的精确距离二定义。清理了过期 δ=3/4 进度说法和平台状态，旧阶段性章节作为历史保留。
+
+## 平台与 PR 快照
+
+- GitHub MCP 在 2026-12-10 05:56 UTC 前后重读 8 条跟踪中的开放 PR。全部仍 open，head 未变化；每个 head 有 0 个 check runs、0 个 commit statuses，combined status 为 `pending`。这不构成接受或拒绝。机器快照：[`../../platform/pr-maintenance-2026-12-10.json`](../../platform/pr-maintenance-2026-12-10.json)。
+- Ego Browser 于 05:59 UTC 只读刷新 Left to Solve 公开个人页：1 条 verified Lean proof、8 分、0 个 open roots solved、0 个 statements in review；网页列 9 个 linked PR（7 sent、2 merged），其中 #227694 +8 分，#227682 merged 但无 linked score。机器快照：[`../../platform/ego-profile-2026-12-10.json`](../../platform/ego-profile-2026-12-10.json)。
+- GitHub 跟踪账本的 8 个 open 与个人页的 7 sent 是不同口径；不将两者相加，也不推断平台当前批次 census。此次没有读取新 census artifact；个人页积分与上一次一致。
+
+## 尚需推进
+
+1. 逐行复核 OpenAI 论文第 2 节删边与传递锦标赛 blow-up 的每个不等式，确保第 22–26 节讲义没有省略条件；把关键不变量与 Lean 声明一一映射。
+2. δ=2/3 的数学与 Lean 工作已完成；如继续强化，应先核对既有论文与项目 Lean 结果，不把 δ=4 已有定理形式化重复宣称为新结果。
+3. 继续只读跟踪八条开放 PR。当前网络下 Git CLI 推送重置失败，GitHub MCP API 能读但该连接器没有工作流/census 下载工具；本轮尚未推送仓库更新。
+
+## 本地交付
+
+- 讲义：[`lecture-06.md`](lecture-06.md)
+- δ=4 已知定理的 Lean 形式化记录：[`DELTA4-COMPLETION.md`](DELTA4-COMPLETION.md)
+- OpenAI 固定版本复编审计：[`../../verification/openai-snc-adc7f124/report.json`](../../verification/openai-snc-adc7f124/report.json)
+- 讲义纠错和状态刷新本身没有新增 Lean 证明或平台提交。

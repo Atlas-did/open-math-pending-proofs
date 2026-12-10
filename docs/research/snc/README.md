@@ -3,6 +3,7 @@
 This folder preserves the local SNC study sources and human-readable explanations.
 
 - [Lecture 06](lecture-06.md): handwritten δ=2/3 arguments and exposition of the reported 2026 OpenAI preprint.
+- [2026-12-10 maintenance note](maintenance-2026-12-10.md): corrected exposition, exact current platform snapshot, and the next proof-audit task.
 - [δ=3 progress](delta-three-progress.md): exact formalized statements and remaining work.
 - `lean/DeltaOne.lean`, `lean/DeltaTwo.lean`, `lean/DeltaThree.lean`: independently compiled files using Lean 4.36 and Mathlib; their shared global definitions mean they should be compiled separately.
 - [Audit](../../verification/snc-2026-12-09/report.json): exact source hashes, exit codes and printed axioms.
