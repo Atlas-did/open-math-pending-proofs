@@ -1,4 +1,13 @@
-# Submission status — 2026-12-10 (GitHub heads 05:56 UTC; profile 05:59 UTC)
+# Submission status — 2026-12-10 (GitHub heads 07:23 UTC; profile 05:59 UTC)
+
+## GitHub refresh — 2026-12-10 07:23 UTC
+
+All eight tracked open PRs remain open at unchanged exact heads; each has zero
+check runs, zero commit statuses, and combined status `pending`. Heads were
+checked both before and after the status queries. This is neither acceptance
+nor rejection. [Exact-head snapshot](platform/pr-maintenance-2026-12-10-0723.json).
+The profile remains the separate 05:59 UTC browser observation below; no new
+census artifact or account credit was fetched in this GitHub-only refresh.
 
 ## GitHub refresh — 2026-12-10 05:56 UTC
 

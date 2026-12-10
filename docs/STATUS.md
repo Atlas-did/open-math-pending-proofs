@@ -1,8 +1,8 @@
 # Status Report (updated 2026-12-10)
 
-At 05:56 UTC on 2026-12-10, all eight open PRs still had zero check runs and
+At 07:23 UTC on 2026-12-10, all eight open PRs still had zero check runs and
 zero commit statuses; their heads were unchanged across the query. This GitHub
-[snapshot](platform/pr-maintenance-2026-12-10.json) did not refresh platform
+[snapshot](platform/pr-maintenance-2026-12-10-0723.json) did not refresh platform
 credit or the census. A 05:59 UTC read-only profile refresh confirms 1 verified
 proof / 8 points / 0 roots / 0 statements in review; see
 [profile snapshot](platform/ego-profile-2026-12-10.json). The [SNC lecture](research/snc/lecture-06.md) now corrects

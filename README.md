@@ -10,7 +10,7 @@ archived here with verification evidence; submission and credit status are track
 
 ## Current work (2026-12-10)
 
-- [PR maintenance at 05:56 UTC](docs/platform/pr-maintenance-2026-12-10.json): eight PRs open, each with zero check runs and zero commit statuses. The [05:59 profile refresh](docs/platform/ego-profile-2026-12-10.json) confirms 1 verified proof / 8 points / 0 roots; the profile's 7 sent PRs and GitHub's 8 tracked open PRs have different scopes. No new census verdict was fetched.
+- [PR maintenance at 07:23 UTC](docs/platform/pr-maintenance-2026-12-10-0723.json): eight PRs open, each with zero check runs and zero commit statuses. The [05:59 profile refresh](docs/platform/ego-profile-2026-12-10.json) confirms 1 verified proof / 8 points / 0 roots; the profile's 7 sent PRs and GitHub's 8 tracked open PRs have different scopes. No new census verdict was fetched.
 - [SNC maintenance note](docs/research/snc/maintenance-2026-12-10.md) records the corrected lecture, Lean audit boundary and next paper-reading task.
 - [SNC deletion and pruning audit](docs/research/snc/deletion-audit-2026-12-10.md) spells out the deletion-potential increment, block-count estimates, pruning cost and exact Lean-module mapping.
 - This 18-file research snapshot was published to [oma-pending-proofs](https://github.com/Atlas-did/oma-pending-proofs/commit/a1c1edd105339894a5d2ad7e21a2714ce36b61c8) and mirrored to [open-math-pending-proofs](https://github.com/Atlas-did/open-math-pending-proofs/commit/dd21ae9d18f91cf1d4ca5ecee97d38589edc2190) using the GitHub MCP API after Git transport reset.
