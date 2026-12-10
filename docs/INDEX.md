@@ -21,8 +21,11 @@
   与 [Erdős–Gyárfás 审计](research/erdos-gyarfas-audit/README.md) 是当前入口。
 - SNC 主线：[第 06 讲及 Lean 复编说明](research/snc/lecture-06.md)、
   [删弧/blow-up/剪枝逐项审计](research/snc/deletion-audit-2026-12-10.md)、
-  [维护日志](research/snc/maintenance-2026-12-10.md)。最新 PR/census 快照：
-  [07:41 UTC](platform/pr-maintenance-2026-12-10-0741.json)。
+  [匹配—秩续篇](research/snc/matching-rank-pruning-2026-12-10.md)、
+  [维护日志](research/snc/maintenance-2026-12-10.md)。最新 PR 精确 head：
+  [10:42–10:46 UTC](platform/pr-maintenance-2026-12-10-1042-1046.json)；最新 batch census：
+  [07:41 UTC](platform/pr-maintenance-2026-12-10-0741.json)，profile：
+  [10:53 UTC](platform/ego-profile-2026-12-10-1053.json)。
 - 新补完 Erdős 382 间隔 9–12 的证书；间隔 ≥13 仍开放。
 - Lehmer 主工程与成果副本各有 70 个根目录 Lean 源文件；results/ 的 20 个导出另计。
 - A037225 新推论：合数反例 ω≥8，商二正整数解满足 512∣n−1。完整猜想未解决。
@@ -33,6 +36,7 @@
 - [Corrádi–Kátai and Sheffield–Xi source audit](research/candidates/CK-Sheffield-review-2026-12-10.md).
 - [Sheffield–Xi candidate status](research/candidates/sheffield-xi-2026-12-10.md): prior result found; withdrawn from new-target list.
 - [Sheffield–Xi finite-witness verification](verification/sheffield-a4-2026-12-10/README.md): pinned local build and axiom receipt.
+- [SNC matching–rank pruning audit](research/snc/matching-rank-pruning-2026-12-10.md): secondary matching minimality, shared polynomial variables, kernel lifts and the final cardinality ledger.
 
 新增工程证据：[104 点证书复编](verification/eg-devallibus104-2026-12-09/README.md)、
 [168 点有限可行性评估](verification/eg-168-feasibility-2026-12-09/README.md)、
