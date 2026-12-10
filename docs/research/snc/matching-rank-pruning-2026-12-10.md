@@ -154,6 +154,52 @@ k+\ell+t\le |Z|+|H|,
 
 最后，有限二部图的最大匹配—最小顶点覆盖定理给大小同为 `≤|Z|+|H|` 的顶点覆盖。删除覆盖中对应的原 R、C 成员即可剪枝；原本无冲突的成员在增广图里是孤点，会自动保留。若 q 个 Z 点删后未被剩余成员覆盖，则至少 `|Z|−q` 个角副本进入顶点覆盖，所以删除的原成员数 ≤ `|H|+q`，正是剪枝引理费用。
 
+## 6. 从角数界闭合到极值矛盾
+
+前面的剪枝结论还要接上论文第 4 节的极值目标。令 `W=X×X`，
+
+\[
+d=|W|-|F_1P|-|F_2Q|,
+\]
+
+并在包含对角线、且 `F₁P∩F₂Q=∅` 的相容族对中最大化
+
+\[
+\operatorname{obj}(P,Q)=|P|+|Q|+d.
+\]
+
+把 P 的列、Q 的行分别代入严格子集增长不等式并求和：
+
+\[
+|P|+|F_1^2P|<2|F_1P|,\qquad
+|Q|+|F_2^2Q|<2|F_2Q|.
+\]
+
+取剪枝输入 `R=W\\F_2²Q`、`C=W\\F_1²P`，于是
+
+\[
+|R|+|C|=2|W|-|F_2^2Q|-|F_1^2P|>|P|+|Q|+2d. \tag{6}
+\]
+
+每条 R–C 冲突 `(p,j),(i,s)` 有 `p→i`、`s→j`。若其另一角 `(p,s)` 在 `F₁P`，沿 `p→i` 会推出 `(i,s)∈F₁²P`，与 `(i,s)∈C` 矛盾；若 `(p,s)∈F₂Q`，沿 `s→j` 会推出 `(p,j)∈F₂²Q`，与 `(p,j)∈R` 矛盾。因此 `H⊆W\\(F₁P∪F₂Q)`，故 `|H|≤d`。
+
+令 `d′` 是剪枝后未覆盖的 Z 点数。剪枝费用 ≤`|H|+d′≤d+d′`，而输出族仍含对角线，故仍是极值问题中的 admissible pair。于是
+
+\[
+\begin{aligned}
+|P′|+|Q′|+d′
+&\ge |R|+|C|-(d+d′)+d′\\
+&>|P|+|Q|+2d-d\\
+&=|P|+|Q|+d,
+\end{aligned}
+\]
+
+与极大性矛盾。这样剪枝引理的“未覆盖角”费用并没有丢掉；它恰好在目标函数里抵消，剩余一个严格增益。
+
+Lean 对照：`ExtremalImages.strict_leftImage_growth` / `strict_rightImage_growth` 求和得到坐标像界；`ExtremalContradiction.complement_gain` 组装 (6)；`ExtremalCounting.objective_lt_of_pruning` 把费用不等式化为目标严格增大；`ExtremalContradiction.no_strictSubsetGrowth_of_pruning` 用极值矛盾收尾。
+
+具体接口是 `PruningDefinitions.PruningResult`；其中 `deletion_bound` 显式保留“旧 H 角数 + 新未覆盖 Z 数”这两项费用。
+
 ## 可手算检查
 
 这条链最关键的两个计数是：
