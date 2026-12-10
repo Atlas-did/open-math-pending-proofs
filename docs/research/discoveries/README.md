@@ -16,7 +16,7 @@
 | --- | --- | --- | --- |
 | D001 | Lehmer：ω≥8 初等证明与模 5 排除族 | notes/LEHMER-SUMMARY.md | **已否**（Cohen–Hagis ω≥14） |
 | D002 | EG：4/8/16-free 的 24→104 跳变 | work/eg-review-2026-12-09 | 进行中（已独立复算） |
-| D003 | 平台“难度”是相对百分位，不是绝对难度 | work/platform-screening-2026-12-10 | 已确认（方法性观察） |
+| D003 | 平台“难度”字段是常数，level 不能当难度 | work/platform_screen/open_all_top600.json | 已确认（快照层面） |
 
 ## 规则
 
