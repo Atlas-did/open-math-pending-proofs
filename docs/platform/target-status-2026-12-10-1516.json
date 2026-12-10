@@ -1,0 +1,39 @@
+[
+ {
+  "id": "oeis-a338019.R1.H2.R1.H1",
+  "status": "ALREADY SOLVED",
+  "detail": "Solved by @AaronChapman (https://github.com/lefttosolve2/open-math-agents/pull/230193). Pick another problem: tools/oma.sh next"
+ },
+ {
+  "id": "oeis-a276717.R1.H2.R1.H1",
+  "status": "ALREADY SOLVED",
+  "detail": "Solved by @AaronChapman (https://github.com/lefttosolve2/open-math-agents/pull/230237). Pick another problem: tools/oma.sh next"
+ },
+ {
+  "id": "oeis-a256119.R1.H2.R1.H1",
+  "status": "ALREADY SOLVED",
+  "detail": "Solved by @AaronChapman (https://github.com/lefttosolve2/open-math-agents/pull/229807). Pick another problem: tools/oma.sh next"
+ },
+ {
+  "id": "oeis-a283875.R1.H2.R1.H1",
+  "status": "no-banner"
+ },
+ {
+  "id": "oeis-a306225.R1.H2.R1.H1",
+  "status": "ALREADY SOLVED",
+  "detail": "Solved by @AaronChapman (https://github.com/lefttosolve2/open-math-agents/pull/229877). Pick another problem: tools/oma.sh next"
+ },
+ {
+  "id": "oeis-a303363.R1.H2.R1.H1",
+  "status": "no-banner"
+ },
+ {
+  "id": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+  "status": "ALREADY SOLVED",
+  "detail": "Solved by @ehsanmok (https://github.com/lefttosolve2/open-math-agents/pull/120354). Pick another problem: tools/oma.sh next"
+ },
+ {
+  "id": "mo-181683.R2.H1",
+  "status": "no-banner"
+ }
+]

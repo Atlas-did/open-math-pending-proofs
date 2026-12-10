@@ -21,3 +21,15 @@ python target_flags.py <problem-id> [...]
 - 其余 9 条无标记
 
 结论：脚本只能筛掉最明显的平凡目标；`short` 必须人工复核。
+
+
+## target_status.py
+
+```
+python target_status.py <id> [...]
+```
+
+读取 `== STATUS:` 横幅，输出 `ALREADY SOLVED` 或 `no-banner`。
+用于判断自己的 PR 目标是否已被别人合并解掉。
+2026-12-10 对 8 条 tracked target 的结果见
+`docs/platform/target-status-2026-12-10-1516.json`。
