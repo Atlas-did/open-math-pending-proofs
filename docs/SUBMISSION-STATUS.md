@@ -183,3 +183,17 @@ each by a **merged** PR from another contributor:
 Our corresponding PRs remain open but cannot earn credit for these superseded
 targets. The remaining three tracked targets (oeis-a283875, oeis-a303363,
 mo-181683) show no `ALREADY SOLVED` status at this check.
+
+
+## Live-target status — 2026-12-10 15:30 UTC
+
+The three targets without an `ALREADY SOLVED` banner were re-read:
+
+| PR | target | head | combined status | statuses |
+| --- | --- | --- | --- | --- |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | bb96483a | pending | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | 920819ae | pending | 0 |
+| 190196 | mo-181683.R2.H1 | f4c4ba14 | pending | 0 |
+
+No verdict yet. The other five tracked targets remain superseded by merged
+PRs (see the 15:16 UTC section).
