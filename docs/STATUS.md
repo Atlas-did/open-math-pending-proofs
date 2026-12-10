@@ -1,4 +1,11 @@
-# Status Report (updated 2026-12-10)
+# Status Report (updated 2026-12-11)
+
+## Latest continuation — 2026-12-11 Shanghai time
+
+- Miklós `k=5`: every degree-matrix orbit for `n=11..14` is covered (`2, 11, 54, 347` classes). Positive edge certificates independently pass degree, tree, caterpillar and edge-disjoint checks; the all-path class at `n=13,14` uses paper Lemma 2.4. This is finite computational evidence, not a general proof. See the [certificate archive](research/candidates/miklos-k5-finite-2026-12-11/README.md).
+- A direct `n=15` enumeration probe exceeded five minutes without finishing. No partial count was produced; improve enumeration/checkpointing before restarting.
+- GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
+- The two repository remotes contain the `k=5,n=11..14` certificate commit and the `n=15` enumeration-limit note. The workspace manifest verifies 3176 files with zero missing, changed or unlisted entries.
 
 
 Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked

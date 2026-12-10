@@ -211,3 +211,28 @@ banner read remains 15:16 UTC, and the latest profile read remains 14:18 UTC.
 | 227680 | oeis-a283875.R1.H2.R1.H1 | open | `bb96483a5fb42c4da500f67414ab2db2456c0971` | pending | 0 |
 | 227672 | oeis-a303363.R1.H2.R1.H1 | open | `920819aefc34780978c4b57cf66f80b2eff72f3e` | pending | 0 |
 | 190196 | mo-181683.R2.H1 | open | `f4c4ba14074b7dd007b88e51bb708e31f7459745` | pending | 0 |
+
+
+## GitHub MCP refresh — 2026-12-10 18:25 UTC
+
+Read-only `get`, `get_status`, and `get_check_runs` calls re-read all eight
+tracked PRs. **All eight GitHub PRs remain open** at the same exact heads;
+each has combined status `pending`, zero commit statuses, and zero check runs.
+This GitHub PR state does not mean all eight target steps remain available:
+the latest platform target-banner read is still 15:16 UTC and marked five
+targets `ALREADY SOLVED` by other merged PRs. Target banners and profile were
+not re-read in this refresh. No PR was closed and no submission or account
+write was made.
+
+| PR | target | state | exact head | combined | statuses | checks |
+| --- | --- | --- | --- | --- | ---: | ---: |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | open | `bb96483a5fb42c4da500f67414ab2db2456c0971` | pending | 0 | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | open | `920819aefc34780978c4b57cf66f80b2eff72f3e` | pending | 0 | 0 |
+| 190196 | mo-181683.R2.H1 | open | `f4c4ba14074b7dd007b88e51bb708e31f7459745` | pending | 0 | 0 |
+| 227709 | oeis-a338019.R1.H2.R1.H1 | open | `205dc4123679a3e8499d04fdbd107cd940d71916` | pending | 0 | 0 |
+| 227704 | oeis-a276717.R1.H2.R1.H1 | open | `5e20fb1074da939f546c2d34efdc9d68c2510e5a` | pending | 0 | 0 |
+| 227697 | oeis-a256119.R1.H2.R1.H1 | open | `42ff2f6f5f70eba2aab94f7903a9b058335b37ef` | pending | 0 | 0 |
+| 227679 | oeis-a306225.R1.H2.R1.H1 | open | `3933e2b557d26642ecfbe193b1c2826a06fc5b9b` | pending | 0 | 0 |
+| 190983 | Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | open | `242da3633015f08d65b3d2bd550d33969fb41b94` | pending | 0 | 0 |
+
+Machine-readable receipt: [2026-12-11 Shanghai-time refresh](platform/pr-maintenance-2026-12-11-1825.json).

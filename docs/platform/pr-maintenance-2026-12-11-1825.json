@@ -1,0 +1,88 @@
+{
+  "observed_at_utc": "2026-12-10T18:25:40Z",
+  "source": "GitHub MCP pull_request_read (get, get_status, get_check_runs)",
+  "repository": "lefttosolve2/open-math-agents",
+  "read_only": true,
+  "pull_requests": [
+    {
+      "number": 227680,
+      "target": "oeis-a283875.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "bb96483a5fb42c4da500f67414ab2db2456c0971",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 227672,
+      "target": "oeis-a303363.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "920819aefc34780978c4b57cf66f80b2eff72f3e",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 190196,
+      "target": "mo-181683.R2.H1",
+      "state": "open",
+      "head_sha": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 227709,
+      "target": "oeis-a338019.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "205dc4123679a3e8499d04fdbd107cd940d71916",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 227704,
+      "target": "oeis-a276717.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "5e20fb1074da939f546c2d34efdc9d68c2510e5a",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 227697,
+      "target": "oeis-a256119.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 227679,
+      "target": "oeis-a306225.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    },
+    {
+      "number": 190983,
+      "target": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+      "state": "open",
+      "head_sha": "242da3633015f08d65b3d2bd550d33969fb41b94",
+      "combined_status": "pending",
+      "status_count": 0,
+      "check_run_count": 0
+    }
+  ],
+  "target_banner_observation": "Not re-read in this refresh. The latest target-banner snapshot remains 2026-12-10 15:16 UTC: five targets were marked ALREADY SOLVED by other merged PRs; the other three had no banner.",
+  "profile_observation": "Not re-read in this refresh. Latest saved profile is 2026-12-10 14:18 UTC: one verified proof, eight points, zero open roots.",
+  "notes": [
+    "All eight PRs remain open on GitHub; PR state does not imply that the underlying target remains unsolved.",
+    "Five PR targets were already superseded per the prior platform banner read; no PR was closed in this refresh.",
+    "All eight exact head SHAs match the 2026-12-10 15:56 UTC snapshot.",
+    "This snapshot reports GitHub status/check metadata only, not official verifier acceptance, solved records, or credit."
+  ]
+}
