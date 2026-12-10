@@ -142,3 +142,18 @@ Markström 的 24 点图是 4/8-free 近失，但含 C16；de Vallibus 给出了
 | 32 | 7,027,813 | **13** | 0 |
 
 观察：C4/C8-free 本身已经极稀有（24 阶唯一，26 阶为零），而这 1+0+8+2+13 = 24 个图全部含 C16。n=32 的 c8free 已按 64 片完整重计，逐片计数与更新后的过滤器源码已归档到 `eg-search/c8free-counts.json` 与 `eg-search/filter.c`。
+
+
+## 论文声称核对（2026-12-10）
+
+对 de Vallibus 104 图的独立核对：
+
+| 声称 | 复算 |
+| --- | --- |
+| n=104, m=156 | 一致 |
+| F=54 | Euler 公式一致 |
+| κ=3 | 一致 |
+| Aut=4（V4） | `GraphMatcher` 数到 4 个自同构，一致 |
+| C4=C8=C16=0 | 一致 |
+
+记录：`eg-search/devallibus-claims-check.json`。
