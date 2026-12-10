@@ -19,6 +19,10 @@
   四组来自不同运行，未声称一次新的 99 条统一重编。
 - [跨平台最新报告](PROGRESS-2026-12-09.md)、[研究方向核对](REVIEW-2026-12-09.md)
   与 [Erdős–Gyárfás 审计](research/erdos-gyarfas-audit/README.md) 是当前入口。
+- SNC 主线：[第 06 讲及 Lean 复编说明](research/snc/lecture-06.md)、
+  [删弧/blow-up/剪枝逐项审计](research/snc/deletion-audit-2026-12-10.md)、
+  [维护日志](research/snc/maintenance-2026-12-10.md)。最新 PR/census 快照：
+  [07:41 UTC](platform/pr-maintenance-2026-12-10-0741.json)。
 - 新补完 Erdős 382 间隔 9–12 的证书；间隔 ≥13 仍开放。
 - Lehmer 主工程与成果副本各有 70 个根目录 Lean 源文件；results/ 的 20 个导出另计。
 - A037225 新推论：合数反例 ω≥8，商二正整数解满足 512∣n−1。完整猜想未解决。

@@ -1,4 +1,19 @@
-# Submission status — 2026-12-10 (GitHub heads 07:23 UTC; profile 05:59 UTC)
+# Submission status — 2026-12-10 (GitHub + census 07:41 UTC; profile 05:59 UTC)
+
+## GitHub and census refresh — 2026-12-10 07:41 UTC
+
+All eight tracked open PRs remain open at unchanged exact heads. Each has zero
+individual check runs/statuses and combined status `pending`; this means no
+individual check result, not failure. The batch workflow #48486955922 completed
+successfully at 07:41:45 UTC. Its 07:34 UTC `bcensus` artifact #16373446318
+(SHA-256 `65beb595…`) includes #190983's exact head in `done.tsv` and
+`recheck.tsv`; the artifact supplies no new `accepted` verdict for that head.
+The seven other tracked heads are absent from this census. Absence from one
+snapshot is not rejection or permanent exclusion. [Full exact-head and census
+snapshot](platform/pr-maintenance-2026-12-10-0741.json).
+
+The profile is still the separate 05:59 UTC observation: one verified proof,
+eight points, zero open roots. No later profile read was made.
 
 ## GitHub refresh — 2026-12-10 07:23 UTC
 
@@ -15,7 +30,7 @@ The eight tracked open PRs were independently re-read before and after their
 check and combined-status queries. All stayed open at the same exact heads;
 each returned zero check runs and zero commit statuses, with combined status
 `pending`. This is neither acceptance nor a rejection. [Exact-head evidence](platform/pr-maintenance-2026-12-10.json).
-An Ego Browser read-only refresh at 05:59 UTC confirms 1 verified proof / 8 points /
+The Ego Browser read-only refresh at 05:59 UTC confirms 1 verified proof / 8 points /
 0 open roots / 0 statements in review. The public profile lists 9 linked PRs
 (7 sent, 2 merged); GitHub has 8 tracked open and 2 merged mathematical PRs, so
 these counts use different scopes. No new census artifact was inspected. See
