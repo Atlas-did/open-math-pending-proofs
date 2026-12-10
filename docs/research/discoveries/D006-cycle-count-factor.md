@@ -46,3 +46,19 @@
 | Rehwaldt 168 | 0 | 0 | 0 |
 
 三张图全部通过。
+
+
+## 冒烟测试脚本（2026-12-10）
+
+`eg-search/selftest.sh`：用仓库内的 5 个小图（cube/Petersen/Markström/104/168）跑
+
+- filter 对照：cube 被 C4 拒、Petersen 被 C8 拒、Markström 被 C16 拒
+- `check_counts.py` 双法交叉断言
+
+实测输出：
+
+```
+total 1 c4free 0 c8free 0 hits 0   (cube)
+total 1 c4free 1 c8free 0 hits 0   (Petersen)
+total 1 c4free 1 c8free 1 hits 0   (Markström)
+```
