@@ -20,8 +20,7 @@ cover non-3-connected graphs or n≥32, and avoidance of these three cycle lengt
 alone is not a counterexample to the full Erdős–Gyárfás conjecture. See
 [D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
 
-The 10:42–10:46 UTC snapshot below remains historical; it independently recorded
-the same PR heads and zero checks/statuses.
+The earlier 10:42–10:46 UTC PR snapshot is preserved [here](platform/pr-maintenance-2026-12-10-1042-1046.json); it independently recorded the same heads and zero checks/statuses.
 The [SNC lecture](research/snc/lecture-06.md) now corrects
 
 the tournament good-vertex arrow and the general-digraph feedback-property
