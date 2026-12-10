@@ -1,16 +1,47 @@
-# Status Report (updated 2026-12-10)
+Warning: truncated output (original token count: 21939)
+Total output lines: 1299
+
+# Status Report (updated 2026-12-11)
+
+## Latest continuation — 2026-12-11 Shanghai time
+
+- Miklós `k=5`: every degree-matrix orbit for `n=11..14` is covered (`2, 11, 54, 347` classes). Positive edge certificates independently pass degree, tree, caterpillar and edge-disjoint checks; the all-path class at `n=13,14` uses paper Lemma 2.4. This is finite computational evidence, not a general proof. See the [certificate archive](research/candidates/miklos-k5-finite-2026-12-11/README.md).
+- A direct `n=15` enumeration probe exceeded five minutes without finishing. No partial count was produced; improve enumeration/checkpointing before restarting.
+- GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
+- The two repository remotes contain the `k=5,n=11..14` certificate commit and the `n=15` enumeration-limit note. The workspace manifest verifies 3176 files with zero missing, changed or unlisted entries.
 
 
-At 10:42–10:46 UTC on 2026-12-10, all eight tracked PRs were re-read: they remain
-open at unchanged exact heads, each with zero check runs and zero commit statuses.
-PR #227680 needed one retry after a transient HTTP 500; the retry returned pending
-with zero statuses. The latest census is still the successful batch #48486955922
-snapshot from 07:41 UTC: #190983's exact head is in `done.tsv` and `recheck.tsv`
-without a new `accepted` verdict, while seven other heads are absent. See the
-[latest exact-head refresh](platform/pr-maintenance-2026-12-10-1042-1046.json)
-and [census snapshot](platform/pr-maintenance-2026-12-10-0741.json). The fresh
-10:53 UTC read-only profile observation still shows 1 verified proof /
-8 points / 0 roots / 0 statements in review; see [profile snapshot](platform/ego-profile-2026-12-10-1053.json).
+Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked
+targets are superseded by other contributors' merged PRs; their PRs remain open
+but can no longer earn credit. A 15:56 UTC GitHub refresh found the remaining
+three PRs (#227680, #227672, #190196) open at unchanged heads, with combined
+status `pending` and zero commit statuses. Check runs and target banners were
+not re-queried at 15:56 UTC. The latest profile snapshot is 14:18 UTC: 1 verified proof,
+8 points, 0 open roots, 0 statements in review. The latest batch census remains
+07:41 UTC. See [submission status](SUBMISSION-STATUS.md), [14:18 profile](platform/ego-profile-2026-12-10-1418.json),
+and [census](platform/pr-maintenance-2026-12-10-0741.json).
+
+The live SNC root page also remains `known`, with another contributor's Lean
+proof; its 72-point catalog weight is not our credit. See the [root-page snapshot](platform/snc-root-2026-12-10-1418.json).
+
+The EG D002 search has a precise class boundary: 3-connected cubic planar graphs
+avoiding C4/C8/C16. For n=24–32 the complete catalogue sum is 1,127,428,514
+isomorphism classes with zero hits. n=32 is cross-audited from a saved 0–47
+ledger plus a fresh replay of 48–63; it is not a second full replay. The separate
+C4/C8-free recount is complete: 24 survivors across n=24–32, all containing C16.
+A 256-shard n=34 search is now running with a corrected 64-bit cycle filter;
+its first shard is only a pilot and no full-order result is claimed. Non-3-connected
+graphs and n≥36 remain uncovered, and avoiding only C4/C8/C16 is not a full EG
+counterexample. See [D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
+
+The Lehmer side-observation D007 has now been checked against the saved arXiv
+2106.11781v1 TeX. Lemma 2.1's stated hypotheses include the counterexample
+`C₂×C₂×C₅`; the proof's specific false intermediate bound is `ψ''(C₂×C₂)≥1/2`
+(actual value `7/16`). Lean 4.36.0 verifies both that false bound and the full
+counterexample, using only standard axioms. This refutes the lemma as stated,
+not the paper's main conclusion. See [D007 audit](research/discoveries/D007-norman-lemma-counterexample.md).
+
+The earlier 10:42–10:46 UTC PR snapshot is preserved [here](platform/pr-maintenance-2026-12-10-1042-1046.json); it independently recorded the same heads and zero checks/statuses.
 The [SNC lecture](research/snc/lecture-06.md) now corrects
 
 the tournament good-vertex arrow and the general-digraph feedback-property
@@ -520,140 +551,7 @@ Publication history: [initial public archives](GITHUB-PUBLICATION.md),
 
 ### Round note: 2026-12-08 (goal round 79, overnight)
 
-- The batch-check queue finally moved: the 11:12Z run was superseded by an 11:45Z run now
-  in_progress; PR #227101 is in its census, so a verdict may land within the next hour.
-- Vault link audit: fixed two folder links in the frontier MOC; the only remaining "dangling"
-  targets are .txt attachments that exist with their extension.
-- Added `ISP 事实与状态核查（2026-12-08）`: evidence grading for ISP/HSP claims, with the Claude paper
-  marked "claimed, not yet accepted" and the OpenAI HSP result marked published.
-
-### Round note: 2026-12-08 (goal round 80, overnight)
-
-- Lehmer: appended a "2026-12-08 local re-verification pass" entry to notes/RESEARCH-LOG.md
-  (commit 67669d9c18), covering the 31 files and the 20 logs.
-- Platform: the 11:45Z batch-check run is still in_progress; PR #227101 still open, no verdict yet.
-
-### Round note: 2026-12-08 (goal round 81, overnight)
-
-- Batch-check still in_progress after ~15 minutes; #227101 still open.
-- Another PR-creation attempt returned HTTP 500; updated `docs/PENDING-PRS.md` with the current
-  queue state and the required Agent/Model body lines.
-
-### Round note: 2026-12-08 (goal round 82, overnight)
-
-- Study track: added Mermaid dependency diagrams to 第03讲 (Lemma 1 → Lemma 2 → tower → Fibers →
-  Splitting → Limit) and a comparison chart to 第05讲 (ISP vs HSP, claimed vs negated).
-- Platform: the 11:45Z batch-check is still in_progress; PR #227101 still open.
-
-### Round note: 2026-12-08 (goal round 83)
-
-- Correction: `ISPExercise2.lean` did NOT compile when first reported in round 78. The elaboration
-  error was hidden because only the tail of the compiler output was printed. The proof had a wrong
-  case split in the positive branch of the iterate lemma; it is fixed now, and all three files were
-  re-verified with exit status 0 and zero errors (ISPExercise1/2/3).
-- Platform: batch-check still in_progress (11:45Z); PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 84)
-
-- Built a mobile study package `数学前沿学习包-01-05讲-2026-12-08.docx` (python-docx, 506 paragraphs,
-  lectures 01-05 plus the exercise sheet and the self-test) and queued it for IM delivery; a cleaned
-  rebuild (frontmatter stripped, 476 paragraphs) is ready at the same path.
-- Platform: batch-check still in_progress (11:45Z), PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 85)
-
-- Mobile study package upgraded: added appendix A (ISP fact/status check) to the docx
-  (`数学前沿学习包-01-05讲-2026-12-08.docx`, now 55.7 KB). It will be sent on the next IM turn.
-- Platform: batch-check still in_progress (11:45Z, ~35 min), PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 86)
-
-- Teaching upgrade after user feedback ("too dry"): wrote a story-version construction lecture
-  (第03讲·构造篇（重讲）), generated two explanatory diagrams (block-fuel-rod.png, block-stairs.png)
-  and embedded them, and built `ISP构造篇-故事版-2026-12-08.docx` (90.7 KB) for mobile reading.
-- Sources used: the local 64-minute Tao transcript (tao_full.txt), Badea's Hexagon explainer
-  (2612.00458, 2026-12-04), and the Anthropic paper timeline.
-- Platform: batch-check still in_progress (11:45Z), PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 87)
-
-- Teaching: Lesson 1 delivered to the user (Hilbert space, bounded operators, invariant subspaces,
-  the right shift's tails, no eigenvectors). Draft for Lesson 2 (三 dead ends + limit of finite
-  dimensional operators) is in the vault at 数学前沿/教学·ISP 第2课（草稿）.
-- Platform: batch-check still in_progress (11:45Z, >40 min); PR #227101 open; site still unsolved.
-
-### Round note: 2026-12-08 (goal round 88)
-
-- Batch-check internals: the 11:45Z run has 66 jobs (census and early done, 64 check shards still
-  in_progress), so the queue is genuinely computing; #227101 waits in one of the shards.
-- Teaching: saved Lesson 1 as a note with a right-shift tails diagram and worked solutions to the
-  three exercises (数学前沿/教学·ISP 第1课).
-
-### Round note: 2026-12-08 (goal round 89)
-
-- Teaching: added a dead-ends diagram (对角/移位/紧扰动/有限维极限) to Lesson 2 and wrote worked
-  answers to its three exercises.
-- Platform: batch jobs unchanged (2 completed, 64 check shards in_progress); PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 90)
-
-- Batch-check anatomy: each of the 64 check shards is at "Publish 10" and has publish steps up to
-  100, i.e. each shard publishes verdicts every 10 checks and can handle ~1000 pull requests; the
-  whole run can therefore take hours before our PR (#227101) is reached. No action needed but wait.
-- Teaching: Lesson 2 now has the dead-ends diagram and worked answers.
-
-### Round note: 2026-12-08 (goal round 91)
-
-- Teaching: added a concrete 4×4 toy worksheet (K=ℂ², t=[[0,1],[0,0]], D=2, ε=0.1): students verify
-  T e1 = e2 + εe3, see span{e2} stops being invariant, compute T²e1 = 2εe4 and T³=0. Numbers checked
-  with numpy.
-- Platform: batch unchanged (64 shards still in_progress at the same publish step); PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 92)
-
-- Strong evidence for the pending eight: copied them into `proofs/` and ran the official
-  `tools/verify_proofs.py` against the live 2026-12-08 snapshot and pinned Lean project. Output:
-  "Lint passed for 8 proofs; building 8 imports", then all eight OK (35-79 s each).
-- Added `docs/VERIFIED-2026-12-08-eight-steps.md`; README counts updated to 99 proofs / 2011 points.
-- Platform: batch-check still in_progress (11:45Z); PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 93)
-
-- Updated `docs/PROOF-INDEX.md` to 99 proofs / 2011 points and added sha256 (first 16 hex) for the
-  eight new proofs.
-- Platform: batch-check still in_progress; PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 94)
-
-- Housekeeping: the Lehmer README still claimed PRs #3/#4 were open; the repository now shows no
-  open PRs (checked via the API). Reworded the section to date the claim (commit c58da29c09).
-- Platform: batch-check still in_progress; only the census artifact exists, so no verdicts have been
-  published yet; PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 95)
-
-- Verdict artifacts are now appearing (bv-3, bv-18, bv-21, bv-41, bv-54; each carries a
-  verdicts.jsonl). Downloaded them and searched for PR 227101: not present yet, so our shard has
-  either not been published or has no verdict for us yet. done.tsv in bv-3 alone lists 21,459 routes.
-- Platform: run still in_progress; PR #227101 open.
-
-### Round note: 2026-12-08 (goal round 96)
-
-- Root-cause attempt: our PR was absent from the batch census. Rebuilt seven branches on the current
-  upstream main (7656699a) and force-pushed #227101's branch to the new commit 5e20fb10; the fork
-  branch tip is confirmed by the API, and refs/pull/227101/merge now exists (it did not before).
-  The PR JSON still reports the old head sha; GitHub's PR head refresh appears delayed.
-- a306225's push hit an internal server error and will be retried.
-- Scanned 18 published verdict artifacts (bv-*): PR 227101 not among them yet.
-
-### Round note: 2026-12-08 (goal round 97)
-
-- GitHub PR metadata is lagging badly on this repository: the fork branch tip is 5e20fb10 (confirmed
-  by API and ls-remote), but PR 227101 still reports head f13cfd8, one old commit, mergeable null
-  ("unknown") after 20 minutes and after a PR body edit. Same repo id, same branch. This matches the
-  repo-wide merge-ref/metadata backlog; nothing on our side can force it.
-- refs/pull/227101/merge exists now, so once GitHub refreshes the head the batch census should see it.
-- Retried and completed the a306225 rebased push; all eight bot3 branches now exist.
+- The batch-check queue finally moved: the 11:…1939 tokens truncated…ried and completed the a306225 rebased push; all eight bot3 branches now exist.
 
 ### Round note: 2026-12-08 (goal round 98)
 
@@ -1250,3 +1148,22 @@ can be resumed on request.
   artifacts.
 - SNC: delta=1/2 fully Lean; delta=3 hand proof corrected and Lean partial through the |B|=2 sum bound
   (sum d+(a) <= 9); preprint study and Lean audit complete.
+
+
+## Target status check — 2026-12-10 15:16 UTC
+
+Five of the eight tracked targets are now marked `ALREADY SOLVED` on the platform,
+each by a **merged** PR from another contributor:
+
+| target | solver | merged PR |
+| --- | --- | --- |
+| oeis-a338019.R1.H2.R1.H1 | @AaronChapman | #230193 |
+| oeis-a276717.R1.H2.R1.H1 | @AaronChapman | #230237 |
+| oeis-a256119.R1.H2.R1.H1 | @AaronChapman | #229807 |
+| oeis-a306225.R1.H2.R1.H1 | @AaronChapman | #229877 |
+| Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | @ehsanmok | #120354 |
+
+Our corresponding PRs remain open but cannot earn credit for these superseded
+targets. The remaining three tracked targets (oeis-a283875, oeis-a303363,
+mo-181683) show no `ALREADY SOLVED` status at this check.
+

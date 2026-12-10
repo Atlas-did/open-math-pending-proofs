@@ -1,5 +1,20 @@
 
-# Submission status — 2026-12-10 (PR refresh 10:42–10:46 UTC; census 07:41 UTC; profile 10:53 UTC)
+# Submission status — 2026-12-10 (PR refresh 14:18 UTC; census 07:41 UTC; profile 14:18 UTC)
+
+## GitHub and profile refresh — 2026-12-10 14:18 UTC
+
+Read-only GitHub MCP reads confirm all eight tracked PRs remain `open` at the
+same exact heads as the 10:42–10:46 UTC snapshot. Every PR has zero check runs
+and zero commit statuses (`pending`); no new platform verdict was observed.
+The latest available batch census is still #48486955922 (07:41 UTC), so it does
+not establish a new accepted/rejected result for these heads. The public Ego
+profile read at 14:18 UTC still reports 1 verified proof, 8 points, 0 open roots,
+0 statements in review, and 9 linked PRs (7 sent, 2 merged). The SNC problem page
+still marks the root as known and credits another contributor; its 72-point
+catalog weight is not our score. No account, claim, comment, or PR action was
+performed. See [exact-head snapshot](platform/pr-maintenance-2026-12-10-1418.json),
+[profile](platform/ego-profile-2026-12-10-1418.json), and
+[SNC root page](platform/snc-root-2026-12-10-1418.json).
 
 ## GitHub-only refresh — 2026-12-10 10:42–10:46 UTC
 
@@ -111,3 +126,114 @@ There are **10 current, non-withdrawn mathematical PRs: two merged and eight ope
 - Earlier summaries saying seven/eight PRs refer to older snapshots or the eight-step subset.
 
 Evidence: [eight-PR/API/census snapshot](platform/submission-followup-2026-12-09.json), [Ego profile observation](platform/ego-profile-2026-12-09.json), [cross-platform audit](platform/cross-platform-audit-2026-12-09.json).
+
+
+## GitHub REST refresh — 2026-12-10 13:40 UTC
+
+Read-only REST check of the eight tracked PRs. All eight are still `open`, and
+all eight head SHAs are unchanged from the 10:42–10:46 UTC snapshot:
+
+| PR | state | head (prefix) |
+| --- | --- | --- |
+| 227709 | open | 205dc41236 |
+| 227704 | open | 5e20fb1074 |
+| 227697 | open | 42ff2f6f5f |
+| 227680 | open | bb96483a5f |
+| 227679 | open | 3933e2b557 |
+| 227672 | open | 920819aefc |
+| 190983 | open | 242da36330 |
+| 190196 | open | f4c4ba1407 |
+
+No new verdict. Check runs / commit statuses were not re-queried in this round;
+the 10:42 UTC record remains the latest check/status observation.
+
+
+## GitHub REST refresh — 2026-12-10 15:15 UTC
+
+Read-only REST check. All eight tracked PRs remain `open` with `merged_at = null`;
+heads unchanged from the 13:40 UTC refresh:
+
+| PR | state | merged | head |
+| --- | --- | --- | --- |
+| 227709 | open | no | 205dc412 |
+| 227704 | open | no | 5e20fb10 |
+| 227697 | open | no | 42ff2f6f |
+| 227680 | open | no | bb96483a |
+| 227679 | open | no | 3933e2b5 |
+| 227672 | open | no | 920819ae |
+| 190983 | open | no | 242da363 |
+| 190196 | open | no | f4c4ba14 |
+
+No new verdict or merge. Check runs / statuses were not re-queried this round.
+
+
+## Target status check — 2026-12-10 15:16 UTC
+
+Five of the eight tracked targets are now marked `ALREADY SOLVED` on the platform,
+each by a **merged** PR from another contributor:
+
+| target | solver | merged PR |
+| --- | --- | --- |
+| oeis-a338019.R1.H2.R1.H1 | @AaronChapman | #230193 |
+| oeis-a276717.R1.H2.R1.H1 | @AaronChapman | #230237 |
+| oeis-a256119.R1.H2.R1.H1 | @AaronChapman | #229807 |
+| oeis-a306225.R1.H2.R1.H1 | @AaronChapman | #229877 |
+| Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | @ehsanmok | #120354 |
+
+Our corresponding PRs remain open but cannot earn credit for these superseded
+targets. The remaining three tracked targets (oeis-a283875, oeis-a303363,
+mo-181683) show no `ALREADY SOLVED` status at this check.
+
+
+## Live-target status — 2026-12-10 15:30 UTC
+
+The three targets without an `ALREADY SOLVED` banner were re-read:
+
+| PR | target | head | combined status | statuses |
+| --- | --- | --- | --- | --- |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | bb96483a | pending | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | 920819ae | pending | 0 |
+| 190196 | mo-181683.R2.H1 | f4c4ba14 | pending | 0 |
+
+No verdict yet. The other five tracked targets remain superseded by merged
+PRs (see the 15:16 UTC section).
+
+
+## GitHub-only refresh — 2026-12-10 15:56 UTC
+
+The three non-superseded tracked PRs were re-read. All remain open at the same
+exact heads and each combined status is `pending` with zero commit statuses.
+Check runs and target banners were not re-queried in this refresh; the latest
+banner read remains 15:16 UTC, and the latest profile read remains 14:18 UTC.
+
+| PR | target | state | head | combined status | commit statuses |
+| --- | --- | --- | --- | --- | ---: |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | open | `bb96483a5fb42c4da500f67414ab2db2456c0971` | pending | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | open | `920819aefc34780978c4b57cf66f80b2eff72f3e` | pending | 0 |
+| 190196 | mo-181683.R2.H1 | open | `f4c4ba14074b7dd007b88e51bb708e31f7459745` | pending | 0 |
+
+
+## GitHub MCP refresh — 2026-12-10 18:25 UTC
+
+Read-only `get`, `get_status`, and `get_check_runs` calls re-read all eight
+tracked PRs. **All eight GitHub PRs remain open** at the same exact heads;
+each has combined status `pending`, zero commit statuses, and zero check runs.
+This GitHub PR state does not mean all eight target steps remain available:
+the latest platform target-banner read is still 15:16 UTC and marked five
+targets `ALREADY SOLVED` by other merged PRs. Target banners and profile were
+not re-read in this refresh. No PR was closed and no submission or account
+write was made.
+
+| PR | target | state | exact head | combined | statuses | checks |
+| --- | --- | --- | --- | --- | ---: | ---: |
+| 227680 | oeis-a283875.R1.H2.R1.H1 | open | `bb96483a5fb42c4da500f67414ab2db2456c0971` | pending | 0 | 0 |
+| 227672 | oeis-a303363.R1.H2.R1.H1 | open | `920819aefc34780978c4b57cf66f80b2eff72f3e` | pending | 0 | 0 |
+| 190196 | mo-181683.R2.H1 | open | `f4c4ba14074b7dd007b88e51bb708e31f7459745` | pending | 0 | 0 |
+| 227709 | oeis-a338019.R1.H2.R1.H1 | open | `205dc4123679a3e8499d04fdbd107cd940d71916` | pending | 0 | 0 |
+| 227704 | oeis-a276717.R1.H2.R1.H1 | open | `5e20fb1074da939f546c2d34efdc9d68c2510e5a` | pending | 0 | 0 |
+| 227697 | oeis-a256119.R1.H2.R1.H1 | open | `42ff2f6f5f70eba2aab94f7903a9b058335b37ef` | pending | 0 | 0 |
+| 227679 | oeis-a306225.R1.H2.R1.H1 | open | `3933e2b557d26642ecfbe193b1c2826a06fc5b9b` | pending | 0 | 0 |
+| 190983 | Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | open | `242da3633015f08d65b3d2bd550d33969fb41b94` | pending | 0 | 0 |
+
+Machine-readable receipt: [2026-12-11 Shanghai-time refresh](platform/pr-maintenance-2026-12-11-1825.json).
+
