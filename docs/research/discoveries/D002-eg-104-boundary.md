@@ -42,3 +42,22 @@
 ## 状态
 
 进行中（观察已确认，搜索未开始）。
+
+
+## 可复现证书（2026-12-10）
+
+- 脚本：`work/eg-search-2026-12-10/verify_graphs.py`
+- 证书：`docs/research/discoveries/eg-graph-certificate-2026-12-10.json`
+- 方法：networkx DFS 枚举 ≤16 的简单环，按 2L 去重
+
+显式 16-环（Markström 24）：
+
+```
+0-3-23-22-21-16-12-6-5-11-9-15-13-14-19-1-0
+```
+
+## 搜索可行性（本轮）
+
+- 本机无 plantri / nauty geng；有 pysat 1.9
+- 24–40 阶的平面三次图枚举需要生成器；SAT 直接编码 C16 约束的变量数过大
+- 下一步：安装 plantri（或下载 Windows 二进制），再用 ≥4/8/16 过滤

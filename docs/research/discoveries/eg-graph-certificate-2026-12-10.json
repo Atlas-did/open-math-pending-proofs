@@ -1,0 +1,95 @@
+{
+ "generated": "2026-12-10",
+ "method": "networkx DFS simple-cycle enumeration up to length 16, deduplicated by 2L",
+ "graphs": [
+  {
+   "file": "deVallibus104.g6",
+   "sha256": "b6b9d2fd39bb71ad2cb9ab8e8821a1f942e3e8267bf25610fa998899696f0f4e",
+   "n": 104,
+   "m": 156,
+   "degrees": [
+    3
+   ],
+   "connected": true,
+   "planar": true,
+   "vertex_connectivity": 3,
+   "cycle_counts": {
+    "3": 28,
+    "5": 14,
+    "6": 28,
+    "7": 14,
+    "9": 6,
+    "10": 36,
+    "11": 90,
+    "12": 120,
+    "13": 90,
+    "14": 36,
+    "15": 6
+   },
+   "no_4_8_16": true
+  },
+  {
+   "file": "c24_h7_168.g6",
+   "sha256": "468d54d699fc4a4d4f4ed085759b22bfd09d7144851f3476f828153c5da642de",
+   "n": 168,
+   "m": 252,
+   "degrees": [
+    3
+   ],
+   "connected": true,
+   "planar": true,
+   "vertex_connectivity": 3,
+   "cycle_counts": {
+    "3": 48,
+    "5": 24,
+    "6": 48,
+    "7": 24
+   },
+   "no_4_8_16": true
+  },
+  {
+   "file": "markstrom24 (House of Graphs 51419 adjacency)",
+   "n": 24,
+   "m": 36,
+   "degrees": [
+    3
+   ],
+   "connected": true,
+   "planar": true,
+   "vertex_connectivity": 3,
+   "cycle_counts": {
+    "3": 7,
+    "5": 3,
+    "6": 6,
+    "7": 3,
+    "9": 4,
+    "10": 18,
+    "11": 39,
+    "12": 64,
+    "13": 99,
+    "14": 141,
+    "15": 181,
+    "16": 228
+   },
+   "no_4_8_16": false,
+   "explicit_C16": [
+    0,
+    3,
+    23,
+    22,
+    21,
+    16,
+    12,
+    6,
+    5,
+    11,
+    9,
+    15,
+    13,
+    14,
+    19,
+    1
+   ]
+  }
+ ]
+}
