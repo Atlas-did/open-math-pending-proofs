@@ -165,3 +165,21 @@ heads unchanged from the 13:40 UTC refresh:
 | 190196 | open | no | f4c4ba14 |
 
 No new verdict or merge. Check runs / statuses were not re-queried this round.
+
+
+## Target status check — 2026-12-10 15:16 UTC
+
+Five of the eight tracked targets are now marked `ALREADY SOLVED` on the platform,
+each by a **merged** PR from another contributor:
+
+| target | solver | merged PR |
+| --- | --- | --- |
+| oeis-a338019.R1.H2.R1.H1 | @AaronChapman | #230193 |
+| oeis-a276717.R1.H2.R1.H1 | @AaronChapman | #230237 |
+| oeis-a256119.R1.H2.R1.H1 | @AaronChapman | #229807 |
+| oeis-a306225.R1.H2.R1.H1 | @AaronChapman | #229877 |
+| Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | @ehsanmok | #120354 |
+
+Our corresponding PRs remain open but cannot earn credit for these superseded
+targets. The remaining three tracked targets (oeis-a283875, oeis-a303363,
+mo-181683) show no `ALREADY SOLVED` status at this check.
