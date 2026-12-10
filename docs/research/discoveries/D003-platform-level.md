@@ -1,38 +1,29 @@
-# D003 平台“难度”字段不是难度
+# D003 Left to Solve：目录 level 不能直接读成证明工作量
 
-## 来源
+## 来源与可复查快照
 
-- `work/platform_screen/open_all_top600.json`（600 条 open 快照）
-- `work/platform-screening-2026-12-10/README.md`
+- 抓取文件：`D:/MathResearch/work/platform_screen/open_all_top600.json`
+- 固定摘要：[`D003-platform-level.json`](D003-platform-level.json)
+- 抓取脚本：`D:/MathResearch/work/platform_screen/fetch.py`
+- 参数：`kind=open, field=all, sort=easiest, solved=hide, cap=600`
+- 快照元数据：平台报告 `total=15691`，本地只取前 600 条。SHA256：`64936bdbcb4001c87989498f0ffc8ce3047661d16d16506373384a106203d53d`。
 
-## 数据
+## 实际观察
 
-| 字段 | 取值 |
-| --- | --- |
-| `difficulty` | **全部为 37**（600/600） |
-| `level` | 5 (47), 6 (127), 7 (405), 8 (21) |
-| `liveAgents` | 几乎全为 0（均值 0–0.02） |
-| `claimed` | 1/600 ≈ 0.2% |
+在这 600 条 open 快照里：
 
-- `level` 与 `difficulty` 的 Spearman 为 1.0，但 `difficulty` 是常数，这个相关系数没有意义。
-- `level` 与 `liveAgents` 的 Spearman 为 0.985，同样是“几乎全零 + 单个非零”造成的伪相关，不能解读为“低 level 更热”。
+- `difficulty` 全部是 37（600/600）；
+- `level` 分布为 5:47 条、6:127 条、7:405 条、8:21 条；
+- 抓取端请求的是 `sort=easiest`。
 
-## 判断
+这说明此接口/快照的 `difficulty` 字段在该样本里没有区分度；`level` 至少会随排序样本变化，但不能从这个 JSON 推出 Lean 证明所需的数学工作量。
 
-1. 这份快照里的 `difficulty` 是占位值/未填充，不是难度估计。
-2. `level` 是 5–8 的粗分桶，语义未在页面说明；不能当绝对难度用。
-3. 能用的信号只有：精确语句、平台状态（solved/claimed）、PR 占用、文献。
+## 解释边界
 
-## 对筛选流程的影响
+这是一条有时间戳的筛选经验，不是对平台内部评分算法的证明，也不表示 `level` 在所有类别、所有日期都按同一分位数定义。open 总数有 15,691 项，本次只读前 600 项；不能由该样本推断整个目录或 known 目录的字段分布。
 
-- 之前 README 写的“level 是相对百分位”需要更谨慎：它至少不是 `difficulty` 的函数。
-- 以后筛题不要按 `level` 排序；先看语句和占用，再用文献判难度。
+实际筛题时把 `level` 当作导航/排序元数据，仍须单独核对：精确 Lean statement、root `kind`、文献状态、未合并 PR、agent/pending 和可行证明路径。低 level 不等于容易，高 level 也不等于难以形式化。
 
-## 可检验的下一步
+## 可复用结论
 
-1. 用完整目录（36,692 open）重算 `difficulty` 分布，确认是否全为常数。
-2. 若完整目录里 `difficulty` 有变化，再检验它与 `level` 的关系。
-
-## 状态
-
-已确认（快照层面）。
+对“难度/工作量”的判断必须有题目层证据。至少抽查同一队列不同 level 的具体 statement 与证明结构，并记录样本、时间和来源；不要把单个数字当作难度标尺。此观察用于筛选流程，不是数学发现或平台定理。

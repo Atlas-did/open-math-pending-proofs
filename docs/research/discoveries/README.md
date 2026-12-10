@@ -14,12 +14,16 @@
 
 | 编号 | 主题 | 来源 | 状态 |
 | --- | --- | --- | --- |
-| D001 | Lehmer：ω≥8 初等证明与模 5 排除族 | notes/LEHMER-SUMMARY.md | **已否**（Cohen–Hagis ω≥14） |
-| D002 | EG：4/8/16-free 的 24→104 跳变 | work/eg-review-2026-12-09 | 进行中（已独立复算） |
-| D003 | 平台“难度”字段是常数，level 不能当难度 | work/platform_screen/open_all_top600.json | 已确认（快照层面） |
+| D001 | Lehmer：ω≥8 初等证明与模 5 必要条件 | notes/LEHMER-SUMMARY.md | 拆分：ω≥8 下界已被文献覆盖；模 5 引理为可复用形式化，优先权未核定 |
+| D002 | EG：4/8/16-free 的 24→104 规模空档 | work/eg-review-2026-12-09 | 进行中：已复算 24/104/168，且为 24 图的显式 C16 做了无公理 Lean 证书；25–103 尚无穷举下界 |
+| D003 | Left to Solve 的难度字段与 level 排序 | work/platform_screen/open_all_top600.json | 已确认于该快照：easiest 前 600 项 difficulty 恒为 37，level 5–8；只能说明字段/排序不可单独当工作量估计 |
+
+详细记录： [D001](D001-lehmer-mod5.md) 把已知下界与模 5 形式化引理分开记账；[D002](D002-eg-104-boundary.md) 记录图证书、研究问题边界和 Lean C16 证据；[D003](D003-platform-level.md) 固定平台字段快照及其解释限制。
 
 ## 规则
 
 1. 先记录，不急着判断“有没有用”
 2. 每条至少配一个可证伪的下一步
 3. 文献核查后仍站得住，才升级为“小结果”
+
+研究模式与结果标签见 [RESEARCH-MODE.md](RESEARCH-MODE.md)。

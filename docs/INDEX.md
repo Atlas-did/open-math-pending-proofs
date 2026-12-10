@@ -33,6 +33,7 @@
 
 ## 阅读顺序
 
+- [侧观察日志与研究模式](research/discoveries/README.md)：D001–D003 的状态及“复现/形式证书/新结果”边界。
 - [Corrádi–Kátai and Sheffield–Xi source audit](research/candidates/CK-Sheffield-review-2026-12-10.md).
 - [Sheffield–Xi candidate status](research/candidates/sheffield-xi-2026-12-10.md): prior result found; withdrawn from new-target list.
 - [Sheffield–Xi finite-witness verification](verification/sheffield-a4-2026-12-10/README.md): pinned local build and axiom receipt.

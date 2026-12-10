@@ -41,7 +41,7 @@
 
 ## 状态
 
-进行中（观察已确认，搜索未开始）。
+进行中。24 点图是 4/8-free 下界附近的反例候选，但它含有 16-环；104 点图是已知 4/8/16-free 上界构造。**25–103 阶目前只是“未记录到例子”的空档，不是穷举排除，也不是已证的最小值。** 尚未运行覆盖全部平面三次图的搜索。
 
 
 ## 可复现证书（2026-12-10）
@@ -69,3 +69,10 @@
 - 定理：`Markstrom24.markstrom_c16`，断言 16 个顶点互异、闭合，且每条相邻边都在边表中
 - 编译：`lake env lean MarkstromC16.lean` → exit 0，0 errors
 - 公理审计：`#print axioms` → **不依赖任何公理**（纯 `decide` 计算）
+- 独立复跑：在现有 Lean 4.36.0 / Mathlib 4.36 项目中编译 `MarkstromC16Audit.lean`，exit 0、29.804 秒；公理输出为 `Markstrom24.markstrom_c16 does not depend on any axioms`。源文件 SHA256：`61a1850e2d6d9282efc04cc0a57582297b2900af2828769e6ddef5e15022f9479`。
+- 第二次独立复跑：2026-12-10 13:08 UTC，同一固定 Lean 4.36.0 / Mathlib commit 下 exit 0、34.138 秒；完整命令输出和机器收据见 [`lean/MarkstromC16Audit.log`](lean/MarkstromC16Audit.log)、[`lean/MarkstromC16Audit-report.json`](lean/MarkstromC16Audit-report.json)。
+- 证明范围：给定边表中这条 16-环闭合且顶点互异。Lean 文件没有证明边表与 House of Graphs 51419 数据源的身份对应；图的来源/全图 228 条 C16 计数来自独立复算，不属于该 Lean 定理。
+
+这条证书更适合表述为“已知图内的显式环，被固定 Lean 内核复核”。具体的研究问题是规模空档能否由完整搜索或结构引理解释；现有文件没有穷举 25–103 阶，因此不把空档当作无例子定理。
+
+这把一个可复用的具体反例证书固定了下来，但不是新构造、最优性证明或平台验收。
