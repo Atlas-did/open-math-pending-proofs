@@ -1,0 +1,14 @@
+{
+  "checked_utc": "2026-12-10T10:51:16.935556+00:00",
+  "repo": "the-omega-institute/trureturing",
+  "commit": "a2bcc4dad4c757df3fe82b6f2cf7c7c01cfc2ab4",
+  "path": "D5/S3/Combinatorics/Graph/TriangleRegularity/SheffieldXiConjectureOne.lean",
+  "method": "GitHub MCP get_file_contents at fixed commit; git hash-object of local copy",
+  "upstream_git_blob": "22a9101db8c4afc7395bfeaa7995e87b42354670",
+  "local_git_blob": "22a9101db8c4afc7395bfeaa7995e87b42354670",
+  "sha256": "b6cf9ff5ddece7a8a8864f7e03c2516b3cc187abdff940cf814ac46eb4376955",
+  "source_identity_confirmed": true,
+  "local_full_project_build": false,
+  "transitive_axiom_audit": false,
+  "scope": "Byte identity only; no new CI or Mathesis receipt claimed"
+}

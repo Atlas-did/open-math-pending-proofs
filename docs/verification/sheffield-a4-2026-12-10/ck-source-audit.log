@@ -1,0 +1,7 @@
+PASS: README names GRH input
+PASS: paper explicitly says conditional on GRH
+PASS: paper notes platform half-plane premise unused
+PASS: AllN theorem has no GRH parameter
+PASS: proof explicitly obtains New.grh
+PASS: vendored GRH exports theorem, not axiom
+PASS: named Mobius theorem missing locally

@@ -1,0 +1,18 @@
+{
+  "group": "A4",
+  "group_order": 12,
+  "connection_set_size": 5,
+  "inverse_closed": true,
+  "generates_group": true,
+  "cayley_edges": 30,
+  "degrees": [
+    5
+  ],
+  "neighborhood_induced_edge_counts": [
+    5
+  ],
+  "json_edge_list_matches": true,
+  "lean_edge_list_matches": true,
+  "lean_sha256": "0270e1b26155de2370a6d74bd535da3418d6df09bdf4fa2b4c167cef8f5d34fa",
+  "graph_json_sha256": "4544df61c6c7a5af75d3b7d4185a12958b291915691f74cd9724419fd74cf62c"
+}
