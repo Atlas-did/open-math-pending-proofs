@@ -1,12 +1,18 @@
 # Status Report (updated 2026-12-10)
 
-At 07:41 UTC on 2026-12-10, all eight open PRs still had zero check runs and
-zero commit statuses; their heads were unchanged across the query. The successful
-batch #48486955922 census has #190983's exact head in `done.tsv` and `recheck.tsv`
-without a new `accepted` verdict; seven other heads are absent. See the
-[full snapshot](platform/pr-maintenance-2026-12-10-0741.json). A 05:59 UTC read-only profile refresh confirms 1 verified
-proof / 8 points / 0 roots / 0 statements in review; see
-[profile snapshot](platform/ego-profile-2026-12-10.json). The [SNC lecture](research/snc/lecture-06.md) now corrects
+
+At 10:42–10:46 UTC on 2026-12-10, all eight tracked PRs were re-read: they remain
+open at unchanged exact heads, each with zero check runs and zero commit statuses.
+PR #227680 needed one retry after a transient HTTP 500; the retry returned pending
+with zero statuses. The latest census is still the successful batch #48486955922
+snapshot from 07:41 UTC: #190983's exact head is in `done.tsv` and `recheck.tsv`
+without a new `accepted` verdict, while seven other heads are absent. See the
+[latest exact-head refresh](platform/pr-maintenance-2026-12-10-1042-1046.json)
+and [census snapshot](platform/pr-maintenance-2026-12-10-0741.json). The fresh
+10:53 UTC read-only profile observation still shows 1 verified proof /
+8 points / 0 roots / 0 statements in review; see [profile snapshot](platform/ego-profile-2026-12-10-1053.json).
+The [SNC lecture](research/snc/lecture-06.md) now corrects
+
 the tournament good-vertex arrow and the general-digraph feedback-property
 explanation, and marks superseded δ=3/4 progress as historical.
 
@@ -32,9 +38,11 @@ interfaces are committed at `2e463a9`; all six declarations independently compil
 use only standard axioms. This is not a full formal theorem about plane fullerenes.
 [Source/audit](verification/eg-pentagon-c8-2026-12-10/README.md).
 [Three-candidate screening](platform/candidate-screen-2026-12-10/README.md) selected no new
-target and performed no platform write. Ego actually opened the public site this round;
+target and performed no platform write. The Sheffield–Xi candidate was subsequently found
+to have an earlier published counterexample and an existing Lean refutation; see the
+[source audit](research/candidates/CK-Sheffield-review-2026-12-10.md). Ego actually opened the public site this round;
 the older bootstrap-failure observation below is historical. Browser update is available,
-but no upgrade was performed. Account points and PR states were not refreshed in this screen.
+but no upgrade was performed. The exact-head PR refresh and profile snapshot are linked above.
 
 Latest engineering evidence: [de Vallibus 104 certificate rerun](verification/eg-devallibus104-2026-12-09/README.md)
 passed in 46.305 seconds with ten standard-axiom outputs. [The 168-point measurement](verification/eg-168-feasibility-2026-12-09/README.md)
@@ -54,7 +62,7 @@ Below, the timestamped 10:29 UTC summary is historical and does not supersede th
 - 99 archived proof files / 2011 historical catalogue weight. All 99 have a passing audit in four independent groups: 55 (`unified-55`, 1288), 7 (`recent-7`, 132), 29 (`remaining-29`, 467), 8 (`batch-8`, 124). The merged [99-file index](verification/proofs-99.json) re-checks every current SHA256; it is not a new single-run recompilation. These are not awarded points or novelty claims.
 - SNC δ=1/2/3 completed and recompiled/axiom-audited. δ=4 is **known in the literature**, and its Seymour consequence is now formalized: Bai–Li–Park, arXiv:2607.18047v2, Theorem 1.4 proves that δ⁺≤4 guarantees a minimum-outdegree strong Seymour vertex. The Lean theorem `delta_four_seymour` proves the weaker conclusion d⁺⁺(v)≥d⁺(v) for a vertex of out-degree exactly 4; Lean 4.36.0 exits 0 with standard axioms only. This is formalization of a known result, not new mathematics. Evidence: [δ=4 audit](verification/snc-delta-four-2026-12-09/report.json). The unrestricted minimum-outdegree strengthening is false at δ=5 (Sadhukhan–Sen Theorem 1.2; Bai–Li–Park Remark 3.3); the 21-vertex Lean reproduction records that boundary. OpenAI's exact 43-file full SNC proof independently builds and uses standard axioms only; this is a reproduction, not an original proof.
 - The SNC platform root is `known` with another author's solution; our study does not count as a new root solve. No originality claim is made for the δ=4 strengthening.
-- Ego Browser is installed and its full executable path has been located. The latest task launch failed with `Failed to connect to ego_cli bootstrap`; it did not produce a fresh browser observation. The saved profile snapshot remains 05:57 UTC. Git HTTP/1.1 pushes to both research-archive remotes succeeded; no new repository permissions are needed.
+- Ego Browser is installed and its full executable path has been located. A read-only profile refresh at 10:53 UTC succeeded and still reports 1 proof / 8 points / 0 open roots. Git HTTP/1.1 pushes to both research-archive remotes succeeded; no new repository permissions are needed.
 - Historical sections below preserve prior observations and may show older counts. Current evidence: `platform/submission-followup-2026-12-09.json` (live GitHub recheck 10:21 UTC; latest downloaded census 09:56 UTC), `platform/ego-profile-2026-12-09.json` (profile snapshot 05:57 UTC), `platform/cross-platform-audit-2026-12-09.json`.
 
 Delivery verified (2026-12-04): mathematical results were advanced, published, and uploaded as actual platform PRs.
