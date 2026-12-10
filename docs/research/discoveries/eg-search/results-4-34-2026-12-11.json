@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-11",
+  "graph_class": "3-connected cubic planar graphs, one representative per isomorphism class",
+  "cycle_filter": [
+    "C4",
+    "C8",
+    "C16"
+  ],
+  "orders": [
+    {
+      "n": 4,
+      "graphs": 1,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 6,
+      "graphs": 1,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 8,
+      "graphs": 2,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 10,
+      "graphs": 5,
+      "c4_free": 1,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 12,
+      "graphs": 14,
+      "c4_free": 2,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 14,
+      "graphs": 50,
+      "c4_free": 4,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 16,
+      "graphs": 233,
+      "c4_free": 15,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 18,
+      "graphs": 1249,
+      "c4_free": 52,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 20,
+      "graphs": 7595,
+      "c4_free": 238,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 22,
+      "graphs": 49566,
+      "c4_free": 1155,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 24,
+      "graphs": 339722,
+      "c4_free": 6189,
+      "c4_c8_free": 1,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 26,
+      "graphs": 2406841,
+      "c4_free": 34481,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 28,
+      "graphs": 17490241,
+      "c4_free": 199017,
+      "c4_c8_free": 8,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 30,
+      "graphs": 129664753,
+      "c4_free": 1172367,
+      "c4_c8_free": 2,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 32,
+      "graphs": 977526957,
+      "c4_free": 7027813,
+      "c4_c8_free": 13,
+      "avoiding_c4_c8_c16": 0
+    },
+    {
+      "n": 34,
+      "graphs": 7475907149,
+      "c4_free": 42692424,
+      "c4_c8_free": 83,
+      "avoiding_c4_c8_c16": 0
+    }
+  ],
+  "totals": {
+    "graphs": 8603394379,
+    "c4_free": 51133758,
+    "c4_c8_free": 107,
+    "avoiding_c4_c8_c16": 0
+  },
+  "all_c4_c8_free_graphs_contain_c16": true,
+  "bounded_conclusion": "No 4/8/16-free graph was found for any possible even order 4..34 in this 3-connected class. The known 104-vertex graph gives an upper bound, so the minimum in this restricted class lies in [36,104]; orders 36..102 and non-3-connected graphs remain unsearched.",
+  "evidence": {
+    "small_orders": "audit-n4-22-2026-12-11.json",
+    "n24_32": "results-24-32.json",
+    "n32_cross_audit": "audit-n32-shards-2026-12-10.json",
+    "n34": "audit-n34-2026-12-11.json",
+    "filter_sha256": "d7f44484160a17ac12df5cb62056049351eb20eecaa1b281cfe5afcc36687ba9",
+    "plantri_sha256": "8eac8e829daffe46a29d1688b8af5ce1cd30afd7edb67c1b960436da0ccf2e19"
+  }
+}

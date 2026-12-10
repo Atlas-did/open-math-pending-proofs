@@ -1,0 +1,284 @@
+{
+  "graph_orders": [
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+  ],
+  "triangulation_order_formula": "n/2+2",
+  "generator_split": "residue/2",
+  "residues_verified": 20,
+  "all_generator_counts_match_filter": true,
+  "orders": [
+    {
+      "n": 4,
+      "graphs": 1,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 1,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 0,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "graphs": 1,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 1,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 0,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "graphs": 2,
+      "c4_free": 0,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 2,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 0,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "graphs": 5,
+      "c4_free": 1,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 4,
+          "c4_free": 1,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 1,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "graphs": 14,
+      "c4_free": 2,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 11,
+          "c4_free": 2,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 3,
+          "c4_free": 0,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "graphs": 50,
+      "c4_free": 4,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 29,
+          "c4_free": 2,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 21,
+          "c4_free": 2,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "graphs": 233,
+      "c4_free": 15,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 106,
+          "c4_free": 10,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 127,
+          "c4_free": 5,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "graphs": 1249,
+      "c4_free": 52,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 645,
+          "c4_free": 28,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 604,
+          "c4_free": 24,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "graphs": 7595,
+      "c4_free": 238,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 3797,
+          "c4_free": 128,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        },
+        {
+          "residue": 1,
+          "graphs": 3798,
+          "c4_free": 110,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.0
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "graphs": 49566,
+      "c4_free": 1155,
+      "c4_c8_free": 0,
+      "avoiding_c4_c8_c16": 0,
+      "residues": [
+        {
+          "residue": 0,
+          "graphs": 24590,
+          "c4_free": 556,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.02
+        },
+        {
+          "residue": 1,
+          "graphs": 24976,
+          "c4_free": 599,
+          "c4_c8_free": 0,
+          "avoiding_c4_c8_c16": 0,
+          "plantri_cpu_seconds": 0.02
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "graphs": 58716,
+    "c4_free": 1467,
+    "c4_c8_free": 0,
+    "avoiding_c4_c8_c16": 0
+  },
+  "started_utc": "2026-12-10T16:25:02Z",
+  "finished_utc": "2026-12-10T16:25:02Z",
+  "evidence_scope": "All per-residue filter stdout and plantri stderr files are retained in output_dir.",
+  "sha256": {
+    "filter_source": "d7f44484160a17ac12df5cb62056049351eb20eecaa1b281cfe5afcc36687ba9",
+    "filter_binary": "766b940c6289957aa0e3a778654f0b6a697bf558dbfeb9e73793a9380fea6e62",
+    "plantri_binary": "8eac8e829daffe46a29d1688b8af5ce1cd30afd7edb67c1b960436da0ccf2e19"
+  }
+}
