@@ -41,3 +41,18 @@
 ## 状态
 
 已确认（两个目标复查，一个标签矛盾）。
+
+
+## 候选表抽查（13 条，2026-12-10）
+
+把 `platform-screening-2026-12-10/lefttosolve_candidates.csv` 的 13 条逐一抓取
+`== THE EXACT LEAN TARGET` 段，未发现 `0 ≤ a n` 型平凡目标：
+
+- mse-1688329 / wp-erdos-gyarfas…：都是完整的“最小度 3 必有 2 的幂长圈”
+- mse-4941096：`¬ ∃ out, exampleGraph out`（反例存在性）
+- oeis-a354568：Kneser 图哈密顿性
+- mse-4781908：支配数与 doubled graph 的等价
+- Erdos723/23/827/366/1182、Green14 三条：formal-conjectures 的固定变体
+
+结论：D005 的三个红旗例子不在当前候选表内；候选表的 Lean 目标与原文大体对应。
+但这只是 13 条抽查，不推广到全目录。
