@@ -1,4 +1,19 @@
-# Submission status — 2026-12-10 (GitHub + census 07:41 UTC; profile 05:59 UTC)
+
+# Submission status — 2026-12-10 (PR refresh 10:42–10:46 UTC; census 07:41 UTC; profile 10:53 UTC)
+
+## GitHub-only refresh — 2026-12-10 10:42–10:46 UTC
+
+The eight tracked PRs were re-read through GitHub MCP. All remain open at the
+same exact heads as the 07:41 UTC snapshot. Each has zero individual check runs
+and zero commit statuses (`pending`); no new verdict was observed. PR #227680's
+first combined-status request returned HTTP 500; an immediate retry returned
+`pending` with zero statuses. The 07:41 UTC batch census remains the latest
+census. A fresh Ego Browser read-only profile at 10:53 UTC still shows 1 verified
+proof, 8 points, 0 open roots and 0 statements in review (9 linked PRs: 7 sent,
+2 merged). The profile refresh did not perform any account or PR operation.
+[Exact-head refresh snapshot](platform/pr-maintenance-2026-12-10-1042-1046.json).
+[Profile snapshot](platform/ego-profile-2026-12-10-1053.json).
+
 
 ## GitHub and census refresh — 2026-12-10 07:41 UTC
 
