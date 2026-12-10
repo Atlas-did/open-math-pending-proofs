@@ -1,0 +1,95 @@
+{
+  "observed_utc": "2026-12-10 07:23:25 UTC",
+  "source": "GitHub MCP; PR head verified before and after status/check reads",
+  "rows": [
+    {
+      "pr": 190196,
+      "state": "open",
+      "merged": false,
+      "head": "f4c4ba14074b7dd007b88e51bb708e31f7459745",
+      "updated_at": "2026-12-04T17:05:28Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190196",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 190983,
+      "state": "open",
+      "merged": false,
+      "head": "242da3633015f08d65b3d2bd550d33969fb41b94",
+      "updated_at": "2026-12-04T18:35:18Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/190983",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227672,
+      "state": "open",
+      "merged": false,
+      "head": "920819aefc34780978c4b57cf66f80b2eff72f3e",
+      "updated_at": "2026-12-09T01:55:13Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227672",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227680,
+      "state": "open",
+      "merged": false,
+      "head": "bb96483a5fb42c4da500f67414ab2db2456c0971",
+      "updated_at": "2026-12-09T01:55:26Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227680",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227704,
+      "state": "open",
+      "merged": false,
+      "head": "5e20fb1074da939f546c2d34efdc9d68c2510e5a",
+      "updated_at": "2026-12-09T02:05:07Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227704",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227679,
+      "state": "open",
+      "merged": false,
+      "head": "3933e2b557d26642ecfbe193b1c2826a06fc5b9b",
+      "updated_at": "2026-12-09T01:55:23Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227679",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227697,
+      "state": "open",
+      "merged": false,
+      "head": "42ff2f6f5f70eba2aab94f7903a9b058335b37ef",
+      "updated_at": "2026-12-08T13:55:57Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227697",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    },
+    {
+      "pr": 227709,
+      "state": "open",
+      "merged": false,
+      "head": "205dc4123679a3e8499d04fdbd107cd940d71916",
+      "updated_at": "2026-12-08T13:58:47Z",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/227709",
+      "check_runs_total": 0,
+      "combined_status": "pending",
+      "statuses_total": 0
+    }
+  ],
+  "scope": "GitHub PR metadata only; no census or profile in this snapshot."
+}
