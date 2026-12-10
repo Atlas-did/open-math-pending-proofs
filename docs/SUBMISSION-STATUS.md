@@ -111,3 +111,23 @@ There are **10 current, non-withdrawn mathematical PRs: two merged and eight ope
 - Earlier summaries saying seven/eight PRs refer to older snapshots or the eight-step subset.
 
 Evidence: [eight-PR/API/census snapshot](platform/submission-followup-2026-12-09.json), [Ego profile observation](platform/ego-profile-2026-12-09.json), [cross-platform audit](platform/cross-platform-audit-2026-12-09.json).
+
+
+## GitHub REST refresh — 2026-12-10 13:40 UTC
+
+Read-only REST check of the eight tracked PRs. All eight are still `open`, and
+all eight head SHAs are unchanged from the 10:42–10:46 UTC snapshot:
+
+| PR | state | head (prefix) |
+| --- | --- | --- |
+| 227709 | open | 205dc41236 |
+| 227704 | open | 5e20fb1074 |
+| 227697 | open | 42ff2f6f5f |
+| 227680 | open | bb96483a5f |
+| 227679 | open | 3933e2b557 |
+| 227672 | open | 920819aefc |
+| 190983 | open | 242da36330 |
+| 190196 | open | f4c4ba1407 |
+
+No new verdict. Check runs / commit statuses were not re-queried in this round;
+the 10:42 UTC record remains the latest check/status observation.
