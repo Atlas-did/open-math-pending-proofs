@@ -1,0 +1,21 @@
+{
+  "checked_utc": "2026-12-10T13:08:42Z",
+  "command": [
+    "lake",
+    "env",
+    "lean",
+    "D:\\MathResearch\\repos\\oma-pending-proofs\\docs\\research\\discoveries\\lean\\MarkstromC16Audit.lean"
+  ],
+  "cwd": "D:\\MathResearch\\lean\\lehmer",
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "source": "D:\\MathResearch\\repos\\oma-pending-proofs\\docs\\research\\discoveries\\lean\\MarkstromC16.lean",
+  "source_sha256": "61a1850e2d6d9282efc04cc0a57582297b2900af2828769e6ddf5e15022f9479",
+  "audit_source_sha256": "941c561a929bc32229de6fa430caf2297f210ddb3a3b92082b4569cc7586b5e2",
+  "exit_code": 0,
+  "elapsed_seconds": 34.138,
+  "declaration": "Markstrom24.markstrom_c16",
+  "axiom_output": "Markstrom24.markstrom_c16 does not depend on any axioms",
+  "stdout_log": "MarkstromC16Audit.log",
+  "scope": "The listed 16-vertex cycle has distinct vertices and each consecutive pair, including closure, is an edge in the explicit Lean edge list. Does not certify the edge list source identity or a minimum-order theorem."
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-10",
+  "source_file": "D:/MathResearch/work/platform_screen/open_all_top600.json",
+  "source_sha256": "64936bdbcb4001c87989498f0ffc8ce3047661d16d16506373384a106203d53d",
+  "query": {
+    "kind": "open",
+    "field": "all",
+    "sort": "easiest",
+    "solved": "hide",
+    "cap": 600,
+    "reported_total": 15691,
+    "fetched": 600
+  },
+  "observed": {
+    "difficulty_counts": {"37": 600},
+    "level_counts": {"5": 47, "6": 127, "7": 405, "8": 21}
+  },
+  "interpretation": "In this snapshot, difficulty has no discriminating power within the fetched easiest-sorted sample. The sample does not establish the platform's full scoring algorithm or mathematical proof difficulty.",
+  "reproducible_command": "python tools/make_manifest.py does not recreate this API snapshot; compare the source hash and run a fresh read-only API fetch if updating it."
+}
