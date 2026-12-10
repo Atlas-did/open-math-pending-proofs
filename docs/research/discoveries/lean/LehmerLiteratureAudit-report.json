@@ -1,0 +1,52 @@
+{
+  "checked_date": "2026-12-10",
+  "paper": {
+    "title": "A group-theoretical approach to Lehmer's totient problem",
+    "arxiv_version": "2106.11781v1",
+    "version_evidence": "The saved arXiv HTML snapshot has canonical/og URL 2106.11781v1 and a submission history containing only v1.",
+    "local_tex": "D:/MathResearch/notes/references/lehmer-group-2106.11781.tex",
+    "local_tex_sha256": "05a6aa393522c393ac443ba44ddd8269ed3f1008b83bea5880a114e3ccf207d1",
+    "lemma_statement_lines": "203-215",
+    "psi_definitions_lines": "138-146",
+    "quoted_claim": "If G is a noncyclic nilpotent group of order 4n, where n is squarefree and odd, then psi''(G) > phi(n)/(2n)."
+  },
+  "counterexample": {
+    "n": 5,
+    "group": "C2 x C2 x C5",
+    "group_order": 20,
+    "odd_squarefree_n": true,
+    "nilpotent": true,
+    "noncyclic": true,
+    "element_order_distribution": {
+      "1": 1,
+      "2": 3,
+      "5": 4,
+      "10": 12
+    },
+    "psi_group": 147,
+    "psi_double_group": "147/400",
+    "phi_n_over_2n": "2/5",
+    "strict_lower_bound_holds": false
+  },
+  "identified_proof_error": {
+    "paper_line": 213,
+    "subgroup": "V = C2 x C2",
+    "paper_claim": "psi''(V) >= 1/2",
+    "actual_psi_V": 7,
+    "actual_psi_double_V": "7/16",
+    "conclusion": "The stated lower bound for the order-four Sylow subgroup is false."
+  },
+  "lean": {
+    "source": "docs/research/discoveries/lean/LehmerLiteratureAudit.lean",
+    "source_sha256": "ffa7ed50d11064cd499a7fa7b8712404cb99bbd63dfc0004e9b1d7050e38c0c2",
+    "toolchain": "Lean 4.36.0",
+    "command": "lake env lean LehmerLiteratureAudit.lean",
+    "exit_code": 0,
+    "audited_declarations": [
+      "LehmerLiteratureAudit.lemma_2_1_counterexample",
+      "LehmerLiteratureAudit.paper_V4_lower_bound_false"
+    ],
+    "axioms": ["propext", "Classical.choice", "Quot.sound"]
+  },
+  "scope": "This refutes Lemma 2.1 as stated; it does not establish that the paper's main number-theoretic conclusion is false. No author contact or public comment was made."
+}

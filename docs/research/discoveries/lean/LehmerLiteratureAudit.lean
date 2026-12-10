@@ -7,8 +7,28 @@ main number-theoretic conclusion; it refutes a stated lemma used in its proof. -
 namespace LehmerLiteratureAudit
 
 abbrev A := ZMod 2 × ZMod 2 × ZMod 5
+abbrev V4 := ZMod 2 × ZMod 2
 
 noncomputable def psi : ℕ := ∑ x : A, addOrderOf x
+noncomputable def psiV4 : ℕ := ∑ x : V4, addOrderOf x
+
+theorem psiV4_sum_orders : psiV4 = 7 := by
+  have h2 (x : ZMod 2) : addOrderOf x = 2 / Nat.gcd 2 x.val := by
+    simpa only [ZMod.natCast_zmod_val] using
+      (ZMod.addOrderOf_coe x.val (by decide : 2 ≠ 0))
+  simp only [psiV4, Fintype.sum_prod_type, Prod.addOrderOf, h2]
+  decide
+
+theorem psiV4_normalized :
+    (psiV4 : ℚ) / (Fintype.card V4 : ℚ) ^ 2 = 7 / 16 := by
+  rw [psiV4_sum_orders]
+  norm_num [V4]
+
+/-- The quoted `1/2` lower bound for the order-four Sylow subgroup fails. -/
+theorem paper_V4_lower_bound_false :
+    ¬ ((1 : ℚ) / 2 < (psiV4 : ℚ) / (Fintype.card V4 : ℚ) ^ 2) := by
+  rw [psiV4_normalized]
+  norm_num
 
 theorem group_card : Fintype.card A = 20 := by decide
 
@@ -48,5 +68,6 @@ theorem lemma_2_1_counterexample :
     lower_bound_fails⟩
 
 #print axioms lemma_2_1_counterexample
+#print axioms paper_V4_lower_bound_false
 
 end LehmerLiteratureAudit

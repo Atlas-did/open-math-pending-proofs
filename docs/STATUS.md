@@ -1,27 +1,35 @@
 # Status Report (updated 2026-12-10)
 
 
-Latest read-only refresh, **2026-12-10 14:18 UTC**: all eight tracked PRs remain
-open at unchanged exact heads. Each has zero check runs and zero commit statuses;
-no new verdict was observed. The latest census remains batch #48486955922 at
-07:41 UTC, without a new accepted verdict for the tracked exact heads. A fresh
-Ego Browser read at 14:18 UTC still shows 1 verified proof / 8 points / 0 open
-roots / 0 statements in review. See the [14:18 exact-head refresh](platform/pr-maintenance-2026-12-10-1418.json),
-[census snapshot](platform/pr-maintenance-2026-12-10-0741.json), and
-[profile snapshot](platform/ego-profile-2026-12-10-1418.json).
+Latest target refresh, **2026-12-10 15:30 UTC**: five of eight tracked targets
+are superseded by other contributors' merged PRs; their PRs remain open but can
+no longer earn credit. The remaining three targets (#227680, #227672, #190196)
+are open/pending with zero statuses. The all-eight state/head read at 15:15 UTC
+still showed all eight PRs open at unchanged heads; checks were not re-queried
+for all eight then. The latest profile snapshot is 14:18 UTC: 1 verified proof,
+8 points, 0 open roots, 0 statements in review. The latest batch census remains
+07:41 UTC. See [submission status](SUBMISSION-STATUS.md), [14:18 profile](platform/ego-profile-2026-12-10-1418.json),
+and [census](platform/pr-maintenance-2026-12-10-0741.json).
 
 The live SNC root page also remains `known`, with another contributor's Lean
 proof; its 72-point catalog weight is not our credit. See the [root-page snapshot](platform/snc-root-2026-12-10-1418.json).
 
-The EG D002 search now has a precise class boundary: 3-connected cubic planar
-graphs avoiding C4/C8/C16. Fresh plantri 5.8 stream replays for n=24, 26 and 28
-reproduced the total counts, C4-free counts and zero-hit result. A shard-level
-cross-audit of n=32 sums the recorded 0–47 ledger and freshly rerun 48–63 shards
-to the stored aggregate; this is not a full second replay. A separate C4/C8-free
-rarity recount is still running. This does not
-cover non-3-connected graphs or n≥34, and avoidance of these three cycle lengths
-alone is not a counterexample to the full Erdős–Gyárfás conjecture. See
-[D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
+The EG D002 search has a precise class boundary: 3-connected cubic planar graphs
+avoiding C4/C8/C16. For n=24–32 the complete catalogue sum is 1,127,428,514
+isomorphism classes with zero hits. n=32 is cross-audited from a saved 0–47
+ledger plus a fresh replay of 48–63; it is not a second full replay. The separate
+C4/C8-free recount is complete: 24 survivors across n=24–32, all containing C16.
+A 256-shard n=34 search is now running with a corrected 64-bit cycle filter;
+its first shard is only a pilot and no full-order result is claimed. Non-3-connected
+graphs and n≥36 remain uncovered, and avoiding only C4/C8/C16 is not a full EG
+counterexample. See [D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
+
+The Lehmer side-observation D007 has now been checked against the saved arXiv
+2106.11781v1 TeX. Lemma 2.1's stated hypotheses include the counterexample
+`C₂×C₂×C₅`; the proof's specific false intermediate bound is `ψ''(C₂×C₂)≥1/2`
+(actual value `7/16`). Lean 4.36.0 verifies both that false bound and the full
+counterexample, using only standard axioms. This refutes the lemma as stated,
+not the paper's main conclusion. See [D007 audit](research/discoveries/D007-norman-lemma-counterexample.md).
 
 The earlier 10:42–10:46 UTC PR snapshot is preserved [here](platform/pr-maintenance-2026-12-10-1042-1046.json); it independently recorded the same heads and zero checks/statuses.
 The [SNC lecture](research/snc/lecture-06.md) now corrects
