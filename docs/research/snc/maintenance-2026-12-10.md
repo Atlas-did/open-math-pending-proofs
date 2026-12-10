@@ -14,7 +14,7 @@
 
 ## 尚需推进
 
-1. 逐行复核 OpenAI 论文第 2 节删边与传递锦标赛 blow-up 的每个不等式，确保第 22–26 节讲义没有省略条件；把关键不变量与 Lean 声明一一映射。
+1. 第 2 节删弧势函数、blow-up 的三个集合界，以及第 3–4 节剪枝—极值闭合已拆账并对照 Lean，见 [`deletion-audit-2026-12-10.md`](deletion-audit-2026-12-10.md)。后续独立复习重点是重放第 3 节最大匹配与局部最大秩系数的选择，尤其避免把共享变量误当成所有矩阵位点独立。
 2. δ=2/3 的数学与 Lean 工作已完成；如继续强化，应先核对既有论文与项目 Lean 结果，不把 δ=4 已有定理形式化重复宣称为新结果。
 3. 继续只读跟踪八条开放 PR。Git CLI 直连因连接重置失败；改用已授权的 GitHub MCP API 发布 18 个受跟踪文件到 [`Atlas-did/oma-pending-proofs`](https://github.com/Atlas-did/oma-pending-proofs/commit/a1c1edd105339894a5d2ad7e21a2714ce36b61c8)（commit `a1c1edd`），并同步到公开镜像 [`Atlas-did/open-math-pending-proofs`](https://github.com/Atlas-did/open-math-pending-proofs/commit/dd21ae9d18f91cf1d4ca5ecee97d38589edc2190)（commit `dd21ae9`）。GitHub 连接器没有工作流/census 下载工具，因此本轮没有新 census verdict。
 
