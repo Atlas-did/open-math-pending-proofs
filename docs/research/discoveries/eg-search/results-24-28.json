@@ -36,7 +36,14 @@
    "total": 17490241,
    "c4free": 199017,
    "hits": 0
+  },
+  {
+   "n": 30,
+   "total": 129664753,
+   "c4free": 1172367,
+   "hits": 0,
+   "split": "0/2 + 1/2"
   }
  ],
- "caveat": "3-connected only; non-3-connected cubic planar graphs and n>=30 not covered"
+ "caveat": "3-connected only; n>=32 not covered"
 }
