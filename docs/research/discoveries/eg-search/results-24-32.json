@@ -23,26 +23,30 @@
    "n": 24,
    "total": 339722,
    "c4free": 6189,
-   "hits": 0
+   "hits": 0,
+   "c8free": 1
   },
   {
    "n": 26,
    "total": 2406841,
    "c4free": 34481,
-   "hits": 0
+   "hits": 0,
+   "c8free": 0
   },
   {
    "n": 28,
    "total": 17490241,
    "c4free": 199017,
-   "hits": 0
+   "hits": 0,
+   "c8free": 8
   },
   {
    "n": 30,
    "total": 129664753,
    "c4free": 1172367,
    "hits": 0,
-   "split": "0/2 + 1/2"
+   "split": "0/2 + 1/2",
+   "c8free": 2
   },
   {
    "n": 32,
@@ -52,5 +56,6 @@
    "shards": "64 shards 0/64..63/64"
   }
  ],
- "caveat": "Only 3-connected cubic planar graphs; n>=34 not covered. n=30 split 0/2 + 1/2; n=32 split 64 shards."
+ "caveat": "Only 3-connected cubic planar graphs; n>=34 not covered. n=30 split 0/2 + 1/2; n=32 split 64 shards.",
+ "note_c8": "c8free counts the C4&C8-free subclass; all have C16. n=32 not counted with c8free in the first pass."
 }
