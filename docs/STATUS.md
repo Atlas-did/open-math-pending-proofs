@@ -12,6 +12,11 @@ explanation, and marks superseded δ=3/4 progress as historical.
 The detailed [SNC maintenance record](research/snc/maintenance-2026-12-10.md)
 captures the current proof-audit scope and the next open reading task.
 
+The [deletion/pruning audit](research/snc/deletion-audit-2026-12-10.md) spells
+out the deletion-potential increment, transitive blow-up block counts, pruning
+cost and exact Lean-module mapping. The extremal chain is cross-referenced to
+the matching, vertex-cover, complement-gain and objective lemmas.
+
 Latest independent follow-up: [EGBridge](research/eg/B-BRIDGE-2026-12-10.md) recompiled
 in 33.403 seconds, exit 0, both declarations using only standard axioms.
 [Miklós candidate note](research/candidates/miklos-k2-2026-12-10.md) corrects Theorem 5.2:
