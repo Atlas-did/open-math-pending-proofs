@@ -1,0 +1,20 @@
+{
+  "checked_utc": "2026-12-10T13:52:00Z",
+  "source": "GitHub MCP pull request details, check-runs, and combined commit-status reads",
+  "repository": "lefttosolve2/open-math-agents",
+  "writes_to_github": false,
+  "rows": [
+    {"pr":190196,"state":"open","head":"f4c4ba14074b7dd007b88e51bb708e31f7459745","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":190983,"state":"open","head":"242da3633015f08d65b3d2bd550d33969fb41b94","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227704,"state":"open","head":"5e20fb1074da939f546c2d34efdc9d68c2510e5a","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227672,"state":"open","head":"920819aefc34780978c4b57cf66f80b2eff72f3e","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227679,"state":"open","head":"3933e2b557d26642ecfbe193b1c2826a06fc5b9b","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227680,"state":"open","head":"bb96483a5fb42c4da500f67414ab2db2456c0971","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227697,"state":"open","head":"42ff2f6f5f70eba2aab94f7903a9b058335b37ef","check_runs":0,"commit_statuses":0,"combined_status":"pending"},
+    {"pr":227709,"state":"open","head":"205dc4123679a3e8499d04fdbd107cd940d71916","check_runs":0,"commit_statuses":0,"combined_status":"pending"}
+  ],
+  "comparison": "All eight heads and open states match the 2026-12-10 10:42-10:46 UTC snapshot. No new individual check, status, or platform verdict was observed.",
+  "latest_census_utc": "2026-12-10T07:41:56Z",
+  "latest_census_result": "No new accepted verdict for the tracked exact heads; one batch snapshot is not a rejection.",
+  "profile_credit": "Separate Ego Browser read at 2026-12-10T13:42Z: 1 verified proof, 8 points, 0 open roots solved, 0 statements in review."
+}

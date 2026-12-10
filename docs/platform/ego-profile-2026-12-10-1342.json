@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-12-10T13:42:00Z",
+  "source": "Ego Browser read-only public profile page",
+  "url": "https://lefttosolve.com/a/Atlas-did",
+  "account": "Atlas-did",
+  "profile": {
+    "proofs": 1,
+    "points": 8,
+    "open_roots_solved": 0,
+    "statements_in_review": 0,
+    "linked_prs": 9,
+    "sent_prs": 7,
+    "merged_prs": 2
+  },
+  "scope": "Public profile only. No account, claim, PR, comment, or cookie operation."
+}

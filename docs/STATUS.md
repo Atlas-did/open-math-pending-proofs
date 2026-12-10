@@ -1,16 +1,27 @@
 # Status Report (updated 2026-12-10)
 
 
-At 10:42–10:46 UTC on 2026-12-10, all eight tracked PRs were re-read: they remain
-open at unchanged exact heads, each with zero check runs and zero commit statuses.
-PR #227680 needed one retry after a transient HTTP 500; the retry returned pending
-with zero statuses. The latest census is still the successful batch #48486955922
-snapshot from 07:41 UTC: #190983's exact head is in `done.tsv` and `recheck.tsv`
-without a new `accepted` verdict, while seven other heads are absent. See the
-[latest exact-head refresh](platform/pr-maintenance-2026-12-10-1042-1046.json)
-and [census snapshot](platform/pr-maintenance-2026-12-10-0741.json). The fresh
-10:53 UTC read-only profile observation still shows 1 verified proof /
-8 points / 0 roots / 0 statements in review; see [profile snapshot](platform/ego-profile-2026-12-10-1053.json).
+Latest read-only refresh, **2026-12-10 13:52 UTC**: all eight tracked PRs remain
+open at unchanged exact heads. Each has zero check runs and zero commit statuses;
+no new verdict was observed. The latest census remains batch #48486955922 at
+07:41 UTC, without a new accepted verdict for the tracked exact heads. A fresh
+Ego Browser read at 13:42 UTC still shows 1 verified proof / 8 points / 0 open
+roots / 0 statements in review. See the [13:52 exact-head refresh](platform/pr-maintenance-2026-12-10-1352.json),
+[census snapshot](platform/pr-maintenance-2026-12-10-0741.json), and
+[profile snapshot](platform/ego-profile-2026-12-10-1342.json).
+
+The live SNC root page also remains `known`, with another contributor's Lean
+proof; its 72-point catalog weight is not our credit. See the [root-page snapshot](platform/snc-root-2026-12-10-1344.json).
+
+The EG D002 search now has a precise class boundary: 3-connected cubic planar
+graphs avoiding C4/C8/C16. Fresh plantri 5.8 stream replays for n=24, 26 and 28
+reproduced the total counts, C4-free counts and zero-hit result. This does not
+cover non-3-connected graphs or n≥32, and avoidance of these three cycle lengths
+alone is not a counterexample to the full Erdős–Gyárfás conjecture. See
+[D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
+
+The 10:42–10:46 UTC snapshot below remains historical; it independently recorded
+the same PR heads and zero checks/statuses.
 The [SNC lecture](research/snc/lecture-06.md) now corrects
 
 the tournament good-vertex arrow and the general-digraph feedback-property

@@ -1,0 +1,36 @@
+{
+  "checked_utc": "2026-12-10T13:50:23Z",
+  "purpose": "Independent stream replay of the 3-connected cubic planar graph generator and C4/C8/C16 filter for n=24,26,28.",
+  "generator": {
+    "name": "plantri",
+    "version": "5.8 - March 4, 2026",
+    "source_context": "WSL Ubuntu, compiled from bundled plantri.c",
+    "binary_sha256": "8eac8e829daffe46a29d1688b8af5ce1cd30afd7edb67c1b960436da0ccf2e19",
+    "compiler": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "class": "dual of plantri's default 3-connected triangulations; 3-connected cubic planar graphs",
+    "enumeration": "one representative per isomorphism class (plantri default)",
+    "format": "graph6 (-g)",
+    "order_relation": "cubic graph order n = 2 * triangulation order t - 4"
+  },
+  "filter": {
+    "source": "docs/research/discoveries/eg-search/filter.c",
+    "source_sha256": "88ddc5af307d9d3eda8cc8c66152c692daea7f0dab4a637b3a41b5a1c852a196",
+    "compile_command": "gcc -std=c11 -O3 -Wall -Wextra -Wno-unused-parameter filter.c -o filter-audit",
+    "method": "C4 detection by pairs with at least two common neighbours; bounded simple-cycle DFS for C8 and C16; reports total, C4-free count and graphs avoiding all three lengths"
+  },
+  "commands": [
+    "plantri -d -g 14 | filter /dev/stdin",
+    "plantri -d -g 15 | filter /dev/stdin",
+    "plantri -d -g 16 | filter /dev/stdin"
+  ],
+  "results": [
+    {"triangulation_order": 14, "cubic_order": 24, "plantri_total": 339722, "filter_total": 339722, "c4_free": 6189, "avoiding_c4_c8_c16": 0, "plantri_cpu_seconds": 0.21},
+    {"triangulation_order": 15, "cubic_order": 26, "plantri_total": 2406841, "filter_total": 2406841, "c4_free": 34481, "avoiding_c4_c8_c16": 0, "plantri_cpu_seconds": 1.56},
+    {"triangulation_order": 16, "cubic_order": 28, "plantri_total": 17490241, "filter_total": 17490241, "c4_free": 199017, "avoiding_c4_c8_c16": 0, "plantri_cpu_seconds": 12.17}
+  ],
+  "scope_limits": [
+    "This replay covers only n=24,26,28; n=30 remains the earlier split 0/2 + 1/2 run and was not replayed here.",
+    "Non-3-connected cubic planar graphs and n>=32 are not covered.",
+    "Avoiding C4,C8,C16 alone does not rule out longer power-of-two cycles and is not a counterexample to the full Erdős–Gyárfás conjecture."
+  ]
+}
