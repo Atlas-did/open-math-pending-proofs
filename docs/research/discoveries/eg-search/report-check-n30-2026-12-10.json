@@ -1,17 +1,57 @@
 {
-  "checked_utc": "2026-12-10T14:42:00Z",
-  "source": "User-provided progress report in the current conversation",
-  "claim": "The n=30 plantri enumeration was split into residues 0/2 and 1/2.",
-  "reported_parts": [
-    {"residue": "0/2", "graphs": 64824234, "c4_free": 587497, "avoiding_c4_c8_c16": 0},
-    {"residue": "1/2", "graphs": 64840519, "c4_free": 584870, "avoiding_c4_c8_c16": 0}
-  ],
-  "reported_sum": {"graphs": 129664753, "c4_free": 1172367, "avoiding_c4_c8_c16": 0},
-  "arithmetic_check": {
-    "graphs_sum_matches": true,
-    "c4_free_sum_matches": true,
-    "hit_sum_is_zero": true
+ "checked_utc": "2026-12-10T14:42:00Z",
+ "source": "User-provided progress report in the current conversation",
+ "claim": "The n=30 plantri enumeration was split into residues 0/2 and 1/2.",
+ "reported_parts": [
+  {
+   "residue": "0/2",
+   "graphs": 64824234,
+   "c4_free": 587497,
+   "avoiding_c4_c8_c16": 0
   },
-  "comparison": "The sums match the n=30 aggregate in docs/research/discoveries/eg-search/results-24-32.json.",
-  "evidence_limit": "The split-specific raw stdout/stderr was not found in the inspected workspace artifacts, so this is arithmetic plus aggregate consistency checking, not an independent rerun of both n=30 halves."
+  {
+   "residue": "1/2",
+   "graphs": 64840519,
+   "c4_free": 584870,
+   "avoiding_c4_c8_c16": 0
+  }
+ ],
+ "reported_sum": {
+  "graphs": 129664753,
+  "c4_free": 1172367,
+  "avoiding_c4_c8_c16": 0
+ },
+ "arithmetic_check": {
+  "graphs_sum_matches": true,
+  "c4_free_sum_matches": true,
+  "hit_sum_is_zero": true
+ },
+ "comparison": "The sums match the n=30 aggregate in docs/research/discoveries/eg-search/results-24-32.json.",
+ "evidence_limit": "The split-specific raw stdout/stderr was not found in the inspected workspace artifacts, so this is arithmetic plus aggregate consistency checking, not an independent rerun of both n=30 halves.",
+ "rerun_2026_12_10_1555": {
+  "halves": [
+   {
+    "shard": "0/2",
+    "total": 64824234,
+    "c4free": 587497,
+    "c8free": 2,
+    "hits": 0
+   },
+   {
+    "shard": "1/2",
+    "total": 64840519,
+    "c4free": 584870,
+    "c8free": 0,
+    "hits": 0
+   }
+  ],
+  "totals": {
+   "total": 129664753,
+   "c4free": 1172367,
+   "c8free": 2,
+   "hits": 0
+  },
+  "matches_previous": true,
+  "filter": "64-bit eg-search/filter"
+ }
 }
