@@ -30,3 +30,19 @@
 ## 状态
 
 已确认并修正。
+
+
+## 交叉断言脚本（2026-12-10）
+
+`eg-search/check_counts.py`：对同一个图同时跑两种枚举，断言
+`count_any_start(G,L)//(2L) == count_min_start(G,L)//2`。
+
+实测：
+
+| 图 | C4 | C8 | C16 |
+| --- | --- | --- | --- |
+| Markström 24 | 0 | 0 | **228** |
+| deVallibus 104 | 0 | 0 | 0 |
+| Rehwaldt 168 | 0 | 0 | 0 |
+
+三张图全部通过。
