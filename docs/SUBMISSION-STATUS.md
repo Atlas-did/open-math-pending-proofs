@@ -1,20 +1,20 @@
 
-# Submission status — 2026-12-10 (PR refresh 13:52 UTC; census 07:41 UTC; profile 13:42 UTC)
+# Submission status — 2026-12-10 (PR refresh 14:18 UTC; census 07:41 UTC; profile 14:18 UTC)
 
-## GitHub and profile refresh — 2026-12-10 13:52 UTC
+## GitHub and profile refresh — 2026-12-10 14:18 UTC
 
 Read-only GitHub MCP reads confirm all eight tracked PRs remain `open` at the
 same exact heads as the 10:42–10:46 UTC snapshot. Every PR has zero check runs
 and zero commit statuses (`pending`); no new platform verdict was observed.
 The latest available batch census is still #48486955922 (07:41 UTC), so it does
 not establish a new accepted/rejected result for these heads. The public Ego
-profile read at 13:42 UTC still reports 1 verified proof, 8 points, 0 open roots,
+profile read at 14:18 UTC still reports 1 verified proof, 8 points, 0 open roots,
 0 statements in review, and 9 linked PRs (7 sent, 2 merged). The SNC problem page
 still marks the root as known and credits another contributor; its 72-point
 catalog weight is not our score. No account, claim, comment, or PR action was
-performed. See [exact-head snapshot](platform/pr-maintenance-2026-12-10-1352.json),
-[profile](platform/ego-profile-2026-12-10-1342.json), and
-[SNC root page](platform/snc-root-2026-12-10-1344.json).
+performed. See [exact-head snapshot](platform/pr-maintenance-2026-12-10-1418.json),
+[profile](platform/ego-profile-2026-12-10-1418.json), and
+[SNC root page](platform/snc-root-2026-12-10-1418.json).
 
 ## GitHub-only refresh — 2026-12-10 10:42–10:46 UTC
 

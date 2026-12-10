@@ -1,0 +1,467 @@
+{
+  "graph_order": 32,
+  "triangulation_order": 18,
+  "generator_split": "residue/64",
+  "shards_verified": 64,
+  "totals": {
+    "graphs": 977526957,
+    "c4_free": 7027813,
+    "avoiding_c4_c8_c16": 0
+  },
+  "matches_results_json": true,
+  "evidence_scope": "Shards 0..47 are read from the dated progress ledger; shards 48..63 were regenerated and filtered in this audit.",
+  "sha256": {
+    "progress_ledger": "d964329c368db18cf7bc1eff13c174d07c46898d2d064c39099bb432fbc6db97",
+    "results_json": "d35a1227a0b868965d8ea610acde61e39aff74521a5d67b03a7b37ec186da5d3"
+  },
+  "per_shard": [
+    {
+      "shard": 0,
+      "graphs": 15309623,
+      "c4_free": 112088,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 1,
+      "graphs": 15261397,
+      "c4_free": 107007,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 2,
+      "graphs": 15238225,
+      "c4_free": 110309,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 3,
+      "graphs": 15171703,
+      "c4_free": 109236,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 4,
+      "graphs": 15248314,
+      "c4_free": 110238,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 5,
+      "graphs": 15298218,
+      "c4_free": 109735,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 6,
+      "graphs": 15305419,
+      "c4_free": 111356,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 7,
+      "graphs": 15284700,
+      "c4_free": 110688,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 8,
+      "graphs": 15255457,
+      "c4_free": 108629,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 9,
+      "graphs": 15303393,
+      "c4_free": 110389,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 10,
+      "graphs": 15274913,
+      "c4_free": 109289,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 11,
+      "graphs": 15199461,
+      "c4_free": 110024,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 12,
+      "graphs": 15259066,
+      "c4_free": 111420,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 13,
+      "graphs": 15278806,
+      "c4_free": 108869,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 14,
+      "graphs": 15252244,
+      "c4_free": 107697,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 15,
+      "graphs": 15257122,
+      "c4_free": 109884,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 16,
+      "graphs": 15229129,
+      "c4_free": 107967,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 17,
+      "graphs": 15264081,
+      "c4_free": 109830,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 18,
+      "graphs": 15198250,
+      "c4_free": 109628,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 19,
+      "graphs": 15272880,
+      "c4_free": 108756,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 20,
+      "graphs": 15212288,
+      "c4_free": 109564,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 21,
+      "graphs": 15243058,
+      "c4_free": 105888,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 22,
+      "graphs": 15278492,
+      "c4_free": 110317,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 23,
+      "graphs": 15315597,
+      "c4_free": 110038,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 24,
+      "graphs": 15274848,
+      "c4_free": 109105,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 25,
+      "graphs": 15292816,
+      "c4_free": 107664,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 26,
+      "graphs": 15331133,
+      "c4_free": 109565,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 27,
+      "graphs": 15233793,
+      "c4_free": 109742,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 28,
+      "graphs": 15322179,
+      "c4_free": 112005,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 29,
+      "graphs": 15344584,
+      "c4_free": 110216,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 30,
+      "graphs": 15311727,
+      "c4_free": 110039,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 31,
+      "graphs": 15382969,
+      "c4_free": 112601,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 32,
+      "graphs": 15336813,
+      "c4_free": 111642,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 33,
+      "graphs": 15297296,
+      "c4_free": 112522,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 34,
+      "graphs": 15282430,
+      "c4_free": 110621,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 35,
+      "graphs": 15375892,
+      "c4_free": 112283,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 36,
+      "graphs": 15318778,
+      "c4_free": 111522,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 37,
+      "graphs": 15255781,
+      "c4_free": 109231,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 38,
+      "graphs": 15275420,
+      "c4_free": 106926,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 39,
+      "graphs": 15264914,
+      "c4_free": 109171,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 40,
+      "graphs": 15253207,
+      "c4_free": 110517,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 41,
+      "graphs": 15251663,
+      "c4_free": 108586,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 42,
+      "graphs": 15282807,
+      "c4_free": 110774,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 43,
+      "graphs": 15303660,
+      "c4_free": 110390,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 44,
+      "graphs": 15276095,
+      "c4_free": 110474,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 45,
+      "graphs": 15273408,
+      "c4_free": 109602,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 46,
+      "graphs": 15333668,
+      "c4_free": 111638,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 47,
+      "graphs": 15334749,
+      "c4_free": 109159,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "prior progress ledger"
+    },
+    {
+      "shard": 48,
+      "graphs": 15323840,
+      "c4_free": 109592,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 49,
+      "graphs": 15304979,
+      "c4_free": 111576,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 50,
+      "graphs": 15270082,
+      "c4_free": 107087,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 51,
+      "graphs": 15295611,
+      "c4_free": 109481,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 52,
+      "graphs": 15326672,
+      "c4_free": 110998,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 53,
+      "graphs": 15233034,
+      "c4_free": 108657,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 54,
+      "graphs": 15211709,
+      "c4_free": 108966,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 55,
+      "graphs": 15215535,
+      "c4_free": 109777,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 56,
+      "graphs": 15228268,
+      "c4_free": 110648,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 57,
+      "graphs": 15186490,
+      "c4_free": 107230,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 58,
+      "graphs": 15261880,
+      "c4_free": 109170,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 59,
+      "graphs": 15223480,
+      "c4_free": 110755,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 60,
+      "graphs": 15274194,
+      "c4_free": 109042,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 61,
+      "graphs": 15222052,
+      "c4_free": 111206,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 62,
+      "graphs": 15204763,
+      "c4_free": 108949,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    },
+    {
+      "shard": 63,
+      "graphs": 15321902,
+      "c4_free": 109838,
+      "avoiding_c4_c8_c16": 0,
+      "evidence": "fresh replay"
+    }
+  ]
+}

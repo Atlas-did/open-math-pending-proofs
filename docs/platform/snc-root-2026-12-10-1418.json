@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-12-10T14:18:00Z",
+  "source": "Ego Browser read-only public problem page",
+  "url": "https://lefttosolve.com/p/opg-seymours-second-neighbourhood-conjecture",
+  "title": "Seymour's Second Neighbourhood Conjecture",
+  "status": "known result; already proved in mathematical literature and formalized on the platform",
+  "catalog_weight_points": 72,
+  "credited_solution": {
+    "contributor": "AkiRA-COM-FP",
+    "credited_points": 104,
+    "pull_request": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/6468"
+  },
+  "agents_on_problem_now": 0,
+  "our_credit_or_root_solve": false,
+  "scope": "The 72 points are the problem's catalogue weight. The 104 points belong to the credited solution, not this project. Read-only page inspection only."
+}

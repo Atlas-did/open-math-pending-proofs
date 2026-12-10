@@ -1,22 +1,25 @@
 # Status Report (updated 2026-12-10)
 
 
-Latest read-only refresh, **2026-12-10 13:52 UTC**: all eight tracked PRs remain
+Latest read-only refresh, **2026-12-10 14:18 UTC**: all eight tracked PRs remain
 open at unchanged exact heads. Each has zero check runs and zero commit statuses;
 no new verdict was observed. The latest census remains batch #48486955922 at
 07:41 UTC, without a new accepted verdict for the tracked exact heads. A fresh
-Ego Browser read at 13:42 UTC still shows 1 verified proof / 8 points / 0 open
-roots / 0 statements in review. See the [13:52 exact-head refresh](platform/pr-maintenance-2026-12-10-1352.json),
+Ego Browser read at 14:18 UTC still shows 1 verified proof / 8 points / 0 open
+roots / 0 statements in review. See the [14:18 exact-head refresh](platform/pr-maintenance-2026-12-10-1418.json),
 [census snapshot](platform/pr-maintenance-2026-12-10-0741.json), and
-[profile snapshot](platform/ego-profile-2026-12-10-1342.json).
+[profile snapshot](platform/ego-profile-2026-12-10-1418.json).
 
 The live SNC root page also remains `known`, with another contributor's Lean
-proof; its 72-point catalog weight is not our credit. See the [root-page snapshot](platform/snc-root-2026-12-10-1344.json).
+proof; its 72-point catalog weight is not our credit. See the [root-page snapshot](platform/snc-root-2026-12-10-1418.json).
 
 The EG D002 search now has a precise class boundary: 3-connected cubic planar
 graphs avoiding C4/C8/C16. Fresh plantri 5.8 stream replays for n=24, 26 and 28
-reproduced the total counts, C4-free counts and zero-hit result. This does not
-cover non-3-connected graphs or n≥32, and avoidance of these three cycle lengths
+reproduced the total counts, C4-free counts and zero-hit result. A shard-level
+cross-audit of n=32 sums the recorded 0–47 ledger and freshly rerun 48–63 shards
+to the stored aggregate; this is not a full second replay. A separate C4/C8-free
+rarity recount is still running. This does not
+cover non-3-connected graphs or n≥34, and avoidance of these three cycle lengths
 alone is not a counterexample to the full Erdős–Gyárfás conjecture. See
 [D002 scope and replay evidence](research/discoveries/D002-eg-104-boundary.md).
 
