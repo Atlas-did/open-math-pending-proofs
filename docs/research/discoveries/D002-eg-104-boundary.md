@@ -61,3 +61,11 @@
 - 本机无 plantri / nauty geng；有 pysat 1.9
 - 24–40 阶的平面三次图枚举需要生成器；SAT 直接编码 C16 约束的变量数过大
 - 下一步：安装 plantri（或下载 Windows 二进制），再用 ≥4/8/16 过滤
+
+
+## Lean 证书（2026-12-10）
+
+- 文件：`docs/research/discoveries/lean/MarkstromC16.lean`
+- 定理：`Markstrom24.markstrom_c16`，断言 16 个顶点互异、闭合，且每条相邻边都在边表中
+- 编译：`lake env lean MarkstromC16.lean` → exit 0，0 errors
+- 公理审计：`#print axioms` → **不依赖任何公理**（纯 `decide` 计算）
