@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-10",
+ "toolchain": "WSL Ubuntu gcc 13.3.0 + plantri 5.8 (compiled from source)",
+ "method": "plantri -d -g m generates duals of 3-connected triangulations (3-connected cubic planar graphs); C filter checks C4 via common-neighbour pairs, then C8/C16 via bounded DFS",
+ "controls": {
+  "cube8": {
+   "c4free": false,
+   "note": "has C4, rejected"
+  },
+  "petersen": {
+   "c4free": true,
+   "hits": false,
+   "note": "C4-free with C8, correctly not a hit"
+  },
+  "markstrom24": {
+   "c4free": true,
+   "hits": false,
+   "note": "C4/C8-free with 228 C16, correctly not a hit"
+  }
+ },
+ "search": [
+  {
+   "n": 24,
+   "total": 339722,
+   "c4free": 6189,
+   "hits": 0
+  },
+  {
+   "n": 26,
+   "total": 2406841,
+   "c4free": 34481,
+   "hits": 0
+  },
+  {
+   "n": 28,
+   "total": 17490241,
+   "c4free": 199017,
+   "hits": 0
+  }
+ ],
+ "caveat": "3-connected only; non-3-connected cubic planar graphs and n>=30 not covered"
+}
