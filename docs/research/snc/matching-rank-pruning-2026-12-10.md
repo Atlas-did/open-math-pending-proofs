@@ -208,3 +208,7 @@ Lean 对照：`ExtremalImages.strict_leftImage_growth` / `strict_rightImage_grow
 - **秩闭合**：`|H|≥k+rank(NL)≥k+ℓ+t−|Z|`；移项就是 `|M|=k+ℓ+t≤|Z|+|H|`。
 
 最常见的误读是把“对每个局部矩阵分别存在一组选值”当成足够。证明真正需要一个共同选值；共同多项式乘积非零才填上这个逻辑缺口。
+
+---
+
+逐条声明对照见 [`lean-crosscheck-2026-12-10.md`](lean-crosscheck-2026-12-10.md)。
