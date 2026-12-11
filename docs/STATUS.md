@@ -1,5 +1,23 @@
 # Status Report (updated 2026-12-11)
 
+## Miklós k=5 finite verification refresh — 2026-12-11
+
+- All row/column-equivalence classes for `k=5`, `n=11..17` have saved
+  edge-disjoint caterpillar certificates (or the paper's all-path construction
+  at n=13,14). A fresh structural checker passed 2,112 + 13,347 + 81,201
+  certificates for n=15,16,17; a fresh max-index enumeration reproduced the
+  full orbit sets for n=13..17 with matching SHA256 orbit-set digests.
+- The proposed all-2-column reduction by subdividing an arbitrary edge in
+  each tree is invalid as written: selected edges can share endpoints. This
+  withdraws that proof, not every possible reduction. The n=18 restricted
+  count was stopped and is not a complete base case. See the
+  [finite verification report](research/candidates/miklos-k5-finite-2026-12-11/README.md)
+  and [correction](research/candidates/miklos-k5-finite-2026-12-11/CORRECTION-2026-12-11.md).
+- The arXiv:1704.03148 tree-packing paper's abstract confirms a computer-aided
+  result for k=5 **tree** realizations through n=18; this does not imply
+  caterpillar realizations. The claim that our finite caterpillar cases are
+  first in the literature is not established by the current citation search.
+
 ## Latest continuation — 2026-12-11 Shanghai time
 
 - Miklós `k=5`: every degree-matrix orbit for `n=11..14` is covered (`2, 11, 54, 347` classes). Positive edge certificates independently pass degree, tree, caterpillar and edge-disjoint checks; the all-path class at `n=13,14` uses paper Lemma 2.4. This is finite computational evidence, not a general proof. See the [certificate archive](research/candidates/miklos-k5-finite-2026-12-11/README.md).

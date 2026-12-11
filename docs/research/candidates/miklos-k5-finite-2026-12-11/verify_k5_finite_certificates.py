@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import hashlib
+import gzip
 import itertools
 import json
 import sys
@@ -63,7 +64,11 @@ def verify_solution(matrix, solution, n):
 
 def main(n):
     source = ROOT / f"results_k5_{n}_milp.json"
-    data = json.loads(source.read_text(encoding="utf-8"))
+    if not source.exists():
+        source = source.with_suffix(source.suffix + ".gz")
+    opener = gzip.open if source.suffix == ".gz" else open
+    with opener(source, "rt", encoding="utf-8") as stream:
+        data = json.load(stream)
     records = data["records"]
     matrices = data.get("matrices", [record["matrix"] for record in records])
     assert data["k"] == 5 and data["n"] == n
@@ -78,11 +83,13 @@ def main(n):
         classes.add(key)
         p = profile(matrix)
         profiles[p] += 1
-        saved_profile = tuple(tuple(shape) for shape in record["shape_profile"])
-        assert saved_profile == p
+        if "shape_profile" in record:
+            saved_profile = tuple(tuple(shape) for shape in record["shape_profile"])
+            assert saved_profile == p
 
-        if all(d <= 2 for row in matrix for d in row):
-            assert record["status"] == "covered_by_Lemma_2_4"
+        is_all_path = all(d <= 2 for row in matrix for d in row)
+        if record["status"] == "covered_by_Lemma_2_4":
+            assert is_all_path
             assert record["solution"] is None
             path_classes += 1
         else:
@@ -90,7 +97,7 @@ def main(n):
             verify_solution(matrix, record["solution"], n)
             certificates += 1
 
-    assert path_classes == 1
+    assert path_classes == (1 if n in (13, 14) else 0)
     result = {
         "input": source.name,
         "input_sha256": hashlib.sha256(source.read_bytes()).hexdigest(),

@@ -16,9 +16,6 @@ The exact finite search now covers all legal degree-matrix classes for
 | 15 | 2,112 | 2,112 | 0 | 0 |
 | 16 | 13,347 | 13,347 | 0 | 0 |
 | 17 | 81,201 | 81,201 | 0 | 0 |
-| 15 | 2112 | 2112 | 0 | 0 |
-| 16 | 13347 | 13347 | 0 | 0 |
-| 17 | 81201 | 81201 | 0 | 0 |
 
 The all-path class at `n=13,14` is covered by the Walecki construction in
 Lemma 2.4 of Miklós–Schlafly–Wang–Wei, *Edge Disjoint Caterpillar
@@ -32,25 +29,49 @@ plain Python for the exact row degrees, tree connectivity, caterpillar
 backbone, and pairwise edge-disjointness. No claim of literature novelty is
 made; the follow-up citation search is still incomplete.
 
+The safe novelty wording is “a finite verification newly completed in this
+project.” Calling it a new mathematical result or the first verification
+requires a broader literature and citation search than the current one.
+
 ## Exhaustive matrix classification
 
 A legal row is a positive integer sequence summing to `2n−2`. If its entries
-greater than two are `d`, the number of leaves is
-`2 + Σ(d−2)`. Since no column may be a leaf in two rows, for `k=5` the total
-branch excess is at most `n−10`.
+greater than two are `d`, its number of leaves is `2 + Σ(d−2)`. Since no
+column may be a leaf in two rows, for `k=5` the total branch excess
+`E = Σ max(Dᵢⱼ−2,0)` is at most `n−10`.
 
-The enumerator first lists all multisets of branch degrees satisfying that
-bound. For each chosen five row shapes, it lists every possible column type
-from the allowed row entries `{1, 2} ∪ branchDegrees`, disallowing two 1s in
-one column. It then exhausts all multisets of exactly `n` column types whose
-non-2 counts match the rows. Finally it takes the canonical representative
-under all row permutations and column sorting. The independent checker
-recomputes the canonical key and confirms that no emitted orbit is duplicated.
+The max-index enumerator lists every possible **special column**: a length-five
+vector with at most one entry equal to `1` and at least one entry at least
+`3`. Its weight is the sum of `d−2` over entries `d≥3`; each column has
+positive weight, so there are at most `E` special columns. It enumerates every
+multiset of special columns whose total weight is at most `n−10`. The remaining
+columns contain only 1s and 2s. Up to column permutation, they are determined
+by the five row counts `qᵢ` of 1s; the row-sum equation forces
+`qᵢ = Sᵢ − 2t + 2`, where `Sᵢ` is the sum in row i over the t special columns.
+The condition `Σqᵢ ≤ n−t` is exactly what lets these 1s occupy distinct
+remaining columns. The t=0 all-path case is added separately.
+
+To avoid generating the same multiset repeatedly, the max-index enumerator
+partitions nonempty special-column multisets by their largest column type and
+its multiplicity, then chooses the remaining types below it. It quotients by
+all 5! row permutations and sorts columns. This gives a direct completeness
+argument for the generated orbit list. The independent certificate checker
+then verifies each saved positive realization separately from the MILP.
 
 The scripts are intentionally kept with their JSON outputs so the finite
 search can be rerun and audited. The recursion is the completeness argument
 for the computational classification; the certificate checker validates the
 positive realizations separately from the MILP solver.
+
+The saved n=13–17 class lists were regenerated with `enumerate_k5_maxindex.py`.
+For each order, the full row/column orbit sets matched exactly and contained
+no duplicate classes; the receipt is
+[`orbit-audit-k5-13-17.json`](orbit-audit-k5-13-17.json). This verifies the
+reproducibility of the max-index enumeration and agreement with the saved MILP
+instances. For n=13,14 this also compares a different enumerator
+implementation. For n=15–17 it reruns the same max-index algorithm, so the
+combinatorial completeness argument above remains the foundation rather than
+an independent second algorithm.
 
 ### Historical scalability probe at n=15
 
@@ -65,13 +86,14 @@ change.
 
 ### Correction to an attempted all-2-column reduction
 
-The proposed rule “delete a column of all 2s and lift by subdividing an
-arbitrary edge in each tree” is not valid for edge-disjoint packings. Two old
-edges can share an endpoint, so their subdivisions can share the new edge.
-The valid sufficient condition is a rainbow matching of one edge per tree
-with pairwise disjoint endpoints, plus extra care for reverse suppression.
+The proposed proof “delete a column of all 2s and lift by subdividing an
+arbitrary edge in each tree” is invalid as written: two selected old edges can
+share an endpoint and then their subdivisions share a new edge. A compatible
+rainbow matching would suffice for that lift, but has not been proved for all
+matrices here. This does not rule out a different unconditional reduction.
 See [the correction note](CORRECTION-2026-12-11.md). The restricted n=18
-no-all-2 count was stopped and is not a complete base-order enumeration.
+no-all-2 count was stopped, is not independently audited, and is not a
+complete base-order enumeration.
 
 ## Construction model
 
@@ -95,9 +117,18 @@ From this directory, with Python and SciPy installed:
 python probe_k5_n13_milp.py
 python probe_k5_finite_milp.py 14 60
 python enumerate_k5_classes.py 15 matrices_k5_15.json
+python enumerate_k5_maxindex.py 13 generated
+python enumerate_k5_maxindex.py 14 generated
+python enumerate_k5_maxindex.py 15 generated
+python enumerate_k5_maxindex.py 16 generated
+python enumerate_k5_maxindex.py 17 generated
+python audit_k5_orbit_classification.py --generated-dir generated --output orbit-audit.json
 python verify_k5_certificates.py
 python verify_k5_finite_certificates.py 13
 python verify_k5_finite_certificates.py 14
+python verify_k5_finite_certificates.py 15
+python verify_k5_finite_certificates.py 16
+python verify_k5_finite_certificates.py 17
 ```
 
 The first n=14 run enumerates 347 classes in about 75 seconds on the recorded
@@ -106,6 +137,24 @@ checkpoint, rerun the same command. `results_k5_13_milp.json` and
 `results_k5_14_milp.json` contain the degree matrices and edge certificates;
 the later n=15–17 archives contain the remaining matrices and certificates.
 The `verification_*.json` files record independent checks and SHA256 hashes.
+
+## Literature boundary and novelty
+
+The arXiv abstract for Gollakota–Hardt–Miklós, [arXiv:1704.03148](https://arxiv.org/abs/1704.03148),
+explicitly describes a computer-aided proof for `k=5` **tree** realizations
+through `n=18`. That result concerns arbitrary trees; it does not provide
+caterpillar realizations. The relevant caterpillar paper,
+Miklós–Schlafly–Wang–Wei, [arXiv:1905.05986](https://arxiv.org/abs/1905.05986),
+proves `k≤4`, gives the conditional `n=4k−2` reduction, and proves the stated
+large-n theorem. Our finite certificates address the caterpillar restriction.
+
+The current source and citation checks do **not** establish that the
+`n=11..17` caterpillar cases were first proved here or that the k=5
+caterpillar conjecture remains open as of today. A low citation count and the
+absence of a result in a repository are not enough to settle priority. Until
+the reference and citing literature are checked more broadly, describe this
+work as “finite verification newly completed in this project,” not as a new
+mathematical result.
 
 ## Relation to the paper's reduction
 
@@ -122,12 +171,18 @@ currently available.
 
 - `probe_k5.py`: exhaustive column-type matrix-orbit enumerator and prior
   backtracking experiment.
+- `enumerate_k5_classes.py`, `enumerate_k5_maxindex.py`: two additional
+  exhaustive column-type enumerators; the max-index version was used to
+  reproduce the n=13–17 orbit sets.
+- `audit_k5_orbit_classification.py`: compares complete orbit sets between
+  freshly generated and saved solver matrices.
 - `solve_k5_milp.py`: MILP construction model with lazy backbone-connectivity
   cuts.
 - `probe_k5_n13_milp.py`, `probe_k5_finite_milp.py`: checkpointed search
   runners.
 - `verify_k5_certificates.py`, `verify_k5_n13_certificates.py`,
-  `verify_k5_finite_certificates.py`: independent pure-Python verifiers.
+  `verify_k5_finite_certificates.py`: independent pure-Python verifiers; the
+  latter reads compressed results for n=16 and 17.
 - `results_k5_11_12.json`, `results_k5_13_milp.json`,
   `results_k5_14_milp.json`: matrix classes and certificates.
 - `verification_k5_11_12.json`, `verification_k5_13.json`,
@@ -155,3 +210,13 @@ The MILP solve took about 2 hours wall-clock across two parallel jobs
 The independent checker validated all 81,201 certificates (0 classes needed
 Lemma 2.4). Results are archived compressed as
 `results_k5_17_milp.json.gz`; summary in `verification_k5_17.json`.
+
+
+## Update: n=18 all-2-column subcase (2026-12-11)
+
+The all-2-column lifting is not valid for an *arbitrary* choice of edges, but
+it is valid when the five chosen edges have pairwise disjoint endpoints. That
+matching was verified for all 81,201 n=17 certificates (0 failures), so every
+n=18 matrix with an all-2 column is realizable by subdivision. The remaining
+n=18 cases are the no-all-2-column matrices; E=4..7 contribute 32 classes and
+E=8 is still open. See [the lifting note](LIFTING-CERTIFIED-2026-12-11.md).

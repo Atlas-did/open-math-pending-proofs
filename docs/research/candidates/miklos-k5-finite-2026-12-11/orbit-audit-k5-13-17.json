@@ -1,0 +1,82 @@
+{
+  "title": "Independent row/column orbit comparison for k=5, n=15..17",
+  "method": "Regenerate with enumerate_k5_maxindex.py, then compare the entire orbit sets against the saved MILP instances.",
+  "orders": [
+    {
+      "n": 13,
+      "generated_classes": 54,
+      "generated_duplicate_orbits": 0,
+      "saved_classes": 54,
+      "saved_duplicate_orbits": 0,
+      "same_full_orbit_set": true,
+      "generated_orbit_set_sha256": "7675ec5c9bf40848f7ea2c1502e083f80953598fb6e69f17259fc177c82efb94",
+      "saved_orbit_set_sha256": "7675ec5c9bf40848f7ea2c1502e083f80953598fb6e69f17259fc177c82efb94",
+      "generated_file": "matrices_k5_13.json",
+      "generated_file_sha256": "fad59c3ca2c0a52dbdd5a0f6ff5f04e8586db880c3a997b482f661cb2b9f4082",
+      "saved_file": "results_k5_13_milp.json",
+      "saved_file_sha256": "0fd728f3d5223e28e515e09dcf41b0a70e5eff28221269d5edf4153d9d681d19",
+      "elapsed_seconds": 0.023
+    },
+    {
+      "n": 14,
+      "generated_classes": 347,
+      "generated_duplicate_orbits": 0,
+      "saved_classes": 347,
+      "saved_duplicate_orbits": 0,
+      "same_full_orbit_set": true,
+      "generated_orbit_set_sha256": "e400a7fe04d70c3bc5dd518b7b4a9137330f7118001900aaf44c1ea38e8d41db",
+      "saved_orbit_set_sha256": "e400a7fe04d70c3bc5dd518b7b4a9137330f7118001900aaf44c1ea38e8d41db",
+      "generated_file": "matrices_k5_14.json",
+      "generated_file_sha256": "75dad628f27d3f688fe553dfe381a3c5f4a8c4772d6bf629dbff2f625fa65933",
+      "saved_file": "results_k5_14_milp.json",
+      "saved_file_sha256": "f9b7b083c6af7cae89f27c8b8755f2a5e467ae54ec5f21b1422b9620eb7173ed",
+      "elapsed_seconds": 0.164
+    },
+    {
+      "n": 15,
+      "generated_classes": 2112,
+      "generated_duplicate_orbits": 0,
+      "saved_classes": 2112,
+      "saved_duplicate_orbits": 0,
+      "same_full_orbit_set": true,
+      "generated_orbit_set_sha256": "e11be8e4313171828276e26b0e3946b7abd01064ee61a80edc1fc11773b2f554",
+      "saved_orbit_set_sha256": "e11be8e4313171828276e26b0e3946b7abd01064ee61a80edc1fc11773b2f554",
+      "generated_file": "matrices_k5_15.json",
+      "generated_file_sha256": "7dc4e43fba50ff9c926f7a48ce2db949e9913b8e53844f4651aae36b1a7adbbd",
+      "saved_file": "results_k5_15_milp.json",
+      "saved_file_sha256": "0f14c885674adad8d911d8b7e9e11310a5177e242f52407c1db3a758640deb29",
+      "elapsed_seconds": 1.077
+    },
+    {
+      "n": 16,
+      "generated_classes": 13347,
+      "generated_duplicate_orbits": 0,
+      "saved_classes": 13347,
+      "saved_duplicate_orbits": 0,
+      "same_full_orbit_set": true,
+      "generated_orbit_set_sha256": "6dfd84defce213adf113444fb5cdfe38dc48e25c1a3b9e0919e5c1693ed47716",
+      "saved_orbit_set_sha256": "6dfd84defce213adf113444fb5cdfe38dc48e25c1a3b9e0919e5c1693ed47716",
+      "generated_file": "matrices_k5_16.json",
+      "generated_file_sha256": "00ae8b7e01cce8fd06420336220ac47f572129ba4d0e8e1935a9b51765c175ca",
+      "saved_file": "results_k5_16_milp.json.gz",
+      "saved_file_sha256": "b06dc0a538512187a47f26ef71bc8fe8ad9448a7639108cf26aaad7de87ba912",
+      "elapsed_seconds": 7.448
+    },
+    {
+      "n": 17,
+      "generated_classes": 81201,
+      "generated_duplicate_orbits": 0,
+      "saved_classes": 81201,
+      "saved_duplicate_orbits": 0,
+      "same_full_orbit_set": true,
+      "generated_orbit_set_sha256": "bcbc753890b56552e503454bcc6e4ffa37a6e3e85237dbe27da70171b8a81c48",
+      "saved_orbit_set_sha256": "bcbc753890b56552e503454bcc6e4ffa37a6e3e85237dbe27da70171b8a81c48",
+      "generated_file": "matrices_k5_17.json",
+      "generated_file_sha256": "83a789d9a68b2734d1c2dc9277788ffa8aceb90567a9d5c2cbc7dcbebf10494e",
+      "saved_file": "results_k5_17_milp.json.gz",
+      "saved_file_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+      "elapsed_seconds": 50.826
+    }
+  ],
+  "all_orders_match": true
+}
