@@ -1,4 +1,4 @@
-# Miklós k=5 finite cases: n=11–16
+# Miklós k=5 finite cases: n=11–17
 
 Date: 2026-12-11 (Asia/Shanghai)
 
@@ -15,6 +15,7 @@ The exact finite search now covers all legal degree-matrix classes for
 | 14 | 347 | 346 | 1 | 0 |
 | 15 | 2112 | 2112 | 0 | 0 |
 | 16 | 13347 | 13347 | 0 | 0 |
+| 17 | 81201 | 81201 | 0 | 0 |
 
 The all-path class at `n=13,14` is covered by the Walecki construction in
 Lemma 2.4 of Miklós–Schlafly–Wang–Wei, *Edge Disjoint Caterpillar
@@ -115,3 +116,25 @@ the k=5 conjecture remains open in this project.
 - `verification_k5_11_12.json`, `verification_k5_13.json`,
   `verification_k5_14.json`: verification summaries.
 
+
+
+### n=17 completed
+
+`enumerate_k5_classes.py 17` gives **81,201 classes** (437 s, 8 workers).
+The MILP solve took about 2 hours wall-clock across two parallel jobs
+(81,201 classes, all solved). Time distribution:
+
+| metric | value |
+|---|---|
+| mean | 1.03 s |
+| median | 0.55 s |
+| P95 | 3.62 s |
+| P99 | 6.85 s |
+| max | 34.1 s |
+| >10 s | 217 |
+| >30 s | 1 |
+| >60 s | 0 |
+
+The independent checker validated all 81,201 certificates (0 classes needed
+Lemma 2.4). Results are archived compressed as
+`results_k5_17_milp.json.gz`; summary in `verification_k5_17.json`.
