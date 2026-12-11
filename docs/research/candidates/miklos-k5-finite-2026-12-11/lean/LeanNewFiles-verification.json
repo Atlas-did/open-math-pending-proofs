@@ -1,0 +1,19 @@
+{
+  "toolchain": "Lean 4.36.0",
+  "command": "lean with LEAN_PATH including Mathlib and dependency build dirs",
+  "files": {
+    "GreedyRainbowMatching.lean": {
+      "sha256": "30309cb5723c893ae08e8241b2a666775b5f84d3945ae512a9dbcd06d57a5cd7",
+      "exit_code": 0
+    },
+    "PathMatchingAvoidVertex.lean": {
+      "sha256": "8ffa97db3b9faa47e7c2ad1ab806f65c4a9e33074a80095bad1beb2dbf4c99c6",
+      "exit_code": 0
+    },
+    "K5BaseShiftBounds.lean": {
+      "sha256": "3b5a3150e8c9ab262372950a1a2cc5f7d9ddfd0b6b1fc87c409c582366170b72",
+      "exit_code": 0
+    }
+  },
+  "scope": "Greedy rainbow matching and path-matching-avoiding-vertex lemmas; not the full base-shift theorem."
+}
