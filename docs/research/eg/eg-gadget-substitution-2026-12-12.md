@@ -162,11 +162,11 @@ interval is
 
 For k = 3: the interval always contains 16, because 4k-m <= 12 <= 16 <= 21.
 For k = 4: 4k-m <= 16 and 7k = 28, so 16 is always contained.
-For k = 5: the interval avoids 16 exactly when 4k-m > 16, i.e. m <= 3.
+For k = 5: the interval avoids 16 exactly when 15+m > 16, i.e. m >= 2.
 For k >= 6: 4k-m >= 3k >= 18 > 16, so the interval avoids 16.
 
 Therefore a capless 16-free quotient must have girth at least 5, and
-every 5-cycle must use the mid port at most three times. In particular
+every 5-cycle must use the mid port at least twice. In particular
 the dodecahedron (20 vertices, girth 5) is the smallest capless cubic
 planar candidate; the substitution then has at least 7*20 = 140
 vertices. Since 104 < 140, any 16-free example below 140 must use caps.
@@ -189,12 +189,12 @@ Solving for integer c gives the following dangerous bands:
 | --- | --- | --- |
 | 3 | 0 | c>=1 gives max 15 |
 | 4 | 0,1,2 | c>=3 gives max 10 |
-| 5 | 2,3 | small c has min>16, large c max<16 |
-| 6 | 3,4 | same |
-| 7 | 4,5 | same |
-| 8 | 6 | same |
-| 9 | 7 | same |
-| 10 | 8,9 | same |
+| 5 | 0,1,2,3 | c>=4 gives max 11 |
+| 6 | 1,2,3,4 | c=0 min 18; c>=5 max 12 |
+| 7 | 3,4,5 | c<=2 min>16; c>=6 max<16 |
+| 8 | 4,5,6 | c<=3 min>16; c>=7 max<16 |
+| 9 | 6,7 | c<=5 min>16; c>=8 max<16 |
+| 10 | 7,8,9 | c<=6 min>16; c>=10 max<16 |
 
 The band is non-monotone: both very few and very many caps are safe.
 
