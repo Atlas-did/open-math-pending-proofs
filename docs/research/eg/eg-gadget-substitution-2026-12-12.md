@@ -219,3 +219,19 @@ Cycle cap counts in the 104 quotient:
 Every row avoids its dangerous band: triangles have one cap, 7-9 cycles
 have few caps (min>16), and longer cycles have enough caps or enough
 gadgets. This is the local certificate that the 104 quotient is 16-free.
+
+
+## Complete 4/8/16 table
+
+check_targets.py runs the exact interval test for targets 4, 8 and 16:
+
+| graph | 4 | 8 | 16 | verdict |
+| --- | --- | --- | --- | --- |
+| markstrom24 | no | no | yes | 4/8-free, not 16-free |
+| devallibus104 | no | no | no | 4/8/16-free |
+| c24_h7_168 | no | no | no | 4/8/16-free |
+
+The 24 graph has 22 quotient cycles whose interval contains 16 and none
+whose interval contains 4 or 8. The 104 and 168 quotients have no hits
+for any of the three targets. This is a computational certificate for
+the substitution model, not a proof of minimality.
