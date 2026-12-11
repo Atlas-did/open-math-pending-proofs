@@ -1,8 +1,11 @@
 # Single-backbone lemma: rotation proof (2026-12-12)
 
-Status: proof of the heavy case, modulo an arrangement lemma (flagged).
-The counting and descent steps are proved below; this is not yet a
-fully formalized proof.
+Status: RETRACTED as a proof. The descent argument below assumes a swap
+pair with w1w2 not in F. The paper's E is the set of capping edges, and
+its rotation condition is (u1,w1),(u2,w2) in E, (w1,w2) not in E, which
+does not imply w1w2 is bad. A random search found dense F with a bad
+cycle edge and no pair satisfying the assumed descent conditions. The
+single-backbone lemma remains open.
 
 ## Theorem (single backbone)
 
@@ -71,3 +74,20 @@ possibly st lies in F. Deleting st gives a Hamilton path from s to t in F.
 
 The counting and descent do not depend on the specific value of H; they
 are the Palmer step made explicit.
+
+
+## Retraction (2026-12-12, later)
+
+The proof above is not valid. The paper's set E is the set of capping
+edges (at most 22), not the set F of available edges. Its rotation
+condition is
+
+    (u1,w1) in E, (u2,w2) in E, (w1,w2) not in E,
+
+which does not say that w1w2 is a bad edge of F. The 2-opt swap therefore
+does not necessarily remove two bad edges, and the descent by 2 is not
+established. A random search over dense graphs on 8, 10 and 12 vertices
+found bad cycle edges for which no pair w1,w2 satisfies the assumed
+conditions (w1,w2 consecutive, u1w1 and u2w2 in F, w1w2 not in F).
+The single-backbone lemma is again open; this file is kept as a record
+of the failed route.

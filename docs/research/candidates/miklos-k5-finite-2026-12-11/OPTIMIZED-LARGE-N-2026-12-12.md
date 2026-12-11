@@ -53,7 +53,14 @@ Erdős's theorem (deg sum >= m+1 for nonadjacent pairs implies
 Hamilton-connected) gives a Hamilton path between any prescribed
 endpoints.
 
-## Lemma 3 (Palmer extension, quoted)
+## Lemma 3 (Palmer extension, still open)
+
+A later attempt to prove the rotation step by a 2-opt descent was
+retracted: the paper's set E is the capping-edge set, not F, and the
+assumed swap pair does not necessarily exist. See
+SINGLE-BACKBONE-PROOF-2026-12-12.md for the record. The heavy-vertex
+case remains the open step.
+
 
 Under the capping conditions of Lemma 2, the paper's Palmer-type rotation
 argument produces a Hamilton path in F between the two prescribed backbone
