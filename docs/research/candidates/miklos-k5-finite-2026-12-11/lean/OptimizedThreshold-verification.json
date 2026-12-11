@@ -1,0 +1,13 @@
+{
+  "file": "lean/OptimizedThreshold.lean",
+  "sha256": "1eaa4ecf784cebda18f1501ca1fca47bcc960fa0ded04cc5caac19770c31db5a",
+  "toolchain": "Lean 4.36.0",
+  "command": "lake env lean OptimizedThreshold.lean",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Arithmetic concentration inequality, finite-set capping candidates, endpoint choice, N5=252. Does not formalize graph lemmas or the Palmer extension."
+}

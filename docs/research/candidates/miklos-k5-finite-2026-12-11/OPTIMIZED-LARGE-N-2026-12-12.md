@@ -70,4 +70,7 @@ For k=5 the optimum is H=7 and N(5)=252, replacing the paper's 396.
 
 The integer table and the two inequalities are checked by
 `verify_threshold.py`; the receipt is `optimized-threshold-receipt.json`.
-This is arithmetic verification, not a formal proof of the graph lemmas.
+The arithmetic and finite-set capping lemmas are also formalized in
+`lean/OptimizedThreshold.lean` (Lean 4.36, standard axioms only, no
+sorryAx). This is still not a formal proof of the graph lemmas or the
+Palmer extension.
