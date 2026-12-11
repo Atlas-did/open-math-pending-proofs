@@ -1,0 +1,15 @@
+{
+  "source_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "witness_sha256": "639636e52846d8f357825e3478149675481b0aba8eb8698891b8afb2e614494a",
+  "n17_classes_checked": 81201,
+  "n18_all2_column_lifts_verified": 81201,
+  "checks": {
+    "edge_is_in_source_tree": true,
+    "edge_is_safe_for_caterpillar_subdivision": true,
+    "five_selected_edges_are_vertex_disjoint": true,
+    "lifted_degrees_are_exact": true,
+    "lifted_trees_are_connected_and_caterpillars": true,
+    "lifted_trees_are_pairwise_edge_disjoint": true
+  },
+  "scope": "This verifies one explicit safe subdivision witness for each saved n=17 class. Combined with exhaustive n=17 orbit coverage, it covers every legal k=5,n=18 matrix with at least one all-2 column. It does not cover n=18 matrices with no all-2 column or claim a general all-2-column reduction."
+}

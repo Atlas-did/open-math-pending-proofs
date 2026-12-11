@@ -40,15 +40,29 @@ recomputed from the complete class file. By total excess `E`, the counts
 `E=7: (55,296,55,296)`. These are accurate descriptive counts; they do not
 justify omitting the other classes from an n=18 proof.
 
-Consequences:
+Consequences and improved finite step:
 
-1. The `n=11..17` certificates and class counts do not depend on this claim.
-2. The `n=18` count restricted to classes with no all-2 column was stopped;
-   it must not be used as a complete base-order count. Its partial figures
-   are not independently audited.
-3. To close `k=5` via Theorem 5.2, either enumerate and certify **all** legal
-   `n=18` classes, or first prove a valid lifting/normalization lemma with the
-   required rainbow-matching or shortcut-avoidance hypotheses.
+1. The `n=11..17` certificates and class counts do not depend on the failed
+   arbitrary-edge argument.
+2. A separate scan found that each of the 81,201 saved n=17 certificates has
+   five endpoint-disjoint **safe** subdivision edges: each is either a
+   backbone edge, or a leaf leg attached at an endpoint of the backbone.
+   This condition preserves the caterpillar property. The selected edges are
+   also pairwise vertex-disjoint, so the five new edges incident to the common
+   inserted vertex are distinct.
+3. The explicit witnesses were saved and independently checked by a second
+   script. Therefore every legal k=5, n=18 matrix containing an all-2 column
+   is covered: delete that column, map the smaller matrix to its n=17 orbit
+   representative, then transfer and subdivide the certified safe edges.
+   This is a **finite n=17-to-18 extension backed by the saved catalogue**;
+   it does not prove that arbitrary edges can be subdivided, and it does not
+   establish a general all-2-column reduction for other orders.
+4. The remaining n=18 work is the class set with **no all-2 column**. A new
+   exact-excess enumeration now classifies E=4..7 as 5, 226, 6,374 and
+   77,826 classes respectively. These counts were cross-checked against n=17
+   for E=4..7, but the n=18 classes have not yet been assigned caterpillar
+   realizations. E=8 is still unclassified.
 
-This correction withdraws one argument, not the conjecture or every possible
-all-2-column reduction. It is not evidence of a counterexample.
+This correction withdraws the arbitrary-edge argument and replaces it with a
+stronger, precisely scoped finite certificate for the n=18 all-2-column
+subfamily. It is not evidence of a counterexample.

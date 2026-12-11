@@ -29,13 +29,29 @@ def read_solution_classes():
     return data
 
 
-def find_rainbow_matching(solution):
-    """Return one edge from each tree with pairwise disjoint endpoints."""
+def find_rainbow_matching(matrix, solution):
+    """Return safe subdivision edges, one per tree, with disjoint endpoints.
+
+    A backbone edge is always safe to subdivide. A leaf-leg edge is safe only
+    when its backbone endpoint is an endpoint of the old backbone path;
+    otherwise the new degree-2 vertex would create a third nonleaf neighbor.
+    """
     candidates = []
-    for edges in solution:
+    for degrees, edges in zip(matrix, solution):
+        backbone_neighbors = [
+            sum(degrees[v] >= 2 for v in adjacency)
+            for u, adjacency in enumerate(_adjacency(edges, len(degrees)))
+        ]
         row = []
         for uv in edges:
             u, v = map(int, uv)
+            safe = (degrees[u] >= 2 and degrees[v] >= 2) or (
+                degrees[u] == 1 and degrees[v] >= 2 and backbone_neighbors[v] == 1
+            ) or (
+                degrees[v] == 1 and degrees[u] >= 2 and backbone_neighbors[u] == 1
+            )
+            if not safe:
+                continue
             row.append(((1 << u) | (1 << v), (u, v)))
         candidates.append(row)
 
@@ -74,6 +90,15 @@ def find_rainbow_matching(solution):
     if not search(full, 0):
         return None
     return [list(edge) for edge in chosen]
+
+
+def _adjacency(edges, n):
+    adj = [set() for _ in range(n)]
+    for u, v in edges:
+        u, v = int(u), int(v)
+        adj[u].add(v)
+        adj[v].add(u)
+    return adj
 
 
 def check_tree(edges, expected_degrees):
@@ -140,7 +165,7 @@ def main():
     for idx, record in enumerate(data["records"]):
         assert record["class"] == idx and record["status"] == "solved"
         matrix, solution = record["matrix"], record["solution"]
-        matching = find_rainbow_matching(solution)
+        matching = find_rainbow_matching(matrix, solution)
         assert matching is not None, f"no matching in saved class {idx}"
         try:
             lift_and_check(matrix, solution, matching)

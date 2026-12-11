@@ -87,13 +87,24 @@ change.
 ### Correction to an attempted all-2-column reduction
 
 The proposed proof “delete a column of all 2s and lift by subdividing an
-arbitrary edge in each tree” is invalid as written: two selected old edges can
-share an endpoint and then their subdivisions share a new edge. A compatible
-rainbow matching would suffice for that lift, but has not been proved for all
-matrices here. This does not rule out a different unconditional reduction.
-See [the correction note](CORRECTION-2026-12-11.md). The restricted n=18
-no-all-2 count was stopped, is not independently audited, and is not a
-complete base-order enumeration.
+arbitrary edge in each tree” is invalid: the selected edges can share an
+endpoint, and a leg edge whose backbone endpoint is internal can also break
+the caterpillar condition. A finite repair now covers the n=18 all-2-column
+subfamily only. For every saved n=17 class, the witness file records five
+pairwise vertex-disjoint edges, each either a backbone edge or a leg attached
+to a backbone endpoint. Subdividing those edges by one new common vertex
+preserves the degree matrix, tree property, caterpillar shape and
+edge-disjointness. The complete verifier passed all 81,201 lifts:
+[receipt](verification_k5_all2_extension.json), [witnesses](all2-extension-k5-n17-to18.json.gz).
+
+This is a finite n=17-to-18 construction for that subfamily. It does not cover
+n=18 matrices without an all-2 column, nor justify arbitrary-edge subdivision
+in general. No-all-2 classes at E=4..7 were classified as 5, 226, 6,374 and
+77,826, with n=17 cross-checks; their realizations are not yet established.
+E=8 is still unclassified. See [the lifting note](LIFTING-CERTIFIED-2026-12-11.md)
+and [per-excess receipts](n18-noall2-E4.json). The E=4..7 counts were
+independently checked against full n=17 orbit sets in
+[`verification_n17_noall2_crosscheck.json`](verification_n17_noall2_crosscheck.json).
 
 ## Construction model
 
@@ -123,12 +134,16 @@ python enumerate_k5_maxindex.py 15 generated
 python enumerate_k5_maxindex.py 16 generated
 python enumerate_k5_maxindex.py 17 generated
 python audit_k5_orbit_classification.py --generated-dir generated --output orbit-audit.json
+python enumerate_k5_n18_noall2.py --n 17 --workers 8 --chunks 64 --output-dir n17-crosscheck
+python enumerate_k5_n18_noall2.py --n 18 --workers 8 --chunks 128 --output-dir n18-noall2
 python verify_k5_certificates.py
 python verify_k5_finite_certificates.py 13
 python verify_k5_finite_certificates.py 14
 python verify_k5_finite_certificates.py 15
 python verify_k5_finite_certificates.py 16
 python verify_k5_finite_certificates.py 17
+python verify_k5_all2_extension.py
+python check_k5_all2_extension.py
 ```
 
 The first n=14 run enumerates 347 classes in about 75 seconds on the recorded
@@ -174,8 +189,14 @@ currently available.
 - `enumerate_k5_classes.py`, `enumerate_k5_maxindex.py`: two additional
   exhaustive column-type enumerators; the max-index version was used to
   reproduce the n=13–17 orbit sets.
+- `enumerate_k5_n18_noall2.py`: exact-excess, checkpointed-by-excess
+  classifier for no-all-2-column classes; its output is degree-matrix
+  classification, not a realization proof.
 - `audit_k5_orbit_classification.py`: compares complete orbit sets between
   freshly generated and saved solver matrices.
+- `verify_k5_all2_extension.py`, `check_k5_all2_extension.py`: generates and
+  independently checks the finite safe-subdivision witnesses for all n=17
+  classes.
 - `solve_k5_milp.py`: MILP construction model with lazy backbone-connectivity
   cuts.
 - `probe_k5_n13_milp.py`, `probe_k5_finite_milp.py`: checkpointed search

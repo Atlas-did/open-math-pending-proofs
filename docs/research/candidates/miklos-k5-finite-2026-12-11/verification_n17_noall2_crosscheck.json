@@ -1,0 +1,28 @@
+{
+  "source_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "receipt_sha256": "5cc76d8fb334bea89240041a562daf4f469d1d5ec14a4646afc5b6a724409fc1",
+  "n17_noall2_counts_match": true,
+  "orders_by_excess": [
+    {
+      "excess": 4,
+      "class_count": 23,
+      "canonical_orbit_set_sha256": "541810f05fe5655c27dee37993b25b341ad958547d5ed115287d61e13f569a1f"
+    },
+    {
+      "excess": 5,
+      "class_count": 794,
+      "canonical_orbit_set_sha256": "2221b7290c2c45972caf274b131b935c7708808f90794c27eb9f93ab1d6f951a"
+    },
+    {
+      "excess": 6,
+      "class_count": 11741,
+      "canonical_orbit_set_sha256": "3a2692c30d1156c1992a97182706492f47c5eced5211441b0a3f6fec7699aed7"
+    },
+    {
+      "excess": 7,
+      "class_count": 55296,
+      "canonical_orbit_set_sha256": "e153f03854ea4dbfe19b19a094d7e37e00e643b66773100060f414a2d7ac2296"
+    }
+  ],
+  "scope": "This independently filters the complete n=17 saved catalogue and compares full row/column orbit-set hashes for each exact excess E=4..7. It validates the corresponding n=18 classifier counts as a cross-check; it says nothing about realizations at n=18."
+}

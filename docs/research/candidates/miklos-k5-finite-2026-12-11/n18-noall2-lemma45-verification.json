@@ -1,0 +1,29 @@
+{
+  "source_catalog_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "export": "n18-noall2-lemma45-witnesses.json.gz",
+  "export_sha256": "64129e4c7b211d21774b7c7e20d90d1c4558a10ea91bf50f46cc378c9770f705",
+  "class_count_by_excess": {
+    "8": {
+      "total": 226080,
+      "solved": 226080
+    },
+    "7": {
+      "total": 46806,
+      "solved": 46806
+    },
+    "6": {
+      "total": 2834,
+      "solved": 2834
+    },
+    "5": {
+      "total": 60,
+      "solved": 60
+    }
+  },
+  "nonpath_target_classes": 275780,
+  "classes_constructed_by_lemma_4_5": 275780,
+  "uncovered_classes": 0,
+  "complete_n17_catalogue_processed": true,
+  "scope": "Each counted class arises from at least one Lemma 4.3 reducible column in an n=17 class. To claim all no-all-2 n=18 matrices are covered, complete_n17_catalogue_processed must be true and uncovered_classes must be 0; every target is deduplicated by exact row/column orbit key. The path matrix is handled by Lemma 2.4, and matrices with an all-2 column by the separate safe-subdivision certificate.",
+  "elapsed_seconds": 406.511
+}

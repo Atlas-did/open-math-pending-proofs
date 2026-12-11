@@ -1,0 +1,11 @@
+{
+  "n": 18,
+  "k": 5,
+  "excess": 7,
+  "special_column_type_count": 2436,
+  "sum_of_per_shard_unique_counts": 364761,
+  "duplicate_orbits_across_shards": 286935,
+  "class_count": 77826,
+  "canonical_orbit_set_sha256": "f7adeda19b53b113e528e14b91273eb68c3a671492bfa4e52d3bc5afa93f4294",
+  "seconds": 601.814
+}
