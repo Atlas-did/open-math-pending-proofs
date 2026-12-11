@@ -170,3 +170,52 @@ every 5-cycle must use the mid port at most three times. In particular
 the dodecahedron (20 vertices, girth 5) is the smallest capless cubic
 planar candidate; the substitution then has at least 7*20 = 140
 vertices. Since 104 < 140, any 16-free example below 140 must use caps.
+
+
+## Dangerous cap bands
+
+For a cycle of length k with c caps and m tip-tip vertices, the lift
+interval is
+
+    [3k - 2c + m, 7k - 6c].
+
+Since 0 <= m <= k-c, a cycle can contain 16 only when
+
+    4k - 3c <= 16 <= 7k - 6c.
+
+Solving for integer c gives the following dangerous bands:
+
+| k | dangerous c | safe because |
+| --- | --- | --- |
+| 3 | 0 | c>=1 gives max 15 |
+| 4 | 0,1,2 | c>=3 gives max 10 |
+| 5 | 2,3 | small c has min>16, large c max<16 |
+| 6 | 3,4 | same |
+| 7 | 4,5 | same |
+| 8 | 6 | same |
+| 9 | 7 | same |
+| 10 | 8,9 | same |
+
+The band is non-monotone: both very few and very many caps are safe.
+
+## The 104 quotient
+
+Cycle cap counts in the 104 quotient:
+
+| k | cycles | caps |
+| --- | --- | --- |
+| 3 | 6 | 1 |
+| 7 | 6 | 2 |
+| 8 | 16 | 2..3 |
+| 9 | 14 | 2..3 |
+| 10 | 13 | 0..4 |
+| 11 | 42 | 1..4 |
+| 12 | 79 | 2..5 |
+| 13 | 77 | 2..5 |
+| 14 | 49 | 3..5 |
+| 15 | 46 | 4..5 |
+| 16 | 65 | 4..6 |
+
+Every row avoids its dangerous band: triangles have one cap, 7-9 cycles
+have few caps (min>16), and longer cycles have enough caps or enough
+gadgets. This is the local certificate that the 104 quotient is 16-free.
