@@ -1,8 +1,8 @@
 # Optimized large-n threshold for caterpillar realizations (2026-12-12)
 
-Status: candidate theorem. The concentration and capping lemmas are proved
-below; the final Hamilton-path extension is quoted from the paper's Palmer
-argument and is not independently formalized. This note does not claim a
+Status: partial theorem. The concentration, capping, and no-heavy-vertex
+(H=0) lemmas are proved; the heavy-vertex insertion (Palmer step) is quoted
+from the paper and is not independently formalized. This note does not claim a
 complete new proof of Theorem 5.5.
 
 ## Setting
@@ -40,6 +40,19 @@ points at least 4 candidates remain; in particular at least 3. Among three
 candidates at most two are backbone endpoints, so two can be chosen with at
 most one endpoint.
 
+## Lemma 3a (no heavy vertices, proved via Erdős)
+
+If every u in B has deg_G(u) < n/6 and m >= 4k+5, then F is
+Hamilton-connected. Indeed deg_F(u) > 3n/4-1-n/6 = 7n/12-1, so for
+nonadjacent u,v,
+
+    deg_F(u)+deg_F(v) > 7n/6-2 >= m+1
+
+(the last inequality holds for n >= 25, which follows from m >= 4k+5).
+Erdős's theorem (deg sum >= m+1 for nonadjacent pairs implies
+Hamilton-connected) gives a Hamilton path between any prescribed
+endpoints.
+
 ## Lemma 3 (Palmer extension, quoted)
 
 Under the capping conditions of Lemma 2, the paper's Palmer-type rotation
@@ -50,10 +63,13 @@ independent proof.
 ## Proposition (v is not in a Phase II backbone)
 
 Phase I constructs the legs of all colours outside the three shortest
-backbones. In those colours v is a leaf, hence not a backbone vertex. The
-three shortest backbones are constructed in Phase I. Therefore Phase II
-operates on a set B with v not in B. (This reading of Phase I should be
-checked against the exact construction.)
+backbones: the paper says that when the removed column has its 1 in a row
+not corresponding to the three caterpillars, it adds a leg between v and
+v_j with colour i. In those colours v is therefore a leaf, hence not a
+backbone vertex. The three shortest backbones are constructed in Phase I.
+Therefore Phase II operates on a set B with v not in B. The paper's later
+phrase "if v is a backbone vertex in the current caterpillar" is either
+about the three Phase-I caterpillars or redundant for Phase II.
 
 ## Theorem candidate
 
