@@ -2,6 +2,7 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{tikz}
 \usepackage{hyperref}
 \newtheorem{theorem}{Theorem}
 \newtheorem{lemma}[theorem]{Lemma}
@@ -40,6 +41,23 @@ the simple path lengths between ports are
 0\!-\!7:\ 2,3,4,5,6,\qquad
 4\!-\!7:\ 3,4,5,6 .
 \]
+
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}[scale=0.9,every node/.style={circle,draw,inner sep=2pt}]
+\node (0) at (0,2) {$0$};
+\node (1) at (-1,1) {$1$};
+\node (2) at (1,1) {$2$};
+\node (5) at (-1,-1) {$5$};
+\node (8) at (1,-1) {$8$};
+\node (4) at (-2,0) {$4$};
+\node (7) at (2,0) {$7$};
+\draw (0)--(1)--(5)--(8)--(2)--(0);
+\draw (1)--(4)--(5);
+\draw (2)--(7)--(8);
+\end{tikzpicture}
+\caption{The 7-vertex gadget. Ports are $0$ (mid) and $4,7$ (tips).}
+\end{figure}
 
 \section{Port substitution}
 Let $Q$ be a cubic multigraph whose vertices are either \emph{gadgets}
@@ -115,7 +133,11 @@ c24\_h7\_168 & 168 & 24 & 0 & yes \\
 \end{tabular}
 \end{center}
 For the 24-vertex graph a quotient 5-cycle has interval $[9,16]$, giving
-a 16-cycle. For 104 and 168 the scripts check every simple quotient cycle
+a 16-cycle; explicitly,
+\[
+0-1-18-15-9-5-6-4-10-8-17-20-3-23-22-2-0
+\]
+is a 16-cycle. For 104 and 168 the scripts check every simple quotient cycle
 up to length 16 and find no hit for 4, 8 or 16.
 
 \section{Capless bound}
