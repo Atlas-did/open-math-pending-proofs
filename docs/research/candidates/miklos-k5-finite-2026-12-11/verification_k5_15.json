@@ -1,0 +1,17 @@
+{
+ "n": 15,
+ "class_count": 2112,
+ "explicit_certificates_checked": 2112,
+ "lemma_covered": 0,
+ "checks": {
+  "row_sums": true,
+  "at_most_one_1_per_column": true,
+  "n_minus_1_edges": true,
+  "exact_degrees": true,
+  "connected": true,
+  "nonleaf_path": true,
+  "pairwise_disjoint": true
+ },
+ "method": "independent checker on all saved certificates; class count reproduced by audit_class_count.py column-type orbit enumeration",
+ "solver": "scipy milp, 8 workers, 114.1s total"
+}
