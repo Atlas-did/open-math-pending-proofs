@@ -60,6 +60,22 @@ argument produces a Hamilton path in F between the two prescribed backbone
 endpoints. This step is taken from the paper; it is the remaining gap in an
 independent proof.
 
+## Barrier: naive insertion through a specified edge is false
+
+A natural reduction would remove a heavy vertex w, find a Hamilton path in
+the remaining graph, and insert w across one capping edge. The following
+7-vertex graph satisfies Erdős's condition (degree sum at least 8 for every
+nonadjacent pair), yet it has no Hamilton path from 0 to 3 containing the
+edge (1,6):
+
+    adjacency (bits 0..6): 126, 125, 75, 55, 75, 75, 55
+    edges: 01 02 03 04 05 06 12 13 14 15 16 23 26 34 35 46 56
+
+So Hamilton-connectedness alone does not give a path through a prescribed
+edge. The capping edges must be chosen existentially/adaptively, which is
+exactly the role of the paper's Palmer rotation step. This is a genuine
+barrier for a simple insertion proof, not just a missing citation.
+
 ## Proposition (v is not in a Phase II backbone)
 
 Phase I constructs the legs of all colours outside the three shortest
