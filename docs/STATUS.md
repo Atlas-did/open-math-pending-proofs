@@ -24,6 +24,12 @@
   orbits were witnessed, zero remained uncovered, and the decompressed rebuilt
   witness payload matches the archived payload exactly. See the
   [replay receipt](research/candidates/miklos-k5-finite-2026-12-11/n18-shard-replay-verification.json).
+- A simpler proof route is under review: Lemmas 4.1 and 5.1 appear to give
+  matching capacities `4,5,6,7` for the four source paths at `n=17`, enough for
+  the greedy thresholds `1,3,5,7`. A Lean 4.36 arithmetic fragment and a
+  corrected audit over all 400,221 saved source reductions support this
+  one-step base shift; its graph proof and literature priority are not yet
+  established. See the [candidate proof note](research/candidates/miklos-k5-finite-2026-12-11/BASE-SHIFT-2026-12-11.md).
 - The all-2 proof was corrected: arbitrary edge subdivision is invalid, while
   the finite safe-edge witnesses make this particular n=17→18 transition
   valid. This is certificate-assisted computation, not Lean formalization.
@@ -37,7 +43,7 @@
 
 - Miklós `k=5` status above supersedes the earlier n=11..14 and stalled-n=15 notes.
 - GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
-- Research commit `fd0516e` closes the `k=5` certificate archive; after preserving the public mirror's existing history, both research remotes were synchronized to common head `69dee0d` and read back. The workspace manifest lists 3,253 files and verifies with zero missing, changed or unlisted entries.
+- A proposed one-step base-shift from order 17 to 18 is recorded separately; its general graph proof remains under review. Research commit `fd0516e` closes the `k=5` certificate archive; the first history-preserving synchronization of both research remotes is documented at `69dee0d`. The workspace manifest lists 3,258 files and verifies with zero missing, changed or unlisted entries.
 
 
 Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked

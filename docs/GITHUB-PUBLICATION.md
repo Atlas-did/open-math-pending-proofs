@@ -20,13 +20,20 @@
 独立审计器、八片归约输入、端到端复放回执，并更新研究状态入口。该有限证书结合
 原论文 Theorem 5.2 覆盖 k=5 全阶；它不是 Lean 形式化，也不声称文献首证。
 
-两个公开仓库保留各自历史后同步到同一 main head：
+两个公开仓库保留各自历史后首次同步到共同 head `69dee0d`；随后更新见下方追加记录：
 [oma-pending-proofs `69dee0d`](https://github.com/Atlas-did/oma-pending-proofs/commit/69dee0ddf482bfecca1486701beb094b3e021631)，
 [open-math-pending-proofs `69dee0d`](https://github.com/Atlas-did/open-math-pending-proofs/commit/69dee0ddf482bfecca1486701beb094b3e021631)。
-`fd0516e` 是研究变更提交，`69dee0d` 是将两边历史合并后推送的共同远端头。
+`fd0516e` 是研究变更提交，`69dee0d` 是合并两边历史后的首个共同远端头。
 复放和清单核验记录见 [k=5 研究报告](research/candidates/miklos-k5-finite-2026-12-11/README.md)
-和工作区 `MANIFEST.md`（3,253 项，missing/changed/unlisted 均为 0）。
+和工作区 `MANIFEST.md`（当时 3,253 项，missing/changed/unlisted 均为 0）。
 没有向 Left to Solve 新建 PR 或认领问题。
+
+## 2026-12-11：基阶移位结构审查
+
+本轮记录了 Lemmas 4.1 与 5.1 可能将 `4k−2` 基阶继续降到 `4k−3` 的论证，
+并对 `k=5` 的四条路径容量做了 Lean 4.36 算术核验；同时从全部 400,221 个保存的
+n=18 归约目标重算 n=17 来源路径的匹配容量，零条低于贪心阈值。证明仍是候选，
+未声称新定理或文献优先权。源码/收据在 [基阶移位研究记录](research/candidates/miklos-k5-finite-2026-12-11/BASE-SHIFT-2026-12-11.md)。
 
 ## 权限
 

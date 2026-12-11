@@ -188,6 +188,12 @@ finite verification cover the k=5 case for every n. This is a
 certificate-assisted computational proof, not a Lean formalization; its
 literature priority has not been established.
 
+A possible shorter derivation of the n=18 base from the already certified
+n=17 base is being checked using Lemmas 4.1, 4.3, 4.5 and 5.1. See the
+[one-step base-shift note](BASE-SHIFT-2026-12-11.md). It does not replace the
+audited n=18 certificate archive until the generic matching argument is fully
+verified.
+
 The eight archived source-range exports and reports were replayed through the
 merger. All 81,201 source classes were covered by gapless ranges; the merge
 reproduced 400,221 candidates and witnesses with zero uncovered. Its complete
@@ -196,6 +202,13 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
 
 ## Files
 
+- `BASE-SHIFT-2026-12-11.md`: candidate proof that the published path bounds
+  can lift the order-`4k−3` base to `4k−2` directly.
+- `lean/K5BaseShiftBounds.lean`: Lean arithmetic only for the general greedy
+  matching bound and its k=5 specialization; it does not formalize graphs.
+- `audit_k5_n18_greedy_capacity.py`,
+  `n18-greedy-capacity-audit.json`: recomputes matching capacities on all
+  400,221 saved n=17 source reductions.
 - `probe_k5.py`: exhaustive column-type matrix-orbit enumerator and prior
   backtracking experiment.
 - `enumerate_k5_classes.py`, `enumerate_k5_maxindex.py`: two additional

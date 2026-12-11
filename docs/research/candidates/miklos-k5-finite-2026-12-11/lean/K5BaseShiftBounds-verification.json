@@ -1,0 +1,30 @@
+{
+  "source": "K5BaseShiftBounds.lean",
+  "source_sha256": "e0223395a1df9cb10306f8857303d73b0591c5b2c5c1422352dd847430d0de9b",
+  "toolchain": "Lean 4.36.0 (x86_64-windows-gnu)",
+  "command": "lake env lean <path-to-K5BaseShiftBounds.lean>",
+  "exit_code": 0,
+  "errors": 0,
+  "scope": "Checks the general natural-number matching bound and the k=5, source-order-17 path and greedy thresholds. It does not formalize caterpillar graphs, Lemmas 4.1/4.3/4.5/5.1, or the base-shift theorem.",
+  "axioms": {
+    "lemma51_greedy_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lemma51_source17_lengths": [
+      "propext"
+    ],
+    "shortest_path_capacity_from_lemma41": [
+      "propext"
+    ],
+    "other_path_capacities_from_lemma51": [
+      "propext"
+    ],
+    "greedy_conflict_thresholds_met": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -11,6 +11,7 @@
   由论文 Theorem 5.2 覆盖所有更大阶。完整证据见
   [k=5 基阶报告](research/candidates/miklos-k5-finite-2026-12-11/README.md)；
   这是证书辅助的计算证明，不是 Lean 形式化，文献优先权仍未确认。
+- 新的结构核查：[k=5 的 n=17→18 基阶移位候选](research/candidates/miklos-k5-finite-2026-12-11/BASE-SHIFT-2026-12-11.md)：使用已发表的路径长度界，可能免去 n=18 的逐轨道搜索；图论匹配论证尚待完整审计。
 - 新交付：[五边形 C8 与条件计数接口](verification/eg-pentagon-c8-2026-12-10/README.md)，
   已独立复编全部六个声明；[本轮三候选筛选](platform/candidate-screen-2026-12-10/README.md)
   未选出可立即开工的新节点，没有领题或提交。
