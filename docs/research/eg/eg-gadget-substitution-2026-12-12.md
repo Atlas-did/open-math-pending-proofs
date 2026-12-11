@@ -86,3 +86,24 @@ quotients pass the interval test for cycles up to length 5.
 
 Next: rebuild the quotient as a multigraph with port-labelled edges and
 enumerate edge choices, instead of collapsing parallel edges.
+
+
+## Correction: the 24-vertex graph is not 16-free
+
+Direct search found an explicit 16-cycle in markstrom24:
+
+    0-1-18-15-9-5-6-4-10-8-17-20-3-23-22-2-0
+
+Exhaustive DFS over the three graphs found:
+
+| graph | C16 |
+| --- | --- |
+| markstrom24 | yes |
+| devallibus104 | no |
+| c24_h7_168 | no |
+
+So the 4/8/16-free examples here are 104 and 168; the 24-vertex
+graph is 4/8-free only. The earlier lift table for 24 used shortest
+paths and therefore missed this longer lift. The remaining question is
+whether 104 is the smallest 4/8/16-free cubic planar graph, and the
+gadget-substitution model applies to 104 and 168.
