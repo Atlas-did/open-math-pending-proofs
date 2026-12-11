@@ -149,3 +149,24 @@ or 5 it forces g <= 1 (at least three or four caps). For k=6,7,8 it
 forces c >= 5,6,7 respectively. These are necessary conditions for a
 16-free quotient; they are not yet sufficient because the exact minimum
 depends on which port pairs the cycle uses.
+
+
+## Capless lower bound
+
+Assume the quotient has no caps. A cycle of length k then has k gadget
+vertices. Let m be the number of vertices of the cycle at which the cycle
+uses the mid port (so the internal minimum is 2 instead of 3). The lift
+interval is
+
+    [4k - m, 7k].
+
+For k = 3: the interval always contains 16, because 4k-m <= 12 <= 16 <= 21.
+For k = 4: 4k-m <= 16 and 7k = 28, so 16 is always contained.
+For k = 5: the interval avoids 16 exactly when 4k-m > 16, i.e. m <= 3.
+For k >= 6: 4k-m >= 3k >= 18 > 16, so the interval avoids 16.
+
+Therefore a capless 16-free quotient must have girth at least 5, and
+every 5-cycle must use the mid port at most three times. In particular
+the dodecahedron (20 vertices, girth 5) is the smallest capless cubic
+planar candidate; the substitution then has at least 7*20 = 140
+vertices. Since 104 < 140, any 16-free example below 140 must use caps.
