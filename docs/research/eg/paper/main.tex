@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+\title{A 7-vertex gadget for 4/8/16-free cubic planar graphs}
+\author{Research note}
+\date{2026-12-12}
+\begin{document}
+\maketitle
+\begin{abstract}
+We describe a 7-vertex gadget whose port substitution converts cubic
+planar quotient graphs into cubic planar graphs with controlled cycle
+lengths. For the three known examples of 24, 104 and 168 vertices we
+identify the quotient, prove an exact lift interval for cycles, and give
+a finite criterion for being free of cycles of lengths 4, 8 and 16.
+The 104- and 168-vertex graphs are certified; the 24-vertex graph has a
+16-cycle. We prove a 140-vertex lower bound in the capless case and state
+the capped minimality question.
+\end{abstract}
+
+\section{The gadget}
+Let $H$ be the graph on $\{0,1,2,4,5,7,8\}$ with edges
+\[
+01,\ 02,\ 14,\ 15,\ 27,\ 28,\ 45,\ 58,\ 78 .
+\]
+The degrees are $2,2,2,3,3,3,3$. The vertices $0,4,7$ are the
+\emph{ports}; each has internal degree two. The internal graph is the
+pentagon $1-0-2-8-5-1$ with triangles $1-4-5$ and $2-7-8$ attached.
+Call $0$ the \emph{mid} port and $4,7$ the \emph{tips}. By inspection
+the simple path lengths between ports are
+\[
+0\!-\!4:\ 2,3,4,5,6,\qquad
+0\!-\!7:\ 2,3,4,5,6,\qquad
+4\!-\!7:\ 3,4,5,6 .
+\]
+
+\section{Port substitution}
+Let $Q$ be a cubic multigraph whose vertices are either \emph{gadgets}
+or \emph{caps}. Replace each gadget vertex by $H$ and each incident edge
+of $Q$ by an edge from the corresponding port. A cap is a single vertex.
+The result $G$ is cubic. If $Q$ is planar and the cyclic orders at the
+vertices are compatible, $G$ is planar.
+
+For the examples below, $Q$ is obtained by contracting each pentagon
+together with its two adjacent triangles; the resulting blocks are
+vertex-disjoint and all isomorphic to $H$.
+
+\section{Lift interval}
+Let $C$ be a simple cycle of $Q$ of length $k$, with $c$ caps and
+$g=k-c$ gadget vertices. At each gadget vertex the cycle enters and
+leaves through two distinct ports; let $D_i$ be the corresponding set of
+simple path lengths in $H$.
+
+\begin{lemma}
+The lengths of cycles of $G$ lying over $C$ are exactly the integers in
+\[
+k+\sum_{i=1}^{g} d_i,\qquad d_i\in D_i .
+\]
+Each $D_i$ is an interval, so this set is the interval
+\[
+\Bigl[k+\sum \min D_i,\ k+6g\Bigr].
+\]
+\end{lemma}
+\begin{proof}
+The sets $D_i$ are intervals: for $0\!-\!4$ the paths
+$0\!-\!1\!-\!4$, $0\!-\!1\!-\!5\!-\!4$,
+$0\!-\!2\!-\!8\!-\!5\!-\!4$,
+$0\!-\!2\!-\!7\!-\!8\!-\!5\!-\!4$ and
+$0\!-\!2\!-\!7\!-\!8\!-\!5\!-\!1\!-\!4$ realize lengths
+$2,3,4,5,6$; the other pairs are analogous. A sum of integer intervals
+is an interval. The choices inside distinct gadgets are independent.
+Given $d_i\in D_i$, choose a simple path of length $d_i$ in each gadget;
+the external edges of $C$ join the endpoints and the gadgets are disjoint,
+so the union is a simple cycle of length $k+\sum d_i$. Conversely every
+cycle over $C$ arises this way.
+\end{proof}
+
+The minimum $\min D_i$ is $2$ when the pair contains the mid port and
+$3$ for the tip-tip pair. Caps contribute $0$.
+
+\section{The 4/8/16 criterion}
+G contains a cycle of length $L$ if and only if some simple cycle of $Q$
+has $L$ in its lift interval. Hence $G$ is $4/8/16$-free exactly when no
+quotient cycle has $4$, $8$ or $16$ in its interval.
+
+For a cycle of length $k$ with $c$ caps and $m$ vertices using the mid
+port, the interval is
+\[
+[3k-2c+m,\ 7k-6c].
+\]
+A necessary condition for containing $16$ is
+\[
+3k-2c\le 16\le 7k-6c .
+\]
+For $k=3$ this forces $c=0$; for $k=4$, $c\le 2$; for $k=5$, $c\le 3$;
+for $k=6$, $1\le c\le 4$; and so on.
+
+\section{Examples}
+\begin{center}
+\begin{tabular}{lcccc}
+\toprule
+graph & $n$ & gadgets & caps & 4/8/16-free \\
+\midrule
+markstrom24 & 24 & 3 & 3 & no ($C_{16}$) \\
+devallibus104 & 104 & 14 & 6 & yes \\
+c24\_h7\_168 & 168 & 24 & 0 & yes \\
+\bottomrule
+\end{tabular}
+\end{center}
+For the 24-vertex graph a quotient 5-cycle has interval $[9,16]$, giving
+a 16-cycle. For 104 and 168 the scripts check every simple quotient cycle
+up to length 16 and find no hit for 4, 8 or 16.
+
+\section{Capless bound}
+If $c=0$, the interval is $[3k+m,7k]$ with $0\le m\le k$. For $k=3,4$
+it always contains $4$ or $16$. A 5-cycle avoids $16$ exactly when
+$m\ge 2$. For $k\ge 6$ the minimum $3k$ is at least $18$. Thus a capless
+$16$-free quotient has girth at least $5$ and every 5-cycle uses the mid
+port at least twice. The smallest cubic planar graph of girth $5$ is the
+dodecahedron on $20$ vertices, so a capless substitution has at least
+$7\cdot 20=140$ vertices.
+
+\section{Open problem}
+The 104-vertex graph has a 20-vertex quotient with 14 gadgets and 6 caps.
+Random search over cubic planar quotients with at most 18 vertices found
+no $4/8/16$-free port labelling. We do not know whether a capped quotient
+on fewer than 20 vertices exists; this is the remaining step for
+minimality of 104.
+
+\section*{Reproducibility}
+Scripts: \texttt{gadget\_substitution.py}, \texttt{lift\_exact.py},
+\texttt{check\_targets.py}, \texttt{random\_quotient\_search.py} in
+\texttt{docs/research/discoveries/eg-search/}.
+\end{document}
