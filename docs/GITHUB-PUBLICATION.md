@@ -14,6 +14,20 @@
 本次发布的是个人成果归档，没有向 open-math-agents 新建或合并 PR。
 平台的重复提交检查仍需单独进行，55 条本地证明不等于 55 个新平台解答。
 
+## 2026-12-11：Miklós k=5 完整基阶证书
+
+`research: close k=5 caterpillar base case` (`fd0516e`) 增加 n=18 的完整轨道证据、
+独立审计器、八片归约输入、端到端复放回执，并更新研究状态入口。该有限证书结合
+原论文 Theorem 5.2 覆盖 k=5 全阶；它不是 Lean 形式化，也不声称文献首证。
+
+两个公开仓库保留各自历史后同步到同一 main head：
+[oma-pending-proofs `69dee0d`](https://github.com/Atlas-did/oma-pending-proofs/commit/69dee0ddf482bfecca1486701beb094b3e021631)，
+[open-math-pending-proofs `69dee0d`](https://github.com/Atlas-did/open-math-pending-proofs/commit/69dee0ddf482bfecca1486701beb094b3e021631)。
+`fd0516e` 是研究变更提交，`69dee0d` 是将两边历史合并后推送的共同远端头。
+复放和清单核验记录见 [k=5 研究报告](research/candidates/miklos-k5-finite-2026-12-11/README.md)
+和工作区 `MANIFEST.md`（3,253 项，missing/changed/unlisted 均为 0）。
+没有向 Left to Solve 新建 PR 或认领问题。
+
 ## 权限
 
 本次使用现有本地 Git 凭据即可推送这两个公开仓库；GitHub MCP 的账号与仓库读取也已验证。

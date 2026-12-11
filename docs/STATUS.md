@@ -37,7 +37,7 @@
 
 - Miklós `k=5` status above supersedes the earlier n=11..14 and stalled-n=15 notes.
 - GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
-- Both research remotes were synchronized to the final `k=5` closure commit and their heads were read back. The workspace manifest lists 3,253 files and verifies with zero missing, changed or unlisted entries.
+- Research commit `fd0516e` closes the `k=5` certificate archive; after preserving the public mirror's existing history, both research remotes were synchronized to common head `69dee0d` and read back. The workspace manifest lists 3,253 files and verifies with zero missing, changed or unlisted entries.
 
 
 Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked
