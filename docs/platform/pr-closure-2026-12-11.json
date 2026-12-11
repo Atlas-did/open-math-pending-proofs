@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11T22:20:00+08:00",
+  "action": "closed five superseded PRs",
+  "closed": [
+    {
+      "pr": 227709,
+      "target": "oeis-a338019.R1.H2.R1.H1",
+      "solved_by": 230193
+    },
+    {
+      "pr": 227704,
+      "target": "oeis-a276717.R1.H2.R1.H1",
+      "solved_by": 230237
+    },
+    {
+      "pr": 227697,
+      "target": "oeis-a256119.R1.H2.R1.H1",
+      "solved_by": 229807
+    },
+    {
+      "pr": 227679,
+      "target": "oeis-a306225.R1.H2.R1.H1",
+      "solved_by": 229877
+    },
+    {
+      "pr": 190983,
+      "target": "Erdos853.erdos_853.parts.i.R1.H2.R1.H1",
+      "solved_by": 120354
+    }
+  ],
+  "open": [
+    227680,
+    227672,
+    190196
+  ],
+  "platform_credit": {
+    "verified_proofs": 1,
+    "points": 8,
+    "open_roots": 0
+  },
+  "note": "No platform account or claim action was performed; only GitHub PR closure."
+}

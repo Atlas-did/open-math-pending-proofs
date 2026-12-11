@@ -1,8 +1,8 @@
-# Pending PRs — 2026-12-09
+# Pending PRs — 2026-12-11
 
-Ten current, non-withdrawn upstream submissions: **two merged, eight open**. Confirmed credit: **one proof, eight awarded points, zero open roots solved**.
+Five current, non-withdrawn upstream submissions: **two merged, three open**. Confirmed credit: **one proof, eight awarded points, zero open roots solved**.
 
-The eight-step batch accounts for two merged and six open PRs. The older MO finite-node proof #190196 and Erdős shorter-proof replacement #190983 are also open. Four newer open PRs and the older Erdős replacement concern targets already solved by others.
+The five PRs whose targets were already solved by other contributors were closed on 2026-12-11: #227709, #227704, #227697, #227679, #190983. Three live targets remain open: #227680, #227672, #190196.
 
 #227694 is credited +8 despite the stale problems.solved flag. #227682 is merged but has no linked score; its census entries are rej/reviewed. No rejection explanation or additional points are inferred.
 

@@ -1,5 +1,22 @@
 
-# Submission status — 2026-12-10 (PR refresh 14:18 UTC; census 07:41 UTC; profile 14:18 UTC)
+# Submission status — 2026-12-11 (PR cleanup 22:20 UTC)
+
+## PR cleanup — 2026-12-11 22:20 UTC
+
+Five tracked PRs targeted problems already solved by other contributors' merged
+PRs. They were closed with a comment; no platform action was taken:
+
+| closed PR | target | solved by |
+| --- | --- | --- |
+| #227709 | oeis-a338019.R1.H2.R1.H1 | #230193 |
+| #227704 | oeis-a276717.R1.H2.R1.H1 | #230237 |
+| #227697 | oeis-a256119.R1.H2.R1.H1 | #229807 |
+| #227679 | oeis-a306225.R1.H2.R1.H1 | #229877 |
+| #190983 | Erdos853.erdos_853.parts.i.R1.H2.R1.H1 | #120354 |
+
+Three live PRs remain open, all at unchanged heads with no checks or verdict:
+#227680 (oeis-a283875), #227672 (oeis-a303363), #190196 (mo-181683).
+Confirmed platform credit is unchanged: **one proof, eight points, zero open roots**.
 
 ## GitHub and profile refresh — 2026-12-10 14:18 UTC
 

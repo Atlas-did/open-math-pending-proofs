@@ -42,7 +42,7 @@
 ## Latest continuation — 2026-12-11 Shanghai time
 
 - Miklós `k=5` status above supersedes the earlier n=11..14 and stalled-n=15 notes.
-- GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
+- On 2026-12-11 five superseded Left to Solve PRs were closed (#227709, #227704, #227697, #227679, #190983), each targeting a problem already solved by a merged PR. Three live PRs remain open (#227680, #227672, #190196), all with no checks or verdict. Confirmed credit is unchanged: one proof, eight points, zero open roots. See the [cleanup receipt](platform/pr-closure-2026-12-11.json).
 - A proposed one-step base-shift from order 17 to 18 is recorded separately; its general graph proof remains under review. Research commit `fd0516e` closes the `k=5` certificate archive; the follow-up audit and Lean arithmetic are in `0d8ce21`, pushed to both history-preserving remotes. The workspace manifest lists 3,258 files and verifies with zero missing, changed or unlisted entries.
 
 
