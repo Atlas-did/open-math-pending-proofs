@@ -235,3 +235,26 @@ The 24 graph has 22 quotient cycles whose interval contains 16 and none
 whose interval contains 4 or 8. The 104 and 168 quotients have no hits
 for any of the three targets. This is a computational certificate for
 the substitution model, not a proof of minimality.
+
+
+## Minimality evidence (computational, not a proof)
+
+Random search over small cubic planar quotient graphs with random caps
+and port assignments found no 4/8/16-free labeling:
+
+| q | planar cubic samples | 4/8/16-free found |
+| --- | --- | --- |
+| 8 | 1442 | 0 |
+| 10 | 1147 | 0 |
+| 12 | 844 | 0 |
+| 14 | 572 | 0 |
+| 16 | 123 | 0 |
+| 18 | 75 | 0 |
+
+Random cubic graphs become planar with very low probability at q=19, so
+that row is not meaningful. A literature search (arXiv) found no
+statement that 104 is the smallest 4/8/16-free cubic planar graph.
+
+Status: 104 is the smallest example in the substitution family that we
+know, and the capless case has the 140-vertex lower bound; a proof that
+no capped quotient below 20 vertices works is still open.
