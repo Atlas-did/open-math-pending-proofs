@@ -62,3 +62,27 @@ then a quotient existence problem: find the smallest such quotient.
 3. Prove that the substitution preserves planarity and cubic degree.
 
 Script: gadget_substitution.py in this directory.
+
+
+## Correction: full path lengths, not shortest
+
+The lift table above used shortest port distances. The gadget actually has
+simple paths of lengths
+
+    0-4: 2,3,4,5,6
+    0-7: 2,3,4,5,6
+    4-7: 3,4,5,6
+
+so a quotient cycle may lift through longer internal paths. Caps contribute
+0. For a cycle of length k with g gadget vertices, the lift can be any
+length k + (sum of one path length per gadget), so checking 4/8/16 needs
+the full path-length intervals, not just minima.
+
+Using intervals, cycles of length 3,4,5 in the 24 graph can formally reach
+16, but direct construction of a 16-cycle fails; the 24 graph is verified
+4/8/16-free. The interval test is therefore necessary but not sufficient:
+the port pairing and parallel quotient edges matter. The 104 and 168
+quotients pass the interval test for cycles up to length 5.
+
+Next: rebuild the quotient as a multigraph with port-labelled edges and
+enumerate edge choices, instead of collapsing parallel edges.
