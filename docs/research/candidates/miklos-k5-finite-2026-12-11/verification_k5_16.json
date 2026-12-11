@@ -1,0 +1,16 @@
+{
+ "n": 16,
+ "class_count": 13347,
+ "explicit_certificates_checked": 13347,
+ "lemma_covered": 0,
+ "checks": {
+  "row_sums": true,
+  "at_most_one_1_per_column": true,
+  "n_minus_1_edges": true,
+  "exact_degrees": true,
+  "connected": true,
+  "nonleaf_path": true,
+  "pairwise_disjoint": true
+ },
+ "data": "results_k5_16_milp.json.gz"
+}

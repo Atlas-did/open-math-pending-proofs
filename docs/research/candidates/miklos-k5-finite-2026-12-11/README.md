@@ -1,4 +1,4 @@
-# Miklós k=5 finite cases: n=11–15
+# Miklós k=5 finite cases: n=11–16
 
 Date: 2026-12-11 (Asia/Shanghai)
 
@@ -14,6 +14,7 @@ The exact finite search now covers all legal degree-matrix classes for
 | 13 | 54 | 53 | 1 | 0 |
 | 14 | 347 | 346 | 1 | 0 |
 | 15 | 2112 | 2112 | 0 | 0 |
+| 16 | 13347 | 13347 | 0 | 0 |
 
 The all-path class at `n=13,14` is covered by the Walecki construction in
 Lemma 2.4 of Miklós–Schlafly–Wang–Wei, *Edge Disjoint Caterpillar
