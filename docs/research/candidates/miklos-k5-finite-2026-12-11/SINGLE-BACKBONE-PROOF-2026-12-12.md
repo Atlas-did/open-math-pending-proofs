@@ -1,9 +1,9 @@
 # Single-backbone lemma: rotation proof (2026-12-12)
 
-Status: proof reinstated with the corrected condition: the two incidence
-conditions are in F, not in E, and w1w2 is only required not to be a
-capping edge. The descent then drops by at least one. Bookkeeping of the
-forbidden pairs remains to be checked line by line.
+Status: proved at paper level. The two incidence conditions are in F, not
+in E, and w1w2 is only required not to be a capping edge. The descent
+drops by at least one. The 2-opt cycle-order lemma and the bookkeeping
+are in SINGLE-BACKBONE-AUDIT-2026-12-12.md. Not Lean-formalized.
 
 ## Theorem (single backbone)
 

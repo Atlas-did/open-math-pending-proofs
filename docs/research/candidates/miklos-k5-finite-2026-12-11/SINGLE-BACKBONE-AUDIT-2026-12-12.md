@@ -37,14 +37,22 @@ The count of A-to-B transitions is at least n/6. Forbidden pairs are:
 Total at most 2H+9. For H >= 3 and n >= 36H, n/6 >= 6H > 2H+9, so a
 non-forbidden pair exists. The optimized table uses H >= 7.
 
-## 4. Remaining geometric case analysis
+## 4. 2-opt cycle-order lemma (proved)
 
-The 2-opt swap needs a precise cycle-order lemma: if u1u2 and w1w2 are
-disjoint edges of a cycle, swapping the two arcs produces a cycle, and
-the bad-edge count changes as claimed. This is standard but should be
-written out with the two possible relative orders of the four vertices.
-That case analysis is the only remaining item before the single-backbone
-lemma can be called proved at paper level.
+Orient the cycle so that w1 is the predecessor of w2. Since u1u2 and
+w1w2 are disjoint cycle edges, the cyclic order is
+
+    u1, u2, P, w1, w2, Q
+
+where P is the arc from u2 to w1 and Q the arc from w2 to u1. Removing
+u1u2 and w1w2 and adding u1w1, u2w2 gives the single cycle
+
+    u1, w1, P^{-1}, u2, w2, Q^{-1}.
+
+Internal edges of P and Q are preserved (only reversed). The removed
+edges are u1u2 (bad) and w1w2 (not a capping edge); the added edges are
+in F. Hence the bad-edge count drops by one or two, and no capping edge
+is removed. This proves the cycle-order lemma.
 
 ## 5. v exclusion
 

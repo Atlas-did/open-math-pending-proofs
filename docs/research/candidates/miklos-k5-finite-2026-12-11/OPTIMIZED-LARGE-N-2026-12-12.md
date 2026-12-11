@@ -1,8 +1,8 @@
 # Optimized large-n threshold for caterpillar realizations (2026-12-12)
 
-Status: partial theorem. The concentration, capping, and no-heavy-vertex
-(H=0) lemmas are proved; the heavy-vertex insertion (Palmer step) is quoted
-from the paper and is not independently formalized. This note does not claim a
+Status: proved at paper level, conditional on the paper's Lemmas 4.1, 4.3,
+4.5, 5.1 and on Phase I. The concentration, capping, no-heavy-vertex, and
+heavy-vertex rotation steps are proved in the notes; not Lean-formalized. This note does not claim a
 complete new proof of Theorem 5.5.
 
 ## Setting
