@@ -91,3 +91,20 @@ found bad cycle edges for which no pair w1,w2 satisfies the assumed
 conditions (w1,w2 consecutive, u1w1 and u2w2 in F, w1w2 not in F).
 The single-backbone lemma is again open; this file is kept as a record
 of the failed route.
+
+
+## TeX-source check (2026-12-12)
+
+The arXiv source (1905.05986) confirms that E is the capping-edge set:
+edges are added to E in the capping step, and the initial cycle is arranged
+so that vertices incident to the same edge in E are neighbours. The
+rotation condition is therefore
+
+    (u1,w1) in E, (u2,w2) in E, (w1,w2) not in E,
+
+not the F-condition used in the retracted proof. Under the literal reading,
+u1 and u2 are endpoints of capping edges, and the 2-opt geometry is not the
+one drawn in the retracted argument. Under the alternative reading E=F,
+the descent works but the required pair need not exist (random
+counterexamples). The paper's Palmer step therefore needs an independent
+reconstruction; the single-backbone lemma remains open.
