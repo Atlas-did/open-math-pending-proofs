@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "method": "Replayed the archived eight-shard merger, then compared the complete decompressed witness payload with the committed archive.",
+  "source_catalog_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "archived_witness_gzip_sha256": "45ff66c10d7c87eb691cf6acefd4516810680b87f5fcae133d233d8ad1d9f81a",
+  "replayed_witness_gzip_sha256": "4f9ccd56cc0eb12334a58be3cadac9f03ce3a33040bcfa1307c938be3df750ff",
+  "archived_witness_payload_sha256": "d9bca7b345d1918c11642cc6fe729e67ccb31fd3a783dd2f21c06dd7bcea8d44",
+  "replayed_witness_payload_sha256": "d9bca7b345d1918c11642cc6fe729e67ccb31fd3a783dd2f21c06dd7bcea8d44",
+  "payloads_equal": true,
+  "shard_exports_and_reports_matching_original_receipt": 8,
+  "source_classes_covered": 81201,
+  "source_ranges_gapless": true,
+  "candidate_orbits": 400221,
+  "witnessed_orbits": 400221,
+  "uncovered_orbits": 0,
+  "orbits_by_excess": {
+    "4": 5,
+    "5": 226,
+    "6": 6374,
+    "7": 77826,
+    "8": 315790
+  },
+  "scope": "This replay confirms that the archived shard exports regenerate the complete 400,221-witness payload byte-for-byte after decompression. The compressed streams have different gzip hashes because they were generated at different times. This verifies the reduction merge and certificate archive; it is not Lean formalization and does not establish literature priority."
+}

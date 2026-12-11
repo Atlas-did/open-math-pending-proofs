@@ -1,0 +1,29 @@
+{
+  "source_catalog_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "export": "n18-reduction-shard-1.json.gz",
+  "export_sha256": "caeef6d1d347945e36f785a2ac6f0275d5c98f9b7498521358a4758a1ae177de",
+  "class_count_by_excess": {
+    "8": {
+      "total": 87445,
+      "solved": 87445
+    },
+    "7": {
+      "total": 29685,
+      "solved": 29685
+    },
+    "6": {
+      "total": 1721,
+      "solved": 1721
+    },
+    "5": {
+      "total": 16,
+      "solved": 16
+    }
+  },
+  "nonpath_target_classes": 118867,
+  "classes_constructed_by_lemma_4_5": 118867,
+  "uncovered_classes": 0,
+  "complete_n17_catalogue_processed": false,
+  "scope": "Each counted class arises from at least one Lemma 4.3 reducible column in an n=17 class. To claim all no-all-2 n=18 matrices are covered, complete_n17_catalogue_processed must be true and uncovered_classes must be 0; every target is deduplicated by exact row/column orbit key. The path matrix is handled by Lemma 2.4, and matrices with an all-2 column by the separate safe-subdivision certificate.",
+  "elapsed_seconds": 395.014
+}

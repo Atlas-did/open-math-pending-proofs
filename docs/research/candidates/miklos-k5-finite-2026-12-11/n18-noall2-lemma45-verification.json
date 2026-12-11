@@ -1,29 +1,128 @@
 {
   "source_catalog_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
-  "export": "n18-noall2-lemma45-witnesses.json.gz",
-  "export_sha256": "64129e4c7b211d21774b7c7e20d90d1c4558a10ea91bf50f46cc378c9770f705",
-  "class_count_by_excess": {
-    "8": {
-      "total": 226080,
-      "solved": 226080
-    },
-    "7": {
-      "total": 46806,
-      "solved": 46806
-    },
-    "6": {
-      "total": 2834,
-      "solved": 2834
-    },
-    "5": {
-      "total": 60,
-      "solved": 60
-    }
+  "merged_witnesses": "n18-noall2-lemma45-witnesses.json.gz",
+  "merged_witnesses_sha256": "45ff66c10d7c87eb691cf6acefd4516810680b87f5fcae133d233d8ad1d9f81a",
+  "source_classes_covered": 81201,
+  "source_class_count": 81201,
+  "source_ranges_gapless": true,
+  "noall2_candidate_orbit_count": 400221,
+  "noall2_witnessed_orbit_count": 400221,
+  "uncovered_noall2_orbits": 0,
+  "noall2_orbits_by_excess": {
+    "4": 5,
+    "5": 226,
+    "6": 6374,
+    "7": 77826,
+    "8": 315790
   },
-  "nonpath_target_classes": 275780,
-  "classes_constructed_by_lemma_4_5": 275780,
-  "uncovered_classes": 0,
-  "complete_n17_catalogue_processed": true,
-  "scope": "Each counted class arises from at least one Lemma 4.3 reducible column in an n=17 class. To claim all no-all-2 n=18 matrices are covered, complete_n17_catalogue_processed must be true and uncovered_classes must be 0; every target is deduplicated by exact row/column orbit key. The path matrix is handled by Lemma 2.4, and matrices with an all-2 column by the separate safe-subdivision certificate.",
-  "elapsed_seconds": 406.511
+  "expected_E4_to_E7_counts_match": true,
+  "all_successful_witnesses_reconstructed_and_checked": true,
+  "all_lifted_matrices_have_no_all2_column": true,
+  "shards": [
+    {
+      "shard": 0,
+      "source_range": [
+        0,
+        10151
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 103478,
+      "witnessed_orbits": 103478,
+      "uncovered_orbits": 0,
+      "export_sha256": "2115e164784f97920eeb50200d147f8ad6797b3683edc9d31f9ecf3e53588252",
+      "report_sha256": "7fd416da68ca067a7b007a57ea77ba616ab43fe594d981cfcf77e769789b8e92"
+    },
+    {
+      "shard": 1,
+      "source_range": [
+        10151,
+        20302
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 118867,
+      "witnessed_orbits": 118867,
+      "uncovered_orbits": 0,
+      "export_sha256": "caeef6d1d347945e36f785a2ac6f0275d5c98f9b7498521358a4758a1ae177de",
+      "report_sha256": "902ab9ed970a357b06e3a56e1d663360bc7635ed7b11d19ddd840189e397a229"
+    },
+    {
+      "shard": 2,
+      "source_range": [
+        20302,
+        30453
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 134951,
+      "witnessed_orbits": 134951,
+      "uncovered_orbits": 0,
+      "export_sha256": "d6f26b601dddbbf295285aa0a22144abb91c12313e953bafc236fdccb78eaefa",
+      "report_sha256": "4a317061a8c56c9d79e4fc0c8bf54fdc2a981af0127fcfb55c2c235b20160543"
+    },
+    {
+      "shard": 3,
+      "source_range": [
+        30453,
+        40604
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 121260,
+      "witnessed_orbits": 121260,
+      "uncovered_orbits": 0,
+      "export_sha256": "2d710457ff0a5c42578d02c09c9829acf7dbe0b6f4574449110b560bd5177f24",
+      "report_sha256": "8a03d1f17573a1dcc83f87d9cbdb9ec3e2d9aaa7251e908f9ea21fb35e23a01c"
+    },
+    {
+      "shard": 4,
+      "source_range": [
+        40604,
+        50755
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 118748,
+      "witnessed_orbits": 118748,
+      "uncovered_orbits": 0,
+      "export_sha256": "6270dbf5a049abcdb510ccd8aaa32aa7ceaa35b99f929be791d64e1f3a125dc7",
+      "report_sha256": "c56fb63e5100d7af95739861d913832d752792da6e19f8e29bca088de816e970"
+    },
+    {
+      "shard": 5,
+      "source_range": [
+        50755,
+        60906
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 114563,
+      "witnessed_orbits": 114563,
+      "uncovered_orbits": 0,
+      "export_sha256": "793709e050ec0bc0a43f3385fb68be1a92d34ea60772c72b7d54086962593df0",
+      "report_sha256": "9b455590bb651bddcb08c9e6452c0b01d860e0a8d0c7517c79b531c24cf9699a"
+    },
+    {
+      "shard": 6,
+      "source_range": [
+        60906,
+        71057
+      ],
+      "source_classes": 10151,
+      "candidate_orbits": 120493,
+      "witnessed_orbits": 120493,
+      "uncovered_orbits": 0,
+      "export_sha256": "abffea0390d4bd1f8a8a78eaa38158a11a2d0b7ebc4b78429362b703f1a5bd5c",
+      "report_sha256": "c52c37b44a4c799636ecaf918a9a58007e7c0a0250bd7c9dcc8c18631fd38ef6"
+    },
+    {
+      "shard": 7,
+      "source_range": [
+        71057,
+        81201
+      ],
+      "source_classes": 10144,
+      "candidate_orbits": 82359,
+      "witnessed_orbits": 82359,
+      "uncovered_orbits": 0,
+      "export_sha256": "8d2ee605127b474550baa616b02f34e798d47272e6d545122b3de6a687abce1c",
+      "report_sha256": "93d9cef5c8ff3320613bbd440c4b50425560dd0de0c5a28a82219f782b42b118"
+    }
+  ],
+  "scope": "The complete n=18 no-all-2 subfamily is covered: all 400,221 candidate orbits have checked witnesses and the uncovered count is zero. Together with the verified 81,201 all-2-column lifts, the disjoint partition covers the complete n=18 base. Theorem 5.2 then supplies all n>=19; n=10 is the path case and n<10 is impossible. This certificate-assisted finite proof is not Lean-formalized; literature priority remains unverified."
 }

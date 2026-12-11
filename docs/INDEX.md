@@ -1,13 +1,16 @@
 # MathResearch 文档中心
 
 主研究目录是 **D:\MathResearch\**，本身不是 Git 仓库。本文件是整个工作区的文档入口。
-会话临时目录 C:\Users\finef\.dsh\im 不属于成果目录。状态入口更新：2026-12-10。
+会话临时目录 C:\Users\finef\.dsh\im 不属于成果目录。状态入口更新：2026-12-11。
 
 ## 当前状态
 
 - [EG 的度三局部桥及独立复编](research/eg/B-BRIDGE-2026-12-10.md)；
   [Miklós 文献范围与有限分类计划](research/candidates/miklos-k2-2026-12-10.md)，
-  已纠正条件归约与无条件大 n 结果的混淆。随机样本不计作完整有限验证。
+  已纠正条件归约与无条件大 n 结果的混淆；k=5 现已通过 n=18 的完整有限基阶闭合，
+  由论文 Theorem 5.2 覆盖所有更大阶。完整证据见
+  [k=5 基阶报告](research/candidates/miklos-k5-finite-2026-12-11/README.md)；
+  这是证书辅助的计算证明，不是 Lean 形式化，文献优先权仍未确认。
 - 新交付：[五边形 C8 与条件计数接口](verification/eg-pentagon-c8-2026-12-10/README.md)，
   已独立复编全部六个声明；[本轮三候选筛选](platform/candidate-screen-2026-12-10/README.md)
   未选出可立即开工的新节点，没有领题或提交。

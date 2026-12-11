@@ -37,7 +37,7 @@ Every legal n=18 matrix with at least one all-2 column is realizable:
 So the n=18 search reduces to matrices with **no all-2 column**. That is not
 a heuristic: for this subcase it is a certificate-backed construction.
 
-## Remaining n=18 work
+## Complete no-all-2-column coverage
 
 No-all-2 matrices have E >= 4. A fresh exact-excess enumeration and an
 independent n=17 cross-check give:
@@ -49,14 +49,32 @@ independent n=17 cross-check give:
 | 6 | 6,374 |
 | 7 | 77,826 |
 
-These classes are classified but have not yet been realized. E=8 is the
-remaining unclassified block. In that block L = n = 18, so every vertex is a
-leaf in exactly one row; every special column must contain exactly one 1; the
-8 extra units are distributed over at most 8 special columns, and every
-remaining column contains exactly one 1.
+All five excess layers are now classified and realized:
 
-Per-excess class-count receipts are `n18-noall2-E4.json` through
-`n18-noall2-E7.json`. The classifier and n=17 cross-check are archived as
-`enumerate_k5_n18_noall2.py`; an independent exact orbit-set comparison with
-the complete saved n=17 catalogue is recorded in
-`n17-noall2-crosscheck.json` and `verification_n17_noall2_crosscheck.json`.
+| E | n=18 no-all-2 classes | Lemma 4.3/4.5 witnesses |
+|---:|---:|---:|
+| 4 | 5 | 5 |
+| 5 | 226 | 226 |
+| 6 | 6,374 | 6,374 |
+| 7 | 77,826 | 77,826 |
+| 8 | 315,790 | 315,790 |
+
+The 400,221 classes are deduplicated by row/column orbit key. Their source
+n=17 classes, selected reducible column/degree, rainbow matching, and lifted
+edge lists are in `n18-noall2-lemma45-witnesses.json.gz`. Eight source-index
+shards cover the entire n=17 catalogue without gaps. The independent merger
+reports zero uncovered target orbits, and a separate audit reconstructs and
+checks all target certificates. Summary receipts are
+`n18-noall2-lemma45-verification.json` and
+`audit-k5-n18-reduction-witnesses.json`.
+
+The earlier restricted-column enumeration counted the E=4..7 classes as 5,
+226, 6,374, 77,826. The E=8 boundary has L=n=18, so every vertex is a leaf in
+exactly one row; every special column contains one 1, and every remaining
+column contains one 1. It has now also been fully classified, with 315,790
+classes and checked realizations.
+
+The classifier, reducer, shard merger and cross-check scripts are archived as
+`enumerate_k5_n18_noall2.py`, `verify_k5_n18_reduction.py`,
+`merge_k5_n18_reduction_shards.py`, `audit_k5_n18_reduction_witnesses.py`,
+and `verify_k5_n18_base.py`.

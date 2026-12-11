@@ -57,12 +57,13 @@ Consequences and improved finite step:
    This is a **finite n=17-to-18 extension backed by the saved catalogue**;
    it does not prove that arbitrary edges can be subdivided, and it does not
    establish a general all-2-column reduction for other orders.
-4. The remaining n=18 work is the class set with **no all-2 column**. A new
-   exact-excess enumeration now classifies E=4..7 as 5, 226, 6,374 and
-   77,826 classes respectively. These counts were cross-checked against n=17
-   for E=4..7, but the n=18 classes have not yet been assigned caterpillar
-   realizations. E=8 is still unclassified.
+4. The final subfamily to close n=18 was the class set with **no all-2
+   column**. A finite scan of all 81,201 n=17 source classes found a Lemma 4.3 reduction
+   and Lemma 4.5 rainbow matching for every distinct target orbit. The
+   400,221 no-all-2 classes are now all realized and independently checked;
+   E=4..8 counts are 5, 226, 6,374, 77,826 and 315,790.
 
-This correction withdraws the arbitrary-edge argument and replaces it with a
-stronger, precisely scoped finite certificate for the n=18 all-2-column
-subfamily. It is not evidence of a counterexample.
+This correction withdraws the arbitrary-edge argument and replaces it with
+precisely scoped finite certificates for both n=18 subfamilies: safe
+subdivision when an all-2 column exists, and Lemma 4.3/4.5 reductions when
+none exists. No counterexample was found.

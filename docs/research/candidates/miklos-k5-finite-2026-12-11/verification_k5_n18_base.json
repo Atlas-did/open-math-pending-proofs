@@ -1,0 +1,25 @@
+{
+  "source17_sha256": "526040d74306b48fbfe1c59954c91122828fd6dfc33082ddb7f060b65f353cad",
+  "all2_witnesses_sha256": "639636e52846d8f357825e3478149675481b0aba8eb8698891b8afb2e614494a",
+  "noall2_witnesses_sha256": "45ff66c10d7c87eb691cf6acefd4516810680b87f5fcae133d233d8ad1d9f81a",
+  "n18_all2_column_orbits": 81201,
+  "n18_noall2_orbits": 400221,
+  "n18_all_legal_orbits": 481422,
+  "noall2_orbits_by_excess": {
+    "4": 5,
+    "5": 226,
+    "6": 6374,
+    "7": 77826,
+    "8": 315790
+  },
+  "overlap_between_partition_classes": 0,
+  "checks": {
+    "all2_subcase_has_one_lift_per_n17_orbit": true,
+    "noall2_saved_keys_match_matrices": true,
+    "noall2_matrices_satisfy_tree_degree_matrix_constraints": true,
+    "noall2_witness_file_has_no_duplicate_orbits": true,
+    "partition_is_disjoint": true
+  },
+  "mathematical_partition": "Every legal k=5,n=18 matrix either has an all-2 column or has none. The former is covered by the verified safe-subdivision witnesses from every n=17 class. The latter is covered by the verified Lemma 4.3/4.5 witness catalogue. The all-path case is included in the all-2-column class.",
+  "scope": "Certificate-assisted finite verification of the complete k=5,n=18 base. Applying the paper's Theorem 5.2 then covers all n>=19. Together with n=10 and impossibility for n<10, the cited reductions establish the k=5 case for all n, subject to the enumerator's completeness argument and the paper lemmas. This is not a Lean formalization; literature priority remains unverified."
+}

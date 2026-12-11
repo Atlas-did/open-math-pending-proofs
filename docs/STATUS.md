@@ -1,29 +1,43 @@
 # Status Report (updated 2026-12-11)
 
-## Miklós k=5 finite verification refresh — 2026-12-11
+## Miklós k=5 finite closure — 2026-12-11
 
-- All row/column-equivalence classes for `k=5`, `n=11..17` have saved
-  edge-disjoint caterpillar certificates (or the paper's all-path construction
-  at n=13,14). A fresh structural checker passed 2,112 + 13,347 + 81,201
-  certificates for n=15,16,17; a fresh max-index enumeration reproduced the
-  full orbit sets for n=13..17 with matching SHA256 orbit-set digests.
-- The proposed all-2-column reduction by subdividing an arbitrary edge in
-  each tree is invalid as written: selected edges can share endpoints. This
-  withdraws that proof, not every possible reduction. The n=18 restricted
-  count was stopped and is not a complete base case. See the
-  [finite verification report](research/candidates/miklos-k5-finite-2026-12-11/README.md)
-  and [correction](research/candidates/miklos-k5-finite-2026-12-11/CORRECTION-2026-12-11.md).
-- The arXiv:1704.03148 tree-packing paper's abstract confirms a computer-aided
-  result for k=5 **tree** realizations through n=18; this does not imply
-  caterpillar realizations. The claim that our finite caterpillar cases are
-  first in the literature is not established by the current citation search.
+- n=11..17: all row/column orbits are classified and have saved caterpillar
+  packings; the independent structural checker passed the 2,112 + 13,347 +
+  81,201 certificates for n=15,16,17. Fresh max-index enumeration reproduced
+  the full orbit sets for n=13..17.
+- n=18 with an all-2 column: all 81,201 n=17 source orbits have safe,
+  endpoint-disjoint subdivision witnesses. Independent lifting checker passed
+  exact degrees, trees, caterpillar backbones and cross-tree edge-disjointness.
+- n=18 without an all-2 column: a complete scan of all 81,201 n=17 sources
+  applied the paper's Lemma 4.3 reduction and searched for the Lemma 4.5
+  rainbow matching. It produced 400,221 distinct target orbits, each with a
+  checked realization; zero targets remain uncovered. The excess counts are
+  E=4: 5, E=5: 226, E=6: 6,374, E=7: 77,826, E=8: 315,790.
+- A separate verifier reconstructed every n=18 witness and checked target
+  orbit keys; the partition has 81,201 all-2-column orbits plus 400,221
+  no-all-2 orbits, disjoint, total 481,422. Applying Theorem 5.2 now covers
+  all n≥19; n=10 is the path case and n<10 is impossible. Thus the cited
+  reductions plus finite certificates establish the k=5 case for all n.
+- The complete eight-shard reduction merge was replayed from archived inputs.
+  All 81,201 source records were covered by gapless ranges; all 400,221 target
+  orbits were witnessed, zero remained uncovered, and the decompressed rebuilt
+  witness payload matches the archived payload exactly. See the
+  [replay receipt](research/candidates/miklos-k5-finite-2026-12-11/n18-shard-replay-verification.json).
+- The all-2 proof was corrected: arbitrary edge subdivision is invalid, while
+  the finite safe-edge witnesses make this particular n=17→18 transition
+  valid. This is certificate-assisted computation, not Lean formalization.
+  The tree-packing result at arXiv:1704.03148 concerns arbitrary trees, not
+  caterpillars. Literature priority remains unverified. See the
+  [full report](research/candidates/miklos-k5-finite-2026-12-11/README.md),
+  [base receipt](research/candidates/miklos-k5-finite-2026-12-11/verification_k5_n18_base.json)
+  and [independent audit](research/candidates/miklos-k5-finite-2026-12-11/audit-k5-n18-reduction-witnesses.json).
 
 ## Latest continuation — 2026-12-11 Shanghai time
 
-- Miklós `k=5`: every degree-matrix orbit for `n=11..14` is covered (`2, 11, 54, 347` classes). Positive edge certificates independently pass degree, tree, caterpillar and edge-disjoint checks; the all-path class at `n=13,14` uses paper Lemma 2.4. This is finite computational evidence, not a general proof. See the [certificate archive](research/candidates/miklos-k5-finite-2026-12-11/README.md).
-- A direct `n=15` enumeration probe exceeded five minutes without finishing. No partial count was produced; improve enumeration/checkpointing before restarting.
+- Miklós `k=5` status above supersedes the earlier n=11..14 and stalled-n=15 notes.
 - GitHub MCP re-read all eight tracked Left to Solve PRs at exact unchanged heads: all GitHub PR states are open, each has `pending` combined status, zero statuses and zero check runs. Five targets remain superseded according to the latest platform-banner observation at 15:16 UTC on Dec 10; no PR was closed. See the [18:25 UTC PR snapshot](platform/pr-maintenance-2026-12-11-1825.json).
-- The two repository remotes contain the `k=5,n=11..14` certificate commit and the `n=15` enumeration-limit note. The workspace manifest verifies 3176 files with zero missing, changed or unlisted entries.
+- Both research remotes were synchronized to the final `k=5` closure commit and their heads were read back. The workspace manifest lists 3,253 files and verifies with zero missing, changed or unlisted entries.
 
 
 Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked
