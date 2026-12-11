@@ -28,6 +28,11 @@
 和工作区 `MANIFEST.md`（当时 3,253 项，missing/changed/unlisted 均为 0）。
 没有向 Left to Solve 新建 PR 或认领问题。
 
+同日后续研究更新 [`0d8ce21`](https://github.com/Atlas-did/oma-pending-proofs/commit/0d8ce21ce015709bc5129ac57bfbec8cb357b0f6)
+及公开镜像 [`0d8ce21`](https://github.com/Atlas-did/open-math-pending-proofs/commit/0d8ce21ce015709bc5129ac57bfbec8cb357b0f6)
+加入候选 `4k−3 → 4k−2` 基阶移位论证、Lean 算术检查和 400,221 条 n=17 来源匹配容量审计。
+该论证仍待完整图论审查，未作新颖性声明；两远端在推送后回读一致。
+
 ## 2026-12-11：基阶移位结构审查
 
 本轮记录了 Lemmas 4.1 与 5.1 可能将 `4k−2` 基阶继续降到 `4k−3` 的论证，
