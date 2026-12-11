@@ -5,7 +5,7 @@ Date: 2026-12-11 (Asia/Shanghai)
 ## Result
 
 The exact finite search now covers all legal degree-matrix classes for
-`k = 5` and `11 ≤ n ≤ 14`, up to row and column permutations.
+`k = 5` and `11 ≤ n ≤ 17`, up to row and column permutations.
 
 | n | matrix classes | explicit certificates | covered by paper Lemma 2.4 | unresolved |
 |---:|---:|---:|---:|---:|
@@ -13,6 +13,9 @@ The exact finite search now covers all legal degree-matrix classes for
 | 12 | 11 | 11 | 0 | 0 |
 | 13 | 54 | 53 | 1 | 0 |
 | 14 | 347 | 346 | 1 | 0 |
+| 15 | 2,112 | 2,112 | 0 | 0 |
+| 16 | 13,347 | 13,347 | 0 | 0 |
+| 17 | 81,201 | 81,201 | 0 | 0 |
 | 15 | 2112 | 2112 | 0 | 0 |
 | 16 | 13347 | 13347 | 0 | 0 |
 | 17 | 81201 | 81201 | 0 | 0 |
@@ -49,15 +52,26 @@ search can be rerun and audited. The recursion is the completeness argument
 for the computational classification; the certificate checker validates the
 positive realizations separately from the MILP solver.
 
-### Scalability probe at n=15
+### Historical scalability probe at n=15
 
-The current enumerator was started for `k=5,n=15` and interrupted after
+An earlier enumerator was started for `k=5,n=15` and interrupted after
 approximately five minutes without completing classification. It emits no
 class checkpoints until the entire enumeration returns, so there is no partial
 count to report. This is an implementation scalability limit only; it gives
-no evidence for or against realizability at `n=15`. Before resuming, improve
-the enumeration with partial checkpoints and stronger canonical pruning or
-enumerate branch-degree profiles first.
+no evidence for or against realizability at `n=15`. A later shape-recursion
+enumerator completed n=15, and the exact-max-index enumerator completed n=16
+and n=17; the old paragraph is retained only to explain the implementation
+change.
+
+### Correction to an attempted all-2-column reduction
+
+The proposed rule “delete a column of all 2s and lift by subdividing an
+arbitrary edge in each tree” is not valid for edge-disjoint packings. Two old
+edges can share an endpoint, so their subdivisions can share the new edge.
+The valid sufficient condition is a rainbow matching of one edge per tree
+with pairwise disjoint endpoints, plus extra care for reverse suppression.
+See [the correction note](CORRECTION-2026-12-11.md). The restricted n=18
+no-all-2 count was stopped and is not a complete base-order enumeration.
 
 ## Construction model
 
@@ -80,6 +94,7 @@ From this directory, with Python and SciPy installed:
 ```powershell
 python probe_k5_n13_milp.py
 python probe_k5_finite_milp.py 14 60
+python enumerate_k5_classes.py 15 matrices_k5_15.json
 python verify_k5_certificates.py
 python verify_k5_finite_certificates.py 13
 python verify_k5_finite_certificates.py 14
@@ -89,17 +104,19 @@ The first n=14 run enumerates 347 classes in about 75 seconds on the recorded
 machine, then writes a checkpoint after each solved class. To resume a
 checkpoint, rerun the same command. `results_k5_13_milp.json` and
 `results_k5_14_milp.json` contain the degree matrices and edge certificates;
-the `verification_*.json` files record independent checks and SHA256 hashes.
+the later n=15–17 archives contain the remaining matrices and certificates.
+The `verification_*.json` files record independent checks and SHA256 hashes.
 
 ## Relation to the paper's reduction
 
 For `k=5`, the paper's Theorem 5.2 reduces all `n ≥ 19` cases to the base
 order `4k−2 = 18`, provided every legal degree matrix at that base order has a
-caterpillar realization. Therefore the complete finite base still requires
-`n=15,16,17,18` in addition to the work here. The already checked path case
+caterpillar realization. Therefore the complete finite base now only requires
+`n=18` in addition to the work here. The already checked path case
 handles `n=10`; smaller `n` cannot accommodate ten pairwise distinct leaves.
-Until the remaining base orders are covered and the reduction is applied,
-the k=5 conjecture remains open in this project.
+Until n=18 is covered and the reduction is applied, the k=5 conjecture
+remains open in this project. The separate all-2-column shortcut is not
+currently available.
 
 ## Files
 
