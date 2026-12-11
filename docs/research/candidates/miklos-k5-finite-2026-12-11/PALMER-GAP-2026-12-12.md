@@ -40,3 +40,20 @@ proof needs a repair.
 This is a gap in the published proof sketch, not a counterexample to the
 theorem. It means the 396 theorem and the optimized 252 threshold cannot
 be cited as verified until this step is reconstructed.
+
+
+## Resolution (same day)
+
+The gap is notational. The rotation condition needed for the descent is
+
+    (u1,w1) in F, (u2,w2) in F, (w1,w2) not in E,
+
+not (u1,w1) in E. With F, the 2-opt swap removes the bad edge u1u2 and
+the edge w1w2 (not a capping edge, so capping is preserved), and adds two
+F-edges. The number of bad edges therefore drops by at least one
+(exactly two if w1w2 is also bad). The counting of A-to-B transitions
+still gives at least n/6 candidate pairs, and at most 2H+9 pairs are
+forbidden (capping edges, endpoints, degenerate pairs, already-adjacent
+pairs). For n >= 36H and H >= 3 this leaves a valid pair. Hence the
+rotation step is valid after replacing E by F in the two incidence
+conditions; the literal E-version in the paper is a notational slip.

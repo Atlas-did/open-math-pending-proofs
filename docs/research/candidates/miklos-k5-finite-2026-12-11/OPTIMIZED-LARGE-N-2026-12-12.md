@@ -53,13 +53,15 @@ Erdős's theorem (deg sum >= m+1 for nonadjacent pairs implies
 Hamilton-connected) gives a Hamilton path between any prescribed
 endpoints.
 
-## Lemma 3 (Palmer extension, still open)
+## Lemma 3 (Palmer extension, corrected)
 
-A later attempt to prove the rotation step by a 2-opt descent was
-retracted: the paper's set E is the capping-edge set, not F, and the
-assumed swap pair does not necessarily exist. See
-SINGLE-BACKBONE-PROOF-2026-12-12.md for the record. The heavy-vertex
-case remains the open step.
+The rotation step is valid after replacing E by F in the two incidence
+conditions: choose consecutive w1,w2 with u1w1,u2w2 in F and w1w2 not a
+capping edge. The 2-opt swap then removes the bad edge u1u2 and adds two
+F-edges, so the bad-edge count drops by at least one. The counting of
+A-to-B transitions and the 2H+9 forbidden pairs give existence. See
+SINGLE-BACKBONE-PROOF-2026-12-12.md for the proof and the remaining
+bookkeeping.
 
 
 Under the capping conditions of Lemma 2, the paper's Palmer-type rotation

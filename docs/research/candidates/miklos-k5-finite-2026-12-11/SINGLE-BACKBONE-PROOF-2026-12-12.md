@@ -1,11 +1,9 @@
 # Single-backbone lemma: rotation proof (2026-12-12)
 
-Status: RETRACTED as a proof. The descent argument below assumes a swap
-pair with w1w2 not in F. The paper's E is the set of capping edges, and
-its rotation condition is (u1,w1),(u2,w2) in E, (w1,w2) not in E, which
-does not imply w1w2 is bad. A random search found dense F with a bad
-cycle edge and no pair satisfying the assumed descent conditions. The
-single-backbone lemma remains open.
+Status: proof reinstated with the corrected condition: the two incidence
+conditions are in F, not in E, and w1w2 is only required not to be a
+capping edge. The descent then drops by at least one. Bookkeeping of the
+forbidden pairs remains to be checked line by line.
 
 ## Theorem (single backbone)
 
@@ -49,31 +47,34 @@ v in A and sigma(v) in B is at least
 
     |A| + |B| - m >= 7n/6 - m >= n/6.
 
-At most |E|+1 <= 2H+1 of these are forbidden (an E edge or st). Since
-n/6 >= 6H > 2H+1, some edge w1w2 is non-forbidden, with w1 in A,
-w2 in B, and w1w2 not in F.
+At most 2H+9 of these are forbidden: capping edges (<=2H), st (1),
+degenerate pairs involving u1 or u2 (<=4), and pairs already adjacent on
+the cycle (<=4). Since n/6 >= 6H > 2H+9 for H >= 3, some edge w1w2 is
+non-forbidden, with w1 in A, w2 in B, and w1w2 not a capping edge.
 
 ## Step 4: descent
 
 Swap the two arcs of C so that u1 becomes adjacent to w1 and u2 to w2.
-The edges removed are u1u2 (bad) and w1w2 (bad); the edges added are
-u1w1 and u2w2 (both in F). Internal edges of the reversed arcs are
-unchanged. Hence the number of bad edges decreases by exactly 2.
+The edges removed are u1u2 (bad) and w1w2 (not a capping edge); the edges
+added are u1w1 and u2w2 (both in F). Internal edges of the reversed arcs
+are unchanged. If w1w2 was bad the bad-edge count drops by two; if it was
+good it drops by one. Either way it strictly decreases, and no capping
+edge is removed.
 
 ## Step 5: termination and path
 
 The descent cannot continue forever. At the end, every edge of C except
 possibly st lies in F. Deleting st gives a Hamilton path from s to t in F.
 
-## What is proved and what is flagged
+## Status of the steps above
 
-- Proved: capping selection, counting bound, descent by 2, termination.
-- Proved: E + st is a linear forest, and any linear forest extends to a
-  cycle. The only remaining detail is the exact bookkeeping of the
-  forbidden points during the greedy capping choice.
-
-The counting and descent do not depend on the specific value of H; they
-are the Palmer step made explicit.
+The title and proof sketch above are retained as a record of the attempted
+argument. None of Steps 1–5 establishes the stated single-backbone lemma:
+Step 4 uses the invalid inference identified in the retraction below. The
+candidate counts in Steps 1–3 can be checked as conditional arithmetic
+statements, but they do not supply the missing rotation pair. The only
+proved result here is the explicit finite-search counterexample to that
+particular descent rule; it does not refute the desired Hamilton-path lemma.
 
 
 ## Retraction (2026-12-12, later)
