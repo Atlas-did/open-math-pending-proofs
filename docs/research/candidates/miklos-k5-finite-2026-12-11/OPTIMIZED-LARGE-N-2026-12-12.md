@@ -76,6 +76,28 @@ edge. The capping edges must be chosen existentially/adaptively, which is
 exactly the role of the paper's Palmer rotation step. This is a genuine
 barrier for a simple insertion proof, not just a missing citation.
 
+## Barrier 2: even three arbitrary neighbours can fail
+
+A weaker hope was that any three F-neighbours of w contain a pair that can
+be made consecutive on some s-t Hamilton path. This is also false. A
+random search over 7-vertex graphs satisfying Erdős's condition found a
+graph with s=0, t=3 and N={1,2,4} for which no s-t Hamilton path has two
+vertices of N consecutive. Thus the insertion pair cannot be selected by a
+purely local counting rule on N; it must be produced by an adaptive
+rotation (the paper's Palmer step).
+
+## Remaining gap, stated precisely
+
+Single-backbone lemma (heavy case): let F be the complement of G on B,
+with at most H vertices of G-degree at least n/6, and all others of
+F-degree at least 7n/12. Then F has an s-t Hamilton path.
+
+The two barriers above show that neither a fixed capping edge nor an
+arbitrary three-neighbour set suffices. What remains is exactly the
+Palmer rotation process: starting from a cycle arrangement, repeatedly
+swap arcs to eliminate non-F edges. Proving its termination under the
+degree and forbidden-pair counts is the open graph-theoretic step.
+
 ## Proposition (v is not in a Phase II backbone)
 
 Phase I constructs the legs of all colours outside the three shortest
