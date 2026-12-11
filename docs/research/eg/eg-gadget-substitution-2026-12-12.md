@@ -107,3 +107,45 @@ graph is 4/8-free only. The earlier lift table for 24 used shortest
 paths and therefore missed this longer lift. The remaining question is
 whether 104 is the smallest 4/8/16-free cubic planar graph, and the
 gadget-substitution model applies to 104 and 168.
+
+
+## Exact multigraph lift check
+
+The quotient must be kept as a multigraph: each crossing edge carries a
+port index at each end, and parallel edges are distinct. The checker
+lift_exact.py builds this multigraph and enumerates simple cycles up to
+length 16. For a cycle of length k with g gadget vertices and c caps
+(k = g + c), the possible lift lengths form the interval
+
+    [k + sum of the per-gadget minimum path lengths,
+     k + 6g],
+
+because every port pair has simple paths of all lengths between its
+minimum and 6. Caps contribute 0.
+
+Results:
+
+| graph | dangerous quotient cycles (16 in interval) |
+| --- | --- |
+| markstrom24 | yes, e.g. 5-cycle (0,2,3,5), interval [9,16] |
+| devallibus104 | none up to length 16 |
+| c24_h7_168 | none up to length 16 |
+
+This matches the known C16 counts: 24 has a 16-cycle, 104 and 168 do not.
+
+## Necessary local conditions
+
+For a quotient cycle of length k with c caps and g = k-c gadgets:
+
+- maximum lift is k + 6g = 7k - 6c;
+- minimum lift is at least k + 2g = 2k - c.
+
+So a 16-lift is possible only when
+
+    2k - c <= 16 <= 7k - 6c.
+
+For k=3 this forces g <= 2 (a triangle must contain a cap). For k=4
+or 5 it forces g <= 1 (at least three or four caps). For k=6,7,8 it
+forces c >= 5,6,7 respectively. These are necessary conditions for a
+16-free quotient; they are not yet sufficient because the exact minimum
+depends on which port pairs the cycle uses.
