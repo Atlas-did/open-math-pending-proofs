@@ -1,0 +1,13 @@
+{
+  "file": "lean/RotationCounting.lean",
+  "sha256": "3d448c74bd1e0dacde6db7c27197e78fa080953d07cad13b2e59670f1710bf03",
+  "toolchain": "Lean 4.36.0",
+  "command": "lake env lean RotationCounting.lean",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Permutation transition counting lemma and 7n/12 corollary. Does not formalize the 2-opt swap, cycle order, or the full single-backbone lemma."
+}
