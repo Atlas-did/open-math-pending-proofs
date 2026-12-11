@@ -1,8 +1,9 @@
 {
   "date": "2026-12-12",
-  "note": "eg/EG-GADGET-NOTE-2026-12-12.md",
   "sha256": {
     "eg/EG-GADGET-NOTE-2026-12-12.md": "d7c2d0b86ac5f1e3c551fcf845ae6e8e05a4bb147d8c9533718a73046f632489",
+    "eg/paper/main.tex": "cfef94b26c00b5738f4d70e87c8a20d42f2b96c916d8466b30a418855e256429",
+    "eg/paper/main.pdf": "b0059079f155c02be2c66222ef05833aa86dd28d5ab910322f70143657641bc8",
     "discoveries/eg-search/gadget_substitution.py": "59d569938a4509ebf2ff3259ffd043c6663d2bb9ae384de97edafe1fa6cedf6f",
     "discoveries/eg-search/lift_exact.py": "2d20750690f2a35004881573061a9850f6549f0e0b9d4e2ef25aa110292ed71a",
     "discoveries/eg-search/check_targets.py": "0d3d7bfd5219a01d9157a8f2714dcf1b344b9211ad61005ddb4772a6a01bde1e",
@@ -27,7 +28,8 @@
   },
   "commands": [
     "python check_targets.py",
-    "python lift_exact.py"
+    "python lift_exact.py",
+    "latexmk -pdf main.tex"
   ],
-  "scope": "Computational certificate for the three example graphs under the gadget-substitution model. Minimality of 104 is not proved."
+  "scope": "Computational certificate for the three example graphs under the gadget-substitution model; LaTeX note. Minimality of 104 is not proved."
 }
