@@ -1,0 +1,64 @@
+# Gadget substitution in the 24/104/168 graphs (2026-12-12)
+
+Computational structural note, not a theorem. The three known 4/8/16-free
+cubic planar graphs are port substitutions of one 7-vertex gadget.
+
+## Decomposition
+
+For each pentagon face, take the pentagon together with its two adjacent
+triangle faces. This gives a 7-vertex block. In all three graphs:
+
+| graph | n | blocks | leftover | quotient n/m | quotient girth |
+| --- | --- | --- | --- | --- | --- |
+| markstrom24 | 24 | 3 | 3 | 6/9 | 3 |
+| devallibus104 | 104 | 14 | 6 | 20/30 | 3 |
+| c24_h7_168 | 168 | 24 | 0 | 24/36 | 5 |
+
+The blocks are vertex-disjoint; all blocks in all three graphs are
+isomorphic to the same 7-vertex gadget. The leftover vertices are caps
+(single quotient vertices). Each block has exactly three ports (vertices
+with one external edge), so the quotient is cubic.
+
+## The gadget
+
+Edges (one labelling): 01 02 14 15 27 28 45 58 78.
+Ports: 0, 4, 7, with internal degrees 2,2,2. Internal distances between
+ports: d(0,4)=2, d(0,7)=2, d(4,7)=3. The gadget is a pentagon
+1-0-2-8-5-1 with triangles 1-4-5 and 2-7-8 attached.
+
+## Cycle lift model
+
+A quotient cycle of length k passes through k blocks/caps. At each block
+it enters through one port and leaves through another; the internal path
+length is the port distance (2 or 3). Caps contribute 0. Hence the lift
+length is
+
+    L = k + sum of the port distances at the visited blocks.
+
+Enumerating quotient cycles up to length 16 and applying this formula
+gives the following lift lengths:
+
+| graph | lift lengths observed (cycles <= 16) |
+| --- | --- |
+| 24 | 3, 9, 10, 12, 13 |
+| 104 | 9, 17..44 (no 4/8/16) |
+| 168 | 17, 18, 26..58 (no 4/8/16) |
+
+No quotient cycle lifts to 4, 8 or 16. This is consistent with, and
+explains, the 4/8/16-free property of the three graphs.
+
+## Conjecture
+
+The 4/8/16-free cubic planar graphs in this family are exactly the port
+substitutions of the gadget by cubic quotient graphs (with caps) whose
+port-labelled cycles avoid lift lengths 4, 8 and 16. The gap 24 to 104 is
+then a quotient existence problem: find the smallest such quotient.
+
+## Next steps
+
+1. Search cubic quotient graphs with port labellings up to 20 vertices for
+   the no-4/8/16 lift condition; check whether 104 is minimal.
+2. Derive a lower bound on the quotient size from the port distances.
+3. Prove that the substitution preserves planarity and cubic degree.
+
+Script: gadget_substitution.py in this directory.
