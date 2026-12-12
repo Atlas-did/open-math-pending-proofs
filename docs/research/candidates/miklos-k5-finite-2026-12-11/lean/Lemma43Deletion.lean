@@ -137,6 +137,68 @@ theorem deleteLowerColumn_pos {k n : ℕ} (D : Fin k → Fin n → ℕ)
     · simp [hcase]
       exact hpos
 
+theorem columnSum_zeroColumn_self {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j : Fin n) : columnSum (zeroColumn D j) j = 0 := by
+  unfold columnSum zeroColumn
+  simp
+
+theorem columnSum_zeroColumn_other {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j j' : Fin n) (hj : j' ≠ j) :
+    columnSum (zeroColumn D j) j' = columnSum D j' := by
+  unfold columnSum zeroColumn
+  apply Finset.sum_congr rfl
+  intro i _
+  simp [hj]
+
+theorem columnSum_lowerEntry {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (i0 : Fin k) (j1 j' : Fin n) (hpos : 0 < D i0 j1) :
+    columnSum (lowerEntry D i0 j1) j' =
+      columnSum D j' - (if j' = j1 then 1 else 0) := by
+  have hsplit : columnSum (lowerEntry D i0 j1) j' =
+      (Finset.univ.erase i0).sum (fun i => D i j') +
+        (if j' = j1 then D i0 j' - 1 else D i0 j') := by
+    unfold columnSum
+    rw [← Finset.sum_erase_add _ _ (Finset.mem_univ i0)]
+    congr 1
+    · apply Finset.sum_congr rfl
+      intro i hi
+      have hne : i ≠ i0 := (Finset.mem_erase.mp hi).1
+      simp [lowerEntry, hne]
+    · simp [lowerEntry]
+  have hcol : columnSum D j' =
+      (Finset.univ.erase i0).sum (fun i => D i j') + D i0 j' := by
+    unfold columnSum
+    exact (Finset.sum_erase_add _ _ (Finset.mem_univ i0)).symm
+  rw [hsplit, hcol]
+  by_cases hj : j' = j1
+  · subst j'
+    simp
+    omega
+  · simp [hj]
+
+theorem columnSum_deleteLowerColumn_self {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j j1 : Fin n) (i0 : Fin k) (hj1 : j1 ≠ j) (hgt : 0 < D i0 j1) :
+    columnSum (deleteLowerColumn D j j1 i0) j = 0 := by
+  have hpos : 0 < (zeroColumn D j) i0 j1 := by
+    simp [zeroColumn, hj1]
+    exact hgt
+  have h := columnSum_lowerEntry (zeroColumn D j) i0 j1 j hpos
+  rw [deleteLowerColumn, h, columnSum_zeroColumn_self]
+  have hne : j ≠ j1 := fun h => hj1 h.symm
+  simp [hne]
+
+theorem columnSum_deleteLowerColumn_other {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j j1 j' : Fin n) (i0 : Fin k) (hj' : j' ≠ j) (hj1 : j1 ≠ j)
+    (hgt : 0 < D i0 j1) :
+    columnSum (deleteLowerColumn D j j1 i0) j' =
+      columnSum D j' - (if j' = j1 then 1 else 0) := by
+  have hpos : 0 < (zeroColumn D j) i0 j1 := by
+    simp [zeroColumn, hj1]
+    exact hgt
+  have h1 := columnSum_zeroColumn_other D j j' hj'
+  have h2 := columnSum_lowerEntry (zeroColumn D j) i0 j1 j' hpos
+  rw [deleteLowerColumn, h2, h1]
+
 #print axioms rowSum_zeroColumn
 #print axioms totalDegree_deleteLowerColumn_add
 #print axioms rowSum_deleteLowerColumn
