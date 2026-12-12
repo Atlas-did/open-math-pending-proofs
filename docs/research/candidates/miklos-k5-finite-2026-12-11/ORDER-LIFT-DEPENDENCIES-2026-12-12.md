@@ -22,7 +22,7 @@ paper-level candidate; the Lean wrapper below is not complete.
 | 6 | Selected edge lies on the backbone-plus-end-legs path | Interface: SelectedPathWitness; path construction open |
 | 7 | Endpoint degrees of the subdivided edge | Lean: Lemma45Realization |
 | 8 | Graph realisation of the degree-matrix deletion | Open |
-| 9 | Target caterpillar realisation | Interface only: Lemma45Input |
+| 9 | Target caterpillar realisation | Interfaces: Lemma45Input, Lemma45Package |
 | 10 | Final order-17-to-18 wrapper | Open |
 
 ## Explicitly not claimed

@@ -116,7 +116,7 @@
     },
     {
       "file": "Lemma45Realization.lean",
-      "source_sha256": "0b54948a2ca757ee2b1aa74f61c2a2a6876342e60f6e8f7948dd6787b5cdec52",
+      "source_sha256": "3c2221c7753c74f79453639fd655ed7328fb44f43639eecaaef2eef178ab69d3",
       "exit_code": 0,
       "seconds": 26.576,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma45Realization.olean",
@@ -125,7 +125,7 @@
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "'MiklosK5.attachLeafGraph_neighborSet_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_degree_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_neighborSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:155:35: warning: Variable name `huv` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _huv\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:160:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj] at hy\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:168:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:178:2: warning: Unused tactic linter: `change (insert (some u) ({some v} : Set (Option V))).ncard = 2` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+      "output": ""
     }
   ],
   "axioms": [

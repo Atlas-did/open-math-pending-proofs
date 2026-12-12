@@ -324,4 +324,20 @@ theorem subdivideGraph_degree_some_v {V : Type*} [DecidableEq V] [Finite V]
   rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
   exact subdivideGraph_ncard_neighborSet_some_v G u v huv hadj
 
+/-- The full data of a completed Lemma 4.5 step: a source realisation of the
+larger matrix, and the deletion plus reduced realisation. -/
+structure Lemma45Package {k n : ℕ} (D : Fin k → Fin (n + 1) → ℕ) where
+  source : CaterpillarRealization D
+  input : Lemma45Input D
+
+theorem Lemma45Package.source_noCommonLeaves {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Package D) :
+    NoCommonLeaves D :=
+  X.input.matrix_noCommonLeaves
+
+theorem Lemma45Package.reduced_noCommonLeaves {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Package D) :
+    NoCommonLeaves X.input.deletion.reindexed :=
+  X.input.reduced_noCommonLeaves
+
 end MiklosK5
