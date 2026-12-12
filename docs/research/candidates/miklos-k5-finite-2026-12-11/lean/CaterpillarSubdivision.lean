@@ -359,4 +359,20 @@ theorem BackboneSelection.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
     IsCaterpillar (attachLeafGraph G S.x) :=
   S.backbone.attachLeaf_caterpillar S.x_mem
 
+/-- Data for the path obtained by adding one leaf at each end of a backbone.
+The path itself is `left :: P ++ [right]`. -/
+structure BackboneEndLegs {V : Type*} (G : SimpleGraph V) (P : List V) where
+  left : V
+  right : V
+  left_not_mem : left ∉ P
+  right_not_mem : right ∉ P
+  left_head : ∃ a : V, P.head? = some a ∧ G.Adj left a
+  right_last : ∃ b : V, P.getLast? = some b ∧ G.Adj b right
+  distinct : left ≠ right
+
+/-- The backbone-plus-end-legs list. -/
+def BackboneEndLegs.path {V : Type*} {G : SimpleGraph V} {P : List V}
+    (E : BackboneEndLegs G P) : List V :=
+  E.left :: P ++ [E.right]
+
 end MiklosK5
