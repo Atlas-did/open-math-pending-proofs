@@ -10,27 +10,28 @@
     "Lemma45EdgeEdit",
     "CaterpillarSubdivision",
     "Lemma43Deletion",
-    "Lemma45Realization"
+    "Lemma45Realization",
+    "Lemma43ReindexedDeletion"
   ],
   "files": [
     {
       "file": "GreedyRainbowMatching.lean",
       "source_sha256": "30309cb5723c893ae08e8241b2a666775b5f84d3945ae512a9dbcd06d57a5cd7",
       "exit_code": 0,
-      "seconds": 25.861,
+      "seconds": 26.017,
       "olean": ".lake/build/lib/lean/MiklosK5/GreedyRainbowMatching.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-fcc4c90f1af04967b2957104fbfc4e63\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-fcc4c90f1af04967b2957104fbfc4e63\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "output": "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cbea717b91e04243a1e9b37aa9deb50a\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cbea717b91e04243a1e9b37aa9deb50a\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
     },
     {
       "file": "K5BaseShiftBounds.lean",
       "source_sha256": "ed51baff5f8afd6443917bdaa0957c8b5606d2618735e6da2a227b7a11c5083b",
       "exit_code": 0,
-      "seconds": 27.593,
+      "seconds": 31.836,
       "olean": ".lake/build/lib/lean/MiklosK5/K5BaseShiftBounds.olean",
       "axioms": [
         "propext",
@@ -43,7 +44,7 @@
       "file": "Lemma43ColumnSum.lean",
       "source_sha256": "4a5eac0ba4f35011cdbeb1bbdd357847d610804292298d13c832f514c551d430",
       "exit_code": 0,
-      "seconds": 25.311,
+      "seconds": 26.113,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma43ColumnSum.olean",
       "axioms": [
         "propext",
@@ -56,7 +57,7 @@
       "file": "PathMatchingAvoidVertex.lean",
       "source_sha256": "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
       "exit_code": 0,
-      "seconds": 26.394,
+      "seconds": 25.528,
       "olean": ".lake/build/lib/lean/MiklosK5/PathMatchingAvoidVertex.olean",
       "axioms": [
         "propext",
@@ -69,7 +70,7 @@
       "file": "Lemma45EdgeEdit.lean",
       "source_sha256": "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
       "exit_code": 0,
-      "seconds": 26.685,
+      "seconds": 25.804,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma45EdgeEdit.olean",
       "axioms": [
         "propext",
@@ -82,16 +83,16 @@
       "file": "CaterpillarSubdivision.lean",
       "source_sha256": "1024cf9744d46038ac9c2e8533af353946a36872195b6a95fe1528879706626c",
       "exit_code": 0,
-      "seconds": 26.141,
+      "seconds": 25.759,
       "olean": ".lake/build/lib/lean/MiklosK5/CaterpillarSubdivision.olean",
       "axioms": [],
       "output": ""
     },
     {
       "file": "Lemma43Deletion.lean",
-      "source_sha256": "9d3ed4ceba7d2b18b7ba0679712426d6bd218f5ac7c377c34cfecabe47188a32",
+      "source_sha256": "6041fbf9a4fa25cacc5b37c2ce801d286b59237282fb8318431373a99013024f",
       "exit_code": 0,
-      "seconds": 25.445,
+      "seconds": 25.483,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma43Deletion.olean",
       "axioms": [
         "propext",
@@ -102,16 +103,19 @@
     },
     {
       "file": "Lemma45Realization.lean",
-      "source_sha256": "a6881aba1384acd64caf159a019bb92235eb5f34cebf729b1feea8720e20578e",
+      "source_sha256": "0b54948a2ca757ee2b1aa74f61c2a2a6876342e60f6e8f7948dd6787b5cdec52",
       "exit_code": 0,
-      "seconds": 25.575,
+      "seconds": 26.011,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma45Realization.olean",
-      "axioms": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
-      ],
-      "output": "'MiklosK5.attachLeafGraph_neighborSet_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_degree_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_neighborSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "axioms": [],
+      "output": ""
+    },
+    {
+      "file": "Lemma43ReindexedDeletion.lean",
+      "source_sha256": "7c7ffb8780dcdf2b8ede45eb470a9e8b94e8ac4243fdc96e20b74db17ab3f0ed",
+      "exit_code": 0,
+      "axioms": [],
+      "output": ""
     }
   ],
   "axioms": [
@@ -120,6 +124,5 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles all eight current dossier modules, including abstract backbone preservation, fixed-dimension leaf-column deletion arithmetic, and a data structure packaging a deletion with larger and reduced caterpillar realizations. The deletion uses a zero placeholder column, so it does not yet model Fin n to Fin (n-1). The selected-path condition and constructive lift from the reduced realization to the larger realization remain unformalized.",
-  "axiom_capture": "Per-file #print axioms output shows only the standard axioms; the automated regex misses them when compiler output is long, so this field is set from the inspected output."
+  "scope": "Compiles the dossier Lean sources: matching, arithmetic, subdivision/attach-leaf caterpillar preservation, Lemma 4.3 deletion arithmetic, the Fin.succAbove-reindexed deletion, and the realisation bridge with full subdivision/attach-leaf degree ledgers. Does not construct the graph realisation of the deletion or formalize the 17-to-18 lift."
 }

@@ -199,9 +199,9 @@ theorem columnSum_deleteLowerColumn_other {k n : ℕ} (D : Fin k → Fin n → �
   have h2 := columnSum_lowerEntry (zeroColumn D j) i0 j1 j' hpos
   rw [deleteLowerColumn, h2, h1]
 
-/-- Column j is a common leaf: entry 1 in every row. -/
+/-- Column j is a leaf in two distinct rows. -/
 def IsCommonLeaf {k n : ℕ} (D : Fin k → Fin n → ℕ) (j : Fin n) : Prop :=
-  ∀ i, D i j = 1
+  ∃ i l, i ≠ l ∧ D i j = 1 ∧ D l j = 1
 
 /-- No column is a common leaf. -/
 def NoCommonLeaves {k n : ℕ} (D : Fin k → Fin n → ℕ) : Prop :=
@@ -211,20 +211,18 @@ theorem noCommonLeaves_deleteLowerColumn {k n : ℕ} (D : Fin k → Fin n → �
     (j j1 : Fin n) (i0 : Fin k) (hj1 : j1 ≠ j) (hgt : 2 < D i0 j1)
     (h : NoCommonLeaves D) :
     NoCommonLeaves (deleteLowerColumn D j j1 i0) := by
-  intro j' hcommon
+  intro j' ⟨i, l, hil, hi, hl⟩
   by_cases hj' : j' = j
   · subst j'
-    have h0 := hcommon i0
-    simp [deleteLowerColumn, lowerEntry, zeroColumn, hj1] at h0
-  · by_cases hj1' : j' = j1
-    · subst j'
-      have h0 := hcommon i0
-      simp [deleteLowerColumn, lowerEntry, zeroColumn] at h0
-      omega
-    · apply h j'
-      intro i
-      have hi := hcommon i
-      simpa [deleteLowerColumn, lowerEntry, zeroColumn, hj', hj1'] using hi
+    simp [deleteLowerColumn, lowerEntry, zeroColumn] at hi
+  · have hleaf (r : Fin k)
+        (hr : deleteLowerColumn D j j1 i0 r j' = 1) : D r j' = 1 := by
+      by_cases hentry : r = i0 ∧ j' = j1
+      · obtain ⟨rfl, rfl⟩ := hentry
+        simp [deleteLowerColumn, lowerEntry, zeroColumn, hj1] at hr
+        omega
+      · simpa [deleteLowerColumn, lowerEntry, zeroColumn, hj', hentry] using hr
+    exact h j' ⟨i, l, hil, hleaf i hi, hleaf l hl⟩
 
 #print axioms rowSum_zeroColumn
 #print axioms totalDegree_deleteLowerColumn_add

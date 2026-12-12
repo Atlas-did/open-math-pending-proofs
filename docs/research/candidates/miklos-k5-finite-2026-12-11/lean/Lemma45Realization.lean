@@ -272,7 +272,7 @@ theorem subdivideGraph_adj_some_v_some_iff {V : Type*} [DecidableEq V]
   · intro h
     simp [subdivideGraph, SimpleGraph.sup_adj, SimpleGraph.map_adj,
       SimpleGraph.deleteEdges_adj, SimpleGraph.edge_adj] at h
-    rcases h with ⟨⟨u', v', hadj, hu, hv⟩, hxu, _⟩
+    rcases h with ⟨⟨u', v', hadj, hu, hv⟩, _, hxu⟩
     have hu' : u' = v := Option.some.inj (by change some u' = some v at hu; exact hu)
     have hv' : v' = x := Option.some.inj (by change some v' = some x at hv; exact hv)
     subst u'
