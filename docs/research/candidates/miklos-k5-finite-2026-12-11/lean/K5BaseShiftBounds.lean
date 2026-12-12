@@ -82,6 +82,45 @@ theorem base_4k_minus3_path_length (k ell : ℕ) (hk : ell + 1 ≤ k) (hell : 2 
   rw [← hceilEq] at hdiv
   omega
 
+theorem lemma51PathLengthGeneral_mono (m₁ m₂ ell : ℕ) (hell : 1 ≤ ell) (hm : m₁ ≤ m₂) :
+    lemma51PathLengthGeneral m₁ ell ≤ lemma51PathLengthGeneral m₂ ell := by
+  unfold lemma51PathLengthGeneral ceilDiv
+  have hmul : (ell - 1) * m₁ ≤ (ell - 1) * m₂ :=
+    Nat.mul_le_mul_left (ell - 1) hm
+  have hnum : (ell - 1) * m₁ + ell - 1 ≤ (ell - 1) * m₂ + ell - 1 := by
+    calc
+      (ell - 1) * m₁ + ell - 1 = (ell - 1) * m₁ + (ell - 1) := by omega
+      _ ≤ (ell - 1) * m₂ + (ell - 1) := Nat.add_le_add_right hmul _
+      _ = (ell - 1) * m₂ + ell - 1 := by omega
+  exact Nat.add_le_add_right (Nat.div_le_div_right hnum) 2
+
+theorem base_large_source_path_length (k ell m : ℕ)
+    (hk : ell + 1 ≤ k) (hell : 2 ≤ ell) (hm : 4 * k - 3 ≤ m) :
+    4 * ell - 1 ≤ lemma51PathLengthGeneral m ell := by
+  exact (base_4k_minus3_path_length k ell hk hell).trans
+    (lemma51PathLengthGeneral_mono (4 * k - 3) m ell (by omega) hm)
+
+theorem shortest_rank_threshold (k : ℕ) (hk : 2 ≤ k) :
+    3 ≤ 2 * k - 1 := by
+  omega
+
+theorem base_4k_minus3_rank_threshold (k i : ℕ)
+    (hk : 2 ≤ k) (hi : 0 < i) (hi_lt : i < k - 1) :
+    4 * i + 3 ≤ lemma51PathLengthGeneral (4 * k - 3) (i + 1) := by
+  have hi_ell : 2 ≤ i + 1 := by omega
+  have hi_ell_lt : (i + 1) + 1 ≤ k := by omega
+  have h := base_4k_minus3_path_length k (i + 1) hi_ell_lt hi_ell
+  omega
+
+theorem large_source_rank_threshold (k i m : ℕ)
+    (hk : 2 ≤ k) (hi : 0 < i) (hi_lt : i < k - 1)
+    (hm : 4 * k - 3 ≤ m) :
+    4 * i + 3 ≤ lemma51PathLengthGeneral m (i + 1) := by
+  have hi_ell : 2 ≤ i + 1 := by omega
+  have hi_ell_lt : (i + 1) + 1 ≤ k := by omega
+  have h := base_large_source_path_length k (i + 1) m hi_ell_lt hi_ell hm
+  omega
+
 theorem minimum_path_length_for_greedy (ell L : ℕ)
     (hL : 4 * ell - 1 ≤ L) :
     2 * ell - 1 ≤ (L - 1) / 2 := by
@@ -118,6 +157,11 @@ theorem greedy_conflict_thresholds_met :
 #print axioms lemma51_source17_lengths
 #print axioms lemma51_greedy_bound
 #print axioms base_4k_minus3_path_length
+#print axioms lemma51PathLengthGeneral_mono
+#print axioms base_large_source_path_length
+#print axioms shortest_rank_threshold
+#print axioms base_4k_minus3_rank_threshold
+#print axioms large_source_rank_threshold
 #print axioms minimum_path_length_for_greedy
 #print axioms false_4k_minus5_numeric_step
 #print axioms proposed_4k_minus5_k5_last_path_bound_is_14
