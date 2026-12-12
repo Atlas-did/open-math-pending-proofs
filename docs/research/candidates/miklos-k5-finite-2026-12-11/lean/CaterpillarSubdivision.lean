@@ -339,4 +339,24 @@ theorem SelectedEdge.subdivide_caterpillar {V : Type*} [DecidableEq V]
     IsCaterpillar (subdivideGraph G S.u S.v) :=
   h.subdivide_of_edge S.mem
 
+theorem subdivideList_eq_append {V : Type*} (A B : List V) (u v : V) :
+    subdivideList A B u v =
+      A.map some ++ [some u, none, some v] ++ B.map some := by
+  induction A with
+  | nil => simp [subdivideList]
+  | cons a A ih =>
+      simp [subdivideList, ih, List.cons_append, List.append_assoc]
+
+/-- A backbone together with a chosen attachment vertex. -/
+structure BackboneSelection {V : Type*} (G : SimpleGraph V) where
+  P : List V
+  backbone : IsBackbone G P
+  x : V
+  x_mem : x ∈ P
+
+theorem BackboneSelection.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} (S : BackboneSelection G) :
+    IsCaterpillar (attachLeafGraph G S.x) :=
+  S.backbone.attachLeaf_caterpillar S.x_mem
+
 end MiklosK5
