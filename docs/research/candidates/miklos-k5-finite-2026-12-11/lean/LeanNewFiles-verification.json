@@ -8,7 +8,8 @@
     "Lemma45EdgeEdit",
     "CaterpillarSubdivision",
     "PathMatchingAvoidVertex",
-    "Lemma43ColumnSum"
+    "Lemma43ColumnSum",
+    "Lemma43Deletion"
   ],
   "files": [
     {
@@ -72,6 +73,17 @@
         "Quot.sound"
       ],
       "output": "'MiklosK5.leaf_column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "Lemma43Deletion.lean",
+      "source_sha256": "72a0b66a307e1b0fe471e7fca5029505744b7767a7d754668422587246acc211",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "D:/MathResearch/repos/oma-pending-proofs/docs/research/candidates/miklos-k5-finite-2026-12-11/lean/stage/MiklosK5/Lemma43Deletion.lean:218:53: warning: This simp argument is unused:\n  hj1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [deleteLowerColumn, lowerEntry, zeroColumn] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'MiklosK5.rowSum_zeroColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.totalDegree_deleteLowerColumn_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_deleteLowerColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.deleteLowerColumn_pos' depends on axioms: [propext]\n'MiklosK5.columnSum_zeroColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_zeroColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.noCommonLeaves_deleteLowerColumn' depends on axioms: [propext, Quot.sound]\n"
     }
   ],
   "axioms": [
@@ -80,5 +92,5 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles the dossier Lean sources from a local staging copy: matching, arithmetic, subdivision tree/backbone preservation, attach-leaf backbone preservation, and the Lemma 4.3 leaf-column sum. Does not formalize the graph deletion reduction, caterpillar spine preservation in the degree-matrix pipeline, or the full 17-to-18 lift."
+  "scope": "Compiles the dossier Lean sources: matching, arithmetic, subdivision tree/backbone preservation, attach-leaf backbone preservation, Lemma 4.3 column sum and leaf-column deletion arithmetic. Does not formalize graph realisation of the deletion, caterpillar spine preservation through the full degree-matrix pipeline, or the 17-to-18 lift."
 }

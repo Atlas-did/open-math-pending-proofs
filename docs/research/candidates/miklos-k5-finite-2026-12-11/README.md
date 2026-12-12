@@ -227,9 +227,10 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
   matching bound and its k=5 specialization; it does not formalize graphs.
 - `lean/GreedyRainbowMatching.lean`, `lean/PathMatchingAvoidVertex.lean`,
   `lean/Lemma45EdgeEdit.lean`, `lean/CaterpillarSubdivision.lean`,
-  `lean/Lemma43ColumnSum.lean`: compiled matching, embedded-path, edge-edit,
-  caterpillar-backbone preservation (subdivision and attach-leaf), and the
-  Lemma 4.3 leaf-column sum, with hashes and axiom audit in
+  `lean/Lemma43ColumnSum.lean`, `lean/Lemma43Deletion.lean`: compiled matching,
+  embedded-path, edge-edit, caterpillar-backbone preservation (subdivision and
+  attach-leaf), the Lemma 4.3 leaf-column sum, and the leaf-column deletion
+  arithmetic interface, with hashes and axiom audit in
   `lean/LeanNewFiles-verification.json`.
 - `lean/verify_k5_lean.ps1`: reproducible staging and sequential compilation
   script for the dossier modules. Pass the Lean 4.36 project root with

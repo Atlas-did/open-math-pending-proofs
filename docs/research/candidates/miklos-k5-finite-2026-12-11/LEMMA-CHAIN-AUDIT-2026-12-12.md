@@ -103,9 +103,12 @@ novelty claim.
 2. Done in `lean/CaterpillarSubdivision.lean`: subdivision and attach-leaf
    preserve an abstract backbone (Nodup, ChainAdj, domination). Still missing:
    the selected path is exactly the backbone-plus-end-legs path.
-3. Lemma 4.3: `lean/Lemma43ColumnSum.lean` proves the leaf-column sum is
-   `2k-1`. Missing: the degree-matrix deletion, row sums, positive degrees,
-   no-common-leaves preservation, and its connection to the graph edit. Only
+3. Lemma 4.3: `lean/Lemma43ColumnSum.lean` proves the leaf-column sum
+   `2k-1`; `lean/Lemma43Deletion.lean` packages the deletion, proving row sums
+   drop by 2, the total degree drops by `2k`, positivity is preserved, the
+   deleted column has sum 0, other columns lose 1 at `j1`, and no common leaf
+   is created (the `2 <` hypothesis is essential). Missing: the graph
+   realisation of this deletion and its connection to the edge edit. Only
    after this wrapper compiles should the one-order lift be called
    Lean-formalized.
 4. Search for prior work on the one-order strengthening before making any
