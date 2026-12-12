@@ -18,20 +18,20 @@
       "file": "GreedyRainbowMatching.lean",
       "source_sha256": "30309cb5723c893ae08e8241b2a666775b5f84d3945ae512a9dbcd06d57a5cd7",
       "exit_code": 0,
-      "seconds": 25.919,
+      "seconds": 25.748,
       "olean": ".lake/build/lib/lean/MiklosK5/GreedyRainbowMatching.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      "output": "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
     },
     {
       "file": "K5BaseShiftBounds.lean",
       "source_sha256": "ed51baff5f8afd6443917bdaa0957c8b5606d2618735e6da2a227b7a11c5083b",
       "exit_code": 0,
-      "seconds": 27.039,
+      "seconds": 25.92,
       "olean": ".lake/build/lib/lean/MiklosK5/K5BaseShiftBounds.olean",
       "axioms": [
         "propext",
@@ -44,7 +44,7 @@
       "file": "Lemma43ColumnSum.lean",
       "source_sha256": "4a5eac0ba4f35011cdbeb1bbdd357847d610804292298d13c832f514c551d430",
       "exit_code": 0,
-      "seconds": 25.197,
+      "seconds": 26.126,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma43ColumnSum.olean",
       "axioms": [
         "propext",
@@ -57,7 +57,7 @@
       "file": "PathMatchingAvoidVertex.lean",
       "source_sha256": "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
       "exit_code": 0,
-      "seconds": 26.335,
+      "seconds": 26.437,
       "olean": ".lake/build/lib/lean/MiklosK5/PathMatchingAvoidVertex.olean",
       "axioms": [
         "propext",
@@ -70,7 +70,7 @@
       "file": "Lemma45EdgeEdit.lean",
       "source_sha256": "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
       "exit_code": 0,
-      "seconds": 25.206,
+      "seconds": 25.777,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma45EdgeEdit.olean",
       "axioms": [
         "propext",
@@ -81,9 +81,9 @@
     },
     {
       "file": "CaterpillarSubdivision.lean",
-      "source_sha256": "ff8084968fb742bb5e88483cedb34e7edf0a3863a14baad92e9844bb6d4e4461",
+      "source_sha256": "92ddef85df3902f498d4805d7daccc29127a4bde8889fdfedc29a8993a9496ce",
       "exit_code": 0,
-      "seconds": 25.815,
+      "seconds": 25.679,
       "olean": ".lake/build/lib/lean/MiklosK5/CaterpillarSubdivision.olean",
       "axioms": [],
       "output": ""
@@ -92,7 +92,7 @@
       "file": "Lemma43Deletion.lean",
       "source_sha256": "6041fbf9a4fa25cacc5b37c2ce801d286b59237282fb8318431373a99013024f",
       "exit_code": 0,
-      "seconds": 25.556,
+      "seconds": 26.102,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma43Deletion.olean",
       "axioms": [
         "propext",
@@ -105,7 +105,7 @@
       "file": "Lemma43ReindexedDeletion.lean",
       "source_sha256": "7c7ffb8780dcdf2b8ede45eb470a9e8b94e8ac4243fdc96e20b74db17ab3f0ed",
       "exit_code": 0,
-      "seconds": 25.181,
+      "seconds": 25.94,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma43ReindexedDeletion.olean",
       "axioms": [
         "propext",
@@ -118,14 +118,14 @@
       "file": "Lemma45Realization.lean",
       "source_sha256": "0b54948a2ca757ee2b1aa74f61c2a2a6876342e60f6e8f7948dd6787b5cdec52",
       "exit_code": 0,
-      "seconds": 26.377,
+      "seconds": 26.576,
       "olean": ".lake/build/lib/lean/MiklosK5/Lemma45Realization.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "'MiklosK5.attachLeafGraph_neighborSet_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_degree_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_neighborSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\Lemma45Realization.lean:155:35: warning: Variable name `huv` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _huv\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\Lemma45Realization.lean:160:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj] at hy\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\Lemma45Realization.lean:168:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-cdce5bceea9246ce9985599a673f0dea\\MiklosK5\\Lemma45Realization.lean:178:2: warning: Unused tactic linter: `change (insert (some u) ({some v} : Set (Option V))).ncard = 2` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
+      "output": "'MiklosK5.attachLeafGraph_neighborSet_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_degree_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_neighborSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:155:35: warning: Variable name `huv` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _huv\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:160:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj] at hy\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:168:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-8c3f7ddbd6a94df094832f7707130655\\MiklosK5\\Lemma45Realization.lean:178:2: warning: Unused tactic linter: `change (insert (some u) ({some v} : Set (Option V))).ncard = 2` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`"
     }
   ],
   "axioms": [

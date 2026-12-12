@@ -19,7 +19,7 @@ paper-level candidate; the Lean wrapper below is not complete.
 | 3 | Single-edge subdivision preserves tree | Lean: Lemma45EdgeEdit |
 | 4 | Subdivision and attach-leaf preserve a backbone | Lean: CaterpillarSubdivision |
 | 5 | Lemma 4.3 leaf-column sum, deletion and reindexing | Lean: Lemma43ColumnSum, Lemma43Deletion, Lemma43ReindexedDeletion |
-| 6 | Selected edge lies on the backbone-plus-end-legs path | Open |
+| 6 | Selected edge lies on the backbone-plus-end-legs path | Interface: SelectedPathWitness; path construction open |
 | 7 | Endpoint degrees of the subdivided edge | Lean: Lemma45Realization |
 | 8 | Graph realisation of the degree-matrix deletion | Open |
 | 9 | Target caterpillar realisation | Interface only: Lemma45Input |

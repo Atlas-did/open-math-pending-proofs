@@ -464,4 +464,26 @@ theorem EndLegsSelection.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
     IsCaterpillar (attachLeafGraph G S.x) :=
   (E.path_backbone hP).attachLeaf_caterpillar S.x_mem
 
+/-- A complete external witness for one Lemma 4.5 edit: a backbone, its end
+legs, a selected edge on the resulting path, and an attachment vertex. -/
+structure SelectedPathWitness {V : Type*} (G : SimpleGraph V) where
+  P : List V
+  E : BackboneEndLegs G P
+  backbone : IsBackbone G P
+  u : V
+  v : V
+  edge_mem : EdgeInList E.path u v
+  x : V
+  x_mem : x ∈ E.path
+
+theorem SelectedPathWitness.subdivide_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} (W : SelectedPathWitness G) :
+    IsCaterpillar (subdivideGraph G W.u W.v) :=
+  (W.E.path_backbone W.backbone).subdivide_of_edge W.edge_mem
+
+theorem SelectedPathWitness.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} (W : SelectedPathWitness G) :
+    IsCaterpillar (attachLeafGraph G W.x) :=
+  (W.E.path_backbone W.backbone).attachLeaf_caterpillar W.x_mem
+
 end MiklosK5
