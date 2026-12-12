@@ -353,4 +353,15 @@ theorem Lemma45Package.reindexed_totalDegree_eq {k n : ℕ}
     X.input.deletion.h2 X.input.deletion.hj1 X.input.deletion.hgt
     X.input.deletion.hge
 
+theorem CaterpillarRealization.attachLeaf_tree {k n : ℕ}
+    {D : Fin k → Fin n → ℕ} (R : CaterpillarRealization D) (i : Fin k) (x : Fin n) :
+    (attachLeafGraph (R.G i) x).IsTree :=
+  isTree_attachLeafGraph_of_isTree (R.G i) x (R.tree i)
+
+theorem CaterpillarRealization.subdivide_tree {k n : ℕ}
+    {D : Fin k → Fin n → ℕ} (R : CaterpillarRealization D) (i : Fin k)
+    (u v : Fin n) (huv : u ≠ v) (hadj : (R.G i).Adj u v) :
+    (subdivideGraph (R.G i) u v).IsTree :=
+  isTree_subdivideGraph_of_isTree (R.G i) u v huv (R.tree i) hadj
+
 end MiklosK5
