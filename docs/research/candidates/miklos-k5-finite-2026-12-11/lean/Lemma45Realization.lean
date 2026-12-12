@@ -62,4 +62,43 @@ theorem attachLeafGraph_degree_none {V : Type*} [DecidableEq V]
   apply Subtype.ext
   exact Set.mem_singleton_iff.mp y.2
 
+theorem attachLeafGraph_neighborSet_some {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x v : V) :
+    (attachLeafGraph G x).neighborSet (some v) =
+      some '' (G.neighborSet v) ∪ (if v = x then {none} else ∅) := by
+  ext y
+  constructor
+  · intro hy
+    rw [attachLeafGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj] at hy
+    rcases hy with hmap | hedge
+    · rw [SimpleGraph.map_adj] at hmap
+      rcases hmap with ⟨a, b, hab, ha, hb⟩
+      have hav : a = v := Option.some.inj ha
+      subst a
+      left
+      refine ⟨b, ?_, hb⟩
+      simpa [SimpleGraph.mem_neighborSet] using hab
+    · rw [SimpleGraph.edge_adj] at hedge
+      simp at hedge
+      right
+      have hedge' : v = x ∧ y = none := hedge.1
+      rcases hedge' with ⟨hveq, hyeq⟩
+      cases hveq
+      cases hyeq
+      simp
+  · intro hy
+    rcases hy with hy | hy
+    · rcases hy with ⟨b, hb, rfl⟩
+      rw [attachLeafGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj]
+      left
+      rw [SimpleGraph.map_adj]
+      exact ⟨v, b, hb, rfl, rfl⟩
+    · by_cases hv : v = x
+      · simp [hv] at hy
+        subst y
+        rw [attachLeafGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj]
+        right
+        simp [SimpleGraph.edge_adj, hv]
+      · simp [hv] at hy
+
 end MiklosK5
