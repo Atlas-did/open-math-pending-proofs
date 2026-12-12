@@ -32,8 +32,22 @@ paper-level candidate; the Lean wrapper below is not complete.
 - The `252` threshold is conditional on the paper's Palmer heavy-vertex step.
 - The order-17-to-18 lift is not a Lean theorem, and no novelty claim is made.
 
-## Next Lean targets
+## Available Lean interfaces
 
-1. Endpoint degree lemmas for `subdivideGraph`.
-2. A graph-realisation bridge from `LeafColumnDeletion` to `CaterpillarRealization`.
-3. The selected-path identity, which needs the Lemma 4.1/5.1 interface.
+- `SelectedPathWitness`: backbone, end legs, a selected edge on the resulting
+  path, and an attachment vertex. Subdivision and attachment preserve
+  `IsCaterpillar` for any such witness.
+- `Lemma45Input`: deletion data plus a caterpillar realisation of the
+  reindexed reduced matrix; the larger realisation is the intended conclusion.
+- `LeafColumnDeletion.reindexed`: deletion on `Fin (n+1)` reindexed to `Fin n`,
+  with row sums, positivity, and no-common-leaves theorems.
+- Degree ledgers for `attachLeafGraph` and `subdivideGraph`: the new vertex has
+  degree 1 or 2 and every old vertex keeps its degree.
+
+## Remaining obligations
+
+1. Produce `SelectedPathWitness` from the Lemma 4.1/5.1 path construction.
+2. Construct the graph realisation of the degree-matrix deletion.
+3. Prove the order-17-to-18 step for the actual packing property, not only the
+   graph-edit layer.
+4. Keep `4k-5` and the Palmer/252 threshold out of any completed claim.
