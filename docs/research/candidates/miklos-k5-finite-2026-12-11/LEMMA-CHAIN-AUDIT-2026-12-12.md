@@ -100,12 +100,14 @@ novelty claim.
 1. Formalize Lemmas 4.1 and 5.1 in a degree-matrix/caterpillar interface, and
    prove the selected embedded path is exactly the backbone-plus-end-legs path
    required by Lemma 4.5.
-2. Prove that subdividing a selected edge on that path preserves the
-   caterpillar backbone.
-3. Formalize the Lemma 4.3 degree-matrix reduction, preserving positive
-   degrees, row sums, and the no-common-leaves condition, and connect it to the
-   graph edit. Only after this wrapper compiles should the one-order lift be
-   called Lean-formalized.
+2. Done in `lean/CaterpillarSubdivision.lean`: subdivision and attach-leaf
+   preserve an abstract backbone (Nodup, ChainAdj, domination). Still missing:
+   the selected path is exactly the backbone-plus-end-legs path.
+3. Lemma 4.3: `lean/Lemma43ColumnSum.lean` proves the leaf-column sum is
+   `2k-1`. Missing: the degree-matrix deletion, row sums, positive degrees,
+   no-common-leaves preservation, and its connection to the graph edit. Only
+   after this wrapper compiles should the one-order lift be called
+   Lean-formalized.
 4. Search for prior work on the one-order strengthening before making any
    novelty claim. The current literature record supports only “To our
    knowledge.”

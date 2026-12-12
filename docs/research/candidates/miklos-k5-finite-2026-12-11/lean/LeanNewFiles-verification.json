@@ -6,7 +6,9 @@
     "GreedyRainbowMatching",
     "K5BaseShiftBounds",
     "Lemma45EdgeEdit",
-    "PathMatchingAvoidVertex"
+    "CaterpillarSubdivision",
+    "PathMatchingAvoidVertex",
+    "Lemma43ColumnSum"
   ],
   "files": [
     {
@@ -43,6 +45,13 @@
       "output": "'MiklosK5.subdivideEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.oldPartGraph_none_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.not_reachable_from_oldPart_to_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideGraph_reachable_old_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.connected_subdivideGraph_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeSet_subdivideGraph_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.isTree_subdivideGraph_of_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_at_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeDegree_liftEdgeSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.liftEdgeSet_no_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.addedStarEdges_disjoint_of_vertex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeEditSet_disjoint_of_sources_and_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
     },
     {
+      "file": "CaterpillarSubdivision.lean",
+      "source_sha256": "5cf18ca6af2208d101def1d03998c3e5ea973c3977201d9481c70c0e5e8f3ef9",
+      "exit_code": 0,
+      "axioms": [],
+      "output": ""
+    },
+    {
       "file": "PathMatchingAvoidVertex.lean",
       "source_sha256": "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
       "exit_code": 0,
@@ -52,6 +61,17 @@
         "Quot.sound"
       ],
       "output": "'MiklosK5.pathMatchingAvoiding_card_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_isMatching' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_embedded_paths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_base_4k_minus3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    {
+      "file": "Lemma43ColumnSum.lean",
+      "source_sha256": "4a5eac0ba4f35011cdbeb1bbdd357847d610804292298d13c832f514c551d430",
+      "exit_code": 0,
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "'MiklosK5.leaf_column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
     }
   ],
   "axioms": [
@@ -60,5 +80,5 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles the four dossier Lean sources from a local staging copy with current Mathlib; includes subdivision tree preservation; does not formalize caterpillar preservation or the full base-shift theorem."
+  "scope": "Compiles the dossier Lean sources from a local staging copy: matching, arithmetic, subdivision tree/backbone preservation, attach-leaf backbone preservation, and the Lemma 4.3 leaf-column sum. Does not formalize the graph deletion reduction, caterpillar spine preservation in the degree-matrix pipeline, or the full 17-to-18 lift."
 }
