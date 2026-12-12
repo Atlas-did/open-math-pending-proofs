@@ -504,4 +504,38 @@ theorem SelectedPathWitness.v_mem {V : Type*} {G : SimpleGraph V}
     (W : SelectedPathWitness G) : W.v ∈ W.E.path :=
   W.edge_mem.right_mem
 
+def attachLeafHom {V : Type*} [DecidableEq V] (G : SimpleGraph V) (x : V) :
+    G →g attachLeafGraph G x where
+  toFun := some
+  map_rel' := by
+    intro a b hab
+    exact (attachLeafGraph_adj_some_some G x a b).2 hab
+
+theorem attachLeafGraph_adj_none_some {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) :
+    (attachLeafGraph G x).Adj none (some x) := by
+  simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.edge_adj]
+
+theorem connected_attachLeafGraph_of_connected {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) (hG : G.Connected) :
+    (attachLeafGraph G x).Connected := by
+  constructor
+  intro a b
+  cases a with
+  | none =>
+      cases b with
+      | none => exact SimpleGraph.Reachable.rfl
+      | some b =>
+          exact (attachLeafGraph_adj_none_some G x).reachable.trans
+            (SimpleGraph.Reachable.map (attachLeafHom G x) (hG.preconnected x b))
+  | some a =>
+      cases b with
+      | none =>
+          exact (SimpleGraph.Reachable.map (attachLeafHom G x)
+            (hG.preconnected a x)).trans
+            (attachLeafGraph_adj_none_some G x).symm.reachable
+      | some b =>
+          exact SimpleGraph.Reachable.map (attachLeafHom G x)
+            (hG.preconnected a b)
+
 end MiklosK5

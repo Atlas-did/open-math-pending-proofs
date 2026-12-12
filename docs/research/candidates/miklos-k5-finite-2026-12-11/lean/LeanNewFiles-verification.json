@@ -81,7 +81,7 @@
     },
     {
       "file": "CaterpillarSubdivision.lean",
-      "source_sha256": "513cc97d512312a503262372d173e66bf89efd92f3b24d2b7ff1d39218602d39",
+      "source_sha256": "ce141b21cc3dd68b7cd81200169c4f5bc2cbbbc0421be8da7c65de408b02e527",
       "exit_code": 0,
       "seconds": 25.679,
       "olean": ".lake/build/lib/lean/MiklosK5/CaterpillarSubdivision.olean",
