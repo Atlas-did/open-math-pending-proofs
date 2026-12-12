@@ -16,7 +16,9 @@ $moduleNames = @(
     'PathMatchingAvoidVertex',
     'Lemma45EdgeEdit',
     'CaterpillarSubdivision',
-    'Lemma43Deletion'
+    'Lemma43Deletion',
+    'Lemma43ReindexedDeletion',
+    'Lemma45Realization'
 )
 $records = [System.Collections.Generic.List[object]]::new()
 
@@ -76,7 +78,7 @@ $receipt = [pscustomobject]@{
     files = $records
     axioms = $allAxioms
     sorryAx = (($records | Where-Object { $_.output -match 'sorryAx' }).Count -gt 0)
-    scope = 'Compiles all seven current dossier modules, including abstract backbone preservation under subdivision and attaching a leaf, and fixed-dimension arithmetic for zeroing a leaf column and lowering another entry. The matrix operation retains a zero placeholder column, so it does not yet model the change from Fin n to Fin (n-1). The selected-path interface and full degree-matrix-to-graph lifting theorem remain unformalized.'
+    scope = 'Compiles all nine current dossier modules, including backbone edits, fixed-dimension deletion arithmetic, reindexing a deleted column from Fin (n+1) to Fin n, and the realization data interface. The selected-path condition and constructive lift from the reduced realization to the larger realization remain unformalized.'
 }
 $receiptPath = Join-Path $sourceRoot 'LeanNewFiles-verification.json'
 $receipt | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $receiptPath -Encoding utf8

@@ -327,4 +327,16 @@ theorem IsBackbone.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
     IsCaterpillar (attachLeafGraph G x) :=
   ⟨P.map some, h.attachLeaf G P x hx⟩
 
+/-- A selected edge of a candidate backbone. -/
+structure SelectedEdge {V : Type*} (G : SimpleGraph V) (P : List V) where
+  u : V
+  v : V
+  mem : EdgeInList P u v
+
+theorem SelectedEdge.subdivide_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {P : List V} (S : SelectedEdge G P)
+    (h : IsBackbone G P) :
+    IsCaterpillar (subdivideGraph G S.u S.v) :=
+  h.subdivide_of_edge S.mem
+
 end MiklosK5

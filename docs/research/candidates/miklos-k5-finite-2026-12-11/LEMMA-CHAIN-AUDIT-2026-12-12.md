@@ -103,14 +103,12 @@ novelty claim.
 2. Done in `lean/CaterpillarSubdivision.lean`: subdivision and attach-leaf
    preserve an abstract backbone (Nodup, ChainAdj, domination). Still missing:
    the selected path is exactly the backbone-plus-end-legs path.
-3. Lemma 4.3: `lean/Lemma43ColumnSum.lean` proves the leaf-column sum
-   `2k-1`; `lean/Lemma43Deletion.lean` packages the deletion, proving row sums
-   drop by 2, the total degree drops by `2k`, positivity is preserved, the
-   deleted column has sum 0, other columns lose 1 at `j1`, and no common leaf
-   is created (the `2 <` hypothesis is essential). Missing: the graph
-   realisation of this deletion and its connection to the edge edit. Only
-   after this wrapper compiles should the one-order lift be called
-   Lean-formalized.
+3. `lean/Lemma43ReindexedDeletion.lean` forms the smaller degree matrix on
+   `Fin n` from a matrix on `Fin (n+1)` and proves the row sum, positivity, and
+   pairwise no-common-leaves conditions. Lemma 4.3's existence proof still
+   needs to produce the deletion data from the hypotheses. Construct the
+   larger realization from `Lemma45Input` and a matching, using
+   `finSuccEquiv' j` to identify the new vertex with the deleted column.
 4. Search for prior work on the one-order strengthening before making any
    novelty claim. The current literature record supports only “To our
    knowledge.”
