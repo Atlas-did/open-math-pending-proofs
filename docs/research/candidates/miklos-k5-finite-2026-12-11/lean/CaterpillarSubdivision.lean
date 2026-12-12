@@ -439,4 +439,29 @@ theorem BackboneEndLegs.path_backbone {V : Type*} {G : SimpleGraph V} {P : List 
     rcases hP.dominated hxP with ⟨p, hp, hadj⟩
     exact ⟨p, by simp [BackboneEndLegs.path, hp], hadj⟩
 
+/-- A selected edge on the backbone-plus-end-legs path. -/
+structure EndLegsSelectedEdge {V : Type*} (G : SimpleGraph V) (P : List V)
+    (E : BackboneEndLegs G P) where
+  u : V
+  v : V
+  mem : EdgeInList E.path u v
+
+theorem EndLegsSelectedEdge.subdivide_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {P : List V} {E : BackboneEndLegs G P}
+    (S : EndLegsSelectedEdge G P E) (hP : IsBackbone G P) :
+    IsCaterpillar (subdivideGraph G S.u S.v) :=
+  (E.path_backbone hP).subdivide_of_edge S.mem
+
+/-- An attachment vertex on the backbone-plus-end-legs path. -/
+structure EndLegsSelection {V : Type*} (G : SimpleGraph V) (P : List V)
+    (E : BackboneEndLegs G P) where
+  x : V
+  x_mem : x ∈ E.path
+
+theorem EndLegsSelection.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {P : List V} {E : BackboneEndLegs G P}
+    (S : EndLegsSelection G P E) (hP : IsBackbone G P) :
+    IsCaterpillar (attachLeafGraph G S.x) :=
+  (E.path_backbone hP).attachLeaf_caterpillar S.x_mem
+
 end MiklosK5
