@@ -93,7 +93,52 @@ theorem rowSum_deleteLowerColumn {k n : ℕ} (D : Fin k → Fin n → ℕ)
     omega
   · simp [hi, h2 i hi]
 
+/-- Total degree: sum of all entries. -/
+def totalDegree {k n : ℕ} (D : Fin k → Fin n → ℕ) : ℕ :=
+  ∑ i, rowSum D i
+
+theorem totalDegree_deleteLowerColumn_add {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j j1 : Fin n) (i0 : Fin k)
+    (h1 : D i0 j = 1) (h2 : ∀ i, i ≠ i0 → D i j = 2)
+    (hj1 : j1 ≠ j) (hgt : 2 < D i0 j1)
+    (hge : ∀ i, 2 ≤ rowSum D i) :
+    totalDegree (deleteLowerColumn D j j1 i0) + 2 * k = totalDegree D := by
+  have hrow : ∀ i, rowSum (deleteLowerColumn D j j1 i0) i + 2 = rowSum D i := by
+    intro i
+    have h := rowSum_deleteLowerColumn D j j1 i0 i h1 h2 hj1 hgt (hge i)
+    have hgei : 2 ≤ rowSum D i := hge i
+    omega
+  calc
+    totalDegree (deleteLowerColumn D j j1 i0) + 2 * k
+        = (∑ i, rowSum (deleteLowerColumn D j j1 i0) i) +
+            (∑ _i : Fin k, (2 : ℕ)) := by
+          simp [totalDegree, Finset.sum_const, Finset.card_univ, Nat.mul_comm]
+    _ = ∑ i, (rowSum (deleteLowerColumn D j j1 i0) i + 2) := by
+          rw [Finset.sum_add_distrib]
+    _ = ∑ i, rowSum D i := by
+          apply Finset.sum_congr rfl
+          intro i _
+          exact hrow i
+    _ = totalDegree D := rfl
+
+theorem deleteLowerColumn_pos {k n : ℕ} (D : Fin k → Fin n → ℕ)
+    (j j1 : Fin n) (i0 i : Fin k) (j' : Fin n)
+    (hpos : 0 < D i j') (hj' : j' ≠ j)
+    (hgt1 : i = i0 → j' = j1 → 1 < D i j') :
+    0 < deleteLowerColumn D j j1 i0 i j' := by
+  unfold deleteLowerColumn lowerEntry zeroColumn
+  by_cases hj : j' = j
+  · exact absurd hj hj'
+  · simp [hj]
+    by_cases hcase : i = i0 ∧ j' = j1
+    · rcases hcase with ⟨rfl, rfl⟩
+      simp
+      exact hgt1 rfl rfl
+    · simp [hcase]
+      exact hpos
+
 #print axioms rowSum_zeroColumn
+#print axioms totalDegree_deleteLowerColumn_add
 #print axioms rowSum_deleteLowerColumn
 #print axioms rowSum_lowerEntry
 
