@@ -135,6 +135,77 @@ theorem connected_subdivideGraph_of_connected {V : Type*} [DecidableEq V]
       | some b =>
         exact subdivideGraph_reachable_old_vertices G u v a b (hG.preconnected a b)
 
+theorem edgeSet_subdivideGraph_ncard {V : Type*} [Finite V] [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v)
+    (hadj : G.Adj u v) :
+    (subdivideGraph G u v).edgeSet.ncard = G.edgeSet.ncard + 1 := by
+  classical
+  let old := oldPartGraph G u v
+  let first := old ⊔ SimpleGraph.edge (some u) none
+  let selected : Sym2 (Option V) := s(some u, some v)
+  have hmap : (G.map (oldVertexEmbedding V)).edgeSet =
+      (oldVertexEmbedding V).sym2Map '' G.edgeSet :=
+    SimpleGraph.edgeSet_map (oldVertexEmbedding V) G
+  have hmapInjective : Function.Injective (oldVertexEmbedding V).sym2Map :=
+    (oldVertexEmbedding V).sym2Map.injective
+  have hmapCard : (G.map (oldVertexEmbedding V)).edgeSet.ncard = G.edgeSet.ncard := by
+    rw [hmap]
+    exact Set.ncard_image_of_injective G.edgeSet hmapInjective
+  have hselected : selected ∈ (G.map (oldVertexEmbedding V)).edgeSet := by
+    rw [SimpleGraph.mem_edgeSet, SimpleGraph.map_adj]
+    exact ⟨u, v, hadj, rfl, rfl⟩
+  have hOldSet : old.edgeSet = (G.map (oldVertexEmbedding V)).edgeSet \ {selected} := by
+    dsimp [old, oldPartGraph, selected]
+    rw [SimpleGraph.edgeSet_deleteEdges]
+  have hOldCard : old.edgeSet.ncard + 1 = G.edgeSet.ncard := by
+    rw [hOldSet, Set.ncard_sdiff_singleton_add_one hselected, hmapCard]
+  have hFirstDisjoint : Disjoint old.edgeSet (SimpleGraph.edge (some u) none).edgeSet := by
+    rw [SimpleGraph.edgeSet_edge_of_ne (Option.some_ne_none u)]
+    apply Set.disjoint_singleton_right.mpr
+    intro hmem
+    have hadjOld : old.Adj (some u) none := by
+      rw [SimpleGraph.mem_edgeSet] at hmem
+      exact hmem
+    exact (oldPartGraph_none_isolated G u v) (some u) hadjOld.symm
+  have hFirstCard : first.edgeSet.ncard = old.edgeSet.ncard + 1 := by
+    change (old ⊔ SimpleGraph.edge (some u) none).edgeSet.ncard = _
+    rw [SimpleGraph.edgeSet_sup, Set.ncard_union_eq hFirstDisjoint]
+    simp [SimpleGraph.edgeSet_edge_of_ne (Option.some_ne_none u)]
+  have hSecondDisjoint : Disjoint first.edgeSet (SimpleGraph.edge (some v) none).edgeSet := by
+    rw [SimpleGraph.edgeSet_edge_of_ne (Option.some_ne_none v)]
+    apply Set.disjoint_singleton_right.mpr
+    intro hmem
+    have hadjFirst : first.Adj (some v) none := by
+      rw [SimpleGraph.mem_edgeSet] at hmem
+      exact hmem
+    rcases (SimpleGraph.sup_adj old (SimpleGraph.edge (some u) none) (some v) none).mp
+        hadjFirst with hadjOld | hadjNew
+    · exact (oldPartGraph_none_isolated G u v) (some v) hadjOld.symm
+    · simp [SimpleGraph.edge_adj] at hadjNew
+      exact huv hadjNew.symm
+  have hSecondCard : (first ⊔ SimpleGraph.edge (some v) none).edgeSet.ncard =
+      first.edgeSet.ncard + 1 := by
+    rw [SimpleGraph.edgeSet_sup, Set.ncard_union_eq hSecondDisjoint]
+    simp [SimpleGraph.edgeSet_edge_of_ne (Option.some_ne_none v)]
+  have hresult : (subdivideGraph G u v).edgeSet.ncard = G.edgeSet.ncard + 1 := by
+    change (first ⊔ SimpleGraph.edge (some v) none).edgeSet.ncard = _
+    rw [hSecondCard, hFirstCard]
+    omega
+  exact hresult
+
+theorem isTree_subdivideGraph_of_isTree {V : Type*} [Finite V] [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v)
+    (hG : G.IsTree) (hadj : G.Adj u v) :
+    (subdivideGraph G u v).IsTree := by
+  apply (SimpleGraph.isTree_iff_connected_and_card).2
+  constructor
+  · exact connected_subdivideGraph_of_connected G u v hG.connected
+  · have hcount := edgeSet_subdivideGraph_ncard G u v huv hadj
+    calc
+      (subdivideGraph G u v).edgeSet.ncard + 1 = G.edgeSet.ncard + 1 + 1 := by rw [hcount]
+      _ = Nat.card V + 1 := by rw [hG.ncard_edgeSet_add_one]
+      _ = Nat.card (Option V) := by rw [Finite.card_option]
+
 def attachLeafEdgeSet {V : Type*} [DecidableEq V]
     (E : Finset (Sym2 V)) (x : V) : Finset (Sym2 (Option V)) :=
   liftEdgeSet E ∪ {s(none, some x)}
@@ -403,6 +474,8 @@ theorem edgeEditSet_disjoint_of_sources_and_new_edges {V : Type*} [DecidableEq V
 #print axioms not_reachable_from_oldPart_to_none
 #print axioms subdivideGraph_reachable_old_vertices
 #print axioms connected_subdivideGraph_of_connected
+#print axioms edgeSet_subdivideGraph_ncard
+#print axioms isTree_subdivideGraph_of_isTree
 #print axioms attachLeafEdgeSet_new_degree
 #print axioms attachLeafEdgeSet_degree_at_attachment
 #print axioms attachLeafEdgeSet_degree_of_ne

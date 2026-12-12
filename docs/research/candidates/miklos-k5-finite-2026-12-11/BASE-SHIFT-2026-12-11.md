@@ -3,11 +3,12 @@
 ## Status
 
 The path-matching premise of this one-order lift has now been checked against
-the source lemmas and formalized for arbitrary embedded paths. The complete
-degree-matrix lift is still only a paper-level candidate: the cited reduction,
-the source path-length lemmas, tree preservation, and caterpillar preservation
-are not yet connected in Lean. This is not a novelty claim. See the
-[source-chain audit](LEMMA-CHAIN-AUDIT-2026-12-12.md).
+the source lemmas and formalized for arbitrary embedded paths and every
+source order `m≥4k−3`. Single-edge subdivision of a finite tree is also proved
+in Lean. The complete degree-matrix lift is still only a paper-level candidate:
+the cited reduction, source path-length lemmas, and caterpillar-backbone
+preservation are not yet connected in Lean. This is not a novelty claim. See
+the [source-chain audit](LEMMA-CHAIN-AUDIT-2026-12-12.md).
 
 ## Current decision on the base order
 
@@ -29,11 +30,11 @@ The generic rainbow-matching, forbidden-vertex path-matching, and rank-wise
 `4k−3` length-bound interface compile under Lean 4.36.0 with only standard
 axioms and no `sorryAx`. A separate edge-set kernel proves the new-vertex and
 old-vertex degree changes for the Lemma 4.5 edit, cross-color edge-disjointness
-from disjoint source edge sets and new endpoints, and preservation of
-connectivity under edge subdivision. The exact source hashes and compile
-receipt are in `lean/LeanNewFiles-verification.json`. The remaining graph
-bridge must prove the edit preserves acyclicity and the caterpillar backbone,
-then connect those facts to the Lemma 4.3 matrix reduction.
+from disjoint source edge sets and new endpoints, and that subdividing one edge
+of a finite tree yields a tree. The exact source hashes and compile receipt are
+in `lean/LeanNewFiles-verification.json`. The remaining graph bridge must
+prove the edit preserves the caterpillar backbone and connect the graph edit
+to the Lemma 4.3 matrix reduction.
 
 ## Reusable Lean work already found
 
@@ -191,9 +192,9 @@ should measure that with a small checker prototype before estimating it.
    Lemma 4.5.
 2. Formalize the Lemma 4.3 reduction, preserving positive degrees, row sums,
    and the no-common-leaves condition; attribute its proof to the 2017 source.
-3. Finish Lemma 4.5 at graph level by proving acyclicity and caterpillar
-   preservation, then combine the degree and disjointness accounting with the
-   Lean rainbow-matching theorem.
+3. Finish Lemma 4.5 at graph level by proving caterpillar-backbone preservation,
+   then combine the tree, degree and disjointness accounting with the Lean
+   rainbow-matching theorem.
 4. Search for prior work on the one-order strengthening before making any
    novelty claim. The literature search recorded so far supports only a
    cautious “To our knowledge” statement.

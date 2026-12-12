@@ -97,9 +97,17 @@ novelty claim.
 
 ## Next proof work
 
-1. Formalize the graph edit's caterpillar part: prove that a selected edge on
-   the backbone-plus-end-leg path preserves the caterpillar backbone after
-   subdivision.
-3. Formalize the degree-matrix reduction from Lemma 4.3 and connect it to the
+1. Formalize Lemmas 4.1 and 5.1 in a degree-matrix/caterpillar interface, and
+   prove the selected embedded path is exactly the backbone-plus-end-legs path
+   required by Lemma 4.5.
+2. Prove that subdividing a selected edge on that path preserves the
+   caterpillar backbone.
+3. Formalize the Lemma 4.3 degree-matrix reduction, preserving positive
+   degrees, row sums, and the no-common-leaves condition, and connect it to the
    graph edit. Only after this wrapper compiles should the one-order lift be
    called Lean-formalized.
+4. Search for prior work on the one-order strengthening before making any
+   novelty claim. The current literature record supports only “To our
+   knowledge.”
+5. Decide how the audited n=11..17 catalogues and n=18 certificates should be
+   represented in a future end-to-end Lean checker.

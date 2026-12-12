@@ -45,6 +45,13 @@
 - On 2026-12-11 five superseded Left to Solve PRs were closed (#227709, #227704, #227697, #227679, #190983), each targeting a problem already solved by a merged PR. Three live PRs remain open (#227680, #227672, #190196), all with no checks or verdict. Confirmed credit is unchanged: one proof, eight points, zero open roots. See the [cleanup receipt](platform/pr-closure-2026-12-11.json).
 - A proposed one-step base-shift from order 17 to 18 is recorded separately; its general graph proof remains under review. Research commit `fd0516e` closes the `k=5` certificate archive; the follow-up audit and Lean arithmetic are in `0d8ce21`, pushed to both history-preserving remotes. The workspace manifest lists 3,258 files and verifies with zero missing, changed or unlisted entries.
 
+## Latest continuation — 2026-12-12 Shanghai time
+
+- Rechecked the 2019 paper's Lemmas 4.1, 4.3, 4.5, 5.1 and Theorem 5.2 against its source, and checked the cited 2017 Lemma 2 in arXiv:1704.03148. That earlier result is about tree realizations, not the k=5 caterpillar conclusion. See the [lemma-chain audit](research/candidates/miklos-k5-finite-2026-12-11/LEMMA-CHAIN-AUDIT-2026-12-12.md).
+- Lean now proves the rank-wise path/matching arithmetic for every source order `m≥4k−3`, including the k=5 17→18 bounds. The proposed `4k−5` base argument remains invalid at k=5, n=15: the last path guarantees a matching capacity of 6 after the forbidden vertex, while greedy selection requires 7.
+- The Lemma 4.5 graph-edit kernel now proves a single-edge subdivision of a finite tree remains a tree, from connectivity and the one-edge/one-vertex count change. The full lift is not yet Lean-formalized: the cited matrix reduction and caterpillar-backbone preservation remain open. No new theorem or literature priority claim is made.
+- Current compiler receipts: [arithmetic](research/candidates/miklos-k5-finite-2026-12-11/lean/K5BaseShiftBounds-verification.json) and [Lean modules](research/candidates/miklos-k5-finite-2026-12-11/lean/LeanNewFiles-verification.json); reproducible sequential build script: [verify_k5_lean.ps1](research/candidates/miklos-k5-finite-2026-12-11/lean/verify_k5_lean.ps1). All reviewed declarations have only standard axioms and no `sorryAx`.
+
 
 Latest target-banner read, **2026-12-10 15:16 UTC**: five of eight tracked
 targets are superseded by other contributors' merged PRs; their PRs remain open

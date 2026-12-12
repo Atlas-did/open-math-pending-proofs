@@ -33,14 +33,14 @@
     },
     {
       "file": "Lemma45EdgeEdit.lean",
-      "source_sha256": "4acd0f11396ee7291abd5a5a7c630a3e13271180e1dc9755944d5b1b7870803c",
+      "source_sha256": "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
       "exit_code": 0,
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "'MiklosK5.subdivideEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.oldPartGraph_none_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.not_reachable_from_oldPart_to_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideGraph_reachable_old_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.connected_subdivideGraph_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_at_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeDegree_liftEdgeSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.liftEdgeSet_no_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.addedStarEdges_disjoint_of_vertex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeEditSet_disjoint_of_sources_and_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      "output": "'MiklosK5.subdivideEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.oldPartGraph_none_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.not_reachable_from_oldPart_to_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideGraph_reachable_old_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.connected_subdivideGraph_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeSet_subdivideGraph_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.isTree_subdivideGraph_of_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_at_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeDegree_liftEdgeSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.liftEdgeSet_no_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.addedStarEdges_disjoint_of_vertex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeEditSet_disjoint_of_sources_and_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
     },
     {
       "file": "PathMatchingAvoidVertex.lean",
@@ -60,5 +60,5 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles the four dossier Lean sources from a local staging copy with current Mathlib; does not formalize acyclicity, caterpillar preservation, or the full base-shift theorem."
+  "scope": "Compiles the four dossier Lean sources from a local staging copy with current Mathlib; includes subdivision tree preservation; does not formalize caterpillar preservation or the full base-shift theorem."
 }
