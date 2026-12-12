@@ -173,4 +173,26 @@ theorem subdivideGraph_degree_none {V : Type*} [DecidableEq V] [Finite V]
   rw [Nat.card_coe_set_eq]
   exact subdivideGraph_ncard_neighborSet_none G u v huv
 
+theorem subdivideGraph_neighborSet_some_of_ne {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v s : V) (hsu : s ≠ u) (hsv : s ≠ v) :
+    (subdivideGraph G u v).neighborSet (some s) = some '' (G.neighborSet s) := by
+  ext y
+  simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj,
+    SimpleGraph.edge_adj, SimpleGraph.deleteEdges_adj, hsu, hsv]
+  constructor
+  · rintro ⟨u', v', hadj, hu, hv⟩
+    have hu' : u' = s := Option.some.inj (by change some u' = some s at hu; exact hu)
+    subst u'
+    exact ⟨v', hadj, by change some v' = y at hv; exact hv⟩
+  · rintro ⟨x, hadj, hxy⟩
+    exact ⟨s, x, hadj, by change some s = some s; rfl, by change some x = y at hxy; exact hxy⟩
+
+theorem subdivideGraph_degree_some_of_ne {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v s : V) (hsu : s ≠ u) (hsv : s ≠ v) :
+    Nat.card ((subdivideGraph G u v).neighborSet (some s)) =
+      Nat.card (G.neighborSet s) := by
+  rw [subdivideGraph_neighborSet_some_of_ne G u v s hsu hsv]
+  rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
+  exact Set.ncard_image_of_injective _ (fun a b h => Option.some.inj h)
+
 end MiklosK5
