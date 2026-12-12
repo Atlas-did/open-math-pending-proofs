@@ -12,8 +12,11 @@ $buildModules = Join-Path $projectRoot '.lake/build/lib/lean/MiklosK5'
 $moduleNames = @(
     'GreedyRainbowMatching',
     'K5BaseShiftBounds',
+    'Lemma43ColumnSum',
     'PathMatchingAvoidVertex',
-    'Lemma45EdgeEdit'
+    'Lemma45EdgeEdit',
+    'CaterpillarSubdivision',
+    'Lemma43Deletion'
 )
 $records = [System.Collections.Generic.List[object]]::new()
 
@@ -73,7 +76,7 @@ $receipt = [pscustomobject]@{
     files = $records
     axioms = $allAxioms
     sorryAx = (($records | Where-Object { $_.output -match 'sorryAx' }).Count -gt 0)
-    scope = 'Compiles the generic rainbow matcher, arithmetic path bounds, embedded-path matching and edge-edit kernel from the current dossier sources. This does not formalize the cited paper lemmas, prove acyclicity or caterpillar preservation, or complete the degree-matrix base-shift theorem.'
+    scope = 'Compiles all seven current dossier modules, including abstract backbone preservation under subdivision and attaching a leaf, and fixed-dimension arithmetic for zeroing a leaf column and lowering another entry. The matrix operation retains a zero placeholder column, so it does not yet model the change from Fin n to Fin (n-1). The selected-path interface and full degree-matrix-to-graph lifting theorem remain unformalized.'
 }
 $receiptPath = Join-Path $sourceRoot 'LeanNewFiles-verification.json'
 $receipt | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $receiptPath -Encoding utf8

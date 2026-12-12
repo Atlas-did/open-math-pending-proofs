@@ -219,7 +219,7 @@ theorem noCommonLeaves_deleteLowerColumn {k n : ℕ} (D : Fin k → Fin n → �
   · by_cases hj1' : j' = j1
     · subst j'
       have h0 := hcommon i0
-      simp [deleteLowerColumn, lowerEntry, zeroColumn, hj1] at h0
+      simp [deleteLowerColumn, lowerEntry, zeroColumn] at h0
       omega
     · apply h j'
       intro i
@@ -230,6 +230,13 @@ theorem noCommonLeaves_deleteLowerColumn {k n : ℕ} (D : Fin k → Fin n → �
 #print axioms totalDegree_deleteLowerColumn_add
 #print axioms rowSum_deleteLowerColumn
 #print axioms rowSum_lowerEntry
+#print axioms deleteLowerColumn_pos
+#print axioms columnSum_zeroColumn_self
+#print axioms columnSum_zeroColumn_other
+#print axioms columnSum_lowerEntry
+#print axioms columnSum_deleteLowerColumn_self
+#print axioms columnSum_deleteLowerColumn_other
+#print axioms noCommonLeaves_deleteLowerColumn
 #print axioms deleteLowerColumn_pos
 #print axioms columnSum_zeroColumn_self
 #print axioms columnSum_zeroColumn_other
