@@ -522,4 +522,9 @@ theorem CaterpillarRealization.edge_disjoint_subdivide
   exact edge_disjoint_subdivideGraphs (R.G i) (R.G j) u v p q huv hpq
     hup huq hvp hvq (R.edge_disjoint i j hij)
 
+#print axioms edge_disjoint_attachLeafGraph_subdivideGraph
+#print axioms edge_disjoint_subdivideGraphs
+#print axioms CaterpillarRealization.edge_disjoint_attachLeaf_subdivide
+#print axioms CaterpillarRealization.edge_disjoint_subdivide
+
 end MiklosK5

@@ -21,9 +21,10 @@ paper-level candidate; the Lean wrapper below is not complete.
 | 5 | Lemma 4.3 leaf-column sum, deletion and reindexing | Lean: Lemma43ColumnSum, Lemma43Deletion, Lemma43ReindexedDeletion |
 | 6 | Selected edge lies on the backbone-plus-end-legs path | Interface: SelectedPathWitness; path construction open |
 | 7 | Endpoint degrees of the subdivided edge | Lean: Lemma45Realization |
-| 8 | Graph realisation of the degree-matrix deletion | Open |
-| 9 | Target caterpillar realisation | Interfaces: Lemma45Input, Lemma45Package |
-| 10 | Final order-17-to-18 wrapper | Open |
+| 8 | Cross-colour edge-disjointness after graph edits | Lean under pairwise-distinct subdivision endpoints and leaf-point avoidance |
+| 9 | Graph realisation of the degree-matrix deletion | Open |
+| 10 | Target caterpillar realisation | Interfaces: Lemma45Input, Lemma45Package |
+| 11 | Final order-17-to-18 wrapper | Open |
 
 ## Explicitly not claimed
 
@@ -43,11 +44,17 @@ paper-level candidate; the Lean wrapper below is not complete.
   with row sums, positivity, and no-common-leaves theorems.
 - Degree ledgers for `attachLeafGraph` and `subdivideGraph`: the new vertex has
   degree 1 or 2 and every old vertex keeps its degree.
+- `CaterpillarRealization.edge_disjoint_attachLeaf_subdivide` and
+  `CaterpillarRealization.edge_disjoint_subdivide`: edited colours remain
+  edge-disjoint when the attachment vertex avoids the subdivision endpoints
+  and distinct subdivision edges have disjoint endpoint sets.
 
 ## Remaining obligations
 
 1. Produce `SelectedPathWitness` from the Lemma 4.1/5.1 path construction.
-2. Construct the graph realisation of the degree-matrix deletion.
+2. Derive the endpoint-disjointness and avoidance hypotheses from the selected
+   rainbow matching, then construct the full edited graph family and prove its
+   degree matrix is the original matrix after reindexing.
 3. Prove the order-17-to-18 step for the actual packing property, not only the
    graph-edit layer.
 4. Keep `4k-5` and the Palmer/252 threshold out of any completed claim.
