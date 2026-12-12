@@ -238,4 +238,31 @@ theorem subdivideGraph_neighborSet_some_u {V : Type*} [DecidableEq V]
       rw [SimpleGraph.mem_neighborSet, subdivideGraph_adj_some_u_some_iff G u v x huv]
       simp [SimpleGraph.mem_neighborSet]
 
+theorem subdivideGraph_ncard_neighborSet_some_u {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) (hadj : G.Adj u v) :
+    ((subdivideGraph G u v).neighborSet (some u)).ncard =
+      (G.neighborSet u).ncard := by
+  rw [subdivideGraph_neighborSet_some_u G u v huv]
+  have hdisj : (some '' (G.neighborSet u \ {v})) ∩ ({none} : Set (Option V)) = ∅ := by
+    ext y
+    simp
+  have h := Set.ncard_union_add_ncard_inter (some '' (G.neighborSet u \ {v}))
+    ({none} : Set (Option V))
+  rw [hdisj, Set.ncard_empty, Set.ncard_singleton] at h
+  have himg : (some '' (G.neighborSet u \ {v})).ncard =
+      (G.neighborSet u \ {v}).ncard :=
+    Set.ncard_image_of_injective _ (fun a b h => Option.some.inj h)
+  have hv : v ∈ G.neighborSet u := by
+    simpa [SimpleGraph.mem_neighborSet] using hadj
+  have hdiff := Set.ncard_sdiff_singleton_add_one hv
+  rw [himg] at h
+  omega
+
+theorem subdivideGraph_degree_some_u {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) (hadj : G.Adj u v) :
+    Nat.card ((subdivideGraph G u v).neighborSet (some u)) =
+      Nat.card (G.neighborSet u) := by
+  rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
+  exact subdivideGraph_ncard_neighborSet_some_u G u v huv hadj
+
 end MiklosK5
