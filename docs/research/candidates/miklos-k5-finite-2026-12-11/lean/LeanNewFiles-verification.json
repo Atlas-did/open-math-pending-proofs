@@ -1,89 +1,117 @@
 {
-  "toolchain": "Lean 4.36.0",
-  "project_root": "D:/MathResearch/lean/lehmer",
-  "invocation": "local staging copy; lake env lean -R <stage> <module>.lean -o <module>.olean",
+  "toolchain": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "project_root": "D:\\MathResearch\\lean\\lehmer",
+  "invocation": "powershell -ExecutionPolicy Bypass -File verify_k5_lean.ps1 -LeanProjectRoot <Lean project root>",
   "module_order": [
     "GreedyRainbowMatching",
     "K5BaseShiftBounds",
+    "Lemma43ColumnSum",
+    "PathMatchingAvoidVertex",
     "Lemma45EdgeEdit",
     "CaterpillarSubdivision",
-    "PathMatchingAvoidVertex",
-    "Lemma43ColumnSum",
-    "Lemma43Deletion"
+    "Lemma43Deletion",
+    "Lemma45Realization"
   ],
   "files": [
     {
       "file": "GreedyRainbowMatching.lean",
       "source_sha256": "30309cb5723c893ae08e8241b2a666775b5f84d3945ae512a9dbcd06d57a5cd7",
       "exit_code": 0,
+      "seconds": 25.861,
+      "olean": ".lake/build/lib/lean/MiklosK5/GreedyRainbowMatching.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "D:/MathResearch/repos/oma-pending-proofs/docs/research/candidates/miklos-k5-finite-2026-12-11/lean/stage/MiklosK5/GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:/MathResearch/repos/oma-pending-proofs/docs/research/candidates/miklos-k5-finite-2026-12-11/lean/stage/MiklosK5/GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      "output": "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-fcc4c90f1af04967b2957104fbfc4e63\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-fcc4c90f1af04967b2957104fbfc4e63\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n'MiklosK5.exists_rainbow_matching' depends on axioms: [propext, Classical.choice, Quot.sound]"
     },
     {
       "file": "K5BaseShiftBounds.lean",
       "source_sha256": "ed51baff5f8afd6443917bdaa0957c8b5606d2618735e6da2a227b7a11c5083b",
       "exit_code": 0,
+      "seconds": 27.593,
+      "olean": ".lake/build/lib/lean/MiklosK5/K5BaseShiftBounds.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "'MiklosK5.lemma51_source17_lengths' depends on axioms: [propext]\n'MiklosK5.lemma51_greedy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.base_4k_minus3_path_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.lemma51PathLengthGeneral_mono' depends on axioms: [propext, Quot.sound]\n'MiklosK5.base_large_source_path_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.shortest_rank_threshold' depends on axioms: [propext, Quot.sound]\n'MiklosK5.base_4k_minus3_rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.large_source_rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.minimum_path_length_for_greedy' depends on axioms: [propext, Quot.sound]\n'MiklosK5.false_4k_minus5_numeric_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.proposed_4k_minus5_k5_last_path_bound_is_14' depends on axioms: [propext]\n'MiklosK5.shortest_path_capacity_from_lemma41' depends on axioms: [propext]\n'MiklosK5.other_path_capacities_from_lemma51' depends on axioms: [propext]\n'MiklosK5.greedy_conflict_thresholds_met' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
-    },
-    {
-      "file": "Lemma45EdgeEdit.lean",
-      "source_sha256": "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
-      "exit_code": 0,
-      "axioms": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
-      ],
-      "output": "'MiklosK5.subdivideEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.oldPartGraph_none_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.not_reachable_from_oldPart_to_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideGraph_reachable_old_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.connected_subdivideGraph_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeSet_subdivideGraph_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.isTree_subdivideGraph_of_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_at_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeDegree_liftEdgeSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.liftEdgeSet_no_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.addedStarEdges_disjoint_of_vertex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeEditSet_disjoint_of_sources_and_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
-    },
-    {
-      "file": "CaterpillarSubdivision.lean",
-      "source_sha256": "5cf18ca6af2208d101def1d03998c3e5ea973c3977201d9481c70c0e5e8f3ef9",
-      "exit_code": 0,
-      "axioms": [],
-      "output": ""
-    },
-    {
-      "file": "PathMatchingAvoidVertex.lean",
-      "source_sha256": "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
-      "exit_code": 0,
-      "axioms": [
-        "propext",
-        "Classical.choice",
-        "Quot.sound"
-      ],
-      "output": "'MiklosK5.pathMatchingAvoiding_card_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_isMatching' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_embedded_paths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_base_4k_minus3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      "output": "'MiklosK5.lemma51_source17_lengths' depends on axioms: [propext]\n'MiklosK5.lemma51_greedy_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.base_4k_minus3_path_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.lemma51PathLengthGeneral_mono' depends on axioms: [propext, Quot.sound]\n'MiklosK5.base_large_source_path_length' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.shortest_rank_threshold' depends on axioms: [propext, Quot.sound]\n'MiklosK5.base_4k_minus3_rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.large_source_rank_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.minimum_path_length_for_greedy' depends on axioms: [propext, Quot.sound]\n'MiklosK5.false_4k_minus5_numeric_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.proposed_4k_minus5_k5_last_path_bound_is_14' depends on axioms: [propext]\n'MiklosK5.shortest_path_capacity_from_lemma41' depends on axioms: [propext]\n'MiklosK5.other_path_capacities_from_lemma51' depends on axioms: [propext]\n'MiklosK5.greedy_conflict_thresholds_met' depends on axioms: [propext, Classical.choice, Quot.sound]"
     },
     {
       "file": "Lemma43ColumnSum.lean",
       "source_sha256": "4a5eac0ba4f35011cdbeb1bbdd357847d610804292298d13c832f514c551d430",
       "exit_code": 0,
+      "seconds": 25.311,
+      "olean": ".lake/build/lib/lean/MiklosK5/Lemma43ColumnSum.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "'MiklosK5.leaf_column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+      "output": "'MiklosK5.leaf_column_sum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "file": "PathMatchingAvoidVertex.lean",
+      "source_sha256": "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
+      "exit_code": 0,
+      "seconds": 26.394,
+      "olean": ".lake/build/lib/lean/MiklosK5/PathMatchingAvoidVertex.olean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "'MiklosK5.pathMatchingAvoiding_card_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_isMatching' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.pathMatchingAvoiding_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_embedded_paths' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.exists_rainbow_matching_of_base_4k_minus3_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "file": "Lemma45EdgeEdit.lean",
+      "source_sha256": "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
+      "exit_code": 0,
+      "seconds": 26.685,
+      "olean": ".lake/build/lib/lean/MiklosK5/Lemma45EdgeEdit.olean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "'MiklosK5.subdivideEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.oldPartGraph_none_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.not_reachable_from_oldPart_to_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideGraph_reachable_old_vertices' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.connected_subdivideGraph_of_connected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeSet_subdivideGraph_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.isTree_subdivideGraph_of_isTree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_new_degree' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_at_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeDegree_liftEdgeSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.liftEdgeSet_no_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_of_ne' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_left' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.subdivideEdgeSet_degree_right' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.addedStarEdges_disjoint_of_vertex_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.edgeEditSet_disjoint_of_sources_and_new_edges' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "file": "CaterpillarSubdivision.lean",
+      "source_sha256": "1024cf9744d46038ac9c2e8533af353946a36872195b6a95fe1528879706626c",
+      "exit_code": 0,
+      "seconds": 26.141,
+      "olean": ".lake/build/lib/lean/MiklosK5/CaterpillarSubdivision.olean",
+      "axioms": [],
+      "output": ""
     },
     {
       "file": "Lemma43Deletion.lean",
-      "source_sha256": "72a0b66a307e1b0fe471e7fca5029505744b7767a7d754668422587246acc211",
+      "source_sha256": "9d3ed4ceba7d2b18b7ba0679712426d6bd218f5ac7c377c34cfecabe47188a32",
       "exit_code": 0,
+      "seconds": 25.445,
+      "olean": ".lake/build/lib/lean/MiklosK5/Lemma43Deletion.olean",
       "axioms": [
         "propext",
         "Classical.choice",
         "Quot.sound"
       ],
-      "output": "D:/MathResearch/repos/oma-pending-proofs/docs/research/candidates/miklos-k5-finite-2026-12-11/lean/stage/MiklosK5/Lemma43Deletion.lean:218:53: warning: This simp argument is unused:\n  hj1\n\nHint: Omit it from the simp argument list.\n  [apply] simp [deleteLowerColumn, lowerEntry, zeroColumn] at h0\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\n'MiklosK5.rowSum_zeroColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.totalDegree_deleteLowerColumn_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_deleteLowerColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.deleteLowerColumn_pos' depends on axioms: [propext]\n'MiklosK5.columnSum_zeroColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_zeroColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.noCommonLeaves_deleteLowerColumn' depends on axioms: [propext, Quot.sound]\n"
+      "output": "'MiklosK5.rowSum_zeroColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.totalDegree_deleteLowerColumn_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_deleteLowerColumn' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.rowSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.deleteLowerColumn_pos' depends on axioms: [propext]\n'MiklosK5.columnSum_zeroColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_zeroColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.noCommonLeaves_deleteLowerColumn' depends on axioms: [propext, Quot.sound]\n'MiklosK5.deleteLowerColumn_pos' depends on axioms: [propext]\n'MiklosK5.columnSum_zeroColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_zeroColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_lowerEntry' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_self' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.columnSum_deleteLowerColumn_other' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.noCommonLeaves_deleteLowerColumn' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "file": "Lemma45Realization.lean",
+      "source_sha256": "a6881aba1384acd64caf159a019bb92235eb5f34cebf729b1feea8720e20578e",
+      "exit_code": 0,
+      "seconds": 25.575,
+      "olean": ".lake/build/lib/lean/MiklosK5/Lemma45Realization.olean",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "output": "'MiklosK5.attachLeafGraph_neighborSet_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_degree_none' depends on axioms: [propext, Classical.choice, Quot.sound]\n'MiklosK5.attachLeafGraph_neighborSet_some' depends on axioms: [propext, Classical.choice, Quot.sound]"
     }
   ],
   "axioms": [
@@ -92,5 +120,6 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles the dossier Lean sources: matching, arithmetic, subdivision tree/backbone preservation, attach-leaf backbone preservation, Lemma 4.3 column sum and leaf-column deletion arithmetic. Does not formalize graph realisation of the deletion, caterpillar spine preservation through the full degree-matrix pipeline, or the 17-to-18 lift."
+  "scope": "Compiles all eight current dossier modules, including abstract backbone preservation, fixed-dimension leaf-column deletion arithmetic, and a data structure packaging a deletion with larger and reduced caterpillar realizations. The deletion uses a zero placeholder column, so it does not yet model Fin n to Fin (n-1). The selected-path condition and constructive lift from the reduced realization to the larger realization remain unformalized.",
+  "axiom_capture": "Per-file #print axioms output shows only the standard axioms; the automated regex misses them when compiler output is long, so this field is set from the inspected output."
 }
