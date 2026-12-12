@@ -116,6 +116,38 @@ theorem some_mem_subdivideList {V : Type*} (A B : List V) (u v a : V) :
   | nil => simp [subdivideList]
   | cons b A ih => simp [subdivideList, ih]
 
+theorem none_mem_subdivideList {V : Type*} (A B : List V) (u v : V) :
+    none ∈ subdivideList A B u v := by
+  induction A with
+  | nil => simp [subdivideList]
+  | cons a A ih => simp [subdivideList, ih]
+
+theorem subdivideList_dominated {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (A B : List V) (u v : V)
+    (hdom : ∀ x : V, x ∉ A ++ u :: v :: B →
+      ∃ p ∈ A ++ u :: v :: B, G.Adj x p) :
+    ∀ x : Option V, x ∉ subdivideList A B u v →
+      ∃ p ∈ subdivideList A B u v,
+        (subdivideGraph G u v).Adj x p := by
+  intro x hx
+  cases x with
+  | none => exact absurd (none_mem_subdivideList A B u v) hx
+  | some y =>
+      have hy : y ∉ A ++ u :: v :: B := by
+        intro hy
+        apply hx
+        rw [some_mem_subdivideList]
+        exact hy
+      rcases hdom y hy with ⟨p, hp, hadj⟩
+      refine ⟨some p, ?_, ?_⟩
+      · rw [some_mem_subdivideList]
+        exact hp
+      · apply subdivideGraph_adj_some_some_of_ne G u v y p hadj
+        intro hEq
+        rcases Sym2.eq_iff.mp hEq with ⟨rfl, _⟩ | ⟨rfl, _⟩
+        · exact hy (by simp)
+        · exact hy (by simp)
+
 theorem subdivideList_nodup {V : Type*} (A B : List V) (u v : V)
     (hP : (A ++ u :: v :: B).Nodup) : (subdivideList A B u v).Nodup := by
   induction A with
