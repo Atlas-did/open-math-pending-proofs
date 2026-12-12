@@ -132,4 +132,41 @@ theorem subdivideList_nodup {V : Type*} (A B : List V) (u v : V)
         exact hhead ((some_mem_subdivideList A B u v a).mp hmem)
       · exact ih htail
 
+
+theorem subdivideList_dominated_nil {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (B : List V) (u v : V)
+    (hdom : ∀ x : V, x ∉ u :: v :: B →
+      ∃ p ∈ u :: v :: B, G.Adj x p) :
+    ∀ x : Option V, x ∉ subdivideList ([] : List V) B u v →
+      ∃ p ∈ subdivideList ([] : List V) B u v,
+        (subdivideGraph G u v).Adj x p := by
+  intro x hx
+  cases x with
+  | none => exact absurd (by simp [subdivideList]) hx
+  | some y =>
+      have hy : y ∉ u :: v :: B := by
+        intro hy
+        apply hx
+        rw [some_mem_subdivideList]
+        exact hy
+      rcases hdom y hy with ⟨p, hp, hadj⟩
+      refine ⟨some p, ?_, ?_⟩
+      · rw [some_mem_subdivideList]
+        exact hp
+      · apply subdivideGraph_adj_some_some_of_ne G u v y p hadj
+        intro hEq
+        rcases Sym2.eq_iff.mp hEq with ⟨rfl, _⟩ | ⟨rfl, _⟩
+        · exact hy (by simp)
+        · exact hy (by simp)
+
+theorem IsBackbone.subdivide_nil {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (B : List V) (u v : V)
+    (h : IsBackbone G (u :: v :: B)) :
+    IsBackbone (subdivideGraph G u v) (subdivideList ([] : List V) B u v) := by
+  refine ⟨?_, ?_, ?_⟩
+  · exact subdivideList_nodup [] B u v h.nodup
+  · exact subdivideList_chain_nil G B u v h.nodup h.chain
+  · exact subdivideList_dominated_nil G B u v (fun x hx => h.dominated hx)
+
+
 end MiklosK5
