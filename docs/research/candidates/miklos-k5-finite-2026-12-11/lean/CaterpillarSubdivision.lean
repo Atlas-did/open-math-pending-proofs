@@ -486,4 +486,22 @@ theorem SelectedPathWitness.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
     IsCaterpillar (attachLeafGraph G W.x) :=
   (W.E.path_backbone W.backbone).attachLeaf_caterpillar W.x_mem
 
+theorem EdgeInList.left_mem {V : Type*} {P : List V} {u v : V}
+    (h : EdgeInList P u v) : u ∈ P := by
+  rcases h with ⟨A, B, rfl⟩
+  simp
+
+theorem EdgeInList.right_mem {V : Type*} {P : List V} {u v : V}
+    (h : EdgeInList P u v) : v ∈ P := by
+  rcases h with ⟨A, B, rfl⟩
+  simp
+
+theorem SelectedPathWitness.u_mem {V : Type*} {G : SimpleGraph V}
+    (W : SelectedPathWitness G) : W.u ∈ W.E.path :=
+  W.edge_mem.left_mem
+
+theorem SelectedPathWitness.v_mem {V : Type*} {G : SimpleGraph V}
+    (W : SelectedPathWitness G) : W.v ∈ W.E.path :=
+  W.edge_mem.right_mem
+
 end MiklosK5
