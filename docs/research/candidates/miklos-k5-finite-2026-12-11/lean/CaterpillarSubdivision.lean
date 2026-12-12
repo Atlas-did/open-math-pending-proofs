@@ -250,4 +250,60 @@ theorem IsBackbone.subdivide {V : Type*} [DecidableEq V]
   · exact subdivideList_chain G A B u v h.nodup h.chain
   · exact subdivideList_dominated G A B u v (fun x hx => h.dominated hx)
 
+def attachLeafGraph {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) : SimpleGraph (Option V) :=
+  G.map (oldVertexEmbedding V) ⊔ SimpleGraph.edge none (some x)
+
+theorem attachLeafGraph_adj_some_some {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x a b : V) :
+    (attachLeafGraph G x).Adj (some a) (some b) ↔ G.Adj a b := by
+  have hmap : (G.map (oldVertexEmbedding V)).Adj (some a) (some b) ↔ G.Adj a b := by
+    rw [SimpleGraph.map_adj]
+    constructor
+    · rintro ⟨u, v, hadj, hu, hv⟩
+      have hu' : u = a := Option.some.inj (by change some u = some a at hu; exact hu)
+      have hv' : v = b := Option.some.inj (by change some v = some b at hv; exact hv)
+      simpa [hu', hv'] using hadj
+    · intro h
+      exact ⟨a, b, h, by change some a = some a; rfl, by change some b = some b; rfl⟩
+  rw [attachLeafGraph, SimpleGraph.sup_adj]
+  constructor
+  · rintro (h | h)
+    · exact hmap.mp h
+    · simp [SimpleGraph.edge_adj] at h
+  · intro h
+    exact Or.inl (hmap.mpr h)
+
+theorem ChainAdj.map_some_attach {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) {L : List V} (h : ChainAdj G L) :
+    ChainAdj (attachLeafGraph G x) (L.map some) := by
+  induction h with
+  | nil => exact ChainAdj.nil
+  | single a => exact ChainAdj.single (some a)
+  | cons hab htail ih =>
+      exact ChainAdj.cons ((attachLeafGraph_adj_some_some G x _ _).2 hab) ih
+
+theorem IsBackbone.attachLeaf {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (P : List V) (x : V) (hx : x ∈ P)
+    (h : IsBackbone G P) :
+    IsBackbone (attachLeafGraph G x) (P.map some) := by
+  refine ⟨?_, ?_, ?_⟩
+  · exact h.nodup.map (fun a b hab => Option.some.inj hab)
+  · exact ChainAdj.map_some_attach G x h.chain
+  · intro y hy
+    cases y with
+    | none =>
+        refine ⟨some x, ?_, ?_⟩
+        · simp [hx]
+        · simp [attachLeafGraph, SimpleGraph.edge_adj]
+    | some z =>
+        have hz : z ∉ P := by
+          intro hz
+          apply hy
+          simp [hz]
+        rcases h.dominated hz with ⟨p, hp, hadj⟩
+        refine ⟨some p, ?_, ?_⟩
+        · simp [hp]
+        · exact (attachLeafGraph_adj_some_some G x z p).2 hadj
+
 end MiklosK5
