@@ -223,6 +223,8 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
 - `LEMMA-CHAIN-AUDIT-2026-12-12.md`: source verification for the cited lemmas,
   the Lean matching boundary, the failed `4k−5` greedy bound, and current
   literature-priority wording.
+- `ORDER-LIFT-DEPENDENCIES-2026-12-12.md`: dependency ledger for the candidate
+  order-17-to-18 lift, marking which steps are Lean, open, or unproven.
 - `lean/K5BaseShiftBounds.lean`: Lean arithmetic only for the general greedy
   matching bound and its k=5 specialization; it does not formalize graphs.
 - `lean/GreedyRainbowMatching.lean`, `lean/PathMatchingAvoidVertex.lean`,
