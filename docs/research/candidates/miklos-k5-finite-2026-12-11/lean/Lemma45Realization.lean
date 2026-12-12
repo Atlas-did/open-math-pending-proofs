@@ -30,4 +30,26 @@ theorem Lemma45Realization.target_noCommonLeaves {k n : ℕ} {D : Fin k → Fin 
     (X : Lemma45Realization D) : NoCommonLeaves X.deletion.D' :=
   X.deletion.noCommonLeaves
 
+theorem attachLeafGraph_neighborSet_none {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) :
+    (attachLeafGraph G x).neighborSet none = {some x} := by
+  ext y
+  constructor
+  · intro hy
+    rw [attachLeafGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj] at hy
+    rcases hy with hmap | hedge
+    · rw [SimpleGraph.map_adj] at hmap
+      rcases hmap with ⟨u', v', _, hu, _⟩
+      have hu' : some u' = none := hu
+      exact absurd hu' (Option.some_ne_none u')
+    · rw [SimpleGraph.edge_adj] at hedge
+      rcases hedge with ⟨h | h, _⟩
+      · simpa using h
+      · simp at h
+  · intro hy
+    subst y
+    rw [attachLeafGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj]
+    right
+    simp [SimpleGraph.edge_adj]
+
 end MiklosK5
