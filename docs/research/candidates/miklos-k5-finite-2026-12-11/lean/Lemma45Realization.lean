@@ -364,4 +364,162 @@ theorem CaterpillarRealization.subdivide_tree {k n : ℕ}
     (subdivideGraph (R.G i) u v).IsTree :=
   isTree_subdivideGraph_of_isTree (R.G i) u v huv (R.tree i) hadj
 
+theorem edge_disjoint_attachLeaf_map {k n : ℕ}
+    {D : Fin k → Fin n → ℕ} (R : CaterpillarRealization D)
+    (i0 : Fin k) (x : Fin n) (j : Fin k) (hj : j ≠ i0) :
+    ∀ u v : Option (Fin n),
+      ¬ ((attachLeafGraph (R.G i0) x).Adj u v ∧
+         ((R.G j).map (oldVertexEmbedding (Fin n))).Adj u v) := by
+  intro u v h
+  rcases h with ⟨h1, h2⟩
+  cases u with
+  | none =>
+      rw [SimpleGraph.map_adj] at h2
+      rcases h2 with ⟨a, b, _, ha, _⟩
+      exact Option.some_ne_none a ha
+  | some a =>
+      cases v with
+      | none =>
+          rw [SimpleGraph.map_adj] at h2
+          rcases h2 with ⟨p, q, _, _, hq⟩
+          exact Option.some_ne_none q hq
+      | some b =>
+          rw [SimpleGraph.map_adj] at h2
+          rcases h2 with ⟨p, q, hadj, hp, hq⟩
+          have hp' : p = a := Option.some.inj (by change some p = some a at hp; exact hp)
+          have hq' : q = b := Option.some.inj (by change some q = some b at hq; exact hq)
+          subst p
+          subst q
+          have h1' : (R.G i0).Adj a b :=
+            (attachLeafGraph_adj_some_some (R.G i0) x a b).1 h1
+          have hj' : i0 ≠ j := fun h => hj h.symm
+          exact R.edge_disjoint i0 j hj' a b ⟨h1', hadj⟩
+
+private theorem subdivideGraph_adj_some_some_implies_adj {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v a b : V)
+    (h : (subdivideGraph G u v).Adj (some a) (some b)) : G.Adj a b := by
+  simp only [subdivideGraph, SimpleGraph.sup_adj] at h
+  rcases h with h | h
+  · rcases h with h | h
+    · have hMap := (SimpleGraph.deleteEdges_adj.mp h).1
+      rw [SimpleGraph.map_adj] at hMap
+      rcases hMap with ⟨a', b', hab, ha, hb⟩
+      have ha' : a' = a := Option.some.inj (by
+        change some a' = some a at ha
+        exact ha)
+      have hb' : b' = b := Option.some.inj (by
+        change some b' = some b at hb
+        exact hb)
+      subst a'
+      subst b'
+      exact hab
+    · simp [SimpleGraph.edge_adj] at h
+  · simp [SimpleGraph.edge_adj] at h
+
+private theorem attachLeafGraph_adj_none_some_eq {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x y : V)
+    (h : (attachLeafGraph G x).Adj none (some y)) : y = x := by
+  have hmem : some y ∈ (attachLeafGraph G x).neighborSet none := by
+    simpa [SimpleGraph.mem_neighborSet] using h
+  rw [attachLeafGraph_neighborSet_none] at hmem
+  exact Option.some.inj (Set.mem_singleton_iff.mp hmem)
+
+private theorem subdivideGraph_adj_none_some_endpoints {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v y : V) (huv : u ≠ v)
+    (h : (subdivideGraph G u v).Adj none (some y)) : y = u ∨ y = v := by
+  have hmem : some y ∈ (subdivideGraph G u v).neighborSet none := by
+    simpa [SimpleGraph.mem_neighborSet] using h
+  rw [subdivideGraph_neighborSet_none G u v huv] at hmem
+  simpa using hmem
+
+theorem edge_disjoint_attachLeafGraph_subdivideGraph {V : Type*} [DecidableEq V]
+    (G H : SimpleGraph V) (x u v : V) (hxu : x ≠ u) (hxv : x ≠ v)
+    (huv : u ≠ v)
+    (hdisjoint : ∀ a b, ¬ (G.Adj a b ∧ H.Adj a b)) :
+    ∀ a b : Option V,
+      ¬ ((attachLeafGraph G x).Adj a b ∧ (subdivideGraph H u v).Adj a b) := by
+  intro a b h
+  rcases h with ⟨hAttach, hSubdivide⟩
+  cases a with
+  | none =>
+      cases b with
+      | none => exact (attachLeafGraph G x).loopless.irrefl none hAttach
+      | some y =>
+          have hyx := attachLeafGraph_adj_none_some_eq G x y hAttach
+          have hyuv := subdivideGraph_adj_none_some_endpoints H u v y huv hSubdivide
+          rcases hyuv with hyu | hyv
+          · exact hxu (hyx.symm.trans hyu)
+          · exact hxv (hyx.symm.trans hyv)
+  | some y =>
+      cases b with
+      | none =>
+          have hyx := attachLeafGraph_adj_none_some_eq G x y hAttach.symm
+          have hyuv := subdivideGraph_adj_none_some_endpoints H u v y huv hSubdivide.symm
+          rcases hyuv with hyu | hyv
+          · exact hxu (hyx.symm.trans hyu)
+          · exact hxv (hyx.symm.trans hyv)
+      | some z =>
+          have hOldG : G.Adj y z :=
+            (attachLeafGraph_adj_some_some G x y z).1 hAttach
+          have hOldH : H.Adj y z :=
+            subdivideGraph_adj_some_some_implies_adj H u v y z hSubdivide
+          exact hdisjoint y z ⟨hOldG, hOldH⟩
+
+theorem edge_disjoint_subdivideGraphs {V : Type*} [DecidableEq V]
+    (G H : SimpleGraph V) (u v p q : V)
+    (huv : u ≠ v) (hpq : p ≠ q)
+    (hup : u ≠ p) (huq : u ≠ q) (hvp : v ≠ p) (hvq : v ≠ q)
+    (hdisjoint : ∀ a b, ¬ (G.Adj a b ∧ H.Adj a b)) :
+    ∀ a b : Option V,
+      ¬ ((subdivideGraph G u v).Adj a b ∧ (subdivideGraph H p q).Adj a b) := by
+  intro a b h
+  rcases h with ⟨hG, hH⟩
+  cases a with
+  | none =>
+      cases b with
+      | none => exact (subdivideGraph G u v).loopless.irrefl none hG
+      | some z =>
+          have hzuv := subdivideGraph_adj_none_some_endpoints G u v z huv hG
+          have hzwq := subdivideGraph_adj_none_some_endpoints H p q z hpq hH
+          rcases hzuv with hzu | hzv <;> rcases hzwq with hzp | hzq
+          · exact hup (hzu.symm.trans hzp)
+          · exact huq (hzu.symm.trans hzq)
+          · exact hvp (hzv.symm.trans hzp)
+          · exact hvq (hzv.symm.trans hzq)
+  | some z =>
+      cases b with
+      | none =>
+          have hzuv := subdivideGraph_adj_none_some_endpoints G u v z huv hG.symm
+          have hzwq := subdivideGraph_adj_none_some_endpoints H p q z hpq hH.symm
+          rcases hzuv with hzu | hzv <;> rcases hzwq with hzp | hzq
+          · exact hup (hzu.symm.trans hzp)
+          · exact huq (hzu.symm.trans hzq)
+          · exact hvp (hzv.symm.trans hzp)
+          · exact hvq (hzv.symm.trans hzq)
+      | some w =>
+          have hOldG := subdivideGraph_adj_some_some_implies_adj G u v z w hG
+          have hOldH := subdivideGraph_adj_some_some_implies_adj H p q z w hH
+          exact hdisjoint z w ⟨hOldG, hOldH⟩
+
+theorem CaterpillarRealization.edge_disjoint_attachLeaf_subdivide
+    {k n : ℕ} {D : Fin k → Fin n → ℕ} (R : CaterpillarRealization D)
+    (i0 j : Fin k) (hij : i0 ≠ j) (x u v : Fin n)
+    (hxu : x ≠ u) (hxv : x ≠ v) (huv : u ≠ v) :
+    ∀ a b : Option (Fin n),
+      ¬ ((attachLeafGraph (R.G i0) x).Adj a b ∧
+         (subdivideGraph (R.G j) u v).Adj a b) := by
+  exact edge_disjoint_attachLeafGraph_subdivideGraph (R.G i0) (R.G j) x u v
+    hxu hxv huv (R.edge_disjoint i0 j hij)
+
+theorem CaterpillarRealization.edge_disjoint_subdivide
+    {k n : ℕ} {D : Fin k → Fin n → ℕ} (R : CaterpillarRealization D)
+    (i j : Fin k) (hij : i ≠ j) (u v p q : Fin n)
+    (huv : u ≠ v) (hpq : p ≠ q)
+    (hup : u ≠ p) (huq : u ≠ q) (hvp : v ≠ p) (hvq : v ≠ q) :
+    ∀ a b : Option (Fin n),
+      ¬ ((subdivideGraph (R.G i) u v).Adj a b ∧
+         (subdivideGraph (R.G j) p q).Adj a b) := by
+  exact edge_disjoint_subdivideGraphs (R.G i) (R.G j) u v p q huv hpq
+    hup huq hvp hvq (R.edge_disjoint i j hij)
+
 end MiklosK5
