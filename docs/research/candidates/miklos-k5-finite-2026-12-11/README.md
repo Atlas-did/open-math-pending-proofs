@@ -188,11 +188,18 @@ finite verification cover the k=5 case for every n. This is a
 certificate-assisted computational proof, not a Lean formalization; its
 literature priority has not been established.
 
-A possible shorter derivation of the n=18 base from the already certified
-n=17 base is being checked using Lemmas 4.1, 4.3, 4.5 and 5.1. See the
-[one-step base-shift note](BASE-SHIFT-2026-12-11.md). It does not replace the
-audited n=18 certificate archive until the generic matching argument is fully
-verified.
+The paper-level matching derivation for lifting the order-`4k−3` base to
+`4k−2` has been checked against Lemmas 4.1, 4.3, 4.5 and 5.1. The generic
+path-matching premise is formalized in Lean 4.36; see the
+[source-chain audit](LEMMA-CHAIN-AUDIT-2026-12-12.md) and
+[one-step base-shift note](BASE-SHIFT-2026-12-11.md). The note does not replace
+the audited n=18 certificate archive. A separate edge-set kernel proves local
+degree changes, edge-disjointness under disjoint endpoints, and connectivity
+of a single edge subdivision. It also proves that subdividing one edge of a
+finite tree yields another tree, using the exact one-edge increase and
+Mathlib's connected-plus-edge-count characterization. Caterpillar-backbone
+preservation and the paper's degree-matrix reduction are not yet formalized,
+so the complete n=17-to-18 lift remains a paper-level candidate.
 
 The eight archived source-range exports and reports were replayed through the
 merger. All 81,201 source classes were covered by gapless ranges; the merge
@@ -202,10 +209,32 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
 
 ## Files
 
+- `OPTIMIZED-LARGE-N-2026-12-12.md`: threshold reduction to `N(5)=252`,
+  proved at paper level under the corrected F-condition for the rotation
+  step; not Lean-formalized.
+- `SINGLE-BACKBONE-PROOF-2026-12-12.md`: paper-level proof under the
+  corrected F-condition; the literal capping-edge version is retracted and
+  retained as historical record.
+- `lean/OptimizedThreshold.lean` and `verify_threshold.py`: arithmetic and
+  finite-candidate checks for the conditional threshold, not a proof of the
+  Palmer step.
 - `BASE-SHIFT-2026-12-11.md`: candidate proof that the published path bounds
   can lift the order-`4k−3` base to `4k−2` directly.
+- `LEMMA-CHAIN-AUDIT-2026-12-12.md`: source verification for the cited lemmas,
+  the Lean matching boundary, the failed `4k−5` greedy bound, and current
+  literature-priority wording.
 - `lean/K5BaseShiftBounds.lean`: Lean arithmetic only for the general greedy
   matching bound and its k=5 specialization; it does not formalize graphs.
+- `lean/GreedyRainbowMatching.lean`, `lean/PathMatchingAvoidVertex.lean`,
+  `lean/Lemma45EdgeEdit.lean`: compiled generic matching, embedded-path, and
+  edge-set edit interfaces, with hashes and axiom audit in
+  `lean/LeanNewFiles-verification.json`.
+- `lean/verify_k5_lean.ps1`: reproducible staging and sequential compilation
+  script for those four modules. Pass the Lean 4.36 project root with
+  `-LeanProjectRoot`.
+- `lean/RotationCounting.lean`: a compiled permutation transition-counting
+  inequality extracted from the retracted single-backbone rotation attempt;
+  it is independent of the invalid descent step.
 - `audit_k5_n18_greedy_capacity.py`,
   `n18-greedy-capacity-audit.json`: recomputes matching capacities on all
   400,221 saved n=17 source reductions.

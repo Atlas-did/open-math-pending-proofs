@@ -35,8 +35,8 @@ A vertex w with n/6 <= deg_G(w) < 2n/3 has
 
     deg_F(w) >= m-1-deg_G(w) > 3n/4-1-2n/3 = n/12-1.
 
-At n = 36H this is at least 3H+1, so after removing 3(H-1) forbidden
-points at least 4 candidates remain; in particular at least 3. Among three
+At n >= 36H this integer degree is at least 3H. After removing at most
+3(H-1) forbidden points, at least 3 candidates remain. Among three
 candidates at most two are backbone endpoints, so two can be chosen with at
 most one endpoint.
 

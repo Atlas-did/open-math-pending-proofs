@@ -1,5 +1,6 @@
 import Mathlib
 import MiklosK5.GreedyRainbowMatching
+import MiklosK5.K5BaseShiftBounds
 
 /-!
 For a path on `L + 1` vertices and a forbidden vertex `x`, construct a
@@ -201,41 +202,45 @@ private theorem mapPathEdge_disjoint {V : Type*} {L : ℕ}
     (embedding : Fin (L + 1) ↪ V) {e f : PathEdge L}
     (h : EdgesDisjoint e f) : DisjointEdges (mapPathEdge embedding e) (mapPathEdge embedding f) := by
   rcases h with ⟨h₁, h₂, h₃, h₄⟩
-  exact ⟨fun heq => h₁ (embedding.injective heq),
-    fun heq => h₂ (embedding.injective heq),
-    fun heq => h₃ (embedding.injective heq),
-    fun heq => h₄ (embedding.injective heq)⟩
+  exact ⟨fun heq => h₁ (congrArg Fin.val (embedding.injective heq)),
+    fun heq => h₂ (congrArg Fin.val (embedding.injective heq)),
+    fun heq => h₃ (congrArg Fin.val (embedding.injective heq)),
+    fun heq => h₄ (congrArg Fin.val (embedding.injective heq))⟩
 
-def embeddedPathCandidates {V : Type*} {L : ℕ}
+def embeddedPathCandidates {V : Type*} [DecidableEq V] {L : ℕ}
     (embedding : Fin (L + 1) ↪ V) (forbidden : Fin (L + 1)) : Finset (Edge V) :=
   (pathMatchingAvoiding L forbidden.val (by omega)).image (mapPathEdge embedding)
 
-private theorem embeddedPathCandidates_card_lower_bound {V : Type*} {L : ℕ}
+private theorem embeddedPathCandidates_card_lower_bound {V : Type*} [DecidableEq V] {L : ℕ}
     (embedding : Fin (L + 1) ↪ V) (forbidden : Fin (L + 1)) :
     (L - 1) / 2 ≤ (embeddedPathCandidates embedding forbidden).card := by
   unfold embeddedPathCandidates
   rw [Finset.card_image_of_injective _ (mapPathEdge_injective embedding)]
   exact pathMatchingAvoiding_card_lower_bound L forbidden.val (by omega)
 
-private theorem embeddedPathCandidates_isMatching {V : Type*} {L : ℕ}
+private theorem embeddedPathCandidates_isMatching {V : Type*} [DecidableEq V] {L : ℕ}
     (embedding : Fin (L + 1) ↪ V) (forbidden : Fin (L + 1)) :
     IsEdgeMatching (embeddedPathCandidates embedding forbidden) := by
   rw [IsEdgeMatching]
   constructor
   · intro e he hloop
     rcases Finset.mem_image.mp he with ⟨e', he', rfl⟩
-    have hpath := pathMatchingAvoiding_isMatching L forbidden.val (by omega) he'
-    exact hpath.1 (by
-      apply Prod.ext
-      · exact embedding.injective (congrArg Prod.fst hloop)
-      · exact embedding.injective (congrArg Prod.snd hloop))
+    have hpath := (pathMatchingAvoiding_isMatching L forbidden.val (by omega) he').1
+    have hEq : e'.1 = e'.2 := embedding.injective (by
+      change embedding e'.1 = embedding e'.2 at hloop
+      exact hloop)
+    have hVal := congrArg Fin.val hEq
+    change e'.1.val + 1 = e'.2.val at hpath
+    omega
   · intro e he f hf hne
     rcases Finset.mem_image.mp he with ⟨e', he', rfl⟩
     rcases Finset.mem_image.mp hf with ⟨f', hf', hEq⟩
     have hne' : e' ≠ f' := by
       intro h
-      subst f'
-      exact hne (congrArg (mapPathEdge embedding) rfl)
+      apply hne
+      calc
+        mapPathEdge embedding e' = mapPathEdge embedding f' := congrArg (mapPathEdge embedding) h
+        _ = f := hEq
     have hdis := (pathMatchingAvoiding_isMatching L forbidden.val (by omega) he').2 hf' hne'
     subst f
     exact mapPathEdge_disjoint embedding hdis
@@ -248,7 +253,7 @@ theorem exists_rainbow_matching_of_embedded_paths {V : Type*} [Fintype V] [Decid
       embedding i (forbidden i) = v ∨ v ∉ Set.range (embedding i))
     (hlength : ∀ i, 4 * i.val + 3 ≤ length i) :
     ∃ chosen : Fin n → Edge V,
-      (∀ i, chosen i ∈ embeddedPathCandidates (embedding i) (forbidden i)) ∧
+    (∀ i, chosen i ∈ embeddedPathCandidates (embedding i) (forbidden i)) ∧
       (∀ i j, i ≠ j → DisjointEdges (chosen i) (chosen j) ∧
         DisjointEdges (chosen j) (chosen i)) ∧
       (∀ i, (chosen i).1 ≠ v ∧ (chosen i).2 ≠ v) := by
@@ -261,7 +266,6 @@ theorem exists_rainbow_matching_of_embedded_paths {V : Type*} [Fintype V] [Decid
     intro i
     have hcap := embeddedPathCandidates_card_lower_bound (embedding i) (forbidden i)
     have hlen := hlength i
-    have hmin := minimum_path_length_for_greedy (i.val + 1) (length i) (by omega)
     have hfloor : 2 * i.val + 1 ≤ (length i - 1) / 2 := by omega
     simpa [candidates] using hfloor.trans hcap
   obtain ⟨chosen, hchosen, hdisjoint⟩ :=
@@ -269,32 +273,58 @@ theorem exists_rainbow_matching_of_embedded_paths {V : Type*} [Fintype V] [Decid
   refine ⟨chosen, ?_, hdisjoint, ?_⟩
   · simpa [candidates] using hchosen
   · intro i
-    obtain hEq | hOut := hforbidden i
+    have hchosenI := hchosen i
+    change chosen i ∈ embeddedPathCandidates (embedding i) (forbidden i) at hchosenI
+    obtain ⟨e', he', hchosenEq⟩ := Finset.mem_image.mp hchosenI
+    have hAvoid := pathMatchingAvoiding_avoids (length i) (forbidden i).val (by omega) e' he'
+    have hFirst : embedding i e'.1 = (chosen i).1 := congrArg Prod.fst hchosenEq
+    have hSecond : embedding i e'.2 = (chosen i).2 := congrArg Prod.snd hchosenEq
+    rcases hforbidden i with hEq | hOut
     · constructor
       · intro h
-        have : embedding i (chosen i).1 = embedding i (forbidden i) := by simpa [hEq] using h
-        have hIndex := embedding i |>.injective this
-        have he := (Finset.mem_image.mp (hchosen i)).choose_spec.1
-        have hAvoid := pathMatchingAvoiding_avoids (length i) (forbidden i).val (by omega)
-          (Classical.choose (Finset.mem_image.mp (hchosen i))) he
-        exact hAvoid.1 hIndex
+        apply hAvoid.1
+        apply congrArg Fin.val
+        apply (embedding i).injective
+        exact hFirst.trans (h.trans hEq.symm)
       · intro h
-        have : embedding i (chosen i).2 = embedding i (forbidden i) := by simpa [hEq] using h
-        have hIndex := embedding i |>.injective this
-        have hex := Finset.mem_image.mp (hchosen i)
-        obtain ⟨e', he', rfl⟩ := hex
-        exact (pathMatchingAvoiding_avoids (length i) (forbidden i).val (by omega) e' he').2 hIndex
+        apply hAvoid.2
+        apply congrArg Fin.val
+        apply (embedding i).injective
+        exact hSecond.trans (h.trans hEq.symm)
     · constructor <;> intro h
-      · exact hOut ⟨(chosen i).1, by
-          obtain ⟨e', he', rfl⟩ := Finset.mem_image.mp (hchosen i)
-          exact ⟨_, rfl⟩⟩
-      · exact hOut ⟨(chosen i).2, by
-          obtain ⟨e', he', rfl⟩ := Finset.mem_image.mp (hchosen i)
-          exact ⟨_, rfl⟩⟩
+      · exact hOut ⟨e'.1, hFirst.trans h⟩
+      · exact hOut ⟨e'.2, hSecond.trans h⟩
+
+theorem exists_rainbow_matching_of_base_4k_minus3_bounds
+    {V : Type*} [Fintype V] [DecidableEq V]
+    (k : ℕ) (hk : 2 ≤ k) (length : Fin (k - 1) → ℕ)
+    (embedding : ∀ i, Fin (length i + 1) ↪ V)
+    (forbidden : ∀ i, Fin (length i + 1)) (v : V)
+    (hforbidden : ∀ i,
+      embedding i (forbidden i) = v ∨ v ∉ Set.range (embedding i))
+    (hshortest : 2 * k - 1 ≤ length ⟨0, by omega⟩)
+    (hlater : ∀ i, 0 < i.val →
+      lemma51PathLengthGeneral (4 * k - 3) (i.val + 1) ≤ length i) :
+    ∃ chosen : Fin (k - 1) → Edge V,
+      (∀ i, chosen i ∈ embeddedPathCandidates (embedding i) (forbidden i)) ∧
+      (∀ i j, i ≠ j → DisjointEdges (chosen i) (chosen j) ∧
+        DisjointEdges (chosen j) (chosen i)) ∧
+      (∀ i, (chosen i).1 ≠ v ∧ (chosen i).2 ≠ v) := by
+  apply exists_rainbow_matching_of_embedded_paths (n := k - 1)
+    length embedding forbidden v hforbidden
+  intro i
+  by_cases hi : i.val = 0
+  · have hzero : i = ⟨0, by omega⟩ := Fin.ext hi
+    rw [hzero]
+    exact (shortest_rank_threshold k hk).trans hshortest
+  · have hpos : 0 < i.val := by omega
+    have hbound := base_4k_minus3_rank_threshold k i.val hk hpos i.isLt
+    exact hbound.trans (hlater i hpos)
 
 #print axioms pathMatchingAvoiding_card_lower_bound
 #print axioms pathMatchingAvoiding_isMatching
 #print axioms pathMatchingAvoiding_avoids
 #print axioms exists_rainbow_matching_of_embedded_paths
+#print axioms exists_rainbow_matching_of_base_4k_minus3_bounds
 
 end MiklosK5

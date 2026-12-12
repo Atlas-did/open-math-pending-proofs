@@ -1,6 +1,7 @@
 {
   "toolchain": "Lean 4.36.0",
   "project_root": "D:/MathResearch/lean/lehmer",
+  "invocation": "local staging copy; lake env lean -R <stage> <module>.lean -o <module>.olean",
   "module_order": [
     "GreedyRainbowMatching",
     "K5BaseShiftBounds",
@@ -32,7 +33,7 @@
     },
     {
       "file": "Lemma45EdgeEdit.lean",
-      "source_sha256": "114478af0efe7122ea3f1da04853511e6d529d27cd450ebcd72ed90db5451797",
+      "source_sha256": "4acd0f11396ee7291abd5a5a7c630a3e13271180e1dc9755944d5b1b7870803c",
       "exit_code": 0,
       "axioms": [
         "propext",
@@ -59,6 +60,5 @@
     "Quot.sound"
   ],
   "sorryAx": false,
-  "scope": "Compiles the four dossier Lean sources from a local staging copy with current Mathlib; does not formalize acyclicity, caterpillar preservation, or the full base-shift theorem.",
-  "invocation": "local staging copy; lake env lean -R <stage> <module>.lean -o <module>.olean"
+  "scope": "Compiles the four dossier Lean sources from a local staging copy with current Mathlib; does not formalize acyclicity, caterpillar preservation, or the full base-shift theorem."
 }

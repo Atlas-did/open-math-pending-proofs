@@ -2,10 +2,38 @@
 
 ## Status
 
-This is a proof idea extracted from the published path-length lemmas and the
-completed `n=17` catalogue. It has not yet been formalized, and it is not a
-novelty claim. The main purpose is to identify a smaller proof interface for
-the `n=18` step and a focused Lean prototype.
+The path-matching premise of this one-order lift has now been checked against
+the source lemmas and formalized for arbitrary embedded paths. The complete
+degree-matrix lift is still only a paper-level candidate: the cited reduction,
+the source path-length lemmas, tree preservation, and caterpillar preservation
+are not yet connected in Lean. This is not a novelty claim. See the
+[source-chain audit](LEMMA-CHAIN-AUDIT-2026-12-12.md).
+
+## Current decision on the base order
+
+The claimed `4k−5` base (`n=15` for `k=5`) is not established by the proposed
+greedy argument. Its last ranked path may have only 14 edges; after excluding
+the prescribed vertex, the guaranteed matching can have size 6, below the
+required greedy threshold 7. The current audited bound supports the candidate
+one-step lift from order `4k−3` to `4k−2` (order 17 to 18 when `k=5`).
+
+For the k=5 result itself, no base shift is needed if the finite verification
+archive is accepted: the main report records exhaustive coverage through
+order 18, and Theorem 5.2 then gives every order `n ≥ 19`. The paper's
+`n ≥ 396` construction is a separate unconditional route; it does not leave
+`19..395` as a gap once the order-18 base has been established. The result is
+certificate-assisted, not an end-to-end Lean proof. The order-17-to-18 lift
+remains useful as a smaller proof interface and formalization target.
+
+The generic rainbow-matching, forbidden-vertex path-matching, and rank-wise
+`4k−3` length-bound interface compile under Lean 4.36.0 with only standard
+axioms and no `sorryAx`. A separate edge-set kernel proves the new-vertex and
+old-vertex degree changes for the Lemma 4.5 edit, cross-color edge-disjointness
+from disjoint source edge sets and new endpoints, and preservation of
+connectivity under edge subdivision. The exact source hashes and compile
+receipt are in `lean/LeanNewFiles-verification.json`. The remaining graph
+bridge must prove the edit preserves acyclicity and the caterpillar backbone,
+then connect those facts to the Lemma 4.3 matrix reduction.
 
 ## Reusable Lean work already found
 
@@ -41,8 +69,31 @@ For `k ≥ 2`, suppose every legal `k × (4k−3)` tree-degree matrix without
 common leaves has an edge-disjoint caterpillar realization. The paper's
 Lemma 4.3 reduction and Lemma 4.5 extension appear to imply the same statement
 for every legal `k × (4k−2)` matrix. This improves the base by one order over
-Theorem 5.2's stated `4k−2` base. It needs a careful source-to-target audit
-before being treated as established.
+Theorem 5.2's stated `4k−2` base. The source-to-target argument for the
+matching premise has now been audited; the full statement must remain
+conditional until its reduction and graph-edit steps are proved.
+
+## Audit of the proposed 4k−5 shift
+
+A later proposal claimed that a source base `4k−5` suffices, using a path
+matching capacity `ceil((L−1)/2)` after deleting the forbidden vertex. This
+capacity formula is false when `L` is even. For a 14-edge path, deleting its
+middle vertex leaves two 6-edge paths. Each has maximum matching size 3, so
+the total is 6, while `ceil(13/2)=7`.
+
+The proposed pure-path statement with `|E(Pℓ)| ≥ 4ℓ−3` also fails already at
+`ℓ=1`: a one-edge path whose endpoint is forbidden contributes no available
+edge. A sufficient bound is `4ℓ−1`: deleting any vertex from a path of `L`
+edges leaves a matching of size at least `floor((L−1)/2)`, which is at least
+`2ℓ−1` for `L ≥ 4ℓ−1`. The previous `ℓ−1` selected edges can block at most
+`2(ℓ−1)`, leaving one edge.
+
+This corrected threshold is consistent with a source base `4k−3`, not
+`4k−5`. For `2 ≤ ℓ ≤ k−1`, Lemma 5.1 at `m=4k−3` gives
+`L ≥ ceil((ℓ−1)(4k−3)/ℓ)+2 ≥ 4ℓ−1`; the shortest path uses Lemma 4.1 and
+`k ≥ 2`. At `k=5`, the source order 17 path bounds are `9,11,14,15`, whose
+post-forbidden matching capacities are at least `4,5,6,7`, enough for greedy
+thresholds `1,3,5,7`. This one-step candidate is still under audit.
 
 Let `D` have order `4k−2`. If every row is a path degree sequence, use Lemma
 2.4. Otherwise Lemma 4.3 selects a column to delete and a degree to reduce,
@@ -83,11 +134,12 @@ For `k=5`, the source has order 17 and the four path lengths are bounded by
 after avoiding `x`, capacities are `4, 5, 6, 7`. The greedy thresholds are
 only `1, 3, 5, 7`.
 
-If this argument checks out, the existing finite `n=17` coverage plus the
-published reduction and Lemma 4.5 imply the entire `n=18` base without the
-481,422 per-orbit `n=18` witness catalogue. The existing n=18 catalogue then
-serves as independent computational corroboration. The original Theorem 5.2
-still supplies every `n ≥ 19` after the base case is established.
+The path bounds and greedy argument now check out on paper and their
+path-matching component is Lean-formalized. The full `n=17` to `n=18` lift is
+not yet established in Lean because the published reduction and Lemma 4.5 tree
+edit are not formalized. Until then, retain the 481,422-certificate n=18
+archive as the finite evidence. The original Theorem 5.2 supplies every
+`n ≥ 19` after the n=18 base is established.
 
 ## Evidence from the saved n=18 witnesses
 
@@ -132,18 +184,21 @@ one-step reduction change the scope materially. The main unresolved Lean cost
 is now demonstrating exhaustive coverage of the finite `n=11..17` base; we
 should measure that with a small checker prototype before estimating it.
 
-## Remaining checks
+## Open proof work
 
-1. Recheck the exact quantifiers and path definition in Lemmas 4.1, 4.3, 4.5,
-   and 5.1; confirm the chosen long path is precisely the path permitted by
-   Lemma 4.5, including one-vertex spines.
-2. Write the greedy matching argument as a self-contained lemma, with the
-   forbidden-vertex loss counted once and endpoint conflicts counted twice
-   per previously selected edge.
-3. Search the literature for this one-order strengthening before describing
-   it as new. The original article's weaker stated base is not evidence that
-   the improvement is original.
-4. The numerical fragment is now checked. Next formalize the generic greedy
-   matching lemma over finite paths, then the n=17-to-18 reduction wrapper.
-5. Search the literature for the base shift and decide how the n=11..17
-   finite-certificate completeness will be represented in Lean.
+1. Formalize the cited source bounds in degree-matrix language, including the
+   fact that the long path chosen in Lemmas 4.1 and 5.1 is a path allowed by
+   Lemma 4.5.
+2. Formalize the Lemma 4.3 reduction, preserving positive degrees, row sums,
+   and the no-common-leaves condition; attribute its proof to the 2017 source.
+3. Finish Lemma 4.5 at graph level by proving acyclicity and caterpillar
+   preservation, then combine the degree and disjointness accounting with the
+   Lean rainbow-matching theorem.
+4. Search for prior work on the one-order strengthening before making any
+   novelty claim. The literature search recorded so far supports only a
+   cautious “To our knowledge” statement.
+5. Decide how the audited finite n=11..17 catalogues and n=18 certificates
+   will be represented in a future end-to-end Lean checker.
+
+The source cross-check and the precise remaining proof obligations are now
+recorded in [LEMMA-CHAIN-AUDIT-2026-12-12.md](LEMMA-CHAIN-AUDIT-2026-12-12.md).
