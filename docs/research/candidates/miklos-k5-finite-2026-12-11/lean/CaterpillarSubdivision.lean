@@ -201,4 +201,53 @@ theorem IsBackbone.subdivide_nil {V : Type*} [DecidableEq V]
   · exact subdivideList_dominated_nil G B u v (fun x hx => h.dominated hx)
 
 
+theorem subdivideList_chain {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (A B : List V) (u v : V)
+    (hP : (A ++ u :: v :: B).Nodup)
+    (h : ChainAdj G (A ++ u :: v :: B)) :
+    ChainAdj (subdivideGraph G u v) (subdivideList A B u v) := by
+  revert h hP
+  induction A with
+  | nil =>
+      intro hP h
+      exact subdivideList_chain_nil G B u v hP h
+  | cons a A ih =>
+      intro hP h
+      have hPtail : (A ++ u :: v :: B).Nodup := (List.nodup_cons.mp hP).2
+      have ha_not : a ∉ A ++ u :: v :: B := (List.nodup_cons.mp hP).1
+      cases A with
+      | nil =>
+          have h' : ChainAdj G (a :: u :: v :: B) := by simpa using h
+          cases h' with
+          | cons hau htail =>
+              simp only [subdivideList]
+              apply ChainAdj.cons
+              · apply subdivideGraph_adj_some_some_of_ne G u v a u hau
+                intro hEq
+                rcases Sym2.eq_iff.mp hEq with ⟨h1, _⟩ | ⟨h1, _⟩
+                · exact ha_not (by simp [h1])
+                · exact ha_not (by simp [h1])
+              · exact subdivideList_chain_nil G B u v hPtail htail
+      | cons b A' =>
+          have h' : ChainAdj G (a :: b :: (A' ++ u :: v :: B)) := by simpa using h
+          cases h' with
+          | cons hab htail =>
+              simp only [subdivideList]
+              apply ChainAdj.cons
+              · apply subdivideGraph_adj_some_some_of_ne G u v a b hab
+                intro hEq
+                rcases Sym2.eq_iff.mp hEq with ⟨h1, _⟩ | ⟨h1, _⟩
+                · exact ha_not (by simp [h1])
+                · exact ha_not (by simp [h1])
+              · exact ih hPtail htail
+
+theorem IsBackbone.subdivide {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (A B : List V) (u v : V)
+    (h : IsBackbone G (A ++ u :: v :: B)) :
+    IsBackbone (subdivideGraph G u v) (subdivideList A B u v) := by
+  refine ⟨?_, ?_, ?_⟩
+  · exact subdivideList_nodup A B u v h.nodup
+  · exact subdivideList_chain G A B u v h.nodup h.chain
+  · exact subdivideList_dominated G A B u v (fun x hx => h.dominated hx)
+
 end MiklosK5
