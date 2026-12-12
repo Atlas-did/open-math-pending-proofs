@@ -52,4 +52,14 @@ theorem attachLeafGraph_neighborSet_none {V : Type*} [DecidableEq V]
     right
     simp [SimpleGraph.edge_adj]
 
+theorem attachLeafGraph_degree_none {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) :
+    Nat.card ((attachLeafGraph G x).neighborSet none) = 1 := by
+  rw [attachLeafGraph_neighborSet_none]
+  apply Nat.card_eq_one_iff_exists.mpr
+  refine ⟨⟨some x, by simp⟩, ?_⟩
+  intro y
+  apply Subtype.ext
+  exact Set.mem_singleton_iff.mp y.2
+
 end MiklosK5
