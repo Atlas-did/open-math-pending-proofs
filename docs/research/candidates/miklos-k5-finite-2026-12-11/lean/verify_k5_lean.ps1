@@ -17,8 +17,10 @@ $moduleNames = @(
     'Lemma45EdgeEdit',
     'CaterpillarSubdivision',
     'Lemma43Deletion',
+    'Lemma43Counting',
     'Lemma43ReindexedDeletion',
-    'Lemma45Realization'
+    'Lemma45Realization',
+    'Lemma45OptionRelabel'
 )
 $records = [System.Collections.Generic.List[object]]::new()
 
@@ -78,7 +80,7 @@ $receipt = [pscustomobject]@{
     files = $records
     axioms = $allAxioms
     sorryAx = (($records | Where-Object { $_.output -match 'sorryAx' }).Count -gt 0)
-    scope = 'Compiles all nine current dossier modules, including backbone edits, fixed-dimension deletion arithmetic, reindexing a deleted column from Fin (n+1) to Fin n, degree ledgers, and cross-colour edge-disjointness after one leaf attachment or vertex-disjoint subdivisions. Constructing the selected paths and the larger realization remain open.'
+    scope = 'Compiles all eleven current dossier modules, including the Lemma 4.3 leaf/excess counting argument, backbone edits, deletion arithmetic and reindexing, degree ledgers, cross-colour edge-disjointness, the conditional Option (Fin n) realization constructor from an explicit Lemma45EditWitness, and its relabelling back to Fin (n+1) (Lemma45OptionRelabel). Constructing that edit witness from Lemmas 4.1/5.1 remains open; the full 17-to-18 lift is conditional on it.'
 }
 $receiptPath = Join-Path $sourceRoot 'LeanNewFiles-verification.json'
 $receipt | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $receiptPath -Encoding utf8

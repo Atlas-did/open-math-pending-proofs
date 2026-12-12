@@ -1,5 +1,6 @@
 import Mathlib
 import MiklosK5.CaterpillarSubdivision
+import MiklosK5.GreedyRainbowMatching
 import MiklosK5.Lemma43ReindexedDeletion
 
 /-!
@@ -522,9 +523,238 @@ theorem CaterpillarRealization.edge_disjoint_subdivide
   exact edge_disjoint_subdivideGraphs (R.G i) (R.G j) u v p q huv hpq
     hup huq hvp hvq (R.edge_disjoint i j hij)
 
+/-- The target degree matrix expressed on the edited vertex type
+`Option (Fin n)`: `none` represents the deleted column, while `some r`
+represents the original column `j.succAbove r`. -/
+def restoredColumnMatrix {k n : ℕ} (D : Fin k → Fin (n + 1) → ℕ)
+    (j : Fin (n + 1)) : Fin k → Option (Fin n) → ℕ :=
+  fun i x => x.elim (D i j) (fun r => D i (j.succAbove r))
+
+/-- A family of edge-disjoint caterpillar trees on `Option (Fin n)`, with its
+degrees recorded in the coordinates obtained by inserting the deleted column. -/
+structure OptionCaterpillarRealization {k n : ℕ}
+    (D : Fin k → Option (Fin n) → ℕ) where
+  G : Fin k → SimpleGraph (Option (Fin n))
+  degree_eq : ∀ i v, Nat.card ((G i).neighborSet v) = D i v
+  tree : ∀ i, (G i).IsTree
+  caterpillar : ∀ i, IsCaterpillar (G i)
+  edge_disjoint : ∀ i j, i ≠ j → ∀ u v,
+    ¬ ((G i).Adj u v ∧ (G j).Adj u v)
+
+/-- Data for the graph edits in Lemma 4.5. The `backbone` fields expose the
+places needed to prove that the edits preserve caterpillars. The selected
+edges are intended to come from the rainbow matching on the other `k - 1`
+colors. -/
+structure Lemma45EditWitness {k n : ℕ} {D : Fin k → Fin (n + 1) → ℕ}
+    (X : Lemma45Input D) where
+  attachVertex : Fin n
+  attachVertex_column : X.deletion.j.succAbove attachVertex = X.deletion.j1
+  backbone : Fin k → List (Fin n)
+  backbone_is : ∀ i, IsBackbone (X.reduced.G i) (backbone i)
+  attachVertex_mem : attachVertex ∈ backbone X.deletion.i0
+  selected : Fin k → Edge (Fin n)
+  selected_adj : ∀ i, i ≠ X.deletion.i0 →
+    (X.reduced.G i).Adj (selected i).1 (selected i).2
+  selected_ne : ∀ i, i ≠ X.deletion.i0 → (selected i).1 ≠ (selected i).2
+  selected_on_backbone : ∀ i, i ≠ X.deletion.i0 →
+    EdgeInList (backbone i) (selected i).1 (selected i).2
+  selected_avoids_attach : ∀ i, i ≠ X.deletion.i0 →
+    (selected i).1 ≠ attachVertex ∧ (selected i).2 ≠ attachVertex
+  selected_rainbow : ∀ i j, i ≠ X.deletion.i0 → j ≠ X.deletion.i0 → i ≠ j →
+    DisjointEdges (selected i) (selected j)
+
+/-- Apply the special leaf attachment in row `i0`, and subdivide one selected
+edge in every other row. -/
+def lemma45EditedGraph {k n : ℕ} {D : Fin k → Fin (n + 1) → ℕ}
+    (X : Lemma45Input D) (W : Lemma45EditWitness X) (i : Fin k) :
+    SimpleGraph (Option (Fin n)) :=
+  if i = X.deletion.i0 then
+    attachLeafGraph (X.reduced.G i) W.attachVertex
+  else
+    subdivideGraph (X.reduced.G i) (W.selected i).1 (W.selected i).2
+
+private theorem subdivideGraph_degree_some {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v x : V) (hadj : G.Adj u v) :
+    Nat.card ((subdivideGraph G u v).neighborSet (some x)) =
+      Nat.card (G.neighborSet x) := by
+  have huv : u ≠ v := G.ne_of_adj hadj
+  by_cases hxu : x = u
+  · subst x
+    exact subdivideGraph_degree_some_u G u v huv hadj
+  · by_cases hxv : x = v
+    · subst x
+      exact subdivideGraph_degree_some_v G u v huv hadj
+    · exact subdivideGraph_degree_some_of_ne G u v x hxu hxv
+
+private theorem special_reinsert_degree {k n : ℕ}
+    (D : Fin k → Fin (n + 1) → ℕ) (j j1 : Fin (n + 1)) (i0 : Fin k)
+    (x r : Fin n) (hj1 : j1 ≠ j) (hx : j.succAbove x = j1)
+    (hr : 2 < D i0 j1) :
+    deleteLowerColumnReindexed D j j1 i0 i0 r + (if r = x then 1 else 0) =
+      D i0 (j.succAbove r) := by
+  have hindex : j.succAbove r = j1 ↔ r = x := by
+    constructor
+    · intro hrj
+      apply Fin.succAbove_right_inj.mp
+      rw [hx]
+      exact hrj
+    · intro hrx
+      simpa [hrx] using hx
+  by_cases hrx : r = x
+  · subst r
+    have hrj : j.succAbove x ≠ j := Fin.succAbove_ne j x
+    have hzero : zeroColumn D j i0 j1 = D i0 j1 := by
+      simp [zeroColumn, hj1]
+    have hentry : deleteLowerColumnReindexed D j j1 i0 i0 x = D i0 j1 - 1 := by
+      simp [deleteLowerColumnReindexed, deleteLowerColumn, lowerEntry,
+        zeroColumn, hj1, hx]
+    calc
+      deleteLowerColumnReindexed D j j1 i0 i0 x + (if x = x then 1 else 0)
+          = deleteLowerColumnReindexed D j j1 i0 i0 x + 1 := by simp
+      _ = (D i0 j1 - 1) + 1 := by rw [hentry]
+      _ = D i0 j1 := Nat.sub_add_cancel (by omega)
+      _ = D i0 (j.succAbove x) := by rw [hx]
+  · have hrj : j.succAbove r ≠ j := Fin.succAbove_ne j r
+    have hrcol : j.succAbove r ≠ j1 := by
+      intro hcol
+      apply hrx
+      exact Fin.succAbove_right_inj.mp (by rw [hx]; exact hcol)
+    simp [deleteLowerColumnReindexed, deleteLowerColumn, lowerEntry,
+      zeroColumn, hrj, hrcol, hrx]
+
+private theorem reduced_entry_of_non_special {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D)
+    (i : Fin k) (r : Fin n) (hi : i ≠ X.deletion.i0) :
+    X.deletion.reindexed i r = D i (X.deletion.j.succAbove r) := by
+  simp [LeafColumnDeletion.reindexed, deleteLowerColumnReindexed,
+    deleteLowerColumn, lowerEntry, zeroColumn, hi, Fin.succAbove_ne]
+
+/-- Given a reduced realization and the actual selected-edge data, the
+Lemma 4.5 edits construct the larger degree matrix in inserted-column
+coordinates. This packages the per-color graph edits, degrees, tree and
+caterpillar properties, and cross-color edge-disjointness. -/
+noncomputable def lemma45_edit_constructs_option_realization {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D)
+    (W : Lemma45EditWitness X) :
+    OptionCaterpillarRealization (restoredColumnMatrix D X.deletion.j) := by
+  classical
+  refine ⟨lemma45EditedGraph X W, ?_, ?_, ?_, ?_⟩
+  · intro i v
+    cases v with
+    | none =>
+        by_cases hi : i = X.deletion.i0
+        · subst i
+          rw [lemma45EditedGraph, if_pos rfl]
+          change Nat.card ((attachLeafGraph (X.reduced.G X.deletion.i0)
+            W.attachVertex).neighborSet none) = D X.deletion.i0 X.deletion.j
+          rw [attachLeafGraph_degree_none]
+          exact X.deletion.h1.symm
+        · rw [lemma45EditedGraph, if_neg hi]
+          change Nat.card ((subdivideGraph (X.reduced.G i)
+            (W.selected i).1 (W.selected i).2).neighborSet none) =
+              D i X.deletion.j
+          rw [subdivideGraph_degree_none (X.reduced.G i)
+            (W.selected i).1 (W.selected i).2 (W.selected_ne i hi)]
+          exact (X.deletion.h2 i hi).symm
+    | some r =>
+        by_cases hi : i = X.deletion.i0
+        · subst i
+          rw [lemma45EditedGraph, if_pos rfl]
+          rw [attachLeafGraph_degree_some, X.reduced.degree_eq]
+          exact special_reinsert_degree D X.deletion.j X.deletion.j1
+            X.deletion.i0 W.attachVertex r X.deletion.hj1
+            W.attachVertex_column X.deletion.hgt
+        · rw [lemma45EditedGraph, if_neg hi]
+          have hselected_adj : (X.reduced.G i).Adj
+              (W.selected i).1 (W.selected i).2 := W.selected_adj i hi
+          have hselected_ne : (W.selected i).1 ≠ (W.selected i).2 :=
+            W.selected_ne i hi
+          have hdegree :
+              Nat.card ((subdivideGraph (X.reduced.G i)
+                (W.selected i).1 (W.selected i).2).neighborSet (some r)) =
+                Nat.card ((X.reduced.G i).neighborSet r) := by
+            exact subdivideGraph_degree_some (G := X.reduced.G i)
+              (u := (W.selected i).1) (v := (W.selected i).2) (x := r)
+              (hadj := hselected_adj)
+          calc
+            Nat.card ((subdivideGraph (X.reduced.G i)
+                (W.selected i).1 (W.selected i).2).neighborSet (some r)) =
+                Nat.card ((X.reduced.G i).neighborSet r) := hdegree
+            _ = X.deletion.reindexed i r := X.reduced.degree_eq i r
+            _ = D i (X.deletion.j.succAbove r) := reduced_entry_of_non_special X i r hi
+            _ = restoredColumnMatrix D X.deletion.j i (some r) := rfl
+  · intro i
+    by_cases hi : i = X.deletion.i0
+    · subst i
+      rw [lemma45EditedGraph, if_pos rfl]
+      exact isTree_attachLeafGraph_of_isTree (X.reduced.G X.deletion.i0)
+        W.attachVertex (X.reduced.tree X.deletion.i0)
+    · rw [lemma45EditedGraph, if_neg hi]
+      exact isTree_subdivideGraph_of_isTree (X.reduced.G i)
+        (W.selected i).1 (W.selected i).2 (W.selected_ne i hi)
+        (X.reduced.tree i) (W.selected_adj i hi)
+  · intro i
+    by_cases hi : i = X.deletion.i0
+    · subst i
+      rw [lemma45EditedGraph, if_pos rfl]
+      exact W.backbone_is X.deletion.i0 |>.attachLeaf_caterpillar
+        W.attachVertex_mem
+    · rw [lemma45EditedGraph, if_neg hi]
+      exact (W.backbone_is i).subdivide_of_edge
+        (W.selected_on_backbone i hi)
+  · intro i l hil a b
+    by_cases hi : i = X.deletion.i0
+    · subst i
+      have hl : l ≠ X.deletion.i0 := fun h => hil h.symm
+      rw [lemma45EditedGraph, if_pos rfl, lemma45EditedGraph, if_neg hl]
+      exact edge_disjoint_attachLeafGraph_subdivideGraph
+        (X.reduced.G X.deletion.i0) (X.reduced.G l) W.attachVertex
+        (W.selected l).1 (W.selected l).2
+        (fun h => (W.selected_avoids_attach l hl).1 h.symm)
+        (fun h => (W.selected_avoids_attach l hl).2 h.symm)
+        (W.selected_ne l hl)
+        (X.reduced.edge_disjoint X.deletion.i0 l (fun h => hl h.symm))
+        a b
+    · by_cases hl : l = X.deletion.i0
+      · subst l
+        have hReverse := edge_disjoint_attachLeafGraph_subdivideGraph
+          (X.reduced.G X.deletion.i0) (X.reduced.G i) W.attachVertex
+          (W.selected i).1 (W.selected i).2
+          (fun h => (W.selected_avoids_attach i hi).1 h.symm)
+          (fun h => (W.selected_avoids_attach i hi).2 h.symm)
+          (W.selected_ne i hi)
+          (X.reduced.edge_disjoint X.deletion.i0 i (fun h => hi h.symm))
+        rw [lemma45EditedGraph, if_neg hi, lemma45EditedGraph, if_pos rfl]
+        intro h
+        exact hReverse a b ⟨h.2, h.1⟩
+      · rw [lemma45EditedGraph, if_neg hi, lemma45EditedGraph, if_neg hl]
+        obtain ⟨hup, huq, hvp, hvq⟩ := W.selected_rainbow i l hi hl hil
+        exact edge_disjoint_subdivideGraphs (X.reduced.G i) (X.reduced.G l)
+          (W.selected i).1 (W.selected i).2 (W.selected l).1 (W.selected l).2
+          (W.selected_ne i hi) (W.selected_ne l hl) hup huq hvp hvq
+          (X.reduced.edge_disjoint i l hil) a b
+
+theorem exists_reindexed_leaf_column_position {n : ℕ}
+    (j j1 : Fin (n + 1)) (hj1 : j1 ≠ j) :
+    ∃ x : Fin n, j.succAbove x = j1 := by
+  let e := finSuccEquiv' j
+  have hnotnone : e j1 ≠ none := by
+    intro hnone
+    apply hj1
+    exact (finSuccEquiv'_eq_none.mp hnone).symm
+  cases hvalue : e j1 with
+  | none => exact (hnotnone hvalue).elim
+  | some x =>
+      refine ⟨x, ?_⟩
+      apply e.injective
+      simpa [e, hvalue] using (finSuccEquiv'_succAbove j x)
+
 #print axioms edge_disjoint_attachLeafGraph_subdivideGraph
 #print axioms edge_disjoint_subdivideGraphs
 #print axioms CaterpillarRealization.edge_disjoint_attachLeaf_subdivide
 #print axioms CaterpillarRealization.edge_disjoint_subdivide
+#print axioms lemma45_edit_constructs_option_realization
+#print axioms exists_reindexed_leaf_column_position
 
 end MiklosK5
+

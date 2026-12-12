@@ -10,28 +10,30 @@
                          "Lemma45EdgeEdit",
                          "CaterpillarSubdivision",
                          "Lemma43Deletion",
+                         "Lemma43Counting",
                          "Lemma43ReindexedDeletion",
-                         "Lemma45Realization"
+                         "Lemma45Realization",
+                         "Lemma45OptionRelabel"
                      ],
     "files":  [
                   {
                       "file":  "GreedyRainbowMatching.lean",
                       "source_sha256":  "30309cb5723c893ae08e8241b2a666775b5f84d3945ae512a9dbcd06d57a5cd7",
                       "exit_code":  0,
-                      "seconds":  26.366,
+                      "seconds":  32.486,
                       "olean":  ".lake/build/lib/lean/MiklosK5/GreedyRainbowMatching.olean",
                       "axioms":  [
                                      "propext",
                                      "Classical.choice",
                                      "Quot.sound"
                                  ],
-                      "output":  "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲\n\u0027MiklosK5.exists_rainbow_matching\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
+                      "output":  "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\GreedyRainbowMatching.lean:76:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [pick, hleft]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\GreedyRainbowMatching.lean:77:23: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\n\u0027MiklosK5.exists_rainbow_matching\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
                   },
                   {
                       "file":  "K5BaseShiftBounds.lean",
                       "source_sha256":  "ed51baff5f8afd6443917bdaa0957c8b5606d2618735e6da2a227b7a11c5083b",
                       "exit_code":  0,
-                      "seconds":  25.902,
+                      "seconds":  32.819,
                       "olean":  ".lake/build/lib/lean/MiklosK5/K5BaseShiftBounds.olean",
                       "axioms":  [
                                      "propext",
@@ -44,7 +46,7 @@
                       "file":  "Lemma43ColumnSum.lean",
                       "source_sha256":  "4a5eac0ba4f35011cdbeb1bbdd357847d610804292298d13c832f514c551d430",
                       "exit_code":  0,
-                      "seconds":  25.211,
+                      "seconds":  32.091,
                       "olean":  ".lake/build/lib/lean/MiklosK5/Lemma43ColumnSum.olean",
                       "axioms":  [
                                      "propext",
@@ -57,7 +59,7 @@
                       "file":  "PathMatchingAvoidVertex.lean",
                       "source_sha256":  "7464fbd8db7615ad676d9b7a53a801d77b104b8740db8384d3ab914436524682",
                       "exit_code":  0,
-                      "seconds":  25.65,
+                      "seconds":  32.58,
                       "olean":  ".lake/build/lib/lean/MiklosK5/PathMatchingAvoidVertex.olean",
                       "axioms":  [
                                      "propext",
@@ -70,7 +72,7 @@
                       "file":  "Lemma45EdgeEdit.lean",
                       "source_sha256":  "cf5f71db93545793404cab63d572c097d9331e5f732e46813c8665171d6eead6",
                       "exit_code":  0,
-                      "seconds":  25.255,
+                      "seconds":  31.914,
                       "olean":  ".lake/build/lib/lean/MiklosK5/Lemma45EdgeEdit.olean",
                       "axioms":  [
                                      "propext",
@@ -83,18 +85,18 @@
                       "file":  "CaterpillarSubdivision.lean",
                       "source_sha256":  "698b075e0731620efdd8a79295d298bb3dea85a87e520da1f1e5ab5752c7fc2e",
                       "exit_code":  0,
-                      "seconds":  25.579,
+                      "seconds":  31.96,
                       "olean":  ".lake/build/lib/lean/MiklosK5/CaterpillarSubdivision.olean",
                       "axioms":  [
 
                                  ],
-                      "output":  "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\CaterpillarSubdivision.lean:546:25: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.map_adj, SimpleGraph.edge_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\CaterpillarSubdivision.lean:546:46: warning: This simp argument is unused:\n  SimpleGraph.map_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.edge_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\CaterpillarSubdivision.lean:547:4: warning: This simp argument is unused:\n  SimpleGraph.edge_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.map_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
+                      "output":  "D:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\CaterpillarSubdivision.lean:546:25: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.map_adj, SimpleGraph.edge_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\CaterpillarSubdivision.lean:546:46: warning: This simp argument is unused:\n  SimpleGraph.map_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.edge_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\CaterpillarSubdivision.lean:547:4: warning: This simp argument is unused:\n  SimpleGraph.edge_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.map_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`"
                   },
                   {
                       "file":  "Lemma43Deletion.lean",
                       "source_sha256":  "6041fbf9a4fa25cacc5b37c2ce801d286b59237282fb8318431373a99013024f",
                       "exit_code":  0,
-                      "seconds":  25.098,
+                      "seconds":  37.377,
                       "olean":  ".lake/build/lib/lean/MiklosK5/Lemma43Deletion.olean",
                       "axioms":  [
                                      "propext",
@@ -104,10 +106,23 @@
                       "output":  "\u0027MiklosK5.rowSum_zeroColumn\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.totalDegree_deleteLowerColumn_add\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.rowSum_deleteLowerColumn\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.rowSum_lowerEntry\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.deleteLowerColumn_pos\u0027 depends on axioms: [propext]\n\u0027MiklosK5.columnSum_zeroColumn_self\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_zeroColumn_other\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_lowerEntry\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_deleteLowerColumn_self\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_deleteLowerColumn_other\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.noCommonLeaves_deleteLowerColumn\u0027 depends on axioms: [propext, Quot.sound]\n\u0027MiklosK5.deleteLowerColumn_pos\u0027 depends on axioms: [propext]\n\u0027MiklosK5.columnSum_zeroColumn_self\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_zeroColumn_other\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_lowerEntry\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_deleteLowerColumn_self\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.columnSum_deleteLowerColumn_other\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.noCommonLeaves_deleteLowerColumn\u0027 depends on axioms: [propext, Quot.sound]"
                   },
                   {
+                      "file":  "Lemma43Counting.lean",
+                      "source_sha256":  "f0e8270e0e7345e41e07ee93a1f303572780acacc9884018c5f2abf497fce08e",
+                      "exit_code":  0,
+                      "seconds":  31.744,
+                      "olean":  ".lake/build/lib/lean/MiklosK5/Lemma43Counting.olean",
+                      "axioms":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+                      "output":  "\u0027MiklosK5.rowLeafCount_eq_two_add_rowExcess\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.pathDegreeRow_iff_all_entries_le_two\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.exists_reducible_leaf_column\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.exists_leaf_column_deletion_of_nonpath_row\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
+                  },
+                  {
                       "file":  "Lemma43ReindexedDeletion.lean",
                       "source_sha256":  "7c7ffb8780dcdf2b8ede45eb470a9e8b94e8ac4243fdc96e20b74db17ab3f0ed",
                       "exit_code":  0,
-                      "seconds":  24.889,
+                      "seconds":  31.368,
                       "olean":  ".lake/build/lib/lean/MiklosK5/Lemma43ReindexedDeletion.olean",
                       "axioms":  [
                                      "propext",
@@ -118,16 +133,29 @@
                   },
                   {
                       "file":  "Lemma45Realization.lean",
-                      "source_sha256":  "b51239e98b8975bbaffba85a23ea2e9cf23131e9ca1182c21846f98972bc0172",
+                      "source_sha256":  "09344a2429c4b31f27985714162ec055ada178a60223c627385f46df215d08e7",
                       "exit_code":  0,
-                      "seconds":  25.916,
+                      "seconds":  33.19,
                       "olean":  ".lake/build/lib/lean/MiklosK5/Lemma45Realization.olean",
                       "axioms":  [
                                      "propext",
                                      "Classical.choice",
                                      "Quot.sound"
                                  ],
-                      "output":  "\u0027MiklosK5.attachLeafGraph_neighborSet_none\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.attachLeafGraph_degree_none\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.attachLeafGraph_neighborSet_some\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\Lemma45Realization.lean:155:35: warning: Variable name `huv` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _huv\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\Lemma45Realization.lean:160:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj] at hy\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\Lemma45Realization.lean:168:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-33d47e239c9c4da9a558feab0457a528\\MiklosK5\\Lemma45Realization.lean:178:2: warning: Unused tactic linter: `change (insert (some u) ({some v} : Set (Option V))).ncard = 2` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\n\u0027MiklosK5.edge_disjoint_attachLeafGraph_subdivideGraph\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.edge_disjoint_subdivideGraphs\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.CaterpillarRealization.edge_disjoint_attachLeaf_subdivide\u0027 depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n\u0027MiklosK5.CaterpillarRealization.edge_disjoint_subdivide\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
+                      "output":  "\u0027MiklosK5.attachLeafGraph_neighborSet_none\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.attachLeafGraph_degree_none\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.attachLeafGraph_neighborSet_some\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:156:35: warning: Variable name `huv` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _huv\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:161:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj] at hy\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:169:55: warning: This simp argument is unused:\n  SimpleGraph.sup_adj\n\nHint: Omit it from the simp argument list.\n  [apply] simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.map_adj, SimpleGraph.edge_adj,\n    SimpleGraph.deleteEdges_adj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:179:2: warning: Unused tactic linter: `change (insert (some u) ({some v} : Set (Option V))).ncard = 2` does not change the goal.\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:647:34: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:652:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:662:34: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:667:34: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:689:30: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:692:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:699:30: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:702:30: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:709:30: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:709:62: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:727:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:727:63: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰p痰o痰s痰i滩t滩e滩_滩e滩q滩_滩l滩e滩f滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:730:32: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:730:63: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead\n\nHint: Replace the deprecated name:\n  i痰f痰_痰n痰e痰g痰i滩t滩e滩_滩e滩q滩_滩r滩i滩g滩h滩t滩\nD:\\MathResearch\\lean\\lehmer\\.k5-lean-stage-7dfa8122d13b4de8b012537567b9f80e\\MiklosK5\\Lemma45Realization.lean:750:6: warning: `simp` already closes the goal\n\nHint: Use `simp` instead of `simpa`:\n  [apply] simp [e, hvalue]\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n\u0027MiklosK5.edge_disjoint_attachLeafGraph_subdivideGraph\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.edge_disjoint_subdivideGraphs\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.CaterpillarRealization.edge_disjoint_attachLeaf_subdivide\u0027 depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n\u0027MiklosK5.CaterpillarRealization.edge_disjoint_subdivide\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.lemma45_edit_constructs_option_realization\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.exists_reindexed_leaf_column_position\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
+                  },
+                  {
+                      "file":  "Lemma45OptionRelabel.lean",
+                      "source_sha256":  "6f9f4e130abf8d2eea5dc9b680caf46fcdb5866967f20ba76d65a4d344728224",
+                      "exit_code":  0,
+                      "seconds":  31.947,
+                      "olean":  ".lake/build/lib/lean/MiklosK5/Lemma45OptionRelabel.olean",
+                      "axioms":  [
+                                     "propext",
+                                     "Classical.choice",
+                                     "Quot.sound"
+                                 ],
+                      "output":  "\u0027MiklosK5.IsBackbone.map_equiv\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.IsCaterpillar.map_equiv\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.relabelOptionRealization\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]\n\u0027MiklosK5.lemma45_lift_of_witness\u0027 depends on axioms: [propext, Classical.choice, Quot.sound]"
                   }
               ],
     "axioms":  [
@@ -136,5 +164,5 @@
                    "Quot.sound"
                ],
     "sorryAx":  false,
-    "scope":  "Compiles all nine current dossier modules, including backbone edits, fixed-dimension deletion arithmetic, reindexing a deleted column from Fin (n+1) to Fin n, degree ledgers, and cross-colour edge-disjointness after one leaf attachment or vertex-disjoint subdivisions. Constructing the selected paths and the larger realization remain open."
+    "scope":  "Compiles all eleven current dossier modules, including the Lemma 4.3 leaf/excess counting argument, backbone edits, deletion arithmetic and reindexing, degree ledgers, cross-colour edge-disjointness, the conditional Option (Fin n) realization constructor from an explicit Lemma45EditWitness, and its relabelling back to Fin (n+1) (Lemma45OptionRelabel). Constructing that edit witness from Lemmas 4.1/5.1 remains open; the full 17-to-18 lift is conditional on it."
 }
