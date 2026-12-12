@@ -140,4 +140,37 @@ theorem attachLeafGraph_degree_some {V : Type*} [DecidableEq V] [Finite V]
   rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
   exact attachLeafGraph_ncard_neighborSet_some G x v
 
+theorem subdivideGraph_neighborSet_none {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) :
+    (subdivideGraph G u v).neighborSet none = {some u, some v} := by
+  ext y
+  constructor
+  · intro hy
+    simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj,
+      SimpleGraph.map_adj, SimpleGraph.edge_adj, SimpleGraph.deleteEdges_adj] at hy
+    rcases hy with (hmap | hu) | hv
+    · rcases hmap with ⟨u', v', _, hu', _⟩
+      exact absurd hu' (Option.some_ne_none u')
+    · exact Or.inl hu.1
+    · exact Or.inr hv.1
+  · intro hy
+    simp [subdivideGraph, SimpleGraph.mem_neighborSet, SimpleGraph.sup_adj,
+      SimpleGraph.map_adj, SimpleGraph.edge_adj, SimpleGraph.deleteEdges_adj]
+    rcases hy with rfl | rfl
+    · exact Or.inl (Or.inr ⟨rfl, by simp⟩)
+    · exact Or.inr ⟨rfl, by simp⟩
+
+theorem subdivideGraph_ncard_neighborSet_none {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) :
+    ((subdivideGraph G u v).neighborSet none).ncard = 2 := by
+  rw [subdivideGraph_neighborSet_none G u v huv]
+  change (insert (some u) ({some v} : Set (Option V))).ncard = 2
+  rw [Set.ncard_insert_of_notMem (by simp [huv]), Set.ncard_singleton]
+
+theorem subdivideGraph_degree_none {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) :
+    Nat.card ((subdivideGraph G u v).neighborSet none) = 2 := by
+  rw [Nat.card_coe_set_eq]
+  exact subdivideGraph_ncard_neighborSet_none G u v huv
+
 end MiklosK5
