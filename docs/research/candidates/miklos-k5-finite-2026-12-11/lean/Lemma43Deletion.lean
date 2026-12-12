@@ -230,5 +230,51 @@ theorem noCommonLeaves_deleteLowerColumn {k n : ℕ} (D : Fin k → Fin n → �
 #print axioms totalDegree_deleteLowerColumn_add
 #print axioms rowSum_deleteLowerColumn
 #print axioms rowSum_lowerEntry
+#print axioms deleteLowerColumn_pos
+#print axioms columnSum_zeroColumn_self
+#print axioms columnSum_zeroColumn_other
+#print axioms columnSum_lowerEntry
+#print axioms columnSum_deleteLowerColumn_self
+#print axioms columnSum_deleteLowerColumn_other
+#print axioms noCommonLeaves_deleteLowerColumn
+
+/-- A packaged leaf-column deletion: the arithmetic data needed by the
+Lemma 4.5 reduction. -/
+structure LeafColumnDeletion {k n : ℕ} (D : Fin k → Fin n → ℕ) where
+  j : Fin n
+  j1 : Fin n
+  i0 : Fin k
+  hj1 : j1 ≠ j
+  h1 : D i0 j = 1
+  h2 : ∀ i : Fin k, i ≠ i0 → D i j = 2
+  hgt : 2 < D i0 j1
+  hge : ∀ i : Fin k, 2 ≤ rowSum D i
+  hno : NoCommonLeaves D
+
+namespace LeafColumnDeletion
+
+variable {k n : ℕ} {D : Fin k → Fin n → ℕ}
+
+/-- The matrix after deleting the leaf column and lowering (i0,j1). -/
+def D' (X : LeafColumnDeletion D) : Fin k → Fin n → ℕ :=
+  deleteLowerColumn D X.j X.j1 X.i0
+
+theorem rowSum_drop (X : LeafColumnDeletion D) (i : Fin k) :
+    rowSum X.D' i = rowSum D i - 2 :=
+  rowSum_deleteLowerColumn D X.j X.j1 X.i0 i X.h1 X.h2 X.hj1 X.hgt (X.hge i)
+
+theorem totalDegree_drop (X : LeafColumnDeletion D) :
+    totalDegree X.D' + 2 * k = totalDegree D :=
+  totalDegree_deleteLowerColumn_add D X.j X.j1 X.i0 X.h1 X.h2 X.hj1 X.hgt X.hge
+
+theorem noCommonLeaves (X : LeafColumnDeletion D) :
+    NoCommonLeaves X.D' :=
+  noCommonLeaves_deleteLowerColumn D X.j X.j1 X.i0 X.hj1 X.hgt X.hno
+
+theorem columnSum_deleted (X : LeafColumnDeletion D) :
+    columnSum X.D' X.j = 0 :=
+  columnSum_deleteLowerColumn_self D X.j X.j1 X.i0 X.hj1 (by have h := X.hgt; omega)
+
+end LeafColumnDeletion
 
 end MiklosK5
