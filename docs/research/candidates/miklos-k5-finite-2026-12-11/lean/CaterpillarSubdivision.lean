@@ -306,4 +306,25 @@ theorem IsBackbone.attachLeaf {V : Type*} [DecidableEq V]
         · simp [hp]
         · exact (attachLeafGraph_adj_some_some G x z p).2 hadj
 
+/-- An edge u-v occurs on the backbone list P. -/
+def EdgeInList {V : Type*} (P : List V) (u v : V) : Prop :=
+  ∃ A B : List V, P = A ++ u :: v :: B
+
+/-- G has a caterpillar backbone. -/
+def IsCaterpillar {V : Type*} (G : SimpleGraph V) : Prop :=
+  ∃ P : List V, IsBackbone G P
+
+theorem IsBackbone.subdivide_of_edge {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {P : List V} {u v : V}
+    (h : IsBackbone G P) (he : EdgeInList P u v) :
+    IsCaterpillar (subdivideGraph G u v) := by
+  rcases he with ⟨A, B, rfl⟩
+  exact ⟨subdivideList A B u v, IsBackbone.subdivide G A B u v h⟩
+
+theorem IsBackbone.attachLeaf_caterpillar {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {P : List V} {x : V}
+    (h : IsBackbone G P) (hx : x ∈ P) :
+    IsCaterpillar (attachLeafGraph G x) :=
+  ⟨P.map some, h.attachLeaf G P x hx⟩
+
 end MiklosK5
