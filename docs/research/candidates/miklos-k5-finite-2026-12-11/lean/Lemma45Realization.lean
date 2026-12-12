@@ -345,4 +345,12 @@ theorem Lemma45Package.reindexed_row_drop {k n : ℕ}
     rowSum X.input.deletion.reindexed i = rowSum D i - 2 :=
   X.input.deletion.rowSum_reindexed_drop i
 
+theorem Lemma45Package.reindexed_totalDegree_eq {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Package D) :
+    totalDegree X.input.deletion.reindexed + 2 * k = totalDegree D :=
+  totalDegree_deleteLowerColumnReindexed D X.input.deletion.j
+    X.input.deletion.j1 X.input.deletion.i0 X.input.deletion.h1
+    X.input.deletion.h2 X.input.deletion.hj1 X.input.deletion.hgt
+    X.input.deletion.hge
+
 end MiklosK5
