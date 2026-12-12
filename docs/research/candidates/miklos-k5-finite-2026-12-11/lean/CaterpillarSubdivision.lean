@@ -375,4 +375,68 @@ def BackboneEndLegs.path {V : Type*} {G : SimpleGraph V} {P : List V}
     (E : BackboneEndLegs G P) : List V :=
   E.left :: P ++ [E.right]
 
+theorem ChainAdj.append_singleton {V : Type*} {G : SimpleGraph V} {P : List V}
+    (hP : ChainAdj G P) {b right : V} (hlast : P.getLast? = some b)
+    (hadj : G.Adj b right) : ChainAdj G (P ++ [right]) := by
+  induction hP with
+  | nil => simp at hlast
+  | single x =>
+      simp at hlast
+      subst b
+      simpa using ChainAdj.cons hadj (ChainAdj.single right)
+  | cons hxy htail ih =>
+      simp at hlast
+      have ih' := ih hlast
+      simpa [List.cons_append] using ChainAdj.cons hxy ih'
+
+theorem ChainAdj.cons_of_head {V : Type*} {G : SimpleGraph V} {P : List V}
+    (hP : ChainAdj G P) {left a : V} (hhead : P.head? = some a)
+    (hadj : G.Adj left a) : ChainAdj G (left :: P) := by
+  cases P with
+  | nil => simp at hhead
+  | cons b rest =>
+      simp at hhead
+      subst b
+      exact ChainAdj.cons hadj hP
+
+theorem BackboneEndLegs.path_chain {V : Type*} {G : SimpleGraph V} {P : List V}
+    (E : BackboneEndLegs G P) (hP : IsBackbone G P) :
+    ChainAdj G E.path := by
+  rcases E.left_head with ⟨a, hhead, hleft⟩
+  rcases E.right_last with ⟨b, hlast, hright⟩
+  have hPapp : ChainAdj G (P ++ [E.right]) :=
+    ChainAdj.append_singleton hP.chain hlast hright
+  have hhead' : (P ++ [E.right]).head? = some a := by
+    cases P with
+    | nil => simp at hhead
+    | cons c rest =>
+        simp at hhead
+        subst c
+        simp
+  rw [BackboneEndLegs.path]
+  exact ChainAdj.cons_of_head hPapp hhead' hleft
+
+theorem BackboneEndLegs.path_backbone {V : Type*} {G : SimpleGraph V} {P : List V}
+    (E : BackboneEndLegs G P) (hP : IsBackbone G P) :
+    IsBackbone G E.path := by
+  refine ⟨?_, E.path_chain hP, ?_⟩
+  · rw [BackboneEndLegs.path]
+    have hleft : E.left ∉ P ++ [E.right] := by
+      simp [E.left_not_mem, E.distinct]
+    have hPright : (P ++ [E.right]).Nodup := by
+      rw [List.nodup_append]
+      refine ⟨hP.nodup, by simp, ?_⟩
+      intro a ha b hb
+      simp at hb
+      subst b
+      intro h
+      exact E.right_not_mem (h ▸ ha)
+    simp [hleft, hPright]
+  · intro x hx
+    have hxP : x ∉ P := by
+      intro h
+      exact hx (by simp [BackboneEndLegs.path, h])
+    rcases hP.dominated hxP with ⟨p, hp, hadj⟩
+    exact ⟨p, by simp [BackboneEndLegs.path, hp], hadj⟩
+
 end MiklosK5
