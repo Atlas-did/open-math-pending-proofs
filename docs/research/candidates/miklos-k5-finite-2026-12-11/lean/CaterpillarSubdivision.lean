@@ -1,4 +1,5 @@
 import Mathlib
+import MiklosK5.Lemma45EdgeEdit
 
 /-!
 A list-based interface for caterpillar backbones and the subdivision edit.
@@ -36,6 +37,57 @@ theorem IsBackbone.chain {V : Type*} {G : SimpleGraph V} {P : List V}
 theorem IsBackbone.dominated {V : Type*} {G : SimpleGraph V} {P : List V}
     (h : IsBackbone G P) {x : V} (hx : x ∉ P) :
     ∃ p ∈ P, G.Adj x p := h.2.2 x hx
+
+theorem subdivideGraph_adj_some_none {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) :
+    (subdivideGraph G u v).Adj (some u) none := by
+  apply (SimpleGraph.sup_adj ..).2
+  left
+  apply (SimpleGraph.sup_adj ..).2
+  right
+  simp [SimpleGraph.edge_adj]
+
+theorem subdivideGraph_adj_none_some {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) :
+    (subdivideGraph G u v).Adj none (some v) := by
+  apply (SimpleGraph.sup_adj ..).2
+  right
+  simp [SimpleGraph.edge_adj]
+
+theorem subdivideGraph_adj_some_some_of_ne {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v a b : V) (hab : G.Adj a b)
+    (hne : s(a, b) ≠ s(u, v)) :
+    (subdivideGraph G u v).Adj (some a) (some b) := by
+  classical
+  have hMap : (G.map (oldVertexEmbedding V)).Adj (some a) (some b) := by
+    rw [SimpleGraph.map_adj]
+    exact ⟨a, b, hab, rfl, rfl⟩
+  have hNotRemoved : s(some a, some b) ∉
+      ({s(some u, some v)} : Set (Sym2 (Option V))) := by
+    intro h
+    apply hne
+    apply Sym2.map.injective (oldVertexEmbedding V).injective
+    simpa using h
+  apply (SimpleGraph.sup_adj ..).2
+  left
+  apply (SimpleGraph.sup_adj ..).2
+  left
+  exact SimpleGraph.deleteEdges_adj.mpr ⟨hMap, hNotRemoved⟩
+
+theorem ChainAdj.map_some_subdivide {V : Type*} [DecidableEq V]
+    {G : SimpleGraph V} {u v : V} {L : List V}
+    (h : ChainAdj G L)
+    (hno : ∀ a b : V, G.Adj a b → a ∈ L → b ∈ L → s(a, b) ≠ s(u, v)) :
+    ChainAdj (subdivideGraph G u v) (L.map some) := by
+  induction h with
+  | nil => exact ChainAdj.nil
+  | single x => exact ChainAdj.single (some x)
+  | cons hab htail ih =>
+      apply ChainAdj.cons
+      · exact subdivideGraph_adj_some_some_of_ne G u v _ _ hab
+          (hno _ _ hab (by simp) (by simp))
+      · exact ih (fun a b hab' ha hb =>
+          hno a b hab' (by simp [ha]) (by simp [hb]))
 
 theorem some_mem_subdivideList {V : Type*} (A B : List V) (u v a : V) :
     some a ∈ subdivideList A B u v ↔ a ∈ A ++ u :: v :: B := by
