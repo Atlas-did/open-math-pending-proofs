@@ -18,11 +18,11 @@ paper-level candidate; the Lean wrapper below is not complete.
 | 2 | Rainbow matching / path-matching premise | Lean: GreedyRainbowMatching, PathMatchingAvoidVertex |
 | 3 | Single-edge subdivision preserves tree | Lean: Lemma45EdgeEdit |
 | 4 | Subdivision and attach-leaf preserve a backbone | Lean: CaterpillarSubdivision |
-| 5 | Lemma 4.3 leaf-column sum and deletion arithmetic | Lean: Lemma43ColumnSum, Lemma43Deletion |
+| 5 | Lemma 4.3 leaf-column sum, deletion and reindexing | Lean: Lemma43ColumnSum, Lemma43Deletion, Lemma43ReindexedDeletion |
 | 6 | Selected edge lies on the backbone-plus-end-legs path | Open |
-| 7 | Endpoint degrees of the subdivided edge | Open |
+| 7 | Endpoint degrees of the subdivided edge | Lean: Lemma45Realization |
 | 8 | Graph realisation of the degree-matrix deletion | Open |
-| 9 | Target caterpillar realisation | Interface only: Lemma45Realization |
+| 9 | Target caterpillar realisation | Interface only: Lemma45Input |
 | 10 | Final order-17-to-18 wrapper | Open |
 
 ## Explicitly not claimed

@@ -230,11 +230,12 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
 - `lean/GreedyRainbowMatching.lean`, `lean/PathMatchingAvoidVertex.lean`,
   `lean/Lemma45EdgeEdit.lean`, `lean/CaterpillarSubdivision.lean`,
   `lean/Lemma43ColumnSum.lean`, `lean/Lemma43Deletion.lean`,
-  `lean/Lemma45Realization.lean`: compiled matching, embedded-path, edge-edit,
-  caterpillar-backbone preservation (subdivision and attach-leaf), the
-  Lemma 4.3 leaf-column sum and deletion arithmetic, and the realisation
-  bridge interface with leaf and subdivision degree lemmas, with hashes and
-  axiom audit in `lean/LeanNewFiles-verification.json`.
+  `lean/Lemma43ReindexedDeletion.lean`, `lean/Lemma45Realization.lean`:
+  compiled matching, embedded-path, edge-edit, caterpillar-backbone
+  preservation (subdivision and attach-leaf), the Lemma 4.3 leaf-column sum,
+  deletion and `Fin.succAbove` reindexing, and the `Lemma45Input` bridge with
+  complete leaf and subdivision degree ledgers, with hashes and axiom audit in
+  `lean/LeanNewFiles-verification.json`.
 - `lean/verify_k5_lean.ps1`: reproducible staging and sequential compilation
   script for the dossier modules. Pass the Lean 4.36 project root with
   `-LeanProjectRoot`.
