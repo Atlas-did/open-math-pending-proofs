@@ -340,4 +340,9 @@ theorem Lemma45Package.reduced_noCommonLeaves {k n : ℕ}
     NoCommonLeaves X.input.deletion.reindexed :=
   X.input.reduced_noCommonLeaves
 
+theorem Lemma45Package.reindexed_row_drop {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Package D) (i : Fin k) :
+    rowSum X.input.deletion.reindexed i = rowSum D i - 2 :=
+  X.input.deletion.rowSum_reindexed_drop i
+
 end MiklosK5
