@@ -1,6 +1,6 @@
 import Mathlib
 import MiklosK5.CaterpillarSubdivision
-import MiklosK5.Lemma43Deletion
+import MiklosK5.Lemma43ReindexedDeletion
 
 /-!
 Bridge interface between the degree-matrix deletion and caterpillar
@@ -18,22 +18,33 @@ structure CaterpillarRealization {k n : ℕ} (D : Fin k → Fin n → ℕ) where
   caterpillar : ∀ i, IsCaterpillar (G i)
   edge_disjoint : ∀ i j, i ≠ j → ∀ u v, ¬ ((G i).Adj u v ∧ (G j).Adj u v)
 
-/-- Package source and reduced realisations as premises for the Lemma 4.5 edit.
-This is a data bundle, not a construction of the target from the source. The
-current deletion arithmetic still retains the removed column as a zero
-placeholder, so the target vertex type has not yet been changed to `Fin (n-1)`. -/
-structure Lemma45Realization {k n : ℕ} (D : Fin k → Fin n → ℕ) where
+/-- The inductive input for Lemma 4.5: deletion data and a caterpillar
+realisation of the reduced matrix. The larger realisation must be constructed
+by the eventual lift theorem. -/
+structure Lemma45Input {k n : ℕ} (D : Fin k → Fin (n + 1) → ℕ) where
   deletion : LeafColumnDeletion D
-  source : CaterpillarRealization D
-  target : CaterpillarRealization deletion.D'
+  reduced : CaterpillarRealization deletion.reindexed
 
-theorem Lemma45Realization.source_noCommonLeaves {k n : ℕ} {D : Fin k → Fin n → ℕ}
-    (X : Lemma45Realization D) : NoCommonLeaves D :=
+theorem Lemma45Input.matrix_noCommonLeaves {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D) : NoCommonLeaves D :=
   X.deletion.hno
 
-theorem Lemma45Realization.target_noCommonLeaves {k n : ℕ} {D : Fin k → Fin n → ℕ}
-    (X : Lemma45Realization D) : NoCommonLeaves X.deletion.D' :=
-  X.deletion.noCommonLeaves
+theorem Lemma45Input.reduced_noCommonLeaves {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D) :
+    NoCommonLeaves X.deletion.reindexed :=
+  X.deletion.noCommonLeaves_reindexed
+
+theorem Lemma45Input.reduced_rows_sum_to_treeDegrees {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D) (i : Fin k)
+    (hrow : rowSum D i = 2 * (n + 1) - 2) :
+    rowSum X.deletion.reindexed i = 2 * n - 2 :=
+  X.deletion.rowSum_reindexed_treeDegree i hrow
+
+theorem Lemma45Input.reduced_entries_positive {k n : ℕ}
+    {D : Fin k → Fin (n + 1) → ℕ} (X : Lemma45Input D)
+    (hpositive : ∀ i j, 0 < D i j) (i : Fin k) (r : Fin n) :
+    0 < X.deletion.reindexed i r :=
+  X.deletion.positive_reindexed hpositive i r
 
 theorem attachLeafGraph_neighborSet_none {V : Type*} [DecidableEq V]
     (G : SimpleGraph V) (x : V) :
@@ -194,5 +205,37 @@ theorem subdivideGraph_degree_some_of_ne {V : Type*} [DecidableEq V] [Finite V]
   rw [subdivideGraph_neighborSet_some_of_ne G u v s hsu hsv]
   rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
   exact Set.ncard_image_of_injective _ (fun a b h => Option.some.inj h)
+
+theorem subdivideGraph_adj_some_u_some_iff {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v x : V) (huv : u ≠ v) :
+    (subdivideGraph G u v).Adj (some u) (some x) ↔ G.Adj u x ∧ x ≠ v := by
+  constructor
+  · intro h
+    simp [subdivideGraph, SimpleGraph.sup_adj, SimpleGraph.map_adj,
+      SimpleGraph.deleteEdges_adj, SimpleGraph.edge_adj] at h
+    rcases h with ⟨⟨u', v', hadj, hu, hv⟩, hxv, _⟩
+    have hu' : u' = u := Option.some.inj (by change some u' = some u at hu; exact hu)
+    have hv' : v' = x := Option.some.inj (by change some v' = some x at hv; exact hv)
+    subst u'
+    subst v'
+    exact ⟨hadj, hxv⟩
+  · rintro ⟨hadj, hxv⟩
+    apply subdivideGraph_adj_some_some_of_ne G u v u x hadj
+    intro hEq
+    rcases Sym2.eq_iff.mp hEq with ⟨_, h⟩ | ⟨h, _⟩
+    · exact hxv h
+    · exact huv h
+
+theorem subdivideGraph_neighborSet_some_u {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (u v : V) (huv : u ≠ v) :
+    (subdivideGraph G u v).neighborSet (some u) =
+      some '' (G.neighborSet u \ {v}) ∪ {none} := by
+  ext y
+  cases y with
+  | none =>
+      simp [SimpleGraph.mem_neighborSet, subdivideGraph_adj_some_none]
+  | some x =>
+      rw [SimpleGraph.mem_neighborSet, subdivideGraph_adj_some_u_some_iff G u v x huv]
+      simp [SimpleGraph.mem_neighborSet]
 
 end MiklosK5
