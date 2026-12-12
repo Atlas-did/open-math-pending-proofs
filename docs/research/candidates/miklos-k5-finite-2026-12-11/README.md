@@ -226,11 +226,13 @@ payload SHA256. See the [replay receipt](n18-shard-replay-verification.json).
 - `lean/K5BaseShiftBounds.lean`: Lean arithmetic only for the general greedy
   matching bound and its k=5 specialization; it does not formalize graphs.
 - `lean/GreedyRainbowMatching.lean`, `lean/PathMatchingAvoidVertex.lean`,
-  `lean/Lemma45EdgeEdit.lean`: compiled generic matching, embedded-path, and
-  edge-set edit interfaces, with hashes and axiom audit in
+  `lean/Lemma45EdgeEdit.lean`, `lean/CaterpillarSubdivision.lean`,
+  `lean/Lemma43ColumnSum.lean`: compiled matching, embedded-path, edge-edit,
+  caterpillar-backbone preservation (subdivision and attach-leaf), and the
+  Lemma 4.3 leaf-column sum, with hashes and axiom audit in
   `lean/LeanNewFiles-verification.json`.
 - `lean/verify_k5_lean.ps1`: reproducible staging and sequential compilation
-  script for those four modules. Pass the Lean 4.36 project root with
+  script for the dossier modules. Pass the Lean 4.36 project root with
   `-LeanProjectRoot`.
 - `lean/RotationCounting.lean`: a compiled permutation transition-counting
   inequality extracted from the retracted single-backbone rotation attempt;
