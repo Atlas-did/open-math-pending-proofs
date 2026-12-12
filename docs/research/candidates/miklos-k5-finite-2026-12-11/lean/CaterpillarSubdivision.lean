@@ -89,6 +89,27 @@ theorem ChainAdj.map_some_subdivide {V : Type*} [DecidableEq V]
       · exact ih (fun a b hab' ha hb =>
           hno a b hab' (by simp [ha]) (by simp [hb]))
 
+theorem subdivideList_chain_nil {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (B : List V) (u v : V)
+    (hP : (u :: v :: B).Nodup) (h : ChainAdj G (u :: v :: B)) :
+    ChainAdj (subdivideGraph G u v) (subdivideList ([] : List V) B u v) := by
+  have hu_not : u ∉ v :: B := (List.nodup_cons.mp hP).1
+  have htailNodup : (v :: B).Nodup := (List.nodup_cons.mp hP).2
+  have hNo : ∀ a b : V, G.Adj a b → a ∈ v :: B → b ∈ v :: B →
+      s(a, b) ≠ s(u, v) := by
+    intro a b _ ha hb hEq
+    rcases Sym2.eq_iff.mp hEq with ⟨hau, _⟩ | ⟨_, hbu⟩
+    · subst a
+      exact hu_not ha
+    · subst b
+      exact hu_not hb
+  cases h with
+  | cons _ htail =>
+      have hmap := ChainAdj.map_some_subdivide (G := G) (u := u) (v := v)
+        htail hNo
+      exact ChainAdj.cons (subdivideGraph_adj_some_none G u v)
+        (ChainAdj.cons (subdivideGraph_adj_none_some G u v) (by simpa using hmap))
+
 theorem some_mem_subdivideList {V : Type*} (A B : List V) (u v a : V) :
     some a ∈ subdivideList A B u v ↔ a ∈ A ++ u :: v :: B := by
   induction A with
