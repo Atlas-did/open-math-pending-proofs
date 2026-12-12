@@ -10,13 +10,18 @@ records exactly what a completed Lemma 4.5 wrapper must supply.
 
 namespace MiklosK5
 
-/-- A caterpillar realisation of a k by n degree matrix. -/
+/-- A family of edge-disjoint caterpillar-tree realisations of a k by n matrix. -/
 structure CaterpillarRealization {k n : ℕ} (D : Fin k → Fin n → ℕ) where
   G : Fin k → SimpleGraph (Fin n)
   degree_eq : ∀ i j, Nat.card ((G i).neighborSet j) = D i j
+  tree : ∀ i, (G i).IsTree
   caterpillar : ∀ i, IsCaterpillar (G i)
+  edge_disjoint : ∀ i j, i ≠ j → ∀ u v, ¬ ((G i).Adj u v ∧ (G j).Adj u v)
 
-/-- Source and target caterpillar realisations for one leaf-column deletion. -/
+/-- Package source and reduced realisations as premises for the Lemma 4.5 edit.
+This is a data bundle, not a construction of the target from the source. The
+current deletion arithmetic still retains the removed column as a zero
+placeholder, so the target vertex type has not yet been changed to `Fin (n-1)`. -/
 structure Lemma45Realization {k n : ℕ} (D : Fin k → Fin n → ℕ) where
   deletion : LeafColumnDeletion D
   source : CaterpillarRealization D
@@ -79,12 +84,15 @@ theorem attachLeafGraph_neighborSet_some {V : Type*} [DecidableEq V]
       refine ⟨b, ?_, hb⟩
       simpa [SimpleGraph.mem_neighborSet] using hab
     · rw [SimpleGraph.edge_adj] at hedge
-      simp at hedge
+      rcases hedge with ⟨hends, hne⟩
+      rcases hends with hbad | hgood
+      · rcases hbad with ⟨hbad, _⟩
+        exact absurd hbad (Option.some_ne_none v)
       right
-      have hedge' : v = x ∧ y = none := hedge.1
-      rcases hedge' with ⟨hveq, hyeq⟩
-      cases hveq
-      cases hyeq
+      rcases hgood with ⟨hveq, hyeq⟩
+      have hvx : v = x := Option.some.inj hveq
+      subst x
+      subst y
       simp
   · intro hy
     rcases hy with hy | hy
@@ -100,5 +108,36 @@ theorem attachLeafGraph_neighborSet_some {V : Type*} [DecidableEq V]
         right
         simp [SimpleGraph.edge_adj, hv]
       · simp [hv] at hy
+
+#print axioms attachLeafGraph_neighborSet_none
+#print axioms attachLeafGraph_degree_none
+#print axioms attachLeafGraph_neighborSet_some
+
+theorem attachLeafGraph_ncard_neighborSet_some {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (x v : V) :
+    ((attachLeafGraph G x).neighborSet (some v)).ncard =
+      (G.neighborSet v).ncard + (if v = x then 1 else 0) := by
+  rw [attachLeafGraph_neighborSet_some]
+  have himg : (some '' G.neighborSet v).ncard = (G.neighborSet v).ncard :=
+    Set.ncard_image_of_injective _ (fun a b h => Option.some.inj h)
+  have himgx : (some '' G.neighborSet x).ncard = (G.neighborSet x).ncard :=
+    Set.ncard_image_of_injective _ (fun a b h => Option.some.inj h)
+  by_cases hv : v = x
+  · simp only [hv, ite_true]
+    have hdisj : (some '' G.neighborSet x) ∩ ({none} : Set (Option V)) = ∅ := by
+      ext y
+      simp
+    have h := Set.ncard_union_add_ncard_inter (some '' G.neighborSet x)
+      ({none} : Set (Option V))
+    rw [hdisj, Set.ncard_empty, Set.ncard_singleton, himgx] at h
+    omega
+  · simp [hv, himg]
+
+theorem attachLeafGraph_degree_some {V : Type*} [DecidableEq V] [Finite V]
+    (G : SimpleGraph V) (x v : V) :
+    Nat.card ((attachLeafGraph G x).neighborSet (some v)) =
+      Nat.card (G.neighborSet v) + (if v = x then 1 else 0) := by
+  rw [Nat.card_coe_set_eq, Nat.card_coe_set_eq]
+  exact attachLeafGraph_ncard_neighborSet_some G x v
 
 end MiklosK5
