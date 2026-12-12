@@ -538,4 +538,53 @@ theorem connected_attachLeafGraph_of_connected {V : Type*} [DecidableEq V]
           exact SimpleGraph.Reachable.map (attachLeafHom G x)
             (hG.preconnected a b)
 
+theorem edgeSet_attachLeafGraph {V : Type*} [DecidableEq V]
+    (G : SimpleGraph V) (x : V) :
+    (attachLeafGraph G x).edgeSet =
+      (G.map (oldVertexEmbedding V)).edgeSet ∪ {s(none, some x)} := by
+  ext e
+  simp [attachLeafGraph, SimpleGraph.sup_adj, SimpleGraph.map_adj,
+    SimpleGraph.edge_adj]
+  constructor
+  · rintro (h | ⟨rfl, _⟩)
+    · exact Or.inr h
+    · exact Or.inl rfl
+  · rintro (rfl | h)
+    · exact Or.inr ⟨rfl, by simp⟩
+    · exact Or.inl h
+
+theorem edgeSet_attachLeafGraph_ncard {V : Type*} [Finite V] [DecidableEq V]
+    (G : SimpleGraph V) (x : V) :
+    (attachLeafGraph G x).edgeSet.ncard = G.edgeSet.ncard + 1 := by
+  rw [edgeSet_attachLeafGraph]
+  have hdisj : (G.map (oldVertexEmbedding V)).edgeSet ∩ {s(none, some x)} = ∅ := by
+    ext e
+    simp only [Set.mem_inter_iff, Set.mem_singleton_iff, Set.mem_empty_iff_false]
+    constructor
+    · rintro ⟨hmap, rfl⟩
+      rw [SimpleGraph.mem_edgeSet, SimpleGraph.map_adj] at hmap
+      rcases hmap with ⟨a, b, _, ha, _⟩
+      exact Option.some_ne_none a ha
+    · intro h
+      exact False.elim h
+  have hmapcard : (G.map (oldVertexEmbedding V)).edgeSet.ncard = G.edgeSet.ncard := by
+    rw [SimpleGraph.edgeSet_map]
+    exact Set.ncard_image_of_injective _ (oldVertexEmbedding V).sym2Map.injective
+  have h := Set.ncard_union_add_ncard_inter (G.map (oldVertexEmbedding V)).edgeSet
+    ({s(none, some x)} : Set (Sym2 (Option V)))
+  rw [hdisj, Set.ncard_empty, Set.ncard_singleton, hmapcard] at h
+  omega
+
+theorem isTree_attachLeafGraph_of_isTree {V : Type*} [Finite V] [DecidableEq V]
+    (G : SimpleGraph V) (x : V) (hG : G.IsTree) :
+    (attachLeafGraph G x).IsTree := by
+  apply (SimpleGraph.isTree_iff_connected_and_card).2
+  constructor
+  · exact connected_attachLeafGraph_of_connected G x hG.connected
+  · have hcount := edgeSet_attachLeafGraph_ncard G x
+    calc
+      (attachLeafGraph G x).edgeSet.ncard + 1 = G.edgeSet.ncard + 1 + 1 := by rw [hcount]
+      _ = Nat.card V + 1 := by rw [hG.ncard_edgeSet_add_one]
+      _ = Nat.card (Option V) := by rw [Finite.card_option]
+
 end MiklosK5
